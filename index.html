@@ -293,7 +293,7 @@
   .foot-brand{font-family:"Sora",sans-serif;font-weight:800;font-size:15px;color:var(--ink)}
 
   /* ===== Detail sheet / modal ===== */
-  .overlay{position:fixed;inset:0;background:rgba(10,30,51,.55);display:none;align-items:flex-end;justify-content:center;z-index:80;padding:0}
+  .overlay{position:fixed;inset:0;background:rgba(10,30,51,.55);display:none;align-items:flex-end;justify-content:center;z-index:85;padding:0}
   .overlay.show{display:flex}
   .sheet{background:var(--surface);color:var(--ink);width:100%;max-width:640px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:22px}
   .sheet h3{font-size:21px;margin-bottom:2px;overflow-wrap:anywhere}
@@ -327,7 +327,7 @@
   .open{background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block}
   .open:hover{background:var(--accent-dark)}
   .flags-row{display:flex;flex-wrap:wrap;gap:6px}
-  .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;background:var(--navy);color:#eef3f9;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14.5px;z-index:90;box-shadow:var(--shadow-lg);max-width:92vw;text-align:center}
+  .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:88px;background:var(--navy);color:#eef3f9;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14.5px;z-index:90;box-shadow:var(--shadow-lg);max-width:92vw;text-align:center}
   @media (min-width:760px){ .overlay{align-items:center;padding:20px} .sheet{border-radius:18px} }
 
 
@@ -1600,10 +1600,12 @@ function clearSmart(){ smartLoc=""; smartUK=false; smartMuslim=false; smartNoMus
    topics, bio or hashtags, and also matches the plain word in name or @handle. */
 function normTopicText(s){ return String(s||"").toLowerCase().replace(/[\s_\-\/&]+/g,""); }
 function creatorDeepText(c){
+  if(c._deep) return c._deep;
   var tagStr=c.hashtags ? (Array.isArray(c.hashtags) ? c.hashtags.join(" ") : String(c.hashtags)) : "";
   var reelStr="";
   if(c.reels && c.reels.length){ reelStr=c.reels.map(function(r){ return (r && r.title) ? r.title : ""; }).join(" "); }
-  return ((c.niche||"")+" "+(c.bio||"")+" "+tagStr+" "+(c.name||"")+" "+(c.handle||"")+" "+(c.location||"")+" "+reelStr).toLowerCase();
+  c._deep=((c.niche||"")+" "+(c.bio||"")+" "+tagStr+" "+(c.name||"")+" "+(c.handle||"")+" "+(c.location||"")+" "+reelStr).toLowerCase();
+  return c._deep;
 }
 function topicWordHit(deep, nd, w){
   if(deep.indexOf(w)!==-1) return true;
@@ -1614,6 +1616,12 @@ function topicWordHit(deep, nd, w){
     if(deep.indexOf(sg)!==-1) return true;
     var ns=normTopicText(sg);
     if(ns && nd.indexOf(ns)!==-1) return true;
+  }
+  if(w.length>4 && w.slice(-2)==="es"){
+    var es2=w.slice(0,-2);
+    if(deep.indexOf(es2)!==-1) return true;
+    var ne2=normTopicText(es2);
+    if(ne2 && nd.indexOf(ne2)!==-1) return true;
   }
   return false;
 }
@@ -1643,7 +1651,7 @@ function displayName(c){ return c.name && c.name.trim() ? c.name : c.handle; }
 function avatarClass(c){ if(c.platform==="Instagram") return "av-ig"; if(c.platform==="YouTube") return "av-yt"; if(c.platform==="X") return "av-x"; if(c.platform==="Twitch") return "av-tw"; if(c.platform==="LinkedIn") return "av-li"; if(c.platform==="Threads") return "av-th"; if(c.platform==="Facebook") return "av-fb"; return "av-tt"; }
 var LOCAL_AVATARS = {"instagram|@cristiano":"assets/avatars/cristiano.jpg","instagram|@selenagomez":"assets/avatars/selenagomez.jpg","x|@elonmusk":"assets/avatars/elonmusk.jpg","youtube|@tseries":"assets/avatars/tseries.jpg","youtube|@setindia":"assets/avatars/setindia.jpg","youtube|@mrbeast":"assets/avatars/mrbeast.jpg","instagram|@kourtneykardash":"assets/avatars/kourtneykardash.jpg","instagram|@leomessi":"assets/avatars/leomessi.jpg","instagram|@therock":"assets/avatars/therock.jpg","instagram|@arianagrande":"assets/avatars/arianagrande.jpg","instagram|@kyliejenner":"assets/avatars/kyliejenner.jpg","instagram|@kimkardashian":"assets/avatars/kimkardashian.jpg","instagram|@beyonce":"assets/avatars/beyonce.jpg","instagram|@khloekardashian":"assets/avatars/khloekardashian.jpg","instagram|@kendalljenner":"assets/avatars/kendalljenner.jpg","instagram|@taylorswift":"assets/avatars/taylorswift.jpg","instagram|@jlo":"assets/avatars/jlo.jpg","instagram|@lilbieber":"assets/avatars/lilbieber.jpg","instagram|@virat.kohli":"assets/avatars/virat.kohli.jpg"};
 function avatarURL(c){ if(!c) return ""; var k=((c.platform||"")+"|"+(c.handle||"")).toLowerCase(); if(LOCAL_AVATARS[k]) return LOCAL_AVATARS[k]; var u=String(c.avatar||"").trim(); if(/^assets\//i.test(u)) return u; if(/^https?:\/\/(yt3\.googleusercontent\.com|yt3\.ggpht\.com|pbs\.twimg\.com|static-cdn\.jtvnw\.net)\//i.test(u)) return u; return ""; }
-function liveAvatarURL(c){ if(!c) return ""; var h=String(c.handle||"").trim().replace(/^@/,""); if(!/^[A-Za-z0-9._-]+$/.test(h)) return ""; var prov={Instagram:"instagram",TikTok:"tiktok",YouTube:"youtube",X:"twitter",Twitch:"twitch",Threads:"threads",Facebook:"facebook"}[c.platform]; if(!prov) return ""; var id=(c.platform==="YouTube" && String(c.handle||"").charAt(0)==="@") ? c.handle : h; return "https://unavatar.io/"+prov+"/"+id+"?fallback=false"; }
+function liveAvatarURL(c){ if(!c) return ""; var h=String(c.handle||"").trim().replace(/^@/,""); if(!/^[A-Za-z0-9._-]+$/.test(h)) return ""; var prov={TikTok:"tiktok",YouTube:"youtube",X:"twitter",Twitch:"twitch",Threads:"threads"}[c.platform]; if(!prov) return ""; var id=(c.platform==="YouTube" && String(c.handle||"").charAt(0)==="@") ? c.handle : h; return "https://unavatar.io/"+prov+"/"+id+"?fallback=false"; }
 function avatarErr(img){ var l=img.getAttribute("data-live"); if(l){ img.removeAttribute("data-live"); img.src=l; } else { img.remove(); } }
 function avatarHTML(c, extraCls){ var u=avatarURL(c); var live=liveAvatarURL(c); var cls="avatar "+avatarClass(c)+(extraCls?" "+extraCls:""); var src=u||live; if(!src) return '<span class="'+cls+'" aria-hidden="true">'+esc(initials(c))+'</span>'; var dl=(u && live && live!==u)? ' data-live="'+esc(live)+'"' : ''; return '<span class="'+cls+'" aria-hidden="true">'+esc(initials(c))+'<img class="avatar-img" src="'+esc(src)+'"'+dl+' alt="" loading="lazy" referrerpolicy="no-referrer" onerror="avatarErr(this)" /></span>'; }
 function contentLinks(c){ var h=String(c.handle||"").trim().replace(/^@/,""); if(!/^[A-Za-z0-9._-]+$/.test(h)){ return c.link? [{t:"Open profile", u:c.link}] : []; } switch(c.platform){
@@ -1694,7 +1702,9 @@ function locationInCountry(loc, country){
   var raw = String(loc || "").toLowerCase();
   var ctry = String(country || "").toLowerCase();
   if(!ctry) return true;
-  if(raw.indexOf(ctry) !== -1) return true;
+  var wordsMain = " " + raw.replace(/[^a-z]+/g, " ") + " ";
+  var ctryNorm = ctry.replace(/[^a-z]+/g, " ").trim().replace(/\s+/g, " ");
+  if(ctryNorm && wordsMain.indexOf(" " + ctryNorm + " ") !== -1) return true;
   var alias = COUNTRY_ALIASES[ctry];
   if(alias){
     var words = " " + raw.replace(/[^a-z]+/g, " ") + " ";
@@ -1952,13 +1962,32 @@ function applyFilters(){
     return true;
   });
   out.sort(function(a,b){
-    if(f.sort==="followers-asc") return a.followers-b.followers;
+    if(f.sort==="followers-asc") return (Number(a.followers)||0)-(Number(b.followers)||0);
     if(f.sort==="er-desc"){ var x=erValue(a), y=erValue(b); if(x===null&&y===null) return 0; if(x===null) return 1; if(y===null) return -1; return y-x; }
     if(f.sort==="er-asc"){ var x2=erValue(a), y2=erValue(b); if(x2===null&&y2===null) return 0; if(x2===null) return 1; if(y2===null) return -1; return x2-y2; }
-    if(f.sort==="recent"){ if(!a.last_post&&!b.last_post) return 0; if(!a.last_post) return 1; if(!b.last_post) return -1; return b.last_post<a.last_post?-1:1; }
+    if(f.sort==="recent"){ if(!a.last_post&&!b.last_post) return 0; if(!a.last_post) return 1; if(!b.last_post) return -1; return b.last_post<a.last_post?-1:(b.last_post>a.last_post?1:0); }
     if(f.sort==="name") return displayName(a).localeCompare(displayName(b));
-    return b.followers-a.followers;
+    return (Number(b.followers)||0)-(Number(a.followers)||0);
   });
+  /* Relevance: when a topic/niche search is on, creators whose own niche
+     field matches the term rank above creators who only match somewhere
+     in their bio or post titles. Stable sort — the chosen order above
+     (e.g. followers) is kept inside each tier. */
+  var relTerms=[];
+  if(f.nicheTerms && f.nicheTerms.length) relTerms=relTerms.concat(f.nicheTerms);
+  if(smartTags && smartTags.length) relTerms=relTerms.concat(smartTags);
+  if(relTerms.length){
+    var lt=relTerms.map(function(t){ return String(t).toLowerCase().replace(/^#+/,"").trim(); }).filter(function(t){ return !!t; });
+    if(lt.length){
+      out.sort(function(a,b){
+        var an=(a.niche||"").toLowerCase(), bn=(b.niche||"").toLowerCase();
+        var am=0, bm=0, ri;
+        for(ri=0; ri<lt.length; ri++){ if(an && an.indexOf(lt[ri])!==-1){ am=1; break; } }
+        for(ri=0; ri<lt.length; ri++){ if(bn && bn.indexOf(lt[ri])!==-1){ bm=1; break; } }
+        return bm-am;
+      });
+    }
+  }
   return dedupeCreators(out);
 }
 
@@ -2469,7 +2498,7 @@ document.querySelectorAll("[data-ptab]").forEach(function(b){
   });
 });
 document.getElementById("resetBtn").addEventListener("click", function(){ resetAll(false); render(); });
-document.getElementById("exportBtn").addEventListener("click", function(){ exportCSV(currentList, "jr-space-creators.csv"); });
+document.getElementById("exportBtn").addEventListener("click", function(){ exportCSV(currentList, "jr-space-creators.csv"); toast("Exported "+fmtInt(currentList.length)+" creators to CSV"); });
 
 /* ---------- Search modes: AI Search / Search ---------- */
 function switchMode(m){
@@ -2504,17 +2533,21 @@ document.getElementById("basicForm").addEventListener("submit", function(e){
   render();
   document.getElementById("grid").scrollIntoView({behavior:"smooth", block:"start"});
 });
+/* Debounced render for typing-driven inputs — filtering 75k+ rows on every
+   single keystroke makes typing feel stuck on slower machines. */
+var renderTimer=null;
+function renderSoon(){ if(renderTimer) clearTimeout(renderTimer); renderTimer=setTimeout(function(){ renderTimer=null; render(); },200); }
 function plainMirror(v, srcId){
   if(document.getElementById("nlParsed").innerHTML) clearSmart();
   if(srcId!=="q") document.getElementById("q").value=v;
   if(srcId!=="qBasic") document.getElementById("qBasic").value=v;
   if(srcId!=="fCreator") document.getElementById("fCreator").value=v;
-  render();
+  renderSoon();
 }
 document.getElementById("qBasic").addEventListener("input", function(){ plainMirror(this.value, "qBasic"); });
 document.getElementById("fCreator").addEventListener("input", function(){ plainMirror(this.value, "fCreator"); });
-document.getElementById("q").addEventListener("input", function(){ var v=this.value.trim(); if(v.indexOf(" ")===-1) render(); });
-document.getElementById("fBio").addEventListener("input", function(){ render(); });
+document.getElementById("q").addEventListener("input", function(){ var v=this.value.trim(); if(v.indexOf(" ")===-1) renderSoon(); });
+document.getElementById("fBio").addEventListener("input", function(){ renderSoon(); });
 
 /* ---------- Filter listeners ---------- */
 ["fStatus","fLocation","fLastPost","fSort","fScreen"].forEach(function(id){
@@ -2522,8 +2555,8 @@ document.getElementById("fBio").addEventListener("input", function(){ render(); 
   el.addEventListener("input", render);
   el.addEventListener("change", render);
 });
-var fHashEl=document.getElementById("fHash"); if(fHashEl) fHashEl.addEventListener("input", function(){ render(); });
-document.getElementById("fNiche").addEventListener("input", function(){ render(); });
+var fHashEl=document.getElementById("fHash"); if(fHashEl) fHashEl.addEventListener("input", function(){ renderSoon(); });
+document.getElementById("fNiche").addEventListener("input", function(){ renderSoon(); });
 document.getElementById("fNiche").addEventListener("change", function(){ render(); });
 document.getElementById("fNiche").addEventListener("keydown", function(e){ if(e.key==="Enter" || e.key===","){ e.preventDefault(); addTerm("niche", this.value); this.value=""; render(); } });
 var fHashEl2=document.getElementById("fHash"); if(fHashEl2) fHashEl2.addEventListener("keydown", function(e){ if(e.key==="Enter" || e.key===","){ e.preventDefault(); addTerm("hash", this.value); this.value=""; render(); } });
@@ -2539,7 +2572,7 @@ document.querySelectorAll("button.btn, button.btn2, button.mini").forEach(functi
   b.innerHTML='<span class="groll"><span class="groll-in"><span>'+esc(bt)+'</span><span>'+esc(bt)+'</span></span></span>';
 });
 ["nicheChips","hashChips"].forEach(function(id){ var box=document.getElementById(id); if(box) box.addEventListener("click", function(e){ var b=e.target && e.target.closest ? e.target.closest("[data-term-remove]") : null; if(!b) return; var kind=b.getAttribute("data-term-remove"), t=b.getAttribute("data-term"); var arr = kind==="hash" ? hashTerms : topicTerms; var ix=arr.indexOf(t); if(ix!==-1) arr.splice(ix,1); renderTagChips(); render(); }); });
-["fFolFrom","fFolTo","fViewsFrom","fViewsTo","fLikesFrom","fLikesTo","fERFrom","fERTo"].forEach(function(id){ document.getElementById(id).addEventListener("input", function(){ render(); }); });
+["fFolFrom","fFolTo","fViewsFrom","fViewsTo","fLikesFrom","fLikesTo","fERFrom","fERTo"].forEach(function(id){ document.getElementById(id).addEventListener("input", function(){ renderSoon(); }); });
 document.getElementById("fEmailToggle").addEventListener("change", function(){ render(); });
 document.getElementById("fHideSaved").addEventListener("change", function(){ render(); });
 document.getElementById("fActiveOnly").addEventListener("change", function(){ render(); });
@@ -2705,6 +2738,10 @@ function parseSmartQuery(raw){
   /* Recency — "posted recently", "recently active", "active" */
   var recM=rest.match(/posted recently|recently posted|recently active|recent posts|active creators| active | recently /);
   if(recM){ document.getElementById("fLastPost").value="30"; chip("recent","Posted in last 30 days"); rest=rest.replace(recM[0]," "); }
+  /* Gender words — gender is not recorded in the data, so say so on a chip
+     instead of silently dropping the word (the leftover filter below would
+     otherwise just ignore it via the stop list). */
+  if(/\b(male|female|men|women|man|woman|ladies|girls|boys|guys)\b/.test(rest)){ chip("gender","Gender is not recorded in the data yet"); }
   /* Leftover words → plain text search; a lone "x" means the X platform */
   var stop={the:1,creators:1,creator:1,find:1,in:1,followers:1,follower:1,subscribers:1,subscriber:1,subs:1,fans:1,over:1,above:1,under:1,below:1,than:1,more:1,less:1,views:1,likes:1,engagement:1,from:1,between:1,for:1,to:1,of:1,a:1,an:1,on:1,at:1,least:1,minimum:1,maximum:1,around:1,about:1,based:1,located:1,who:1,have:1,having:1,their:1,channels:1,channel:1,accounts:1,account:1,influencers:1,influencer:1,people:1,posts:1,videos:1,per:1,by:1,near:1,dhoondo:1,chahiye:1,with:1,and:1,aur:1,mein:1,wale:1,wala:1,only:1,sirf:1,show:1,dikhao:1,ko:1,ka:1,ki:1,ke:1,ho:1,hai:1,er:1,no:1,has:1,without:1,male:1,men:1,man:1,female:1,women:1,woman:1,ladies:1,girls:1,boys:1,guys:1};
   var leftover=rest.split(/\s+/).map(function(w){ return w.replace(/[^a-z0-9@_.\-]/g,""); }).filter(function(w){ return (w.length>=2 || w==="x") && !stop[w] && isNaN(parseFloat(w)); });
