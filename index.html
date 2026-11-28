@@ -3506,6 +3506,7 @@ function renderDashboard(){
 function renderFreshRefresh(){
   var box=document.getElementById("dashFresh"); if(!box) return;
   var note=document.getElementById("dashFreshNote");
+  if(!DATA_READY){ if(note) note.textContent=""; box.innerHTML='<div class="dash-empty">Loading the creator database, refreshed profiles will appear here in a moment.</div>'; return; }
   var latest=String(CREATORS_DB.updated||"");
   var fresh=CREATORS.filter(function(c){ return c.updated && String(c.updated)===latest && c.followers && !isExcluded(c); })
     .sort(function(a,b){ return (b.followers||0)-(a.followers||0); }).slice(0,6);
@@ -3517,6 +3518,7 @@ function renderFreshRefresh(){
 /* ----- Auto-Discovery: newest additions from the latest database sync ----- */
 function renderNewDiscoveries(){
   var box=document.getElementById("dashNewDiscoveries"); if(!box) return;
+  if(!DATA_READY){ box.innerHTML='<div class="dash-empty">Loading the creator database, the newest creators will appear here in a moment.</div>'; return; }
   var fresh=[];
   for(var i=CREATORS.length-1;i>=0 && fresh.length<10;i--){
     var c=CREATORS[i];
