@@ -517,6 +517,10 @@
   .outreach-box label{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin:0 0 5px}
   .outreach-box input[type="text"], .outreach-box textarea{width:100%;font:inherit;font-size:14.5px;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink)}
   .outreach-box textarea{min-height:190px;resize:vertical;line-height:1.55;margin-top:10px}
+  .seq-row{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+  .seq-btn{font-size:12.5px;font-weight:700;background:#fff;color:#33415c;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+  .seq-btn.active{background:#3730a3;color:#fff;border-color:#3730a3}
+  .bench-table td.cmp-us{font-weight:700;color:#3730a3}
   .camp-prog{display:flex;height:10px;border-radius:999px;overflow:hidden;background:var(--surface2);border:1px solid var(--line);margin:2px 0 9px}
   .camp-prog span{display:block;height:100%}
   .camp-counts{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--muted);font-weight:600;margin-bottom:11px}
@@ -1036,7 +1040,23 @@
     <p class="land-lead">Search the creator database from inside JR Space &mdash; by keyword, topic or #hashtag, platform, location and free-form follower, view, like and engagement filters. No API key, no limits, no cost. The docs and live search panel open in the app. Prefer an assistant? The JR Space Finder skill lets your AI search the same database directly.</p>
     <div class="land-ctas"><button class="land-try big" id="landApiTry" type="button">Try the API — free</button></div>
   </section>
-  <section class="land-sec alt" id="landPricing">
+  <section class="land-sec alt" id="landCompare">
+    <h2>How JR Space compares</h2>
+    <p class="land-lead">The big creator platforms charge hundreds a month for the same core job &mdash; finding creators and contacting them. Here is the honest side-by-side, using their published pricing.</p>
+    <table class="bench-table">
+      <tr><th></th><th>JR Space</th><th>Paid platforms</th></tr>
+      <tr><td>Price</td><td class="cmp-us">$0 &mdash; free forever, no card</td><td>From $299/month; API access from &euro;14,900/year</td></tr>
+      <tr><td>Creator search</td><td class="cmp-us">AI search and deep filters, unlimited</td><td>Included on paid plans</td></tr>
+      <tr><td>Engagement by username</td><td class="cmp-us">Live check by username (TikTok &amp; YouTube)</td><td>On paid plans</td></tr>
+      <tr><td>Public creator emails</td><td class="cmp-us">22,000+ included, free</td><td>On paid plans</td></tr>
+      <tr><td>Lists, campaigns &amp; tracking</td><td class="cmp-us">Included, free</td><td>On paid plans</td></tr>
+      <tr><td>Outreach sequences</td><td class="cmp-us">First email plus two follow-ups, built in</td><td>On paid plans</td></tr>
+      <tr><td>Search from your AI assistant</td><td class="cmp-us">Free JR Space Finder skill</td><td>Paid API</td></tr>
+      <tr><td>Audience demographics &amp; fake-follower scores</td><td>Not offered &mdash; that data lives inside the platforms themselves, so we do not estimate it</td><td>Offered (estimated)</td></tr>
+    </table>
+    <p class="land-src" style="margin-top:14px">Paid-platform pricing as published in 2026. JR Space figures are our own live database numbers.</p>
+  </section>
+  <section class="land-sec" id="landPricing">
     <h2>Free forever</h2>
     <p class="land-lead">One plan. Everything included. No trial, no card, no paywall.</p>
     <div class="land-price"><div class="land-price-num">$0</div><p>Every search, every filter, every list, every campaign and every export &mdash; free, with no limits at all.</p><button class="land-try big" id="landPriceTry" type="button">Try for free</button></div>
@@ -3831,7 +3851,7 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
   var GUIDES={
     find:{t:"How to find creators for your brand",b:"<ol><li>Type any topic or a #hashtag in AI Search, or use the Topics box in the filter panel.</li><li>Pick a platform and set follower and engagement ranges to narrow the list.</li><li>Open a creator to check their bio, email, followers and engagement — check every creator before you reach out.</li><li>Save the good ones to a list and compare up to 3 side by side.</li><li>Deep search is always on: every keyword or #hashtag is matched across the creator&rsquo;s niche, bio, hashtags, name and recent post titles &mdash; not just their category.</li><li>You can add as many topics or #hashtags as you like in the filter panel &mdash; a creator who matches ANY of them appears.</li></ol>"},
     campaigns:{t:"Always-on creator campaigns",b:"<ol><li>Create a campaign from the Campaigns view and give it a name.</li><li>Add creators from their profile or from a list.</li><li>Track each creator's status — contacted, replied, posted — and add notes.</li><li>Keep a steady flow: add new creators every week instead of one big push.</li></ol>"},
-    outreach:{t:"Outreach that gets replies",b:"<ol><li>Use the creator's own public email from their profile — never guess an address.</li><li>Keep it short: who you are, why this creator, and one clear next step.</li><li>Personalise one line per creator — their recent post or their niche.</li><li>Follow up once, then move on.</li></ol>"}
+    outreach:{t:"Outreach that gets replies",b:"<ol><li>Use the creator's own public email from their profile — never guess an address.</li><li>Keep it short: who you are, why this creator, and one clear next step.</li><li>Personalise one line per creator — their recent post or their niche.</li><li>Follow up twice, a few days apart, then move on.</li></ol>"}
   };
   document.querySelectorAll("[data-guide]").forEach(function(b){
     b.addEventListener("click", function(){
@@ -4174,11 +4194,24 @@ function fillVars(text, c){
 function varChipsHTML(){
   return '<div class="var-row"><span style="font-size:12.5px;font-weight:700;color:var(--muted)">Insert variable:</span>'+["name","firstname","handle","platform","niche","followers","location"].map(function(v){ return '<button class="var-chip" type="button" data-var="{'+v+'}">{'+v+'}</button>'; }).join("")+'</div>';
 }
+var OUTREACH_SEQ={
+ email:[
+  {s:"Collaboration opportunity — {handle} ({platform})", b:"Hi {firstname},\n\nI came across your {platform} profile {handle} — really enjoyed your content.\n\nI work with brands looking for creators like you, and I would love to discuss a possible collaboration.\n\nWould you be open to a short call this week to go over the details?\n\nThanks,\n[Your name]"},
+  {s:"Re: Collaboration opportunity — {handle} ({platform})", b:"Hi {firstname},\n\nJust floating this back to the top of your inbox — I wrote earlier about a possible collaboration and would still love to talk.\n\nIf the timing is not right, no problem at all — a quick yes or no helps me plan.\n\nThanks,\n[Your name]"},
+  {s:"Last note — {handle}", b:"Hi {firstname},\n\nI will close the loop on my side after this note. If you are open to brand collaborations on {platform}, just reply any time and I will send the details straight over.\n\nAll the best,\n[Your name]"}
+ ],
+ dm:[
+  {b:"Hi {firstname}, I came across your {platform} profile ({handle}) — really enjoyed your content. I work with brands looking for creators like you and would love to discuss a possible collaboration. Would you be open to a quick chat here about it? Thanks!"},
+  {b:"Hi {firstname}, just bumping this up — I would still love to chat about a possible collaboration when you have a moment. Happy to share the details here."},
+  {b:"Hi {firstname}, last note from me — if brand collaborations are of interest, reply any time and I will send everything over. Thanks!"}
+ ]
+};
 function outreachHTML(c){
   if(!c.email) return dmTemplateHTML(c);
-  var subject="Collaboration opportunity — {handle} ({platform})";
-  var body="Hi {firstname},\n\nI came across your {platform} profile {handle} — really enjoyed your content.\n\nI work with brands looking for creators like you, and I would love to discuss a possible collaboration.\n\nWould you be open to a short call this week to go over the details?\n\nThanks,\n[Your name]";
+  var subject=OUTREACH_SEQ.email[0].s;
+  var body=OUTREACH_SEQ.email[0].b;
   return '<div class="outreach-box" id="outreachBox" hidden><div class="tags-head">Outreach email draft</div>'+
+  '<div class="seq-row"><button class="seq-btn active" type="button" data-seq="0">First email</button><button class="seq-btn" type="button" data-seq="1">Follow-up 1</button><button class="seq-btn" type="button" data-seq="2">Follow-up 2</button></div>'+
   '<p class="mode-note" style="margin:0 0 10px">To: <b>'+esc(c.email)+'</b> — the public email this creator published. Variables like {name}, {handle} and {platform} fill in from this creator\'s real data — see the preview; Copy and the email app use the filled-in version. Edit freely; nothing is sent from JR Space.</p>'+
   '<label for="outSubject">Subject</label><input type="text" id="outSubject" value="'+esc(subject)+'" />'+
   '<textarea id="outBody">'+esc(body)+'</textarea>'+
@@ -4187,8 +4220,9 @@ function outreachHTML(c){
   '<div class="sheet-actions" style="margin-top:11px"><button class="mini" type="button" id="outCopy">Copy draft</button><a class="mini" id="outMailto" href="#" style="text-decoration:none;display:inline-flex;align-items:center">Open in email app</a></div></div>';
 }
 function dmTemplateHTML(c){
-  var body="Hi {firstname}, I came across your {platform} profile ({handle}) — really enjoyed your content. I work with brands looking for creators like you and would love to discuss a possible collaboration. Would you be open to a quick chat here about it? Thanks!";
+  var body=OUTREACH_SEQ.dm[0].b;
   return '<div class="outreach-box" id="outreachBox" hidden><div class="tags-head">DM template — no public email</div>'+
+  '<div class="seq-row"><button class="seq-btn active" type="button" data-seq="0">First message</button><button class="seq-btn" type="button" data-seq="1">Follow-up 1</button><button class="seq-btn" type="button" data-seq="2">Follow-up 2</button></div>'+
   '<p class="mode-note" style="margin:0 0 10px">'+esc(displayName(c))+' has no public email in the database, so message them directly on '+esc(c.platform)+' instead. Variables like {name}, {handle} and {platform} fill in from this creator\'s real data — see the preview. Edit freely, copy it, then send it from their profile.</p>'+
   '<label for="outBody">Message</label><textarea id="outBody">'+esc(body)+'</textarea>'+
   varChipsHTML()+
@@ -4236,6 +4270,17 @@ function wireDetailExtras(c){
     };
     if(subj) subj.addEventListener("input", syncOut);
     if(bodyEl) bodyEl.addEventListener("input", syncOut);
+    box.querySelectorAll("[data-seq]").forEach(function(b){
+      b.addEventListener("click", function(){
+        var step=parseInt(b.getAttribute("data-seq"),10)||0;
+        var seq=c.email? OUTREACH_SEQ.email : OUTREACH_SEQ.dm;
+        var t=seq[step]; if(!t) return;
+        if(subj && t.s!==undefined) subj.value=t.s;
+        if(bodyEl) bodyEl.value=t.b;
+        box.querySelectorAll("[data-seq]").forEach(function(x){ x.classList.toggle("active", x===b); });
+        syncOut();
+      });
+    });
     box.querySelectorAll("[data-var]").forEach(function(b){
       b.addEventListener("click", function(){
         if(!bodyEl) return;
