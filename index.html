@@ -3435,8 +3435,11 @@ function doLogout(){
     /* Account data must not stay behind for the next person on this browser —
        it is safe in the account and is pulled back on the next sign-in. */
     CLOUD_KEYS.forEach(function(k){ try{ localStorage.removeItem(k); }catch(e){} });
+    activeListId=null; activeCampaignId=null;
+    var olb2=document.getElementById("openListBox"); if(olb2) olb2.hidden=true;
+    var ocb2=document.getElementById("openCampBox"); if(ocb2) ocb2.hidden=true;
     reloadStoresFromLocal();
-    try{ applySettingsValues(); render(); updateListsTab(); }catch(e){}
+    refreshAfterCloudSync();
   }
   renderAuth();
   applyAuthGate();
@@ -4097,6 +4100,14 @@ function refreshAfterCloudSync(){
     renderCompareBar();
     updateListsTab();
     updateTrackCount();
+    var lv=document.getElementById("listsView");
+    if(lv && !lv.hidden){
+      if(activeListId && !getList(activeListId)){ activeListId=null; var olb=document.getElementById("openListBox"); if(olb) olb.hidden=true; }
+      renderListCards();
+      if(activeListId) renderListMembers();
+    }
+    var cv=document.getElementById("campaignsView");
+    if(cv && !cv.hidden) renderCampaigns();
     var dv=document.getElementById("dashboardView");
     if(dv && !dv.hidden) renderDashboard();
   }catch(e){}
@@ -4124,6 +4135,9 @@ function cloudPull(){
 function finishCloudAuth(sbUser, name){
   var email=String(sbUser.email||"").toLowerCase();
   cloudUser={id:sbUser.id, email:email};
+  activeListId=null; activeCampaignId=null;
+  var olb3=document.getElementById("openListBox"); if(olb3) olb3.hidden=true;
+  var ocb3=document.getElementById("openCampBox"); if(ocb3) ocb3.hidden=true;
   var u=findUserByEmail(email);
   if(!u){ u={name:name||email.split("@")[0], email:email, provider:"supabase", passHash:""}; jrUsers.push(u); }
   u.provider="supabase";
