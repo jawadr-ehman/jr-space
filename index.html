@@ -16,6 +16,9 @@
 <meta property="og:title" content="JR Space — Free Influencer Finder &amp; Creator Data Search" />
 <meta property="og:description" content="Free influencer finder: search creators by niche, followers, location and engagement. Free Modash and EasyKOL alternative." />
 <meta property="og:url" content="https://jawadr-ehman.github.io/jr-space/" />
+<meta property="og:image" content="https://jawadr-ehman.github.io/jr-space/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://jawadr-ehman.github.io/jr-space/assets/og-image.png" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="JR Space — Free Influencer Finder &amp; Creator Data Search" />
 <meta name="twitter:description" content="Free influencer finder: search creators by niche, followers, location and engagement." />
@@ -859,6 +862,7 @@
       <button class="land-demo big" id="landDemo2" type="button">How it works</button>
     </div>
     <p class="land-micro">Free forever &bull; No credit card required</p>
+    <p class="land-micro" id="landSharedNote" hidden style="color:var(--accent-dark);font-weight:700"></p>
   </section>
   <section class="land-plats" aria-label="Platforms">
     <span class="land-plat">Instagram</span><span class="land-plat">TikTok</span><span class="land-plat">YouTube</span><span class="land-plat">X</span><span class="land-plat">Twitch</span><span class="land-plat">LinkedIn</span><span class="land-plat">Threads</span><span class="land-plat">Facebook</span>
@@ -870,6 +874,7 @@
       <div class="land-stat"><div class="num">22,000+</div><div class="lbl">Public business emails, taken from the creators&rsquo; own profiles</div></div>
       <div class="land-stat"><div class="num">Daily</div><div class="lbl">Refreshes — new creators added and top profiles re-checked every day</div></div>
     </div>
+    <p class="land-src" id="landUpdated" style="text-align:center;margin-top:16px"></p>
     <div class="land-groups">
       <div class="land-group"><span class="tag g1">Free forever</span><span class="item">Email finder</span><span class="dot">&middot;</span><span class="item">Lists &amp; CRM</span><span class="dot">&middot;</span><span class="item">CSV export</span></div>
       <div class="land-group"><span class="tag g2">Most popular</span><span class="item">AI Search</span><span class="dot">&middot;</span><span class="item">Similar creators</span><span class="dot">&middot;</span><span class="item">Tracking</span></div>
@@ -1491,6 +1496,11 @@
           </select>
         </div>
         <p class="results-note" id="resultsNote"></p>
+        <div id="sharedBanner" hidden style="gap:10px;align-items:center;flex-wrap:wrap;background:#eef2ff;border:1px solid #c7d2fe;border-radius:12px;padding:10px 14px;margin:0 0 12px">
+          <b id="sharedBannerTxt" style="font-size:14px"></b>
+          <button class="btn2 solid" type="button" id="sharedSaveBtn">Save a copy to my lists</button>
+          <button class="btn2" type="button" id="sharedExitBtn">Exit shared view</button>
+        </div>
         <div class="thead" aria-hidden="true">
           <div class="th" id="thCreator">Creator</div>
           <div class="th num"><button class="sortbtn" type="button" id="sortFolBtn">Followers <span class="arr" id="sortFolArr">▼</span></button></div>
@@ -1527,6 +1537,7 @@
         <h3 id="openListTitle"></h3>
         <input id="listFilter" type="search" placeholder="Filter this list — name, handle, city, niche" autocomplete="off" />
         <button class="btn2 solid" id="listExportBtn" type="button">List CSV download</button>
+        <button class="btn2" id="listShareBtn" type="button">Share link</button>
         <button class="btn2" id="listEmailsBtn" type="button">Export emails CSV</button>
         <button class="btn2" id="listRenameBtn" type="button">Rename list</button>
       </div>
@@ -1746,7 +1757,7 @@
       </div>
       <div class="auth-err" id="authErr" hidden></div>
       <button class="auth-submit" type="submit" id="authSubmit">Log in</button>
-      <button class="auth-reset-link" type="button" id="authForgot">Forgot your local password? Reset it</button>
+      <button class="auth-reset-link" type="button" id="authForgot">Forgot your password? Reset it</button>
     </form>
     <p class="auth-note">Email sign-up and login are real JR Space accounts — your lists, campaigns and settings are saved to your account and follow you across devices. The Google/GitHub/Apple buttons above are still browser-only shortcuts that save a name and email in this browser. Forgot your password? Use the reset link above.</p>
     <button class="btn2" type="button" id="authClose" style="width:100%;margin-top:10px">Close</button>
@@ -2280,6 +2291,9 @@ function getFilters(){
   };
 }
 function applyFilters(){
+  if(sharedMode && sharedSet){
+    return CREATORS.filter(function(c){ return sharedSet.has(creatorKey(c)); });
+  }
   var f=getFilters();
   var dbDate=new Date(String(CREATORS_DB.updated)+"T00:00:00");
   var out=CREATORS.filter(function(c){
@@ -2415,8 +2429,25 @@ function renderPager(totalPages){
   var nx=document.getElementById("pgNext"); if(nx) nx.addEventListener("click", function(){ if(currentPage<totalPages){ currentPage++; render(false); document.getElementById("grid").scrollIntoView({behavior:"smooth", block:"start"}); } });
   var sz=document.getElementById("pgSize"); if(sz) sz.addEventListener("change", function(){ pageSize=parseInt(sz.value,10)||50; try{ localStorage.setItem("jrs_pagesize", String(pageSize)); }catch(e){} currentPage=1; render(false); });
 }
+function maybeOpenShared(){
+  if(sharedOpened) return;
+  var s=null;
+  try{ s=new URLSearchParams(location.search).get("s"); }catch(e){}
+  if(!s){ sharedOpened=true; return; }
+  var keys=s.split(",").map(function(x){ try{ return decodeURIComponent(x); }catch(e){ return x; } }).filter(function(x){ return x.indexOf("|")>-1; });
+  if(!keys.length){ sharedOpened=true; return; }
+  sharedOpened=true;
+  sharedSet=new Set(keys);
+  sharedMode=true;
+  var found=CREATORS.filter(function(c){ return sharedSet.has(creatorKey(c)); }).length;
+  var b=document.getElementById("sharedBanner");
+  if(b){ b.hidden=false; b.style.display="flex"; document.getElementById("sharedBannerTxt").textContent="Shared list — "+found+" of "+keys.length+" creators found in JR Space"; }
+  showView("discover");
+  toast("Showing a shared creator list");
+}
 function render(resetLimit){
   if(!DATA_READY){ showDataLoading(); return; }
+  maybeOpenShared();
   currentList=applyFilters();
   if(resetLimit!==false) currentPage=1;
   var totalPages=Math.max(1, Math.ceil(currentList.length/pageSize));
@@ -2660,6 +2691,7 @@ document.addEventListener("keydown", function(e){ if(e.key==="Escape") closeDeta
 
 /* ---------- Saved lists (CRM) — saved in this browser ---------- */
 var savedLists=[]; var activeListId=null;
+var sharedMode=false, sharedSet=null, sharedOpened=false;
 function saveListsStore(){ try{ localStorage.setItem("jdf_lists_v1", JSON.stringify(savedLists)); }catch(e){} }
 function loadListsStore(){
   try{ var raw=localStorage.getItem("jdf_lists_v1"); if(raw){ var p=JSON.parse(raw); if(p && p.length){ savedLists=p; return; } } }catch(e){}
@@ -2865,6 +2897,28 @@ document.getElementById("listBackBtn").addEventListener("click", function(){ act
 document.getElementById("listFilter").addEventListener("input", renderListMembers);
 document.getElementById("listRenameBtn").addEventListener("click", function(){ if(activeListId) openRenameListDialog(activeListId); });
 document.getElementById("listExportBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportCSV(listMembers(l), "jr-space-list-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
+document.getElementById("listShareBtn").addEventListener("click", function(){
+  var l=getList(activeListId); if(!l) return;
+  if(!l.keys || !l.keys.length){ toast("This list is empty — add creators first"); return; }
+  var keys=l.keys.slice(0,150);
+  var url=location.origin+location.pathname+"?s="+keys.map(function(k){ return encodeURIComponent(k); }).join(",");
+  function done(){ toast("Share link copied — anyone with the link can view these creators after a free sign-in"+(l.keys.length>150?" (first 150 creators)":"")); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(function(){ window.prompt("Copy this share link:", url); }); }
+  else window.prompt("Copy this share link:", url);
+});
+document.getElementById("sharedSaveBtn").addEventListener("click", function(){
+  if(!sharedSet) return;
+  var keys=CREATORS.filter(function(c){ return sharedSet.has(creatorKey(c)); }).map(creatorKey);
+  if(!keys.length){ toast("None of the shared creators are in the database"); return; }
+  savedLists.push({id:"list-"+Date.now(), name:"Shared list", keys:keys});
+  saveListsStore(); updateListsTab(); toast("Saved a copy with "+keys.length+" creators to your lists");
+});
+document.getElementById("sharedExitBtn").addEventListener("click", function(){
+  sharedMode=false; sharedSet=null;
+  var b=document.getElementById("sharedBanner"); if(b){ b.hidden=true; b.style.display=""; }
+  render();
+  toast("Exited the shared view");
+});
 document.getElementById("listEmailsBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
 function showView(which){
   document.body.classList.toggle("discover-on", which==="discover");
@@ -3761,9 +3815,10 @@ function setAuthMode(m){
   document.getElementById("authTabSignup").classList.toggle("active", m==="signup");
   document.getElementById("authNameWrap").hidden = m!=="signup";
   document.getElementById("authForgot").hidden = m!=="login";
-  document.getElementById("authPassLbl").textContent = m==="reset" ? "New password" : "Password";
-  document.getElementById("authTitle").textContent = m==="signup" ? "Create your JR Space account" : (m==="reset" ? "Reset your local password" : "Log in to JR Space");
-  document.getElementById("authSubmit").textContent = m==="signup" ? "Sign up" : (m==="reset" ? "Set new password & log in" : "Log in");
+  document.getElementById("authPassLbl").textContent = (m==="reset" || m==="cloudreset") ? "New password" : "Password";
+  document.getElementById("authTitle").textContent = m==="signup" ? "Create your JR Space account" : (m==="reset" ? "Reset your password" : (m==="cloudreset" ? "Set a new password" : "Log in to JR Space"));
+  document.getElementById("authSubmit").textContent = m==="signup" ? "Sign up" : (m==="reset" ? "Reset password" : (m==="cloudreset" ? "Set new password" : "Log in"));
+  var ew=document.getElementById("authEmail").closest(".field"); if(ew) ew.hidden = (m==="cloudreset");
   document.getElementById("authPass").setAttribute("autocomplete", m==="login" ? "current-password" : "new-password");
   authError("");
 }
@@ -3793,6 +3848,17 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
 (function(){
   var loginBtn=document.getElementById("landLogin");
   if(loginBtn) loginBtn.addEventListener("click", function(){ openAuth("login"); });
+  try{
+    var sp=new URLSearchParams(location.search).get("s");
+    if(sp){
+      var sn=document.getElementById("landSharedNote");
+      if(sn){ sn.hidden=false; sn.textContent="A list of "+sp.split(",").length+" creators was shared with you — log in or create a free account to view it."; }
+    }
+  }catch(e){}
+  fetch("assets/creators-meta.json").then(function(r){ return r.json(); }).then(function(mt){
+    var el=document.getElementById("landUpdated");
+    if(el && mt && mt.updated) el.textContent="Creator data last refreshed "+mt.updated+" — new creators are added every day.";
+  }).catch(function(){});
   ["landTry","landTry2","landApiTry","landPriceTry"].forEach(function(id){
     var b=document.getElementById(id);
     if(b) b.addEventListener("click", function(){ openAuth("signup"); });
@@ -3899,7 +3965,21 @@ document.getElementById("authForm").addEventListener("submit", function(e){
   var email=document.getElementById("authEmail").value.trim().toLowerCase();
   var pass=document.getElementById("authPass").value;
   var name=document.getElementById("authName").value.trim();
-  if(!email || email.indexOf("@")===-1){ authError("Enter a valid email address."); return; }
+  if(authMode!=="cloudreset" && (!email || email.indexOf("@")===-1)){ authError("Enter a valid email address."); return; }
+  if(authMode==="cloudreset"){
+    if(!sb){ authError("Password reset is not available right now."); return; }
+    if(!pass || pass.length<6){ authError("Choose a password of at least 6 characters."); return; }
+    authError("");
+    sb.auth.updateUser({password:pass}).then(function(res){
+      if(res.error){ authError(res.error.message); return; }
+      sb.auth.getUser().then(function(g){
+        var cu=g.data && g.data.user;
+        if(cu){ toast("Password updated — you are signed in."); finishCloudAuth(cu, (cu.user_metadata && cu.user_metadata.name) || ""); }
+        else { setAuthMode("login"); authError("Password updated — log in with your new password."); }
+      });
+    });
+    return;
+  }
   if(sb && authMode!=="reset"){
     if(authMode==="signup"){
       if(!name){ authError("Enter your name to sign up."); return; }
@@ -3927,12 +4007,24 @@ document.getElementById("authForm").addEventListener("submit", function(e){
     return;
   }
   if(authMode==="reset"){
-    if(!pass || pass.length<4){ authError("Choose a new password of at least 4 characters."); return; }
     var ru=findUserByEmail(email);
-    if(!ru){ authError("No local account with this email in this browser — sign up first, or check the email spelling."); return; }
-    ru.passHash=hashPw(pass);
-    saveUsersStore();
-    finishAuth(ru, "");
+    if(ru){
+      if(!pass || pass.length<4){ authError("Choose a new password of at least 4 characters."); return; }
+      ru.passHash=hashPw(pass);
+      saveUsersStore();
+      finishAuth(ru, "");
+      return;
+    }
+    if(sb){
+      authError("");
+      sb.auth.resetPasswordForEmail(email, {redirectTo: location.origin+location.pathname}).then(function(res){
+        if(res.error){ authError(res.error.message); return; }
+        setAuthMode("login");
+        authError("If a JR Space account exists for "+email+", a password reset link is on its way — open it on this device to set a new password.");
+      });
+      return;
+    }
+    authError("No local account with this email in this browser — sign up first, or check the email spelling."); return;
   } else if(authMode==="signup"){
     if(!name){ authError("Enter your name to sign up."); return; }
     if(!pass || pass.length<4){ authError("Choose a password of at least 4 characters."); return; }
@@ -3944,7 +4036,7 @@ document.getElementById("authForm").addEventListener("submit", function(e){
     var u=findUserByEmail(email);
     if(!u){ authError("No local account with this email in this browser — sign up first."); return; }
     if(!u.passHash){ authError("This account was created with "+(u.provider||"a social button")+". Use \u201CContinue with "+(u.provider||"")+"\u201D above."); return; }
-    if(u.passHash!==hashPw(pass)){ authError("Wrong password for this local account. Use the \u201CForgot your local password? Reset it\u201D link under the button to set a new one."); return; }
+    if(u.passHash!==hashPw(pass)){ authError("Wrong password for this local account. Use the \u201CForgot your password? Reset it\u201D link under the button to set a new one."); return; }
     finishAuth(u, "");
   }
 });
@@ -4715,6 +4807,11 @@ if(sb){
       cloudPull().then(function(had){ if(had) refreshAfterCloudSync(); });
     }
   }).catch(function(){});
+  /* Password-reset links land back here with a recovery session:
+     ask for the new password instead of entering the app silently. */
+  sb.auth.onAuthStateChange(function(event){
+    if(event==="PASSWORD_RECOVERY"){ openAuth("cloudreset"); }
+  });
 }
 
 /* ---------- Init ---------- */
