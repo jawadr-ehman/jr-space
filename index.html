@@ -791,6 +791,26 @@
     .calc-grid{grid-template-columns:1fr}
     .calc-wrap2{grid-template-columns:1fr}
   }
+  .formula-box{background:#fdf2f8;border:1px solid #fbcfe8;border-radius:16px;padding:26px;text-align:center}
+  .formula-box .f-row{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;font-size:19px;font-weight:700;color:#111}
+  .formula-box .f-frac{display:inline-block;text-align:center}
+  .formula-box .f-frac .top{display:block;padding:0 14px 6px;border-bottom:2px solid #111}
+  .formula-box .f-frac .bot{display:block;padding-top:6px}
+  .formula-box .f-eq{font-family:"Sora",sans-serif;font-size:22px;font-weight:800}
+  .formula-ex{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px;font-size:15px;color:#374151}
+  .formula-ex .n{font-family:"Sora",sans-serif;font-weight:800;font-size:19px;color:#111}
+  .formula-ex .op{color:#9ca3af;font-weight:800}
+  .bench-table{width:100%;border-collapse:separate;border-spacing:0 8px;margin-top:24px}
+  .bench-table th{font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#5b6b82;text-align:left;padding:0 16px}
+  .bench-table td{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;font-size:15.5px;color:#111}
+  .bench-table td:first-child{border-left:1px solid var(--line);border-radius:12px 0 0 12px;font-weight:800}
+  .bench-table td:last-child{border-right:1px solid var(--line);border-radius:0 12px 12px 0}
+  .calc-chip-btn{font-size:13px;font-weight:700;background:#eef2ff;color:#3730a3;border:0;border-radius:999px;padding:7px 13px;cursor:pointer}
+  .calc-chip-btn:hover{background:#e0e7ff}
+  .land-cards.c3{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:860px){
+    .land-cards.c3{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -941,7 +961,7 @@
   </section>
   <section class="land-sec alt" id="landCalc">
     <h2>Engagement Rate Calculator</h2>
-    <p class="land-lead">Free, no sign-up. Enter a creator&rsquo;s followers and their average likes and comments per post — the calculator uses the standard formula the whole industry uses: (likes + comments) &divide; followers &times; 100.</p>
+    <p class="land-lead">Free, no sign-up. Enter a creator&rsquo;s followers and their average likes and comments per post — the calculator uses the standard formula the whole industry uses: (likes + comments) &divide; followers &times; 100. One calculator for every platform — Instagram, TikTok, YouTube, X, Twitch, LinkedIn, Threads and Facebook all work the same way.</p>
     <div class="land-panel" style="margin-top:28px">
       <div class="calc-grid">
         <div class="calc-field"><label for="lcFol">Followers</label><input id="lcFol" type="number" min="0" placeholder="e.g. 100000"></div>
@@ -953,6 +973,44 @@
         <div><div class="band" id="lcBand">Enter the numbers</div><div class="sub">Engagement rate by followers</div></div>
         <div class="note">Under 1% is low, 1&ndash;3% is average, 3&ndash;6% is good, over 6% is excellent — smaller accounts usually score higher than big ones. Inside JR Space, pick any creator and the calculator fills in their real followers and typical video views for you.</div>
       </div>
+    </div>
+  </section>
+  <section class="land-sec" id="landFormula">
+    <div class="calc-wrap2">
+      <div>
+        <h2>How engagement rate is calculated</h2>
+        <p class="land-lead" style="margin-bottom:14px">Take the likes and comments a creator&rsquo;s recent posts earn, divide by their followers, and multiply by 100. That percentage is the share of the audience that actually reacts — the number brands check before they pay anyone.</p>
+        <p class="land-lead" style="margin-bottom:14px">Two habits make the number trustworthy. Use the <b>median</b> post rather than the average when you can — one viral post can drag a mean up and make an ordinary account look exceptional. And use <b>recent</b> posts: the last few weeks say far more about a creator today than their best month last year.</p>
+        <p class="land-lead">Worked example: a creator with 100,000 followers whose typical post earns 5,000 likes and 200 comments sits at 5.20% — a strong rate for an account that size. Try it in the calculator above.</p>
+      </div>
+      <div>
+        <div class="formula-box">
+          <div class="f-row"><span class="f-eq">Engagement rate =</span><span class="f-frac"><span class="top">Average likes + comments per post</span><span class="bot">Total followers</span></span><span class="f-eq">&times; 100</span></div>
+          <div class="formula-ex"><span><span class="n">5,200</span> engagements</span><span class="op">&divide;</span><span><span class="n">100,000</span> followers</span><span class="op">=</span><span><span class="n">5.20%</span> engagement rate</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="land-sec alt" id="landGood">
+    <h2>What&rsquo;s a good engagement rate?</h2>
+    <p class="land-lead">Engagement falls as accounts grow — a small, close audience reacts to almost everything, while a giant one mostly watches. So a rate only means something next to accounts of a similar size. These are the ranges marketers generally work with:</p>
+    <table class="bench-table">
+      <tr><th>Followers</th><th>Typical</th><th>Strong</th></tr>
+      <tr><td>1K – 10K</td><td>3 – 6%</td><td>6% +</td></tr>
+      <tr><td>10K – 100K</td><td>2 – 4%</td><td>5% +</td></tr>
+      <tr><td>100K – 500K</td><td>1.5 – 3%</td><td>4% +</td></tr>
+      <tr><td>500K – 1M</td><td>1 – 2.5%</td><td>3.5% +</td></tr>
+      <tr><td>1M +</td><td>0.8 – 2%</td><td>3% +</td></tr>
+    </table>
+    <p class="land-src">General guidance across platforms, not a promise about any single account — always compare a creator against others of a similar size in the same niche.</p>
+  </section>
+  <section class="land-sec" id="landFactors">
+    <h2>What affects an engagement rate</h2>
+    <p class="land-lead">Two creators with identical follower counts can post very different rates. Here is what usually explains the gap.</p>
+    <div class="land-cards c3">
+      <div class="land-card"><h3>Audience size</h3><p>Engagement falls as accounts grow. Bigger audiences are less closely connected to the creator, so compare any rate against creators of a similar size rather than in isolation.</p></div>
+      <div class="land-card"><h3>Content format</h3><p>Short video, carousels and photo posts all engage differently, and the mix changes by platform. Check which format is actually driving a creator&rsquo;s rate before you brief them.</p></div>
+      <div class="land-card"><h3>Fake &amp; inactive followers</h3><p>Bought followers sit in the denominator without ever engaging, which pulls the rate down. Bought comments do the opposite and push it up artificially — a rate that looks too good for the account&rsquo;s size is worth a second look.</p></div>
     </div>
   </section>
   <section class="land-sec" id="landApi">
@@ -1013,6 +1071,11 @@
       <div class="land-acc-item"><button class="land-acc-q" type="button">What are Median views and Topic match?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Median views is the middle value of a creator&rsquo;s recent video views — steadier than an average that one viral video can distort. Topic match controls how strictly a topic must fit: Strict checks the creator&rsquo;s niche and hashtags only, Balanced also checks bios and video titles, and Fuzzy searches everywhere.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">Can I see a creator&rsquo;s accounts on other platforms?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Yes. When the same creator is in the database on another platform, their profile shows an &ldquo;Also on&rdquo; row linking to it.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">Does JR Space show audience demographics or fake-follower scores?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Not yet. Those numbers come from platform-internal data that public profiles do not expose, and JR Space only shows figures it can stand behind — everything displayed comes from the creator&rsquo;s own public profile.</p></div></div>
+      <div class="land-acc-item"><button class="land-acc-q" type="button">How do you calculate engagement rate?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Add a creator&rsquo;s average likes and average comments per post, divide by their followers, and multiply by 100. The free calculator on this page — and the ER Calculator inside JR Space — does it for you.</p></div></div>
+      <div class="land-acc-item"><button class="land-acc-q" type="button">What is a good engagement rate?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>It depends on size. Small accounts (under 10K followers) often reach 3–6%; for accounts over a million followers, 1–2% is typical and 3% is strong. Always compare creators of a similar size in the same niche.</p></div></div>
+      <div class="land-acc-item"><button class="land-acc-q" type="button">Does the calculator work for Reels, Shorts and TikTok videos?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Yes. The formula is the same for every post format and every platform — use the likes and comments of the recent posts in whatever format the creator mainly publishes.</p></div></div>
+      <div class="land-acc-item"><button class="land-acc-q" type="button">Is the engagement rate calculator free?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Yes — on the landing page it works without an account, and inside JR Space the ER Calculator can fill in a creator&rsquo;s real followers and typical views from the database. Both are free, like everything else on JR Space.</p></div></div>
+      <div class="land-acc-item"><button class="land-acc-q" type="button">Why does a big account&rsquo;s rate look low?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Because the denominator is huge. A creator with 100 million followers would need millions of likes on every post to reach even 2% — which is why the same percentage means very different things at different sizes.</p></div></div>
     </div>
   </section>
   <section class="land-cta">
@@ -1456,6 +1519,13 @@
       <div class="land-panel">
         <div class="p-head"><span class="p-title">1 — Pick a creator (optional)</span></div>
         <div class="calc-field"><input id="calcPickQ" type="search" placeholder="Search by name or @handle" autocomplete="off" /></div>
+        <div class="land-chips" style="margin:12px 0 0">
+          <button class="calc-chip-btn" type="button" data-handle="cristiano">Cristiano Ronaldo</button>
+          <button class="calc-chip-btn" type="button" data-handle="mrbeast">MrBeast</button>
+          <button class="calc-chip-btn" type="button" data-handle="leomessi">Lionel Messi</button>
+          <button class="calc-chip-btn" type="button" data-handle="selenagomez">Selena Gomez</button>
+          <button class="calc-chip-btn" type="button" data-handle="therock">The Rock</button>
+        </div>
         <div class="calc-pick" id="calcPickList"></div>
         <div class="p-head" style="margin-top:22px"><span class="p-title">2 — Numbers</span></div>
         <div class="calc-grid" style="grid-template-columns:1fr">
@@ -1473,6 +1543,7 @@
           <div class="note" id="calcViewsLine"></div>
           <div class="note">Under 1% low &middot; 1&ndash;3% average &middot; 3&ndash;6% good &middot; over 6% excellent. Smaller accounts usually score higher than big ones.</div>
         </div>
+        <div id="calcTopVideos"></div>
       </div>
     </div>
   </section>
@@ -4248,9 +4319,22 @@ function pickCalcCreator(key){
   calcPicked={ _avgViews: Math.round(avgV), _n: views.length };
   document.getElementById("calcFol").value=c.followers||"";
   document.getElementById("calcSrc").textContent="Filled from "+displayName(c)+" ("+c.handle+", "+c.platform+") — followers "+(c.followers? fmtInt(c.followers) : "unknown")+(avgV>0? "; their latest videos average "+fmtInt(Math.round(avgV))+" views." : ".")+" Add the average likes and comments from their recent posts.";
+  var tv=document.getElementById("calcTopVideos");
+  if(tv){
+    var vids=(c.reels||[]).filter(function(r){ return r && r.url; }).slice().sort(function(a,b){ return (b.views||0)-(a.views||0); }).slice(0,3);
+    tv.innerHTML= vids.length? '<div class="p-head" style="margin-top:18px"><span class="p-title">Top recent videos</span></div>'+vids.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("") : "";
+  }
   erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand");
   calcViewsUpdate();
 }
+function pickCalcByHandle(h){
+  var qh=String(h||"").toLowerCase().replace(/^@/, "");
+  var hits=CREATORS.filter(function(c){ return c.handle && c.handle.toLowerCase().replace(/^@/, "")===qh; }).sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
+  if(hits.length) pickCalcCreator(creatorKey(hits[0]));
+}
+document.querySelectorAll(".calc-chip-btn").forEach(function(b){
+  b.addEventListener("click", function(){ pickCalcByHandle(b.getAttribute("data-handle")); });
+});
 var calcPickQEl=document.getElementById("calcPickQ");
 if(calcPickQEl) calcPickQEl.addEventListener("input", renderCalcPicks);
 /* ----- Campaign CSV export (status + notes) ----- */
