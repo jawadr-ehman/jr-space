@@ -4373,6 +4373,17 @@ function erCompute(folId, likeId, comId, outId, bandId, warnId){
 }
 function erResultHTML(d){
   if(!d || !d.ok) return '<div class="check-err">'+esc((d&&d.message)||"The lookup failed. Try again.")+'</div>';
+  if(d.fallback){
+    var fkv='<div class="land-kv3">'
+      +'<div class="land-kv"><span>Followers</span><b>'+fmtInt(d.followers||0)+'</b></div>'
+      +'<div class="land-kv"><span>Median views</span><b>'+(d.median_views!=null? fmtInt(d.median_views) : "—")+'</b></div></div>';
+    var ftop="";
+    if(d.top && d.top.length){
+      ftop='<div class="p-head" style="margin-top:16px"><span class="p-title">Top videos on record</span></div>'+d.top.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("");
+    }
+    return '<div style="margin-top:16px"><div class="p-head"><span class="p-title">'+esc(d.name||d.username)+' <span style="color:#5b6b82;font-weight:600">@'+esc(d.username)+' · '+esc(d.platform)+'</span></span><a class="land-src" href="'+esc(d.source_url||"#")+'" target="_blank" rel="noopener">View profile</a></div>'+fkv
+      +'<div class="check-err" style="margin-top:14px">'+esc(d.platform)+' did not return live data this time, so here is what JR Space has on record for this creator'+(d.updated? ' (data refreshed '+esc(d.updated)+')' : '')+'. Live engagement needs the live profile — try the check again in a little while, or use the calculator below.</div>'+ftop+'</div>';
+  }
   var kv='<div class="land-kv3">'
     +'<div class="land-kv"><span>Followers</span><b>'+fmtInt(d.followers||0)+'</b></div>'
     +'<div class="land-kv"><span>Median likes</span><b>'+(d.median_likes!=null? fmtInt(d.median_likes) : "—")+'</b></div>'
@@ -4387,6 +4398,26 @@ function erResultHTML(d){
   }
   return '<div style="margin-top:16px"><div class="p-head"><span class="p-title">'+esc(d.name||d.username)+' <span style="color:#5b6b82;font-weight:600">@'+esc(d.username)+' · '+esc(d.platform)+'</span></span><a class="land-src" href="'+esc(d.source_url||"#")+'" target="_blank" rel="noopener">View profile</a></div>'+kv+erBlock+top+'</div>';
 }
+var _erFbPromise=null;
+function erFallbackData(){
+  if(!_erFbPromise){
+    _erFbPromise=fetch("assets/er-fallback.json").then(function(r){ return r.json(); }).catch(function(){ return null; });
+  }
+  return _erFbPromise;
+}
+function erFallbackLookup(platform, username){
+  return erFallbackData().then(function(list){
+    if(!list || !list.length) return null;
+    var h=String(username).toLowerCase().replace(/^@/,"");
+    for(var i=0;i<list.length;i++){
+      if(list[i].p===platform && list[i].h===h){
+        var r=list[i];
+        return { ok:true, fallback:true, platform:platform, username:String(username).replace(/^@/,""), name:r.n||username, followers:r.f, median_views:r.mv, top:r.top||[], source_url:r.u||"#", updated:r.upd||"" };
+      }
+    }
+    return null;
+  });
+}
 function erLookup(platId, userId, resId, after){
   var platEl=document.getElementById(platId), userEl=document.getElementById(userId), box=document.getElementById(resId);
   if(!platEl || !userEl || !box) return;
@@ -4395,7 +4426,17 @@ function erLookup(platId, userId, resId, after){
   box.innerHTML='<div class="land-src" style="margin-top:14px">Checking the live profile…</div>';
   fetch(SUPABASE_URL+"/functions/v1/er-lookup?platform="+encodeURIComponent(platEl.value)+"&username="+encodeURIComponent(user), { headers:{ "Authorization":"Bearer "+SUPABASE_ANON, "apikey":SUPABASE_ANON } })
     .then(function(r){ return r.json(); })
-    .then(function(d){ box.innerHTML=erResultHTML(d); if(after && d && d.ok) after(d); })
+    .then(function(d){
+      if(d && d.ok){ box.innerHTML=erResultHTML(d); if(after) after(d); return; }
+      if(d && d.error==="no_data"){
+        erFallbackLookup(platEl.value, user).then(function(fb){
+          if(fb){ box.innerHTML=erResultHTML(fb); if(after) after(fb); }
+          else box.innerHTML=erResultHTML(d);
+        });
+        return;
+      }
+      box.innerHTML=erResultHTML(d);
+    })
     .catch(function(){ box.innerHTML='<div class="check-err">The lookup did not answer. Try again in a moment.</div>'; });
 }
 document.getElementById("navCalc").addEventListener("click", function(){ showView("calc"); });
@@ -4418,8 +4459,8 @@ function acAfterLookup(d){
   document.getElementById("calcFol").value=d.followers||"";
   document.getElementById("calcLikes").value=(d.median_likes!=null? d.median_likes : "");
   document.getElementById("calcCom").value=(d.median_comments!=null? d.median_comments : "");
-  calcPicked={ _avgViews: d.median_views||0, _n: d.posts_checked||0 };
-  document.getElementById("calcSrc").textContent="Live from "+(d.name||d.username)+"'s public "+d.platform+" profile — "+(d.er_basis||"");
+  calcPicked={ _avgViews: d.median_views||0, _n: d.posts_checked|| (d.top? d.top.length:0) };
+  document.getElementById("calcSrc").textContent= d.fallback? ("From JR Space's records for "+(d.name||d.username)+" — the live check did not answer this time.") : ("Live from "+(d.name||d.username)+"'s public "+d.platform+" profile — "+(d.er_basis||""));
   var tv=document.getElementById("calcTopVideos");
   if(tv){
     tv.innerHTML= (d.top && d.top.length)? '<div class="p-head" style="margin-top:18px"><span class="p-title">Top recent videos</span></div>'+d.top.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("") : "";
