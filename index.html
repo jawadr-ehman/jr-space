@@ -1132,6 +1132,14 @@
               <input id="fHash" type="text" placeholder="Type a #hashtag, press Enter to add" autocomplete="off" />
               <div class="tag-chips" id="hashChips"></div>
             </div>
+            <div class="field">
+              <label for="fPrecision">Topic match</label>
+              <select id="fPrecision">
+                <option value="balanced" selected>Balanced — niche first, then bio &amp; titles</option>
+                <option value="strict">Strict — niche / hashtags only</option>
+                <option value="fuzzy">Fuzzy — anywhere in profile text</option>
+              </select>
+            </div>
           </div>
         </div>
 
@@ -1698,6 +1706,25 @@ function topicMatch(c, term){
   }
   return false;
 }
+/* Scoped topic matching for the Strict precision mode: the term must hit
+   one field only (the niche field, or the hashtags field) instead of the
+   whole deep text. Same plural-tolerant word rules as topicMatch. */
+function topicMatchScoped(c, term, scope){
+  var raw=String(term||"").toLowerCase().replace(/^#+/,"").trim();
+  if(!raw) return true;
+  var txt = scope==="niche" ? String(c.niche||"").toLowerCase()
+    : (c.hashtags ? (Array.isArray(c.hashtags) ? c.hashtags.join(" ") : String(c.hashtags)) : "").toLowerCase();
+  var nd=normTopicText(txt);
+  if(topicWordHit(txt, nd, raw)) return true;
+  var words=raw.split(/\s+/).filter(function(w){ return w.length>=2; });
+  if(words.length>1){
+    for(var wi=0; wi<words.length; wi++){
+      if(!topicWordHit(txt, nd, words[wi])) return false;
+    }
+    return true;
+  }
+  return false;
+}
 function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function fmtNum(n){ if(n===0) return "0"; if(!n) return "—"; if(n>=1000000) return (Math.round(n/100000)/10).toString().replace(/\.0$/,"") + "M"; if(n>=1000) return (Math.round(n/100)/10).toString().replace(/\.0$/,"") + "K"; return String(n); }
 function fmtDate(d){ if(!d) return "Not checked"; var p=String(d).split("-"); var months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]; var mi=parseInt(p[1],10)-1; if(p.length<3 || isNaN(mi) || mi<0 || mi>11 || !p[2]) return String(d); return p[2].replace(/^0/,"")+" "+months[mi]+" "+p[0]; }
@@ -1936,6 +1963,7 @@ function getFilters(){
     nicheTerms: (function(){ var a=topicTerms.slice(); var cur=document.getElementById("fNiche").value.trim(); if(cur && a.map(function(x){ return x.toLowerCase(); }).indexOf(cur.toLowerCase())===-1) a.push(cur); return a; })(),
     hashTerms: (function(){ var a=hashTerms.slice(); var el=document.getElementById("fHash"); var cur=el ? el.value.trim() : ""; if(cur && a.map(function(x){ return x.toLowerCase(); }).indexOf(cur.toLowerCase())===-1) a.push(cur); return a; })(),
     gender: genderFilter,
+    precision: (document.getElementById("fPrecision")||{value:"balanced"}).value,
     email: document.getElementById("fEmailToggle").checked ? "has" : "",
     hideSaved: document.getElementById("fHideSaved").checked,
     activeOnly: document.getElementById("fActiveOnly").checked,
@@ -1961,8 +1989,8 @@ function applyFilters(){
     if(f.platform && c.platform!==f.platform) return false;
     if(f.status && c.status!==f.status) return false;
     if(f.verifiedOnly && c.status!=="verified_pass") return false;
-    if(f.nicheTerms && f.nicheTerms.length){ var nok=false; for(var ni=0; ni<f.nicheTerms.length; ni++){ if(topicMatch(c, f.nicheTerms[ni])){ nok=true; break; } } if(!nok) return false; }
-    if(f.hashTerms && f.hashTerms.length){ var hok=false; for(var hi=0; hi<f.hashTerms.length; hi++){ if(topicMatch(c, f.hashTerms[hi])){ hok=true; break; } } if(!hok) return false; }
+    if(f.nicheTerms && f.nicheTerms.length){ var nok=false; for(var ni=0; ni<f.nicheTerms.length; ni++){ if(f.precision==="strict" ? topicMatchScoped(c, f.nicheTerms[ni], "niche") : topicMatch(c, f.nicheTerms[ni])){ nok=true; break; } } if(!nok) return false; }
+    if(f.hashTerms && f.hashTerms.length){ var hok=false; for(var hi=0; hi<f.hashTerms.length; hi++){ if(f.precision==="strict" ? topicMatchScoped(c, f.hashTerms[hi], "hashtags") : topicMatch(c, f.hashTerms[hi])){ hok=true; break; } } if(!hok) return false; }
     if(f.gender==="brand"){ if(!(c.brand===true || c.is_brand===true || String(c.type||"").toLowerCase()==="brand")) return false; }
     else if(f.gender==="both"){ var gv=String(c.gender||"").toLowerCase(); if(gv!=="male" && gv!=="female") return false; }
     else if(f.gender && String(c.gender||"").toLowerCase()!==f.gender) return false;
@@ -2034,7 +2062,7 @@ function applyFilters(){
   var relTerms=[];
   if(f.nicheTerms && f.nicheTerms.length) relTerms=relTerms.concat(f.nicheTerms);
   if(smartTags && smartTags.length) relTerms=relTerms.concat(smartTags);
-  if(relTerms.length){
+  if(relTerms.length && f.precision!=="fuzzy"){
     var lt=relTerms.map(function(t){ return String(t).toLowerCase().replace(/^#+/,"").trim(); }).filter(function(t){ return !!t; });
     if(lt.length){
       out.sort(function(a,b){
@@ -2259,12 +2287,21 @@ function openDetail(c){
   if(c.bio) h += '<p class="detail-bio">'+esc(c.bio)+'</p>';
   var rh = reelsHTML(c, true);
   if(rh) h += rh + '<div style="height:12px"></div>';
+  var medRow="";
+  if(c.reels && c.reels.length){
+    var vs=c.reels.map(function(r){ return (r && r.views!==null && r.views!==undefined && r.views!=="") ? Number(r.views) : NaN; }).filter(function(v){ return !isNaN(v) && v>0; }).sort(function(a,b){ return a-b; });
+    if(vs.length>=2){
+      var mv=vs.length%2 ? vs[(vs.length-1)/2] : Math.round((vs[vs.length/2-1]+vs[vs.length/2])/2);
+      medRow=row("Median views (last "+vs.length+" videos)", fmtInt(mv)+" ("+fmtNum(mv)+" compact)");
+    }
+  }
   h += '<dl class="kv">'+
     row("Status", sm.label.replace("✓ ","").replace("✕ ","").replace("◐ ","").replace("○ ",""))+
     row("Followers (exact)", (c.followers? c.followers.toLocaleString("en-GB") : "—")+" ("+fmtNum(c.followers)+" compact)")+
     row("Location", c.location||"Not recorded")+
     row("Engagement (ER)", erText(c)==="—"?"Not checked":erText(c))+
     row("Average views", c.views? fmtInt(c.views)+" ("+fmtNum(c.views)+" compact)" : "—")+
+    medRow+
     row("Niche", c.niche)+
     row("Last post", c.last_post? fmtDate(c.last_post) : "Not checked")+
     row("Freshness", fl.txt)+
@@ -2552,6 +2589,7 @@ function resetAll(keepChip){
   document.getElementById("fBio").value="";
   document.getElementById("fTag").value="";
   var fh=document.getElementById("fHash"); if(fh) fh.value="";
+  var fp=document.getElementById("fPrecision"); if(fp) fp.value="balanced";
   ["fStatus","fNiche","fLocation","fLastPost","fScreen"].forEach(function(id){ document.getElementById(id).value=""; });
   syncLocCombo();
   topicTerms=[]; hashTerms=[]; renderTagChips(); setGender("");
@@ -2635,6 +2673,7 @@ document.getElementById("fBio").addEventListener("input", function(){ renderSoon
   el.addEventListener("change", render);
 });
 var fHashEl=document.getElementById("fHash"); if(fHashEl) fHashEl.addEventListener("input", function(){ renderSoon(); });
+var fPrecEl=document.getElementById("fPrecision"); if(fPrecEl) fPrecEl.addEventListener("change", function(){ render(); });
 document.getElementById("fNiche").addEventListener("input", function(){ renderSoon(); });
 document.getElementById("fNiche").addEventListener("change", function(){ render(); });
 document.getElementById("fNiche").addEventListener("keydown", function(e){ if(e.key==="Enter" || e.key===","){ e.preventDefault(); addTerm("niche", this.value); this.value=""; render(); } });
