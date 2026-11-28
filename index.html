@@ -805,8 +805,10 @@
   .bench-table td{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;font-size:15.5px;color:#111}
   .bench-table td:first-child{border-left:1px solid var(--line);border-radius:12px 0 0 12px;font-weight:800}
   .bench-table td:last-child{border-right:1px solid var(--line);border-radius:0 12px 12px 0}
-  .calc-chip-btn{font-size:13px;font-weight:700;background:#eef2ff;color:#3730a3;border:0;border-radius:999px;padding:7px 13px;cursor:pointer}
-  .calc-chip-btn:hover{background:#e0e7ff}
+  .check-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .check-row input{flex:1 1 220px;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111;font:inherit;box-sizing:border-box}
+  .check-sel{font-size:15px;padding:12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111;font:inherit;font-weight:700}
+  .check-err{margin-top:14px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.5}
   .land-cards.c3{grid-template-columns:repeat(3,1fr)}
   @media (max-width:860px){
     .land-cards.c3{grid-template-columns:1fr}
@@ -963,6 +965,21 @@
     <h2>Engagement Rate Calculator</h2>
     <p class="land-lead">Free, no sign-up. Enter a creator&rsquo;s followers and their average likes and comments per post — the calculator uses the standard formula the whole industry uses: (likes + comments) &divide; followers &times; 100. One calculator for every platform — Instagram, TikTok, YouTube, X, Twitch, LinkedIn, Threads and Facebook all work the same way.</p>
     <div class="land-panel" style="margin-top:28px">
+      <div class="p-head"><span class="p-title">Check any profile by username</span><span class="land-src">Live from the creator&rsquo;s own public profile</span></div>
+      <div class="check-row">
+        <select id="lcPlat" class="check-sel">
+          <option value="TikTok">TikTok</option>
+          <option value="YouTube">YouTube</option>
+          <option value="Instagram">Instagram</option>
+        </select>
+        <input id="lcUser" type="text" placeholder="@username" autocomplete="off" />
+        <button class="btn" type="button" id="lcCheck">Check profile</button>
+      </div>
+      <div id="lcResult"></div>
+      <p class="land-src" style="margin-top:12px">Live lookup works for TikTok and YouTube, whose public profiles publish post likes and comments. Instagram shows profiles only to signed-in users, so for Instagram use the manual calculator below — or find the creator inside JR Space, where their followers and video views are already recorded.</p>
+    </div>
+    <div class="land-panel" style="margin-top:20px">
+      <div class="p-head"><span class="p-title">Or calculate it yourself</span></div>
       <div class="calc-grid">
         <div class="calc-field"><label for="lcFol">Followers</label><input id="lcFol" type="number" min="0" placeholder="e.g. 100000"></div>
         <div class="calc-field"><label for="lcLikes">Average likes per post</label><input id="lcLikes" type="number" min="0" placeholder="e.g. 5000"></div>
@@ -971,6 +988,7 @@
       <div class="calc-out">
         <div class="big" id="lcOut">&mdash;</div>
         <div><div class="band" id="lcBand">Enter the numbers</div><div class="sub">Engagement rate by followers</div></div>
+        <div class="note" id="lcWarn"></div>
         <div class="note">Under 1% is low, 1&ndash;3% is average, 3&ndash;6% is good, over 6% is excellent — smaller accounts usually score higher than big ones. Inside JR Space, pick any creator and the calculator fills in their real followers and typical video views for you.</div>
       </div>
     </div>
@@ -1515,17 +1533,24 @@
       <h2>Engagement Rate Calculator</h2>
       <p>The standard formula: (average likes + average comments) &divide; followers &times; 100. Pick a creator to fill in their followers and typical views, or type the numbers yourself. The result is calculated from the numbers on this page — nothing is stored on the creator&rsquo;s profile.</p>
     </div>
+    <div class="land-panel" style="margin-bottom:20px">
+      <div class="p-head"><span class="p-title">Check any profile by username</span><span class="land-src">Live from the creator&rsquo;s own public profile</span></div>
+      <div class="check-row">
+        <select id="acPlat" class="check-sel">
+          <option value="TikTok">TikTok</option>
+          <option value="YouTube">YouTube</option>
+          <option value="Instagram">Instagram</option>
+        </select>
+        <input id="acUser" type="text" placeholder="@username" autocomplete="off" />
+        <button class="btn" type="button" id="acCheck">Check profile</button>
+      </div>
+      <div id="acResult"></div>
+      <p class="land-src" style="margin-top:12px">Live lookup works for TikTok and YouTube. Instagram shows profiles only to signed-in users, so a live Instagram lookup is not possible — use the numbers below with the creator&rsquo;s followers from their JR Space profile.</p>
+    </div>
     <div class="calc-wrap2">
       <div class="land-panel">
         <div class="p-head"><span class="p-title">1 — Pick a creator (optional)</span></div>
         <div class="calc-field"><input id="calcPickQ" type="search" placeholder="Search by name or @handle" autocomplete="off" /></div>
-        <div class="land-chips" style="margin:12px 0 0">
-          <button class="calc-chip-btn" type="button" data-handle="cristiano">Cristiano Ronaldo</button>
-          <button class="calc-chip-btn" type="button" data-handle="mrbeast">MrBeast</button>
-          <button class="calc-chip-btn" type="button" data-handle="leomessi">Lionel Messi</button>
-          <button class="calc-chip-btn" type="button" data-handle="selenagomez">Selena Gomez</button>
-          <button class="calc-chip-btn" type="button" data-handle="therock">The Rock</button>
-        </div>
         <div class="calc-pick" id="calcPickList"></div>
         <div class="p-head" style="margin-top:22px"><span class="p-title">2 — Numbers</span></div>
         <div class="calc-grid" style="grid-template-columns:1fr">
@@ -1540,6 +1565,7 @@
         <div class="calc-out" style="margin-top:0">
           <div class="big" id="calcOut">&mdash;</div>
           <div><div class="band" id="calcBand">Enter the numbers</div><div class="sub">Engagement rate by followers</div></div>
+          <div class="note" id="calcWarn"></div>
           <div class="note" id="calcViewsLine"></div>
           <div class="note">Under 1% low &middot; 1&ndash;3% average &middot; 3&ndash;6% good &middot; over 6% excellent. Smaller accounts usually score higher than big ones.</div>
         </div>
@@ -3783,8 +3809,12 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
   });
   ["lcFol","lcLikes","lcCom"].forEach(function(id){
     var el=document.getElementById(id);
-    if(el) el.addEventListener("input", function(){ erCompute("lcFol","lcLikes","lcCom","lcOut","lcBand"); });
+    if(el) el.addEventListener("input", function(){ erCompute("lcFol","lcLikes","lcCom","lcOut","lcBand","lcWarn"); });
   });
+  var lcCheckBtn=document.getElementById("lcCheck");
+  if(lcCheckBtn) lcCheckBtn.addEventListener("click", function(){ erLookup("lcPlat","lcUser","lcResult", null); });
+  var lcUserEl=document.getElementById("lcUser");
+  if(lcUserEl) lcUserEl.addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); erLookup("lcPlat","lcUser","lcResult", null); } });
   document.querySelectorAll(".land-foot-col button[data-goto]").forEach(function(b){
     b.addEventListener("click", function(){ var t=document.getElementById(b.getAttribute("data-goto")); if(t) t.scrollIntoView({behavior:"smooth"}); });
   });
@@ -4260,39 +4290,102 @@ function erBand(er){
   if(er<6) return "Good";
   return "Excellent";
 }
-function erCompute(folId, likeId, comId, outId, bandId){
+function parseFlex(v){
+  if(v===null || v===undefined) return 0;
+  var t=String(v).replace(/,/g, "").trim();
+  if(!t) return 0;
+  var m=t.match(/^([\d.]+)\s*([KMB])?$/i);
+  if(m){
+    var n=parseFloat(m[1])||0;
+    var s=(m[2]||"").toUpperCase();
+    if(s==="K") n*=1e3;
+    if(s==="M") n*=1e6;
+    if(s==="B") n*=1e9;
+    return n;
+  }
+  var n2=parseFloat(t);
+  return isNaN(n2)? 0 : n2;
+}
+function erCompute(folId, likeId, comId, outId, bandId, warnId){
   var fEl=document.getElementById(folId), oEl=document.getElementById(outId);
   if(!fEl || !oEl) return null;
-  var f=parseFloat(fEl.value)||0;
-  var l=parseFloat(document.getElementById(likeId).value)||0;
-  var c=parseFloat(document.getElementById(comId).value)||0;
+  var f=parseFlex(fEl.value);
+  var l=parseFlex(document.getElementById(likeId).value);
+  var c=parseFlex(document.getElementById(comId).value);
   var bEl=document.getElementById(bandId);
+  var wEl=warnId? document.getElementById(warnId) : null;
+  if(wEl) wEl.textContent="";
   if(f>0 && (l+c)>0){
     var er=(l+c)/f*100;
     oEl.textContent=er.toFixed(2)+"%";
     if(bEl) bEl.textContent=erBand(er);
+    if(wEl && (l+c) > f*2) wEl.textContent="Heads up: the engagements are more than double the followers. That can happen when a post travels far beyond the audience — but if you typed totals instead of per-post averages, the rate will look inflated.";
     return er;
   }
   oEl.textContent="—";
   if(bEl) bEl.textContent="Enter the numbers";
   return null;
 }
+function erResultHTML(d){
+  if(!d || !d.ok) return '<div class="check-err">'+esc((d&&d.message)||"The lookup failed. Try again.")+'</div>';
+  var kv='<div class="land-kv3">'
+    +'<div class="land-kv"><span>Followers</span><b>'+fmtInt(d.followers||0)+'</b></div>'
+    +'<div class="land-kv"><span>Median likes</span><b>'+(d.median_likes!=null? fmtInt(d.median_likes) : "—")+'</b></div>'
+    +'<div class="land-kv"><span>Median comments</span><b>'+(d.median_comments!=null? fmtInt(d.median_comments) : "—")+'</b></div>'
+    +'<div class="land-kv"><span>Median views</span><b>'+(d.median_views!=null? fmtInt(d.median_views) : "—")+'</b></div></div>';
+  var erBlock= d.er!=null
+    ? '<div class="calc-out" style="margin-top:14px"><div class="big">'+Number(d.er).toFixed(2)+'%</div><div><div class="band">'+esc(erBand(d.er))+'</div><div class="sub">Engagement rate · '+esc(d.platform)+'</div></div><div class="note">'+esc(d.er_basis||"")+'</div></div>'
+    : '<div class="check-err" style="margin-top:14px">'+esc(d.er_basis||"")+'</div>';
+  var top="";
+  if(d.top && d.top.length){
+    top='<div class="p-head" style="margin-top:16px"><span class="p-title">Top recent videos</span></div>'+d.top.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("");
+  }
+  return '<div style="margin-top:16px"><div class="p-head"><span class="p-title">'+esc(d.name||d.username)+' <span style="color:#5b6b82;font-weight:600">@'+esc(d.username)+' · '+esc(d.platform)+'</span></span><a class="land-src" href="'+esc(d.source_url||"#")+'" target="_blank" rel="noopener">View profile</a></div>'+kv+erBlock+top+'</div>';
+}
+function erLookup(platId, userId, resId, after){
+  var platEl=document.getElementById(platId), userEl=document.getElementById(userId), box=document.getElementById(resId);
+  if(!platEl || !userEl || !box) return;
+  var user=userEl.value.trim();
+  if(!user){ box.innerHTML='<div class="check-err">Enter a username first.</div>'; return; }
+  box.innerHTML='<div class="land-src" style="margin-top:14px">Checking the live profile…</div>';
+  fetch(SUPABASE_URL+"/functions/v1/er-lookup?platform="+encodeURIComponent(platEl.value)+"&username="+encodeURIComponent(user), { headers:{ "Authorization":"Bearer "+SUPABASE_ANON, "apikey":SUPABASE_ANON } })
+    .then(function(r){ return r.json(); })
+    .then(function(d){ box.innerHTML=erResultHTML(d); if(after && d && d.ok) after(d); })
+    .catch(function(){ box.innerHTML='<div class="check-err">The lookup did not answer. Try again in a moment.</div>'; });
+}
 document.getElementById("navCalc").addEventListener("click", function(){ showView("calc"); });
 var calcPicked=null;
 function calcViewsUpdate(){
   var line=document.getElementById("calcViewsLine");
   if(!line) return;
-  var l=parseFloat(document.getElementById("calcLikes").value)||0;
+  var l=parseFlex(document.getElementById("calcLikes").value);
   if(calcPicked && calcPicked._avgViews>0 && l>0){
     line.textContent="By views: "+(l/calcPicked._avgViews*100).toFixed(2)+"% — your average likes against this creator's typical views (average of their latest "+calcPicked._n+" videos with view counts).";
   } else { line.textContent=""; }
 }
 ["calcFol","calcLikes","calcCom"].forEach(function(id){
   document.getElementById(id).addEventListener("input", function(){
-    erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand");
+    erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand","calcWarn");
     calcViewsUpdate();
   });
 });
+function acAfterLookup(d){
+  document.getElementById("calcFol").value=d.followers||"";
+  document.getElementById("calcLikes").value=(d.median_likes!=null? d.median_likes : "");
+  document.getElementById("calcCom").value=(d.median_comments!=null? d.median_comments : "");
+  calcPicked={ _avgViews: d.median_views||0, _n: d.posts_checked||0 };
+  document.getElementById("calcSrc").textContent="Live from "+(d.name||d.username)+"'s public "+d.platform+" profile — "+(d.er_basis||"");
+  var tv=document.getElementById("calcTopVideos");
+  if(tv){
+    tv.innerHTML= (d.top && d.top.length)? '<div class="p-head" style="margin-top:18px"><span class="p-title">Top recent videos</span></div>'+d.top.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("") : "";
+  }
+  erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand","calcWarn");
+  calcViewsUpdate();
+}
+var acCheckBtn=document.getElementById("acCheck");
+if(acCheckBtn) acCheckBtn.addEventListener("click", function(){ erLookup("acPlat","acUser","acResult", acAfterLookup); });
+var acUserEl=document.getElementById("acUser");
+if(acUserEl) acUserEl.addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); erLookup("acPlat","acUser","acResult", acAfterLookup); } });
 function renderCalcPicks(){
   var qEl=document.getElementById("calcPickQ");
   var box=document.getElementById("calcPickList");
@@ -4317,6 +4410,8 @@ function pickCalcCreator(key){
   (c.reels||[]).forEach(function(r){ if(r && typeof r.views==="number" && r.views>0) views.push(r.views); });
   var avgV=views.length? views.reduce(function(a,b){ return a+b; }, 0)/views.length : 0;
   calcPicked={ _avgViews: Math.round(avgV), _n: views.length };
+  document.getElementById("calcLikes").value="";
+  document.getElementById("calcCom").value="";
   document.getElementById("calcFol").value=c.followers||"";
   document.getElementById("calcSrc").textContent="Filled from "+displayName(c)+" ("+c.handle+", "+c.platform+") — followers "+(c.followers? fmtInt(c.followers) : "unknown")+(avgV>0? "; their latest videos average "+fmtInt(Math.round(avgV))+" views." : ".")+" Add the average likes and comments from their recent posts.";
   var tv=document.getElementById("calcTopVideos");
@@ -4324,17 +4419,9 @@ function pickCalcCreator(key){
     var vids=(c.reels||[]).filter(function(r){ return r && r.url; }).slice().sort(function(a,b){ return (b.views||0)-(a.views||0); }).slice(0,3);
     tv.innerHTML= vids.length? '<div class="p-head" style="margin-top:18px"><span class="p-title">Top recent videos</span></div>'+vids.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("") : "";
   }
-  erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand");
+  erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand","calcWarn");
   calcViewsUpdate();
 }
-function pickCalcByHandle(h){
-  var qh=String(h||"").toLowerCase().replace(/^@/, "");
-  var hits=CREATORS.filter(function(c){ return c.handle && c.handle.toLowerCase().replace(/^@/, "")===qh; }).sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
-  if(hits.length) pickCalcCreator(creatorKey(hits[0]));
-}
-document.querySelectorAll(".calc-chip-btn").forEach(function(b){
-  b.addEventListener("click", function(){ pickCalcByHandle(b.getAttribute("data-handle")); });
-});
 var calcPickQEl=document.getElementById("calcPickQ");
 if(calcPickQEl) calcPickQEl.addEventListener("input", renderCalcPicks);
 /* ----- Campaign CSV export (status + notes) ----- */
