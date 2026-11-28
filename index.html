@@ -1134,7 +1134,7 @@
       <div class="land-foot-col"><h4>Platforms</h4><button type="button" data-auth="signup">Instagram</button><button type="button" data-auth="signup">TikTok</button><button type="button" data-auth="signup">YouTube</button><button type="button" data-auth="signup">X</button><button type="button" data-auth="signup">Twitch</button><button type="button" data-auth="signup">LinkedIn</button><button type="button" data-auth="signup">Threads</button><button type="button" data-auth="signup">Facebook</button></div>
       <div class="land-foot-col"><h4>Support</h4><button type="button" data-auth="signup">AI Help</button><button type="button" data-auth="signup">Ask a question</button><button type="button" data-goto="landHow">How it works</button></div>
     </div>
-    <div class="land-foot-base"><span class="land-foot-logo">JR Space</span><span>&copy; 2026 JR Space &mdash; All rights reserved</span><span>Developed by Jawad Rehman and his team.</span></div>
+    <div class="land-foot-base"><span class="land-foot-logo">JR Space</span><span>&copy; 2026 JR Space &mdash; All rights reserved</span><span>Developed by Jawad Rehman</span></div>
   </footer>
 </div>
 
@@ -4382,7 +4382,7 @@ function erResultHTML(d){
   if(!d || !d.ok) return '<div class="check-err">'+esc((d&&d.message)||"The lookup failed. Try again.")+'</div>';
   if(d.fallback){
     var fkv='<div class="land-kv3">'
-      +'<div class="land-kv"><span>Followers</span><b>'+fmtInt(d.followers||0)+'</b></div>'
+      +'<div class="land-kv"><span>'+(d.platform==="YouTube"?"Subscribers":"Followers")+'</span><b>'+fmtInt(d.followers||0)+'</b></div>'
       +'<div class="land-kv"><span>Median views</span><b>'+(d.median_views!=null? fmtInt(d.median_views) : "—")+'</b></div></div>';
     var ftop="";
     if(d.top && d.top.length){
@@ -4392,7 +4392,7 @@ function erResultHTML(d){
       +'<div class="check-err" style="margin-top:14px">'+esc(d.platform)+' did not return live data this time, so here is what JR Space has on record for this creator'+(d.updated? ' (data refreshed '+esc(d.updated)+')' : '')+'. Live engagement needs the live profile — try the check again in a little while, or use the calculator below.</div>'+ftop+'</div>';
   }
   var kv='<div class="land-kv3">'
-    +'<div class="land-kv"><span>Followers</span><b>'+fmtInt(d.followers||0)+'</b></div>'
+    +'<div class="land-kv"><span>'+(d.platform==="YouTube"?"Subscribers":"Followers")+'</span><b>'+fmtInt(d.followers||0)+'</b></div>'
     +'<div class="land-kv"><span>Median likes</span><b>'+(d.median_likes!=null? fmtInt(d.median_likes) : "—")+'</b></div>'
     +'<div class="land-kv"><span>Median comments</span><b>'+(d.median_comments!=null? fmtInt(d.median_comments) : "—")+'</b></div>'
     +'<div class="land-kv"><span>Median views</span><b>'+(d.median_views!=null? fmtInt(d.median_views) : "—")+'</b></div></div>';
@@ -4431,20 +4431,36 @@ function erLookup(platId, userId, resId, after){
   var user=userEl.value.trim();
   if(!user){ box.innerHTML='<div class="check-err">Enter a username first.</div>'; return; }
   box.innerHTML='<div class="land-src" style="margin-top:14px">Checking the live profile…</div>';
-  fetch(SUPABASE_URL+"/functions/v1/er-lookup?platform="+encodeURIComponent(platEl.value)+"&username="+encodeURIComponent(user), { headers:{ "Authorization":"Bearer "+SUPABASE_ANON, "apikey":SUPABASE_ANON } })
-    .then(function(r){ return r.json(); })
-    .then(function(d){
-      if(d && d.ok){ box.innerHTML=erResultHTML(d); if(after) after(d); return; }
-      if(d && d.error==="no_data"){
-        erFallbackLookup(platEl.value, user).then(function(fb){
-          if(fb){ box.innerHTML=erResultHTML(fb); if(after) after(fb); }
-          else box.innerHTML=erResultHTML(d);
-        });
-        return;
-      }
-      box.innerHTML=erResultHTML(d);
-    })
-    .catch(function(){ box.innerHTML='<div class="check-err">The lookup did not answer. Try again in a moment.</div>'; });
+  var erUrl=SUPABASE_URL+"/functions/v1/er-lookup?platform="+encodeURIComponent(platEl.value)+"&username="+encodeURIComponent(user);
+  var erHdrs={ "Authorization":"Bearer "+SUPABASE_ANON, "apikey":SUPABASE_ANON };
+  function finishFail(d){
+    if(d && d.error==="no_data"){
+      erFallbackLookup(platEl.value, user).then(function(fb){
+        if(fb){ box.innerHTML=erResultHTML(fb); if(after) after(fb); }
+        else box.innerHTML=erResultHTML(d);
+      });
+      return;
+    }
+    box.innerHTML=erResultHTML(d);
+  }
+  function attempt(retried){
+    fetch(erUrl, { headers:erHdrs })
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if(d && d.ok){ box.innerHTML=erResultHTML(d); if(after) after(d); return; }
+        if(d && d.error==="no_data" && !retried){
+          box.innerHTML='<div class="land-src" style="margin-top:14px">The platform did not answer — retrying once…</div>';
+          setTimeout(function(){ attempt(true); }, 2500);
+          return;
+        }
+        finishFail(d);
+      })
+      .catch(function(){
+        if(!retried){ setTimeout(function(){ attempt(true); }, 2500); return; }
+        box.innerHTML='<div class="check-err">The lookup did not answer. Try again in a moment.</div>';
+      });
+  }
+  attempt(false);
 }
 document.getElementById("navCalc").addEventListener("click", function(){ showView("calc"); });
 var calcPicked=null;
