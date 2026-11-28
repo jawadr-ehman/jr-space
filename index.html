@@ -1253,7 +1253,7 @@
     <div class="lists-head">
       <div>
         <h2>My Lists — CRM <span id="listsTabCount" style="font-size:14px;color:var(--muted);font-family:'DM Sans',sans-serif;font-weight:600"></span></h2>
-        <p>Save creators to lists, then open a list to filter and export as CSV — all free, no cap. Lists are saved in this browser.</p>
+        <p>Save creators to lists, then open a list to filter and export as CSV — all free, no cap. Lists are saved in this browser and synced to your account when you are signed in.</p>
       </div>
       <form class="create-row" id="createListForm">
         <input id="newListName" type="text" placeholder="New list name — e.g. UK Shortlist" autocomplete="off" />
@@ -1296,7 +1296,7 @@
     <div class="lists-head">
       <div class="panel-head">
         <h2>Campaigns</h2>
-        <p>Create a campaign, attach one of your saved lists, then track each creator's status and notes. Campaigns are saved in this browser.</p>
+        <p>Create a campaign, attach one of your saved lists, then track each creator's status and notes. Campaigns are saved in this browser and synced to your account when you are signed in.</p>
       </div>
       <form class="create-row" id="createCampaignForm">
         <input id="newCampName" type="text" placeholder="Campaign name — e.g. Spring Outreach" autocomplete="off" />
@@ -1343,7 +1343,7 @@
   <section class="panel-wrap" id="settingsView" hidden aria-label="Settings">
     <div class="panel-head">
       <h2>Settings</h2>
-      <p>Defaults are applied automatically when JR Space loads. Settings are saved in this browser.</p>
+      <p>Defaults are applied automatically when JR Space loads. Settings are saved in this browser and synced to your account when you are signed in.</p>
     </div>
     <form class="settings-form" id="settingsForm">
       <div class="field">
@@ -1442,7 +1442,7 @@
       <button class="auth-submit" type="submit" id="authSubmit">Log in</button>
       <button class="auth-reset-link" type="button" id="authForgot">Forgot your local password? Reset it</button>
     </form>
-    <p class="auth-note">Local login — accounts are saved in this browser only; real Google/GitHub/Apple sign-in needs a server, so the buttons above only save a name and email here. Nothing is sent anywhere. Forgot your password? Use the reset link above — the new password replaces the one stored in this browser.</p>
+    <p class="auth-note">Email sign-up and login are real JR Space accounts — your lists, campaigns and settings are saved to your account and follow you across devices. The Google/GitHub/Apple buttons above are still browser-only shortcuts that save a name and email in this browser. Forgot your password? Use the reset link above.</p>
     <button class="btn2" type="button" id="authClose" style="width:100%;margin-top:10px">Close</button>
   </div>
 </div>
@@ -1468,6 +1468,7 @@
   <div class="sheet" id="sheet"></div>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 /* ============================================================
    DATABASE — JR Space
@@ -1536,6 +1537,41 @@ function fetchChunk(idx, attempt){
     return new Promise(function(res){ setTimeout(res, wait); }).then(function(){ return fetchChunk(idx, attempt+1); });
   });
 }
+/* ---------- IndexedDB cache for the creator chunks ----------
+   The full database is ~23 MB of JSON. Without a cache every visit
+   downloads all of it again; with the cache, repeat visits read the
+   chunks from this browser's IndexedDB and only re-download when the
+   published database actually changes (meta total/updated differ).
+   Any cache problem falls back to the normal network load. */
+var idbDb=null;
+function idbOpen(){
+  return new Promise(function(res, rej){
+    if(!("indexedDB" in window)) return rej(new Error("no indexedDB"));
+    var rq=indexedDB.open("jrspace-cache", 1);
+    rq.onupgradeneeded=function(){ try{ rq.result.createObjectStore("kv"); }catch(e){} };
+    rq.onsuccess=function(){ res(rq.result); };
+    rq.onerror=function(){ rej(rq.error||new Error("idb open failed")); };
+  });
+}
+function idbGet(key){
+  return new Promise(function(res){
+    if(!idbDb) return res(null);
+    try{
+      var rq=idbDb.transaction("kv","readonly").objectStore("kv").get(key);
+      rq.onsuccess=function(){ res(rq.result||null); };
+      rq.onerror=function(){ res(null); };
+    }catch(e){ res(null); }
+  });
+}
+function idbPut(key, val){
+  if(!idbDb) return;
+  try{
+    var rq=idbDb.transaction("kv","readwrite").objectStore("kv").put(val, key);
+    rq.onerror=function(){};
+  }catch(e){}
+}
+function cachePutChunk(idx, part){ if(part) idbPut("chunk-"+idx, part); }
+function cacheStoreMeta(){ if(CREATORS_DB) idbPut("meta", {total:CREATORS_DB.total, updated:CREATORS_DB.updated, chunks:DATA_CHUNKS}); }
 function loadCreatorData(){
   if(DATA_READY || dataLoadStarted) return;
   dataLoadStarted=true;
@@ -1544,25 +1580,47 @@ function loadCreatorData(){
     CREATORS_DB=meta||{};
     DATA_CHUNKS=(meta && meta.chunks) ? meta.chunks : 0;
     if(!DATA_CHUNKS) throw new Error("bad meta");
-    return fetchJSON("assets/creators-0.json").catch(function(){ return fetchJSON("assets/creators-0.json"); });
-  }).then(function(first){
+    return idbOpen().then(function(db){ idbDb=db; return idbGet("meta"); }).catch(function(){ idbDb=null; return null; });
+  }).then(function(cachedMeta){
+    var same = !!(cachedMeta && idbDb && cachedMeta.total===CREATORS_DB.total && cachedMeta.updated===CREATORS_DB.updated && cachedMeta.chunks===DATA_CHUNKS);
+    if(same){
+      var jobs=[];
+      for(var i=0;i<DATA_CHUNKS;i++) jobs.push(idbGet("chunk-"+i));
+      return Promise.all(jobs).then(function(parts){
+        var all=[], ok=true;
+        for(var j=0;j<parts.length;j++){
+          if(!parts[j] || !parts[j].creators){ ok=false; break; }
+          all=all.concat(parts[j].creators);
+        }
+        if(!ok || !all.length) throw new Error("cache incomplete");
+        CREATORS=all;
+        DATA_READY=true; DATA_COMPLETE=true;
+        onDataReady();
+      }).catch(function(){ return networkLoadChunks(); });
+    }
+    return networkLoadChunks();
+  }).catch(function(){ dataLoadStarted=false; showDataError(); });
+}
+function networkLoadChunks(){
+  return fetchJSON("assets/creators-0.json").catch(function(){ return fetchJSON("assets/creators-0.json"); }).then(function(first){
     CREATORS=(first && first.creators) || [];
+    cachePutChunk(0, first);
     DATA_READY=true;
     onDataReady();
     streamRemainingChunks();
-  }).catch(function(){ dataLoadStarted=false; showDataError(); });
+  });
 }
 function streamRemainingChunks(){
-  if(DATA_CHUNKS<=1){ DATA_COMPLETE=true; refreshAfterData(); return; }
+  if(DATA_CHUNKS<=1){ DATA_COMPLETE=true; cacheStoreMeta(); refreshAfterData(); return; }
   var pending=[];
-  for(var i=1;i<DATA_CHUNKS;i++) pending.push(fetchChunk(i, 1));
+  for(var i=1;i<DATA_CHUNKS;i++) pending.push({idx:i, p:fetchChunk(i, 1)});
   var chain=Promise.resolve();
-  pending.forEach(function(p){
-    chain=chain.then(function(){ return p; }).then(function(part){
-      if(part && part.creators && part.creators.length){ CREATORS=CREATORS.concat(part.creators); scheduleDataRefresh(); }
+  pending.forEach(function(item){
+    chain=chain.then(function(){ return item.p; }).then(function(part){
+      if(part && part.creators && part.creators.length){ CREATORS=CREATORS.concat(part.creators); cachePutChunk(item.idx, part); scheduleDataRefresh(); }
     });
   });
-  chain.then(function(){ DATA_COMPLETE=true; refreshAfterData(); });
+  chain.then(function(){ DATA_COMPLETE=true; cacheStoreMeta(); refreshAfterData(); });
 }
   /* ---------- Helpers ---------- */
 var ALL_PLATFORMS = ["Instagram","YouTube","TikTok","Facebook","LinkedIn","Twitch","Threads","X"];
@@ -2164,6 +2222,26 @@ function getSimilar(c){
   return dedupeCreators(scored.map(function(s){ return s.c; })).slice(0,6);
 }
 
+/* Same person, other platforms: rows whose handle matches this creator's
+   handle on a different platform. When both rows carry a name, the names
+   must agree too — a shared handle alone can be a different person. */
+function alsoOnHTML(c){
+  var h=String(c.handle||"").toLowerCase().replace(/^@/,"").trim();
+  if(!h) return "";
+  var myName=String(c.name||"").toLowerCase().trim();
+  var seen={}, list=[];
+  CREATORS.forEach(function(x){
+    if(x===c || !x.platform || x.platform===c.platform) return;
+    if(String(x.handle||"").toLowerCase().replace(/^@/,"").trim()!==h) return;
+    var xn=String(x.name||"").toLowerCase().trim();
+    if(myName && xn && myName!==xn && myName.indexOf(xn)===-1 && xn.indexOf(myName)===-1) return;
+    if(seen[x.platform]) return;
+    seen[x.platform]=1; list.push(x);
+  });
+  if(!list.length) return "";
+  return '<div style="margin:0 0 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap"><span style="font-size:13px;color:var(--muted);font-weight:700">Also on:</span>'+list.map(function(x){ return '<button class="mini" type="button" data-sim="'+esc(creatorKey(x))+'">'+esc(x.platform)+' · '+fmtNum(x.followers)+' followers</button>'; }).join("")+'</div>';
+}
+
 function openDetail(c){
   if(!c) return;
   var sm=statusMeta(c.status);
@@ -2174,6 +2252,7 @@ function openDetail(c){
   var h = '<div class="detail-head">'+avatarHTML(c,"avatar-lg")+'<div><h3>'+esc(displayName(c))+(c.status==="verified_pass"?" "+VBADGE:"")+'</h3>'+
     '<div class="sub" style="margin-bottom:0"><a href="'+esc(c.link)+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a> · '+esc(c.platform)+' · '+esc(fl.txt)+(fl.fresh?' <span class="badge b-pass">Fresh today</span>':'')+'</div></div></div>';
   h += '<div class="badges" style="margin-bottom:12px"><span class="badge b-platform">'+esc(c.platform)+'</span><span class="badge '+sm.cls+'">'+sm.label+'</span><span class="badge b-niche">Niche: '+esc(c.niche)+'</span></div>';
+  h += alsoOnHTML(c);
   if(c.status==="verified_fail" && c.fail_reason) h += '<div class="detail-fail"><span class="k">Fail reason</span>'+esc(c.fail_reason)+'</div>';
   if(c.muslim_evidence) h += '<div class="detail-ev"><span class="k">Evidence</span>'+esc(c.muslim_evidence)+'</div>';
   if(flags.length) h += '<div class="flags-row" style="margin:0 0 12px">'+flags.map(function(f){ return '<span class="badge '+f.cls+'">'+esc(f.t)+'</span>'; }).join("")+'</div>';
@@ -2775,7 +2854,7 @@ var AIHELP_FAQ=[
  {k:["filter","followers","views","engagement","location","status","platform"],a:"Filters live in the left panel on Discover: pick a platform, type a topic, set free From–To numbers for Followers, Views, Likes or Engagement %, choose a country and a status. Press Search to apply, or Clear filters to reset everything."},
  {k:["list","save"],a:"To save a creator, open their profile and press 'Save to list', or use 'Save to list' on a table row. Lists live under Saved Lists in the sidebar. A creator can only appear once in a list — duplicates are blocked automatically."},
  {k:["campaign"],a:"Campaigns live under Campaigns in the sidebar. Add creators to a campaign, set its status, and keep notes per creator. Campaign performance cards and CSV export are on the Campaigns page."},
- {k:["login","log in","sign in","password","account","log out"],a:"Login here is local to this browser only — accounts are saved on this device, and nothing is sent to Google, GitHub or Apple. If you forgot your local password, use 'Forgot your local password? Reset it' on the login screen. Real Google/GitHub/Apple sign-in needs a server, which JR Space does not have yet."},
+ {k:["login","log in","sign in","password","account","log out"],a:"Email sign-up and login are real JR Space accounts: your lists, campaigns and settings are saved to your account and follow you across devices. The Google/GitHub/Apple buttons are still browser-only shortcuts. If you forget your password, use the reset link on the login screen."},
  {k:["export","csv","download"],a:"Use the CSV button in the filter panel to export the creators currently shown. Exports are unlimited and free."},
  {k:["track","tracked"],a:"Press 'Track' on a creator row to watch them. Tracked creators live under Tracked in the sidebar."},
  {k:["verif"],a:"'Verified pass' means the creator's profile was checked against their live profile. 'Unverified' means not checked yet — the profile is still shown, with missing details left blank, never invented."},
@@ -3308,11 +3387,21 @@ function renderAuth(){
 }
 function doLogout(){
   compareKeys=[]; saveCompareStore(); renderCompareBar();
+  var wasCloud=!!cloudUser;
+  if(wasCloud && sb){ cloudPushNow(); try{ sb.auth.signOut(); }catch(e){} }
+  cloudUser=null;
   jrSession=null;
   try{ localStorage.removeItem("jrs_session_v1"); }catch(e){}
+  if(wasCloud){
+    /* Account data must not stay behind for the next person on this browser —
+       it is safe in the account and is pulled back on the next sign-in. */
+    CLOUD_KEYS.forEach(function(k){ try{ localStorage.removeItem(k); }catch(e){} });
+    reloadStoresFromLocal();
+    try{ applySettingsValues(); render(); updateListsTab(); }catch(e){}
+  }
   renderAuth();
   applyAuthGate();
-  toast("Logged out — local data stays in this browser");
+  toast(wasCloud ? "Signed out — your data is saved in your account" : "Logged out — local data stays in this browser");
 }
 /* ---------- Logged-out split-screen gate ---------- */
 function applyAuthGate(){
@@ -3454,6 +3543,32 @@ document.getElementById("authForm").addEventListener("submit", function(e){
   var pass=document.getElementById("authPass").value;
   var name=document.getElementById("authName").value.trim();
   if(!email || email.indexOf("@")===-1){ authError("Enter a valid email address."); return; }
+  if(sb && authMode!=="reset"){
+    if(authMode==="signup"){
+      if(!name){ authError("Enter your name to sign up."); return; }
+      if(!pass || pass.length<6){ authError("Choose a password of at least 6 characters."); return; }
+      authError("");
+      sb.auth.signUp({email:email, password:pass, options:{data:{name:name}}}).then(function(res){
+        if(res.error){ authError(res.error.message); return; }
+        var su=res.data && res.data.user;
+        if(!su){ authError("Sign up did not complete — try logging in instead."); return; }
+        finishCloudAuth(su, name);
+      });
+      return;
+    }
+    sb.auth.signInWithPassword({email:email, password:pass}).then(function(res){
+      if(res.error){
+        var lu=findUserByEmail(email);
+        if(lu && lu.passHash && lu.passHash===hashPw(pass)){ finishAuth(lu, ""); return; }
+        if(lu && lu.passHash){ authError("Wrong password for this account."); return; }
+        authError("No account found with this email and password — check the spelling, or sign up first.");
+        return;
+      }
+      var su2=res.data && res.data.user;
+      if(su2) finishCloudAuth(su2, (su2.user_metadata && su2.user_metadata.name) || "");
+    });
+    return;
+  }
   if(authMode==="reset"){
     if(!pass || pass.length<4){ authError("Choose a new password of at least 4 characters."); return; }
     var ru=findUserByEmail(email);
@@ -3896,6 +4011,119 @@ document.getElementById("fTag").addEventListener("input", function(){ render(); 
 fillTagList();
 renderCompareBar();
 updateTrackCount();
+
+/* ---------- Cloud accounts + sync (Supabase) ----------
+   Email sign-up/login are real accounts. Each signed-in user's lists,
+   campaigns, screening, tracked creators, tags, settings and history are
+   stored as one row in the user_data table (row-level security: a user
+   can only ever read or write their own row) and mirrored into this
+   browser's local stores so every existing feature keeps working.
+   On cloud sign-out the local copies are wiped, so the next person on
+   this browser starts clean. If Supabase is unreachable, the site keeps
+   working with the older browser-only accounts. */
+var SUPABASE_URL="https://owfikhdmxwsiugzyjnup.supabase.co";
+var SUPABASE_ANON="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93ZmlraGRteHdzaXVnenlqbnVwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4ODU0NTEsImV4cCI6MjExMTQ2MTQ1MX0.D0wiZnO0FvwIFWw4-NKWeqgiYpkwBWES-4GBOyKyHPg";
+var sb=null;
+try{ if(window.supabase && window.supabase.createClient) sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON); }catch(e){ sb=null; }
+var cloudUser=null;
+var cloudApplying=false;
+var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1"];
+function cloudBlob(){
+  var b={};
+  CLOUD_KEYS.forEach(function(k){ try{ var v=localStorage.getItem(k); if(v!==null) b[k]=v; }catch(e){} });
+  return b;
+}
+function cloudApply(blob){
+  if(!blob) return;
+  cloudApplying=true;
+  CLOUD_KEYS.forEach(function(k){ try{ if(blob[k]===undefined) localStorage.removeItem(k); else localStorage.setItem(k, blob[k]); }catch(e){} });
+  cloudApplying=false;
+}
+function reloadStoresFromLocal(){
+  loadAllStores();
+  loadListsStore();
+  loadSavedFilterSets();
+  creatorTags=lsGet("jrs_tags_v1")||{};
+  compareKeys=lsGet("jrs_compare_v1")||[];
+  trackedKeys=lsGet("jrs_tracked_v1")||[];
+  screeningStore=lsGet("jrs_screening_v1")||{};
+  excludedStore=lsGet("jrs_excluded_v1")||{keys:[],handles:[]};
+  if(!excludedStore || !Array.isArray(excludedStore.keys)) excludedStore={keys:[],handles:[]};
+  if(!Array.isArray(excludedStore.handles)) excludedStore.handles=[];
+}
+function refreshAfterCloudSync(){
+  try{
+    applySettingsValues();
+    render();
+    renderCompareBar();
+    updateListsTab();
+    updateTrackCount();
+    var dv=document.getElementById("dashboardView");
+    if(dv && !dv.hidden) renderDashboard();
+  }catch(e){}
+}
+var cloudPushTimer=null;
+function cloudSchedulePush(){
+  if(!cloudUser || !sb || cloudApplying) return;
+  if(cloudPushTimer) clearTimeout(cloudPushTimer);
+  cloudPushTimer=setTimeout(cloudPushNow, 2500);
+}
+function cloudPushNow(){
+  if(!cloudUser || !sb) return;
+  var payload={user_id:cloudUser.id, data:cloudBlob(), updated_at:new Date().toISOString()};
+  sb.from("user_data").upsert(payload).then(function(res){ if(res.error) cloudSchedulePush(); });
+}
+function cloudPull(){
+  if(!cloudUser || !sb) return Promise.resolve(false);
+  return sb.from("user_data").select("data").eq("user_id", cloudUser.id).maybeSingle().then(function(res){
+    if(res.error || !res.data || !res.data.data) return false;
+    cloudApply(res.data.data);
+    reloadStoresFromLocal();
+    return true;
+  }).catch(function(){ return false; });
+}
+function finishCloudAuth(sbUser, name){
+  var email=String(sbUser.email||"").toLowerCase();
+  cloudUser={id:sbUser.id, email:email};
+  var u=findUserByEmail(email);
+  if(!u){ u={name:name||email.split("@")[0], email:email, provider:"supabase", passHash:""}; jrUsers.push(u); }
+  u.provider="supabase";
+  if(name) u.name=name;
+  saveUsersStore();
+  setSession(email);
+  cloudPull().then(function(had){
+    if(!had) cloudPushNow();
+    closeAuth();
+    renderAuth();
+    applyAuthGate();
+    refreshAfterCloudSync();
+    toast("Signed in as "+email+" — your lists and campaigns sync to your account");
+  });
+}
+/* Any change to a synced store schedules an upload while signed in. */
+try{
+  var origSetItem=localStorage.setItem.bind(localStorage);
+  localStorage.setItem=function(k, v){
+    origSetItem(k, v);
+    if(cloudUser && !cloudApplying && CLOUD_KEYS.indexOf(k)!==-1) cloudSchedulePush();
+  };
+}catch(e){}
+/* Restore an existing cloud session on load. */
+if(sb){
+  sb.auth.getSession().then(function(res){
+    var sess=res.data && res.data.session;
+    if(sess && sess.user){
+      var em=String(sess.user.email||"").toLowerCase();
+      cloudUser={id:sess.user.id, email:em};
+      var u2=findUserByEmail(em);
+      if(!u2){ u2={name:(sess.user.user_metadata && sess.user.user_metadata.name) || em.split("@")[0], email:em, provider:"supabase", passHash:""}; jrUsers.push(u2); saveUsersStore(); }
+      setSession(em);
+      renderAuth();
+      applyAuthGate();
+      cloudPull().then(function(had){ if(had) refreshAfterCloudSync(); });
+    }
+  }).catch(function(){});
+}
 
 /* ---------- Init ---------- */
 loadListsStore();
