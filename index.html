@@ -772,6 +772,25 @@
     .land-stats{grid-template-columns:1fr 1fr}
     .land-chain{grid-template-columns:1fr}
   }
+  .calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .calc-field label{display:block;font-size:13px;font-weight:700;color:#374151;margin-bottom:6px}
+  .calc-field input{width:100%;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111;box-sizing:border-box;font:inherit}
+  .calc-out{margin-top:18px;background:#0a2a5e;color:#fff;border-radius:14px;padding:20px 22px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+  .calc-out .big{font-family:"Sora",sans-serif;font-size:44px;font-weight:800;line-height:1}
+  .calc-out .band{font-weight:800;font-size:16px}
+  .calc-out .sub{color:#bfdbfe;font-size:13.5px}
+  .calc-out .note{color:#bfdbfe;font-size:13.5px;width:100%;line-height:1.5}
+  .calc-wrap2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px;align-items:start}
+  .calc-pick{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .calc-pick button{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;font:inherit;text-align:left}
+  .calc-pick button:hover{border-color:#c3d2e6}
+  .calc-pick .who b{display:block;font-size:14.5px;color:#111}
+  .calc-pick .who span{font-size:12.5px;color:#5b6b82}
+  .calc-pick .fol{font-weight:800;font-size:13.5px;color:#111;white-space:nowrap}
+  @media (max-width:860px){
+    .calc-grid{grid-template-columns:1fr}
+    .calc-wrap2{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -920,6 +939,22 @@
       </div>
     </div>
   </section>
+  <section class="land-sec alt" id="landCalc">
+    <h2>Engagement Rate Calculator</h2>
+    <p class="land-lead">Free, no sign-up. Enter a creator&rsquo;s followers and their average likes and comments per post — the calculator uses the standard formula the whole industry uses: (likes + comments) &divide; followers &times; 100.</p>
+    <div class="land-panel" style="margin-top:28px">
+      <div class="calc-grid">
+        <div class="calc-field"><label for="lcFol">Followers</label><input id="lcFol" type="number" min="0" placeholder="e.g. 100000"></div>
+        <div class="calc-field"><label for="lcLikes">Average likes per post</label><input id="lcLikes" type="number" min="0" placeholder="e.g. 5000"></div>
+        <div class="calc-field"><label for="lcCom">Average comments per post</label><input id="lcCom" type="number" min="0" placeholder="e.g. 200"></div>
+      </div>
+      <div class="calc-out">
+        <div class="big" id="lcOut">&mdash;</div>
+        <div><div class="band" id="lcBand">Enter the numbers</div><div class="sub">Engagement rate by followers</div></div>
+        <div class="note">Under 1% is low, 1&ndash;3% is average, 3&ndash;6% is good, over 6% is excellent — smaller accounts usually score higher than big ones. Inside JR Space, pick any creator and the calculator fills in their real followers and typical video views for you.</div>
+      </div>
+    </div>
+  </section>
   <section class="land-sec" id="landApi">
     <h2>Free Search API</h2>
     <p class="land-lead">Search the creator database from inside JR Space &mdash; by keyword, topic or #hashtag, platform, location and free-form follower, view, like and engagement filters. No API key, no limits, no cost. The docs and live search panel open in the app. Prefer an assistant? The JR Space Finder skill lets your AI search the same database directly.</p>
@@ -1036,6 +1071,10 @@
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
       <span>Tracked</span>
       <span class="cnt" id="sideTrackCount" hidden>0</span>
+    </button>
+    <button class="side-btn" type="button" id="navCalc">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg>
+      <span>ER Calculator</span>
     </button>
     <button class="side-btn aihelp-btn" type="button" id="navAiHelp">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.4 2.1.9-2.1.9-.9 2.4-.9-2.4-2.1-.9 2.1-.9.9-2.4z"/></svg>
@@ -1405,6 +1444,36 @@
     <div class="empty" id="trackedEmpty" hidden>
       <h3>No tracked creators yet</h3>
       <p>Use the Track button on any creator in Discover to add them to your watchlist.</p>
+    </div>
+  </section>
+
+  <section class="panel-wrap" id="calcView" hidden aria-label="Engagement Rate Calculator">
+    <div class="panel-head">
+      <h2>Engagement Rate Calculator</h2>
+      <p>The standard formula: (average likes + average comments) &divide; followers &times; 100. Pick a creator to fill in their followers and typical views, or type the numbers yourself. The result is calculated from the numbers on this page — nothing is stored on the creator&rsquo;s profile.</p>
+    </div>
+    <div class="calc-wrap2">
+      <div class="land-panel">
+        <div class="p-head"><span class="p-title">1 — Pick a creator (optional)</span></div>
+        <div class="calc-field"><input id="calcPickQ" type="search" placeholder="Search by name or @handle" autocomplete="off" /></div>
+        <div class="calc-pick" id="calcPickList"></div>
+        <div class="p-head" style="margin-top:22px"><span class="p-title">2 — Numbers</span></div>
+        <div class="calc-grid" style="grid-template-columns:1fr">
+          <div class="calc-field"><label for="calcFol">Followers</label><input id="calcFol" type="number" min="0" placeholder="Followers" /></div>
+          <div class="calc-field"><label for="calcLikes">Average likes per post</label><input id="calcLikes" type="number" min="0" placeholder="Average likes" /></div>
+          <div class="calc-field"><label for="calcCom">Average comments per post</label><input id="calcCom" type="number" min="0" placeholder="Average comments" /></div>
+        </div>
+        <p class="land-src" id="calcSrc"></p>
+      </div>
+      <div class="land-panel">
+        <div class="p-head"><span class="p-title">Result</span></div>
+        <div class="calc-out" style="margin-top:0">
+          <div class="big" id="calcOut">&mdash;</div>
+          <div><div class="band" id="calcBand">Enter the numbers</div><div class="sub">Engagement rate by followers</div></div>
+          <div class="note" id="calcViewsLine"></div>
+          <div class="note">Under 1% low &middot; 1&ndash;3% average &middot; 3&ndash;6% good &middot; over 6% excellent. Smaller accounts usually score higher than big ones.</div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2678,9 +2747,9 @@ document.getElementById("listExportBtn").addEventListener("click", function(){ v
 document.getElementById("listEmailsBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
 function showView(which){
   document.body.classList.toggle("discover-on", which==="discover");
-  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView"};
+  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView"};
   Object.keys(views).forEach(function(k){ var el=document.getElementById(views[k]); if(el) el.hidden = k!==which; });
-  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked"};
+  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc"};
   Object.keys(navMap).forEach(function(k){ var b=document.getElementById(navMap[k]); if(b) b.classList.toggle("active", k===which); });
   if(which==="lists") renderListCards();
   if(which==="dashboard") renderDashboard();
@@ -3641,6 +3710,10 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
     if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText("chucky@mrbeastbusiness.com").then(done, done); }
     else { done(); }
   });
+  ["lcFol","lcLikes","lcCom"].forEach(function(id){
+    var el=document.getElementById(id);
+    if(el) el.addEventListener("input", function(){ erCompute("lcFol","lcLikes","lcCom","lcOut","lcBand"); });
+  });
   document.querySelectorAll(".land-foot-col button[data-goto]").forEach(function(b){
     b.addEventListener("click", function(){ var t=document.getElementById(b.getAttribute("data-goto")); if(t) t.scrollIntoView({behavior:"smooth"}); });
   });
@@ -4108,6 +4181,78 @@ function renderTracked(){
   box.querySelectorAll("[data-tr-off]").forEach(function(b){ b.addEventListener("click", function(){ var c=findCreator(b.getAttribute("data-tr-off")); if(c) toggleTrack(c); }); });
 }
 document.getElementById("navTracked").addEventListener("click", function(){ showView("tracked"); });
+/* ---------- Engagement rate calculator ---------- */
+function erBand(er){
+  if(er===null || er===undefined || isNaN(er)) return "Enter the numbers";
+  if(er<1) return "Low";
+  if(er<3) return "Average";
+  if(er<6) return "Good";
+  return "Excellent";
+}
+function erCompute(folId, likeId, comId, outId, bandId){
+  var fEl=document.getElementById(folId), oEl=document.getElementById(outId);
+  if(!fEl || !oEl) return null;
+  var f=parseFloat(fEl.value)||0;
+  var l=parseFloat(document.getElementById(likeId).value)||0;
+  var c=parseFloat(document.getElementById(comId).value)||0;
+  var bEl=document.getElementById(bandId);
+  if(f>0 && (l+c)>0){
+    var er=(l+c)/f*100;
+    oEl.textContent=er.toFixed(2)+"%";
+    if(bEl) bEl.textContent=erBand(er);
+    return er;
+  }
+  oEl.textContent="—";
+  if(bEl) bEl.textContent="Enter the numbers";
+  return null;
+}
+document.getElementById("navCalc").addEventListener("click", function(){ showView("calc"); });
+var calcPicked=null;
+function calcViewsUpdate(){
+  var line=document.getElementById("calcViewsLine");
+  if(!line) return;
+  var l=parseFloat(document.getElementById("calcLikes").value)||0;
+  if(calcPicked && calcPicked._avgViews>0 && l>0){
+    line.textContent="By views: "+(l/calcPicked._avgViews*100).toFixed(2)+"% — your average likes against this creator's typical views (average of their latest "+calcPicked._n+" videos with view counts).";
+  } else { line.textContent=""; }
+}
+["calcFol","calcLikes","calcCom"].forEach(function(id){
+  document.getElementById(id).addEventListener("input", function(){
+    erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand");
+    calcViewsUpdate();
+  });
+});
+function renderCalcPicks(){
+  var qEl=document.getElementById("calcPickQ");
+  var box=document.getElementById("calcPickList");
+  if(!qEl || !box) return;
+  var q=qEl.value.trim().toLowerCase();
+  if(!q){ box.innerHTML=""; return; }
+  var qh=q.replace(/^@/, "");
+  var hits=CREATORS.filter(function(c){
+    return (c.name && c.name.toLowerCase().indexOf(q)>-1) || (c.handle && c.handle.toLowerCase().replace(/^@/, "").indexOf(qh)>-1);
+  }).sort(function(a,b){ return (b.followers||0)-(a.followers||0); }).slice(0,8);
+  box.innerHTML=hits.map(function(c){
+    return '<button type="button" data-calc-pick="'+esc(creatorKey(c))+'"><span class="who"><b>'+esc(displayName(c))+'</b><span>'+esc(c.handle)+' · '+esc(c.platform)+'</span></span><span class="fol">'+(c.followers? fmtInt(c.followers) : "—")+'</span></button>';
+  }).join("");
+  box.querySelectorAll("[data-calc-pick]").forEach(function(b){
+    b.addEventListener("click", function(){ pickCalcCreator(b.getAttribute("data-calc-pick")); });
+  });
+}
+function pickCalcCreator(key){
+  var c=findCreator(key);
+  if(!c) return;
+  var views=[];
+  (c.reels||[]).forEach(function(r){ if(r && typeof r.views==="number" && r.views>0) views.push(r.views); });
+  var avgV=views.length? views.reduce(function(a,b){ return a+b; }, 0)/views.length : 0;
+  calcPicked={ _avgViews: Math.round(avgV), _n: views.length };
+  document.getElementById("calcFol").value=c.followers||"";
+  document.getElementById("calcSrc").textContent="Filled from "+displayName(c)+" ("+c.handle+", "+c.platform+") — followers "+(c.followers? fmtInt(c.followers) : "unknown")+(avgV>0? "; their latest videos average "+fmtInt(Math.round(avgV))+" views." : ".")+" Add the average likes and comments from their recent posts.";
+  erCompute("calcFol","calcLikes","calcCom","calcOut","calcBand");
+  calcViewsUpdate();
+}
+var calcPickQEl=document.getElementById("calcPickQ");
+if(calcPickQEl) calcPickQEl.addEventListener("input", renderCalcPicks);
 /* ----- Campaign CSV export (status + notes) ----- */
 function exportCampaignCSV(){
   var cp=getCampaign(activeCampaignId); if(!cp){ toast("Open a campaign first"); return; }
