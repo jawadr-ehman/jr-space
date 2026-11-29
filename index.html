@@ -4980,8 +4980,45 @@ function helpTryGenerate(text){
   helpAdd("bot","<b>Keywords for "+esc(niche)+":</b><br>"+set.k.map(function(x){ return esc(x); }).join(", ")+"<br><br><b>Hashtags:</b><br>"+set.t.join(" ")+"<br><br>Tip: paste any of these into the Discover search box or the Topics filter to find matching creators.");
   return true;
 }
+
+function helpMatchWords(c){
+  var parts=[c.niche||"", c.name||"", c.handle||"", c.location||"", c.bio||""];
+  if(c.hashtags) parts.push(Array.isArray(c.hashtags)? c.hashtags.join(" ") : String(c.hashtags));
+  return parts.join(" ").toLowerCase();
+}
+function helpTrySearch(text){
+  var low=text.toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
+  var trigger=/^(find|search|show|give|list|get|fetch)\b/.test(low) || /\b(creators|influencers|data)\b/.test(low) && /\b(for|in|about|on)\b/.test(low);
+  if(!trigger) return false;
+  var topic=low.replace(/^(find|search|show|give|list|get|fetch)( me)?( all)?( the)? /,"")
+    .replace(/\bcreators?\b|\binfluencers?\b|\bdata\b|\bplease\b|\bin jr space\b|\bjr space\b/g," ")
+    .replace(/^(for|in|about|on|of|the) /,"").replace(/\s+/g," ").trim();
+  if(!topic || topic.length<2){
+    helpAdd("bot","Tell me a keyword or a niche and I will search the JR Space database for matching creators, for example: fitness, travel, skincare or gaming.");
+    return true;
+  }
+  if(typeof CREATORS_DB==="undefined" || !CREATORS_DB || !CREATORS_DB.length){
+    helpAdd("bot","The creator database is still loading. Give it a few seconds and ask again, or use the search box in Discover.");
+    return true;
+  }
+  var words=topic.split(" ").filter(Boolean);
+  var hits=CREATORS_DB.filter(function(c){
+    var hay=helpMatchWords(c);
+    return words.every(function(w){ return hay.indexOf(w)>-1; });
+  }).sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
+  if(!hits.length){
+    helpAdd("bot","No creators in JR Space match <b>"+esc(topic)+"</b> yet. The database grows every day. Try a shorter or broader keyword, or ask me for keywords for this niche and search with those.");
+    return true;
+  }
+  var rows=hits.slice(0,8).map(function(c){
+    return "<b>"+esc(c.name||c.handle||"")+"</b> "+esc(c.handle||"")+" · "+esc(c.platform||"")+"<br>"+(c.followers? fmtInt(c.followers)+" followers" : "followers not recorded")+(c.niche? " · "+esc(c.niche) : "")+(c.location? " · "+esc(c.location) : "")+"<br>"+(c.email? esc(c.email) : "no public email recorded");
+  }).join("<br><br>");
+  helpAdd("bot","Found <b>"+hits.length+"</b> creators for <b>"+esc(topic)+"</b> in JR Space. Top "+Math.min(8,hits.length)+" by followers:<br><br>"+rows+"<br><br>Open Discover and search the same keyword to see them all with filters. A field is only shown when the creator publishes it, so a missing email or location means the creator has not made it public.");
+  return true;
+}
 function helpAnswer(text){
   if(helpTryGenerate(text)) return;
+  if(helpTrySearch(text)) return;
   var q=" "+text.toLowerCase().replace(/[^a-z0-9 ]/g," ")+" ";
   var qw=q.trim().split(/\s+/);
   if(/^(hi|hello|hey|salam|aoa)$/.test(qw[0]) && qw.length<=3){
