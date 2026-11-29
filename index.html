@@ -889,9 +889,9 @@
   </section>
   <section class="land-sec" id="landStats" style="padding-top:36px;padding-bottom:36px">
     <div class="land-stats">
-      <div class="land-stat"><div class="num">75,000+</div><div class="lbl">Creators in the database, and it grows every day</div></div>
+      <div class="land-stat"><div class="num" id="landStatCreators">75,000+</div><div class="lbl">Creators in the database, and it grows every day</div></div>
       <div class="land-stat"><div class="num">8</div><div class="lbl">Platforms covered: Instagram, TikTok, YouTube, X, Twitch, LinkedIn, Threads and Facebook</div></div>
-      <div class="land-stat"><div class="num">22,000+</div><div class="lbl">Public business emails, taken from the creators&rsquo; own profiles</div></div>
+      <div class="land-stat"><div class="num" id="landStatEmails">22,000+</div><div class="lbl">Public business emails, taken from the creators&rsquo; own profiles</div></div>
       <div class="land-stat"><div class="num">Daily</div><div class="lbl">Refreshes: new creators added and top profiles re-checked every day</div></div>
     </div>
     <p class="land-src" id="landUpdated" style="text-align:center;margin-top:16px"></p>
@@ -1864,7 +1864,19 @@ function showDataError(){
   grid.innerHTML='<div class="data-loading">The creator database could not be loaded. Check your connection, then <button class="btn2" type="button" id="dataRetry">Retry loading</button></div>';
   var b=document.getElementById("dataRetry"); if(b) b.addEventListener("click", loadCreatorData);
 }
+var _deepWarmStarted=false;
+function warmDeepText(){
+  if(_deepWarmStarted) return; _deepWarmStarted=true;
+  var i=0;
+  function step(){
+    var end=Math.min(CREATORS.length, i+4000);
+    for(; i<end; i++){ if(CREATORS[i]) creatorDeepText(CREATORS[i]); }
+    if(i<CREATORS.length || !DATA_COMPLETE) setTimeout(step, 60);
+  }
+  setTimeout(step, 900);
+}
 function refreshAfterData(){
+  warmDeepText();
   renderCompareBar();
   updateListsTab();
   render(false);
@@ -3847,7 +3859,7 @@ function doLogout(){
 /* ---------- Logged-out split-screen gate ---------- */
 function applyAuthGate(){
   document.documentElement.classList.toggle("gate-out", !currentUser());
-  if(currentUser()) document.documentElement.classList.remove("gate-open");
+  if(currentUser()){ document.documentElement.classList.remove("gate-open"); loadCreatorData(); }
 }
 function setSession(email){ jrSession=email; lsSet("jrs_session_v1", email); }
 var authMode="login";
@@ -3903,8 +3915,14 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
     }
   }catch(e){}
   fetch("assets/creators-meta.json").then(function(r){ return r.json(); }).then(function(mt){
+    window.LAND_META=mt||null;
     var el=document.getElementById("landUpdated");
     if(el && mt && mt.updated) el.textContent="Creator data last refreshed "+mt.updated+", new creators are added every day.";
+    function statFloor(n){ return Math.floor(n/1000)*1000; }
+    var sc=document.getElementById("landStatCreators");
+    if(sc && mt && mt.total) sc.textContent=fmtInt(statFloor(mt.total))+"+";
+    var se=document.getElementById("landStatEmails");
+    if(se && mt && mt.emails) se.textContent=fmtInt(statFloor(mt.emails))+"+";
   }).catch(function(){});
   ["landTry","landTry2","landApiTry","landPriceTry"].forEach(function(id){
     var b=document.getElementById(id);
@@ -4876,11 +4894,10 @@ renderAuth();
 applyAuthGate();
 render();
 showView("dashboard");
-loadCreatorData();
 
 /* ---------- Help assistant (answers from JR Space's own help notes) ---------- */
 var HELP_QA=[
- {q:"What is JR Space?",k:["what is jr space","what does jr space do","what is this site","about jr space"],a:"JR Space is a free creator finder. It holds a database of over 75,000 creators across 8 platforms, with their followers, niches, locations and public contact emails, so you can find the right influencers for a campaign in minutes."},
+ {q:"What is JR Space?",k:["what is jr space","what does jr space do","what is this site","about jr space"],a:"JR Space is a free creator finder. It holds a database of {total} creators across 8 platforms, with their followers, niches, locations and public contact emails, so you can find the right influencers for a campaign in minutes."},
  {q:"Is JR Space free?",k:["free","price","cost","pricing","subscription","paid"],a:"Yes, JR Space is completely free. Searching, lists, the email finder, the engagement calculator and the Chrome extension all cost nothing, and there are no paid plans."},
  {q:"How do I find creators?",k:["find creators","search creators","how to search","find influencers","looking for creators"],a:"Use the search box in Discover. Type a topic, a niche, a hashtag or a name, or open Filters to narrow by platform, followers and location. The AI Search box also understands plain sentences, for example: fitness coaches in the United States with over 100K followers."},
  {q:"How does AI Search work?",k:["ai search","smart search"],a:"AI Search reads a plain description of the creator you want: topic, place, follower range and platform, and turns it into filters for you. You will find it at the top of the Discover page."},
@@ -4890,7 +4907,7 @@ var HELP_QA=[
  {q:"How is the engagement rate calculated?",k:["how is er calculated","formula","calculate engagement","engagement calculator"],a:"The formula is: (average likes + average comments) divided by followers, times 100. The averages come from the creator's latest posts. You can check any public TikTok or YouTube username with the checker on this page, or use the ER Calculator inside JR Space, where picking a creator fills in their real followers and average views."},
  {q:"What are average views?",k:["average views","typical views"],a:"Average views is the mean of a creator's recent video views: the views of the latest videos added up and divided by how many there are. It shows the reach a creator typically gets, and it appears on creator profiles and in the username checker."},
  {q:"How do I check a profile by username?",k:["check a profile","check username","username checker","look up a username","check any profile"],a:"Use the check by username box on this page. Pick TikTok or YouTube, type the username, and you get live followers, average likes, comments and views plus the engagement rate, straight from the creator's own public profile. Instagram profiles open only to signed-in users, so the checker cannot read them live; for those, the calculator works with the numbers from the profile."},
- {q:"How do I find a creator's email?",k:["email","find an email","business email","contact email"],a:"Open any creator's profile in JR Space. If they publish a business email, it is shown there with a copy button. Over 22,000 creators in the database have a public email. Emails are only ever copied from the creator's own public pages, never guessed."},
+ {q:"How do I find a creator's email?",k:["email","find an email","business email","contact email"],a:"Open any creator's profile in JR Space. If they publish a business email, it is shown there with a copy button. {emails} creators in the database have a public email. Emails are only ever copied from the creator's own public pages, never guessed."},
  {q:"How do lists work?",k:["lists","save creators","shortlist","create a list"],a:"Lists are your shortlists. Open a creator and add them to a list, or manage lists per campaign from the Lists section. When you are signed in, your lists save to your account and sync across your devices."},
  {q:"Can I share a list?",k:["share a list","share list","send a list"],a:"Yes. Open a list and use the Share link button. Anyone opening the link sees those creators in JR Space and can save a copy to their own lists."},
  {q:"How do I find similar creators?",k:["similar creators","lookalike","similar","more like this"],a:"Open a creator's profile and scroll to the similar creators section. It suggests creators with a similar niche and size, drawn from the same database."},
@@ -4998,7 +5015,8 @@ function helpTrySearch(text){
     return true;
   }
   if(typeof CREATORS==="undefined" || !CREATORS || !CREATORS.length){
-    helpAdd("bot","The creator database is still loading. Give it a few seconds and ask again, or use the search box in Discover.");
+    loadCreatorData();
+    helpAdd("bot","The creator database is loading now. Give it a few seconds and ask again.");
     return true;
   }
   var words=topic.split(" ").filter(function(w){ return w && ["in","on","at","of","the","a","an","and","or","for","with","from","to","by"].indexOf(w)<0; });
@@ -5034,7 +5052,12 @@ function helpAnswer(text){
   }
   var best=null, bs=0;
   HELP_QA.forEach(function(e){ var sc=helpScore(qw, e.k); if(sc>bs){ bs=sc; best=e; } });
-  if(best && bs>=2){ helpAdd("bot", esc(best.a)); return; }
+  if(best && bs>=2){
+    var ans=best.a, mt2=window.LAND_META || ((typeof CREATORS_DB!=="undefined" && CREATORS_DB && CREATORS_DB.total) ? CREATORS_DB : null);
+    if(ans.indexOf("{total}")>-1) ans=ans.replace("{total}", mt2 ? fmtInt(mt2.total) : "75,000+");
+    if(ans.indexOf("{emails}")>-1) ans=ans.replace("{emails}", (mt2 && mt2.emails) ? fmtInt(mt2.emails) : "22,000+");
+    helpAdd("bot", esc(ans)); return;
+  }
   helpAdd("bot","I do not have that in my help notes yet. The guides and the FAQ on this page cover the main topics, or try one of these:");
   helpChips();
 }
