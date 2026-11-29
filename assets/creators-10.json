@@ -530,7 +530,30 @@
       "link": "https://youtube.com/@ytasmranilcakmak",
       "name": "ASMR Anil Çakmak",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "contact.anilcakmak.here@gmail.com",
+      "avatar": "assets/avatars/youtube-ytasmranilcakmak.jpg",
+      "reels": [
+        {
+          "title": "Sleep Massage Asmr | Best Way To Sleep Asmr Head Massage Therapy",
+          "url": "https://www.youtube.com/watch?v=u-sT9Sdc2lA",
+          "views": 4900,
+          "thumb": null
+        },
+        {
+          "title": "ASMR SLEEP MASSAGE | ASMR BACK MASSAGE + ASMR FOOT MASSAGE FOR ASMR RELIEF",
+          "url": "https://www.youtube.com/watch?v=p6qp1SGZThY",
+          "views": 55000,
+          "thumb": null
+        },
+        {
+          "title": "ASMR HEAD MASSAGE | FALL ASLEEP IN A PEACEFUL ATMOSPHERE AT THE BARBERSHOP",
+          "url": "https://www.youtube.com/watch?v=t-AiCLwLIL4",
+          "views": 172000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 1100000,
@@ -2009,7 +2032,9 @@
       "location": "United States",
       "name": "Daniel Krafft",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-danielkrafft.jpg",
+      "updated": "2026-11-29"
     },
     {
       "email": "admin@asiaforexmentor.com",
@@ -4097,7 +4122,14 @@
       "link": "https://youtube.com/@minoritymindsetclips",
       "name": "Minority Mindset Clips",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@minoritymindset"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 63500,
@@ -17834,12 +17866,17 @@
       "updated": "2026-11-28"
     },
     {
-      "followers": 2400000,
+      "followers": 2772963,
       "handle": "@gustavokrystaldance",
       "link": "https://tiktok.com/@gustavokrystaldance",
       "name": "The Dancing Family",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "A family of 4 that loves to DANCE and TRAVEL! Inquiries: gkdance@sunandskyentertainment.com",
+      "email": "gkdance@sunandskyentertainment.com",
+      "avatar": "assets/avatars/tiktok-gustavokrystaldance.jpg",
+      "likes": 99119954,
+      "updated": "2026-11-29"
     },
     {
       "followers": 1700000,

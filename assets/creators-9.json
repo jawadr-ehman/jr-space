@@ -2501,7 +2501,29 @@
       "location": "United States",
       "name": "Investment Joy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-investmentjoy.jpg",
+      "reels": [
+        {
+          "title": "I spent $85,000 On A Laundromat But Can It Pay The Bills?",
+          "url": "https://www.youtube.com/watch?v=19ClvXKF8yY",
+          "views": 159000,
+          "thumb": null
+        },
+        {
+          "title": "I Spent $15,000 But One Money Making Machine Is Completely Broke At My Laundromat",
+          "url": "https://www.youtube.com/watch?v=6vTBcjaucw0",
+          "views": 65000,
+          "thumb": null
+        },
+        {
+          "title": "How YOU Can Buy This Carwash Without A Bank",
+          "url": "https://www.youtube.com/watch?v=ssQDGVCcF-I",
+          "views": 27000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "office@aicom.co.il",
@@ -10446,7 +10468,14 @@
       "name": "Tai",
       "niche": "Business Coach",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@tailopez"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "team@dominykas.co",
@@ -17603,7 +17632,28 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 1300000,
-      "updated": "2026-11-26"
+      "updated": "2026-11-29",
+      "avatar": "assets/avatars/youtube-harryjaggardtravel.jpg",
+      "reels": [
+        {
+          "title": "Everyone Warned Me Not to Visit Venezuela 🇻🇪",
+          "url": "https://www.youtube.com/watch?v=1YipWuvUAhA",
+          "views": 168000,
+          "thumb": null
+        },
+        {
+          "title": "I Spent 67 Hours in a Lebanese Prison",
+          "url": "https://www.youtube.com/watch?v=iCv8VjBFsN0",
+          "views": 402000,
+          "thumb": null
+        },
+        {
+          "title": "Strange Encounters With a Moroccan Man 🇲🇦",
+          "url": "https://www.youtube.com/watch?v=AmNbU-Ue14A",
+          "views": 309000,
+          "thumb": null
+        }
+      ]
     },
     {
       "email": "video@atozy.co",
@@ -18738,7 +18788,35 @@
       "location": "United States",
       "name": "Jaspreet",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-minoritymindset.jpg",
+      "reels": [
+        {
+          "title": "The Biggest Change To The Stock Market In 100 Years",
+          "url": "https://www.youtube.com/watch?v=7c3PNhkhEZ4",
+          "views": 165000,
+          "thumb": null
+        },
+        {
+          "title": "Trump Just Saved The Stock Market",
+          "url": "https://www.youtube.com/watch?v=RmqVHuFLOXk",
+          "views": 109000,
+          "thumb": null
+        },
+        {
+          "title": "They’re About To Reset The Price Of Gold, Silver, And Bitcoin",
+          "url": "https://www.youtube.com/watch?v=ZFeXrGgUXx8",
+          "views": 636000,
+          "thumb": null
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@minoritymindsetclips"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "jason@bcisbest.com",
@@ -27314,7 +27392,9 @@
       "name": "emprendeaprendiendo Team",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-emprendeaprendiendo.jpg",
+      "updated": "2026-11-29"
     },
     {
       "email": "contacto@diegohernandez.digital",
@@ -31091,7 +31171,29 @@
       "location": "United States",
       "name": "Ben",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-authentech.jpg",
+      "reels": [
+        {
+          "title": "Are Smart Shades Actually Worth It?!",
+          "url": "https://www.youtube.com/watch?v=JzwxhVvZfbs",
+          "views": 1900,
+          "thumb": null
+        },
+        {
+          "title": "iPhone 18/17/16/15 Pro: CAMERA TEST Comparison!",
+          "url": "https://www.youtube.com/watch?v=JEMI2Voasrk",
+          "views": 189000,
+          "thumb": null
+        },
+        {
+          "title": "Antigravity A1 Follow Me Review: Better Tracking, Less Hassle?",
+          "url": "https://www.youtube.com/watch?v=sFqDxhWPbRQ",
+          "views": 5900,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "craig@craigpoulsen.com",
@@ -31356,7 +31458,9 @@
       "location": "United Kingdom",
       "name": "yiannimize Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-yiannimize.jpg",
+      "updated": "2026-11-29"
     },
     {
       "email": "will@glassfactory.info",
@@ -32421,7 +32525,9 @@
       "location": "United Kingdom",
       "name": "Luke",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-lukesolvecollectibles.jpg",
+      "updated": "2026-11-29"
     },
     {
       "email": "crispyconcordsbusiness@gmail.com",
@@ -33541,7 +33647,9 @@
       "location": "Brazil",
       "name": "Breno",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-jovensdenegocios.jpg",
+      "updated": "2026-11-29"
     },
     {
       "email": "jshetty6@gmail.com",
@@ -34723,7 +34831,35 @@
       "name": "Traversy Media",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-traversymedia.jpg",
+      "reels": [
+        {
+          "title": "Teaching Code Is Now a Scam, Apparently (Rant)",
+          "url": "https://www.youtube.com/watch?v=6Qk9X1qzcm4",
+          "views": 117000,
+          "thumb": null
+        },
+        {
+          "title": "TypeScript Crash Course 2027: Everything You Need To Know",
+          "url": "https://www.youtube.com/watch?v=NNS4a9_nY44",
+          "views": 58000,
+          "thumb": null
+        },
+        {
+          "title": "MCP Crash Course: Everything You Need to Know",
+          "url": "https://www.youtube.com/watch?v=PjYcrCEzV6M",
+          "views": 57000,
+          "thumb": null
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@traversymedia"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "outreach@ycombinator.com",
@@ -68789,7 +68925,29 @@
       "name": "Steve",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-gamersnexus.jpg",
+      "reels": [
+        {
+          "title": "AMD's Gaslighting Will Continue Until Morale Improves",
+          "url": "https://www.youtube.com/watch?v=qo9NYpDJkSo",
+          "views": 713000,
+          "thumb": null
+        },
+        {
+          "title": "JENSEN RETURNS TO NVIDIA. THE CIRCUS MUST CONTINUE.",
+          "url": "https://www.youtube.com/watch?v=gF09cRVoX_w",
+          "views": 1100000,
+          "thumb": null
+        },
+        {
+          "title": "HW News - DRAM Cartel in Court, GPU Drivers Eat SSDs, NVIDIA Cracks Show, PCB Shortage",
+          "url": "https://www.youtube.com/watch?v=l8qxFcaLSM4",
+          "views": 922000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "willhallcontact@gmail.com",
@@ -74931,7 +75089,30 @@
       "handle": "@abcnewsindepth",
       "link": "https://youtube.com/@abcnewsindepth",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "ABC News In-depth",
+      "avatar": "assets/avatars/youtube-abcnewsindepth.jpg",
+      "reels": [
+        {
+          "title": "Labor insider warns government to change economic course | Insiders: On Background",
+          "url": "https://www.youtube.com/watch?v=dcp5oHjES8g",
+          "views": 27000,
+          "thumb": null
+        },
+        {
+          "title": "The assassination that shook the British Raj | ASSASSINS",
+          "url": "https://www.youtube.com/watch?v=HRCjmD5Ouws",
+          "views": 34000,
+          "thumb": null
+        },
+        {
+          "title": "Is Labor heading for a wipeout in the Victorian election? | 7.30",
+          "url": "https://www.youtube.com/watch?v=Dk4dIt8V3Ig",
+          "views": 64000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 3300,
@@ -74987,7 +75168,31 @@
       "handle": "@damileearch",
       "link": "https://youtube.com/@damileearch",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "DamiLee",
+      "email": "hello@damilee.com",
+      "avatar": "assets/avatars/youtube-damileearch.jpg",
+      "reels": [
+        {
+          "title": "The Greatest Empire was built on This Secret...",
+          "url": "https://www.youtube.com/watch?v=fyYo1jxj5Io",
+          "views": 1100000,
+          "thumb": null
+        },
+        {
+          "title": "Is Chongqing REALLY a Cyberpunk City?",
+          "url": "https://www.youtube.com/watch?v=TPTtcV3qJ4U",
+          "views": 3500000,
+          "thumb": null
+        },
+        {
+          "title": "Why This Cyberpunk City is Dying",
+          "url": "https://www.youtube.com/watch?v=FnPo0eTIRJQ",
+          "views": 2700000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 1500000,
@@ -75022,7 +75227,31 @@
       "handle": "@safaa",
       "link": "https://youtube.com/@safaa",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "SAFAA",
+      "email": "inspiresafaa@gmail.com",
+      "avatar": "assets/avatars/youtube-safaa.jpg",
+      "reels": [
+        {
+          "title": "اختفاء المغربية نادية من جامعة بگندا و قناتها السِريّة على اليوتيوب تَحُل اللغز 🇲🇦🔞",
+          "url": "https://www.youtube.com/watch?v=PS6FvwXE-0Y",
+          "views": 1700000,
+          "thumb": null
+        },
+        {
+          "title": "9 مليون دولار من شخص مجهول و المقابل جِد صادم!!",
+          "url": "https://www.youtube.com/watch?v=KHpXHt4Lc2k",
+          "views": 1800000,
+          "thumb": null
+        },
+        {
+          "title": "شنو وقع لملكة الجمال و صاحبتها ليلة الهالوين المُرعبة؟ 🔪🩸",
+          "url": "https://www.youtube.com/watch?v=hy3GHZEpqsI",
+          "views": 2000000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 283000,

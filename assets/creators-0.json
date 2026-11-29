@@ -1033,7 +1033,29 @@
       "niche": "travel",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 1273800
+      "views": 1273800,
+      "avatar": "assets/avatars/youtube-karaandnate.jpg",
+      "reels": [
+        {
+          "title": "THIS IS HOW IT ENDED (Mongol Rally Finale)",
+          "url": "https://www.youtube.com/watch?v=1-lMqXJGbEs",
+          "views": 1100000,
+          "thumb": null
+        },
+        {
+          "title": "Can our bus make it through Tajikistan? (Mongol Rally Ep.11)",
+          "url": "https://www.youtube.com/watch?v=v_HfR_MS-gQ",
+          "views": 1000000,
+          "thumb": null
+        },
+        {
+          "title": "Is Uzbekistan the World's Friendliest Country? (Mongol Rally Ep. 10)",
+          "url": "https://www.youtube.com/watch?v=Z-gYpM5S0pk",
+          "views": 1100000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-mkbhd.jpg",
@@ -1535,7 +1557,7 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 14236800,
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-taylorswift.jpg",
@@ -2202,7 +2224,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162886896,
+      "followers": 162885602,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2224,12 +2246,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2697534577,
-      "updated": "2026-11-28"
+      "likes": 2697973628,
+      "updated": "2026-11-29"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160335979,
+      "followers": 160356004,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2243,14 +2265,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12390884879,
-      "updated": "2026-11-28"
+      "likes": 12391972207,
+      "updated": "2026-11-29"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 148346580,
+      "followers": 148413528,
       "handle": "@mrbeast",
-      "likes": 1579430376,
+      "likes": 1579802384,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -2258,7 +2280,7 @@
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "bio": "Picnic At The Cemetery",
@@ -3068,7 +3090,14 @@
       "status": "verified_pass",
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/13e61c12981abc6deecfa4a6ba39cf7b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=691a21b1&x-expires=1794344400&x-signature=YjhQWr2ZuyOWxJXrNtMpaYzK2Ls%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
       "bio": "Building my tropical life 🌴\n100+ countries ✈️",
-      "likes": 15800000
+      "likes": 15800000,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@lostleblanc"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "er": "2.18%",
@@ -5475,7 +5504,29 @@
       "niche": "ASMR",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 564200
+      "views": 564200,
+      "avatar": "assets/avatars/youtube-theasmrdarling.jpg",
+      "reels": [
+        {
+          "title": "asmr for sleep... relax with me 🤍",
+          "url": "https://www.youtube.com/watch?v=e_BHNW_7mqs",
+          "views": 347000,
+          "thumb": null
+        },
+        {
+          "title": "ASMR Super Mario Galaxy 🌙 Cozy Gameplay",
+          "url": "https://www.youtube.com/watch?v=-afiUp_ffvU",
+          "views": 149000,
+          "thumb": null
+        },
+        {
+          "title": "ASMR For When You're Sick ♥ Taking Care of You (Personal Attention)",
+          "url": "https://www.youtube.com/watch?v=xvKpEObVqMw",
+          "views": 265000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "bio": "Maria Gentlewhispering is a world-renowned ASMR artist who has been creating calming, comforting videos since 2011. She blends soft whispers, soothing taps, ...",
@@ -5486,7 +5537,29 @@
       "niche": "ASMR",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 559000
+      "views": 559000,
+      "avatar": "assets/avatars/youtube-gentlewhisperingasmr.jpg",
+      "reels": [
+        {
+          "title": "ASMR soft spoken luxury stylist designs your elegant wardrobe",
+          "url": "https://www.youtube.com/watch?v=nlOewHLD7Uk",
+          "views": 347000,
+          "thumb": null
+        },
+        {
+          "title": "Get cozy… sounds you can almost feel • ASMR whisper",
+          "url": "https://www.youtube.com/watch?v=yBlF9X9m-6I",
+          "views": 346000,
+          "thumb": null
+        },
+        {
+          "title": "Soft & fluffy sounds for sleep • whispered ASMR",
+          "url": "https://www.youtube.com/watch?v=H8nTcTrqWPk",
+          "views": 311000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "bio": "Here to make the world laugh IG/ Snap/ YT: @rosssmith 📧: rsmithteam@gmail.com",
@@ -6388,14 +6461,14 @@
     },
     {
       "bio": "Your next discovery is waiting on TikTok.",
-      "followers": 97206153,
+      "followers": 97221607,
       "handle": "@tiktok",
       "hashtags": [
         "#SongsofTheSummer2026",
         "#TheVoice",
         "#spidermanmovie"
       ],
-      "likes": 470434070,
+      "likes": 470490923,
       "link": "https://www.tiktok.com/@tiktok",
       "location": "China",
       "name": "TikTok",
@@ -6405,7 +6478,7 @@
       "status": "verified_pass",
       "views": 567050,
       "avatar": "assets/avatars/tiktok-tiktok.jpg",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "bio": "SEPAKAT",
@@ -6716,25 +6789,25 @@
       ],
       "reels": [
         {
-          "title": "Pehli Dafa Song 8K Video Song | Atif Aslam | Ileana D’Cruz",
-          "url": "https://www.youtube.com/watch?v=6QcBkymmf-M",
-          "views": 53000,
+          "title": "418 Dialogue Jukebox (Hindi) | Naveen Yerneni | Ravi Shankar | Kirtan Nadagouda | Venky GG",
+          "url": "https://www.youtube.com/watch?v=0LCIG1mQi7Q",
+          "views": 103000,
           "thumb": null
         },
         {
-          "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
-          "url": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
-          "views": 12000000,
+          "title": "418: Devika's Accident (Dialogue) | Naveen Yerneni | Ravi Shankar | Kirtan Nadagouda | Venky GG",
+          "url": "https://www.youtube.com/watch?v=rSthB75cL-w",
+          "views": 8800,
           "thumb": null
         },
         {
-          "title": "Laal Pari Tech House (Remix): Yo Yo Honey Singh | Housefull 5| Akshay,Abhishek,Riteish| Ali Merchant",
-          "url": "https://www.youtube.com/watch?v=EngIK3wWXrs",
-          "views": 174000,
+          "title": "418: Devika Meets The Tantrik (Dialogue) | Naveen Yerneni | Ravi Shankar| Kirtan Nadagouda| Venky GG",
+          "url": "https://www.youtube.com/watch?v=JiZSze6VMe4",
+          "views": 8900,
           "thumb": null
         }
       ],
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-cocomelon.jpg",
@@ -6751,23 +6824,23 @@
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 3300,
+          "views": 71000,
           "thumb": null
         },
         {
           "title": "Are We There Yet? | Family Road Trip | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=auAcsvBCIN0",
-          "views": 1400000,
+          "views": 1800000,
           "thumb": null
         },
         {
           "title": "Happy & You Know It | JJ & Boba’s Snow Day Fun! ⛄| CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=K14Xy6Ntd7w",
-          "views": 1400000,
+          "views": 1500000,
           "thumb": null
         }
       ],
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-setindia.jpg",
@@ -6783,25 +6856,25 @@
       "views": 1575000,
       "reels": [
         {
-          "title": "Kapil Woos Esha | The Kapil Sharma Show| Celebrity Birthday Special| Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=v9WDs2Lj4xo",
-          "views": 8,
+          "title": "The Unexpected Hostage | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=UuM71RGt3FY",
+          "views": 1600,
           "thumb": null
         },
         {
-          "title": "Yami's Gift | The Kapil Sharma Show | Celebrity Birthday Special | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=8_MC-Xn3dQ8",
-          "views": 162,
+          "title": "The Chained Hostage | Crime Patrol City Crimes | Crimes By Women | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=wSNhwgxyVBs",
+          "views": 230,
           "thumb": null
         },
         {
-          "title": "Midway Crime | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=vaLTZFrAO4M",
-          "views": 4500,
+          "title": "The Devious Plan | Crime Patrol City Crimes | Full Episode 06 | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=JpmLREX-9F4",
+          "views": 266,
           "thumb": null
         }
       ],
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
@@ -6814,21 +6887,21 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "Vlad and Niki’s friends are making healthy ice cream",
+          "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
+          "views": 413000,
+          "thumb": null
+        },
+        {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 130000,
+          "views": 168000,
           "thumb": null
         },
         {
           "title": "Magic Giant Vacuum Adventure for kids",
           "url": "https://www.youtube.com/watch?v=oO2mcphaBS4",
-          "views": 2600000,
-          "thumb": null
-        },
-        {
-          "title": "Car Garage Adventure with Vlad and Niki",
-          "url": "https://www.youtube.com/watch?v=Is_Ih3JaBgc",
-          "views": 1800000,
+          "views": 3500000,
           "thumb": null
         }
       ],
@@ -6836,7 +6909,7 @@
       "status": "verified_pass",
       "views": 1950667,
       "avatar": "assets/avatars/youtube-vladandniki.jpg",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "bio": "Alan and Alex Stokes",
@@ -6855,7 +6928,7 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 2000000,
+          "views": 2900000,
           "thumb": null
         },
         {
@@ -6875,7 +6948,7 @@
       "status": "verified_pass",
       "views": 20683333,
       "avatar": "assets/avatars/youtube-stokestwins.jpg",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "bio": "\"Kids Diana Show\" is the top rated kids' YouTube channel starring Diana and Roma as they constantly engage in fun and crazy adventures. Since launching on YouTube in 2015, Kids Diana Show has attracted over 200+ million worldwide subscribers and 100+ billion views, while on average 10 billion monthly views on 20 channels and translated into 20 languages. Each episode is created with a creative mix of live performances, animation and music to create comedy videos for preschoolers.",
@@ -6891,19 +6964,19 @@
         {
           "title": "Kids Find a Secret Treehouse!",
           "url": "https://www.youtube.com/watch?v=Fp4Y5ahegg8",
-          "views": 345000,
+          "views": 438000,
           "thumb": null
         },
         {
           "title": "Kids Pretend to Be Adults! Fun Stories for Kids",
           "url": "https://www.youtube.com/watch?v=OJQdsSy1v2Y",
-          "views": 618000,
+          "views": 729000,
           "thumb": null
         },
         {
           "title": "Color vs. Black and White! Kids Learn to Respect Differences",
           "url": "https://www.youtube.com/watch?v=yJ8DGLldq5s",
-          "views": 722000,
+          "views": 739000,
           "thumb": null
         }
       ],
@@ -6911,7 +6984,7 @@
       "status": "verified_pass",
       "views": 304333,
       "avatar": "assets/avatars/youtube-kidsdianashow.jpg",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "followers": 133000000,
@@ -6970,20 +7043,20 @@
         {
           "title": "THE DAUGHTER OF THE DOLL",
           "url": "https://www.youtube.com/watch?v=a2D8Hd9y0LU",
-          "views": 12000000,
+          "views": 13000000,
           "thumb": null
         },
         {
           "title": "WE HIDE FROM THE TEACHER",
           "url": "https://www.youtube.com/watch?v=m6c8eeLqE5M",
-          "views": 13000000,
+          "views": 14000000,
           "thumb": null
         }
       ],
       "sponsored": false,
       "status": "verified_pass",
       "views": 11070000,
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/instagram-kyliejenner.jpg",

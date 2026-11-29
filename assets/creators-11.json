@@ -736,7 +736,15 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "business@zollotech.com",
-      "views": 124300
+      "views": 124300,
+      "avatar": "assets/avatars/youtube-zollotech.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@aaronzollo"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "SuperSaf",
@@ -748,7 +756,29 @@
       "niche": "television producer",
       "status": "unverified",
       "email": "partnerships@supersafcorp.com",
-      "views": 124300
+      "views": 124300,
+      "avatar": "assets/avatars/youtube-supersaf.jpg",
+      "reels": [
+        {
+          "title": "MacBook Pro with PROLED XDR Display: Watch Before You Buy!",
+          "url": "https://www.youtube.com/watch?v=ACAS0oL9rJs",
+          "views": 101000,
+          "thumb": null
+        },
+        {
+          "title": "iPhone Duo vs Samsung Galaxy Z Fold 8 - Which is the Foldable KING?",
+          "url": "https://www.youtube.com/watch?v=c87t3oFBW7A",
+          "views": 394000,
+          "thumb": null
+        },
+        {
+          "title": "iPhone Duo Review - Why I'm Switching",
+          "url": "https://www.youtube.com/watch?v=IQtCCLEXy58",
+          "views": 204000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "Byte Review",
@@ -1539,7 +1569,29 @@
       "niche": "Traveling",
       "status": "unverified",
       "email": "info@taoutdoors.com",
-      "views": 430400
+      "views": 430400,
+      "avatar": "assets/avatars/youtube-taoutdoors.jpg",
+      "reels": [
+        {
+          "title": "Winter Camping & Bushcraft: FULL LOADOUT",
+          "url": "https://www.youtube.com/watch?v=YlJZDzskBsM",
+          "views": 91000,
+          "thumb": null
+        },
+        {
+          "title": "Heavy Rain Camping: WW2 Canvas Tent , Woodstove & Kent Survival",
+          "url": "https://www.youtube.com/watch?v=F1zzPSdxq3Q",
+          "views": 256000,
+          "thumb": null
+        },
+        {
+          "title": "Camping in Tiny Stealth Cabin with Woodstove (Goes Wrong!)",
+          "url": "https://www.youtube.com/watch?v=P2f4qo_dt3U",
+          "views": 554000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "Jay Palfrey",
@@ -1563,7 +1615,29 @@
       "niche": "Traveling",
       "status": "unverified",
       "email": "info@simonjwilson.com",
-      "views": 2200000
+      "views": 2200000,
+      "avatar": "assets/avatars/youtube-simonwilson12.jpg",
+      "reels": [
+        {
+          "title": "I Let a Coin Flip Decide Where to Take My Mum",
+          "url": "https://www.youtube.com/watch?v=fmdnKlDMnXk",
+          "views": 1300000,
+          "thumb": null
+        },
+        {
+          "title": "I Took My Mum to America for the First Time",
+          "url": "https://www.youtube.com/watch?v=K-BE6ocws_s",
+          "views": 1700000,
+          "thumb": null
+        },
+        {
+          "title": "I Got a Job on America's Overnight Sleeper Train",
+          "url": "https://www.youtube.com/watch?v=lWkHZpjaGHM",
+          "views": 1500000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "Peter Santenello",
@@ -1795,7 +1869,29 @@
       "niche": "Traveling",
       "status": "unverified",
       "email": "outdoortom@optonline.net",
-      "views": 3500000
+      "views": 3500000,
+      "avatar": "assets/avatars/youtube-outdoortom9675.jpg",
+      "reels": [
+        {
+          "title": "4 Days Camping with Bears in Alaska",
+          "url": "https://www.youtube.com/watch?v=hW9qp8LS0ek",
+          "views": 4900000,
+          "thumb": null
+        },
+        {
+          "title": "(103 Salmon & 7 Grizzlies) Epic Alaska Adventure",
+          "url": "https://www.youtube.com/watch?v=BNslWgVQ0yQ",
+          "views": 3600000,
+          "thumb": null
+        },
+        {
+          "title": "10 Days Fishing, Dog Sledding, & Exploring Alaska",
+          "url": "https://www.youtube.com/watch?v=96-Oc0Y2S8k",
+          "views": 3200000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "Fowler's Makery and Mischief",
@@ -6597,7 +6693,29 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "jonathan@tldtoday.com",
-      "views": 695100
+      "views": 695100,
+      "avatar": "assets/avatars/youtube-tld.jpg",
+      "reels": [
+        {
+          "title": "Apple iPhone Duo Unboxing + Impressions!",
+          "url": "https://www.youtube.com/watch?v=RV0pCDwGhQg",
+          "views": 48000,
+          "thumb": null
+        },
+        {
+          "title": "Health Transformation Update - This Gadget Changed My Life",
+          "url": "https://www.youtube.com/watch?v=hMYqiIX5cnY",
+          "views": 101000,
+          "thumb": null
+        },
+        {
+          "title": "The $9 Apple Polishing Cloth Unboxing + First Wipe",
+          "url": "https://www.youtube.com/watch?v=RBRi6eIrOVM",
+          "views": 58000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "JerryRigEverything",
@@ -6687,7 +6805,14 @@
       "followers": 28277,
       "niche": "tech",
       "status": "unverified",
-      "er": "1.12%"
+      "er": "1.12%",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@zollotech"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "name": "Renz Sadiwa",
@@ -9529,7 +9654,37 @@
       "views": 249501955,
       "avatar": "assets/avatars/youtube-lostleblanc.jpg",
       "email": "business@lostleblanc.com",
-      "updated": "2026-11-26"
+      "updated": "2026-11-29",
+      "reels": [
+        {
+          "title": "Our journey through Africa is over",
+          "url": "https://www.youtube.com/watch?v=F3KOnCo1qwM",
+          "views": 99000,
+          "thumb": null
+        },
+        {
+          "title": "The hardest moment of my life.",
+          "url": "https://www.youtube.com/watch?v=F6R2CWL66nw",
+          "views": 169000,
+          "thumb": null
+        },
+        {
+          "title": "We Took the Wrong Road and It Led to Disaster",
+          "url": "https://www.youtube.com/watch?v=fcdh5K3VvWI",
+          "views": 84000,
+          "thumb": null
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@lostleblanc"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "@lostleblanc"
+        }
+      ]
     },
     {
       "bio": "Computer and IT training videos.",
@@ -10241,15 +10396,16 @@
     },
     {
       "bio": "a recipe developer in her herbs era",
-      "followers": 2300000,
+      "followers": 2341571,
       "handle": "@justine_snacks",
-      "likes": 88200000,
+      "likes": 88242231,
       "link": "https://www.tiktok.com/@justine_snacks",
       "name": "Justine Doiron",
       "niche": "food",
       "platform": "TikTok",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-justine_snacks.jpg"
+      "avatar": "assets/avatars/tiktok-justine_snacks.jpg",
+      "updated": "2026-11-29"
     },
     {
       "bio": "you deserve to see the world travel tips :) IG: @lexilaube lexilaube7@gmail.com",
@@ -13439,7 +13595,14 @@
       "name": "Christian LeBlanc",
       "niche": "Travel",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@lostleblanc"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 2156949,

@@ -6341,7 +6341,9 @@
       "name": "Reuters",
       "niche": "news",
       "platform": "Threads",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/threads-reuters.jpg",
+      "updated": "2026-11-29"
     },
     {
       "followers": 1203698,
@@ -6953,9 +6955,15 @@
       "platform": "YouTube",
       "reels": [
         {
-          "title": "Last Person Standing Wins $250,000",
+          "title": "Drive Around Earth In Lamborghini, Keep It!",
+          "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
+          "views": 14000000,
+          "thumb": null
+        },
+        {
+          "title": "$250,000 Hunger Games In Real Life",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
-          "views": 108000000,
+          "views": 109000000,
           "thumb": null
         },
         {
@@ -6963,19 +6971,19 @@
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
           "views": 106000000,
           "thumb": null
-        },
-        {
-          "title": "Lose 150 Lbs Together, Win $250,000",
-          "url": "https://www.youtube.com/watch?v=RE3_PGwDwhw",
-          "views": 204000000,
-          "thumb": null
         }
       ],
       "status": "verified_pass",
       "views": 178500000,
       "sponsored": true,
       "email": "chucky@mrbeastbusiness.com",
-      "updated": "2026-11-28"
+      "updated": "2026-11-29",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@mrbeast"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-zeemusiccompany.jpg",
@@ -7002,26 +7010,26 @@
         {
           "title": "Dil Yeh Tumhi Ko - Mr & Mrs Grey | Nithya Menen,Vivek Oberoi,Shreya S| Tanishk Bagchi |Faiz| Saaveri",
           "url": "https://www.youtube.com/watch?v=j659nzGPZwI",
-          "views": 1500000,
+          "views": 1700000,
           "thumb": null
         },
         {
           "title": "Ped Chalta Hai - Official Trailer | Virendra Saxena, Pramod Pathak, Kumar Saurabh | Debaditya B",
           "url": "https://www.youtube.com/watch?v=ZjwLSHYnvi0",
-          "views": 311000,
+          "views": 345000,
           "thumb": null
         },
         {
           "title": "Preet Re - Sakshi Holkar | Dhadak 2 | Siddhant Chaturvedi & Triptii Dimri | Rochak Kohli",
           "url": "https://www.youtube.com/watch?v=ZyiXUSgdIyg",
-          "views": 57000,
+          "views": 65000,
           "thumb": null
         }
       ],
       "sponsored": false,
       "status": "verified_pass",
       "views": 452510,
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "bio": "WWE on YouTube is your number one spot to catch WWE original shows and exclusives! Watch videos from all of your favorite WWE Superstars, backstage fallout from live shows including Raw, SmackDown, NXT and original shows such as Top 10, WWE Playlist, Superstar Playback and much more! Subscribe - https://goo.gl/2YO0ls Where to watch WWE: https://wwe.com/wheretowatch Watch WWE on Netflix: http://netflix.com/WWE Watch WWE on ESPN: https://plus.espn.com/ Watch WWE on Peacock: https://pck.tv/3ZTjVE7",
@@ -7038,25 +7046,25 @@
       "avatar": "assets/avatars/youtube-wwe.jpg",
       "reels": [
         {
-          "title": "The Rock defeats “Stone Cold” Steve Austin at WrestleMania XIX: 30 Years of The Rock",
-          "url": "https://www.youtube.com/watch?v=JvkT3Oajbuw",
-          "views": 25000,
+          "title": "WWE honors Bronson Reed with 10-bell salute: Survivor Series: WarGames highlights",
+          "url": "https://www.youtube.com/watch?v=Pz7qJxpdn-I",
+          "views": 6200,
           "thumb": null
         },
         {
-          "title": "Full SmackDown highlights: Nov. 27, 2026",
-          "url": "https://www.youtube.com/watch?v=objDhMbRT1A",
-          "views": 403000,
+          "title": "John Cena invites Penta and Je’von to The John Cena Classic: Survivor Series: WarGames Countdown",
+          "url": "https://www.youtube.com/watch?v=Dq63YiuufrM",
+          "views": 6300,
           "thumb": null
         },
         {
-          "title": "Kevin Owens & Finn Bálor vs. Gunther & Sami Zayn: SmackDown highlights, Nov. 27, 2026",
-          "url": "https://www.youtube.com/watch?v=0rgr9IBkycw",
-          "views": 208000,
+          "title": "Triple H reflects on Bronson Reed’s impact inside the ring and beyond",
+          "url": "https://www.youtube.com/watch?v=SeMPjLb-Gxk",
+          "views": 56000,
           "thumb": null
         }
       ],
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "followers": 111000000,
@@ -7071,25 +7079,25 @@
       "avatar": "assets/avatars/youtube-goldminestelefilms.jpg",
       "reels": [
         {
-          "title": "गाव के सारे लोग Vijay Sethupathi के पास फिशिंग यार्ड का विरोध करने आये | Uppena फिल्म का Best सीन",
-          "url": "https://www.youtube.com/watch?v=wtabv_ulE0E",
-          "views": 1000,
+          "title": "Allu Arjun ट्रैवल मूर्ति के आदमियों को पुलिस स्टेशन में ही पीट देता है | Dangerous Khiladi फिल्म",
+          "url": "https://www.youtube.com/watch?v=SLoLCl7jWgM",
+          "views": 32000,
           "thumb": null
         },
         {
-          "title": "Rajmahal 2 (Full HD)- साउथ की हॉरर हिंदी डब्ड मूवी । Siddharth Hindi Dubbed Movie | सुंदर सी.",
-          "url": "https://www.youtube.com/watch?v=CzPyUEDWrKU",
-          "views": 2200,
+          "title": "Rashmika Mandana विजय देवराकोंडा के घरवालों से कॉमरेड का मतलब पूछ रही है | Dear Comrade फिल्म का सीन",
+          "url": "https://www.youtube.com/watch?v=o7-m0_4uVpg",
+          "views": 29000,
           "thumb": null
         },
         {
-          "title": "Vijay ने श्रुति हासन के सर पर पत्थर फेंके के मारा | Puli फिल्म का Jabardast सीन",
-          "url": "https://www.youtube.com/watch?v=FZI3EE0AumA",
-          "views": 24000,
+          "title": "नवीन चंद्र Keerthy Suresh उसकी परशानी के बारे में पूछ रहा है | Miss India फिल्म का बेहतरीन सीन",
+          "url": "https://www.youtube.com/watch?v=8wyXO_PqPnw",
+          "views": 50000,
           "thumb": null
         }
       ],
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-pewdiepie.jpg",
@@ -7110,7 +7118,7 @@
         {
           "title": "So I got access to human brain cells...",
           "url": "https://www.youtube.com/watch?v=1BWgpPdk75I",
-          "views": 1000000,
+          "views": 1200000,
           "thumb": null
         },
         {
@@ -7129,7 +7137,7 @@
       "sponsored": true,
       "status": "verified_pass",
       "views": 3520000,
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/instagram-lilbieber.jpg",
@@ -7250,7 +7258,14 @@
       "platform": "Instagram",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 74330000
+      "views": 74330000,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@mrbeast"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "breannatayloryoga@gmail.com",
@@ -47630,7 +47645,14 @@
       "link": "https://www.instagram.com/elikabang/",
       "name": "Elika Bang",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@elikabang"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "crodtvllc@gmail.com",
