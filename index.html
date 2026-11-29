@@ -820,6 +820,26 @@
   @media (max-width:860px){
     .land-cards.c3{grid-template-columns:1fr}
   }
+
+  .help-fab{position:fixed;right:20px;bottom:20px;z-index:92;background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff;border:none;border-radius:999px;padding:12px 20px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:var(--shadow-lg)}
+  .help-fab:hover{filter:brightness(1.12)}
+  .help-panel{position:fixed;right:20px;bottom:78px;width:min(92vw,368px);height:min(72vh,540px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);z-index:94;display:none;flex-direction:column;overflow:hidden}
+  .help-panel.open{display:flex}
+  .help-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:13px 16px;background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff}
+  .help-head b{font-size:16px}
+  .help-head span{display:block;font-size:12px;opacity:.88;font-weight:600;margin-top:2px}
+  .help-close{background:rgba(255,255,255,.18);color:#fff;border:none;width:30px;height:30px;border-radius:8px;font-size:17px;cursor:pointer;flex:none}
+  .help-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f7f9fc}
+  .help-msg{max-width:88%;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.55}
+  .help-msg.bot{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px;color:#20304a}
+  .help-msg.user{background:#e6e9fd;align-self:flex-end;border-bottom-right-radius:4px;color:#20304a}
+  .help-chips{display:flex;flex-wrap:wrap;gap:7px}
+  .help-chip{background:#fff;border:1px solid #c9d4e6;color:#2b3a55;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;cursor:pointer}
+  .help-chip:hover{border-color:#6d28d9;color:#6d28d9}
+  .help-input{display:flex;gap:8px;padding:11px;border-top:1px solid var(--line);background:#fff}
+  .help-input input{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;min-width:0}
+  .help-input button{background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff;border:none;border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer}
+  @media (max-width:640px){.help-panel{right:10px;left:10px;width:auto;bottom:74px}.help-fab{right:14px;bottom:14px}}
 </style>
 </head>
 <body>
@@ -1786,6 +1806,13 @@
 </div>
 
 <div class="toast" id="toast" hidden></div>
+<button class="help-fab" id="helpFab" type="button">?&nbsp; Help</button>
+<div class="help-panel" id="helpPanel" role="dialog" aria-label="JR Space help assistant">
+  <div class="help-head"><div><b>JR Space Help</b><span>Ask about finding creators, emails, engagement and more</span></div><button class="help-close" id="helpClose" type="button" aria-label="Close help">&times;</button></div>
+  <div class="help-body" id="helpBody"></div>
+  <div class="help-input"><input id="helpQ" type="text" placeholder="Type your question" autocomplete="off" /><button id="helpSend" type="button">Send</button></div>
+</div>
+
 <div class="overlay" id="overlay" role="dialog" aria-modal="true">
   <div class="sheet" id="sheet"></div>
 </div>
@@ -4850,6 +4877,143 @@ applyAuthGate();
 render();
 showView("dashboard");
 loadCreatorData();
+
+/* ---------- Help assistant (answers from JR Space's own help notes) ---------- */
+var HELP_QA=[
+ {q:"What is JR Space?",k:["what is jr space","what does jr space do","what is this site","about jr space"],a:"JR Space is a free creator finder. It holds a database of over 75,000 creators across 8 platforms, with their followers, niches, locations and public contact emails, so you can find the right influencers for a campaign in minutes."},
+ {q:"Is JR Space free?",k:["free","price","cost","pricing","subscription","paid"],a:"Yes, JR Space is completely free. Searching, lists, the email finder, the engagement calculator and the Chrome extension all cost nothing, and there are no paid plans."},
+ {q:"How do I find creators?",k:["find creators","search creators","how to search","find influencers","looking for creators"],a:"Use the search box in Discover. Type a topic, a niche, a hashtag or a name, or open Filters to narrow by platform, followers and location. The AI Search box also understands plain sentences, for example: fitness coaches in the United States with over 100K followers."},
+ {q:"How does AI Search work?",k:["ai search","smart search"],a:"AI Search reads a plain description of the creator you want: topic, place, follower range and platform, and turns it into filters for you. You will find it at the top of the Discover page."},
+ {q:"How do filters work?",k:["filter","filters","by country","by location","followers range","narrow down"],a:"Open Filters on the Discover page. You can pick platforms, set a follower range, choose one or more locations, add topics or hashtags, and set how strictly a topic must match. Filter sets can be saved and reused."},
+ {q:"Which platforms are covered?",k:["platforms","which platforms","networks"],a:"Eight platforms: Instagram, TikTok, YouTube, X, Twitch, LinkedIn, Threads and Facebook. Instagram holds the most creators, then YouTube and TikTok."},
+ {q:"What is an engagement rate?",k:["engagement rate","what is er"],a:"Engagement rate shows how much a creator's audience interacts compared to their size. Under 1% is low, 1 to 3% is average, 3 to 6% is good and over 6% is excellent. Smaller accounts usually score higher than big ones."},
+ {q:"How is the engagement rate calculated?",k:["how is er calculated","formula","calculate engagement","engagement calculator"],a:"The formula is: (average likes + average comments) divided by followers, times 100. The averages come from the creator's latest posts. You can check any public TikTok or YouTube username with the checker on this page, or use the ER Calculator inside JR Space, where picking a creator fills in their real followers and average views."},
+ {q:"What are average views?",k:["average views","typical views"],a:"Average views is the mean of a creator's recent video views: the views of the latest videos added up and divided by how many there are. It shows the reach a creator typically gets, and it appears on creator profiles and in the username checker."},
+ {q:"How do I check a profile by username?",k:["check a profile","check username","username checker","look up a username","check any profile"],a:"Use the check by username box on this page. Pick TikTok or YouTube, type the username, and you get live followers, average likes, comments and views plus the engagement rate, straight from the creator's own public profile. Instagram profiles open only to signed-in users, so the checker cannot read them live; for those, the calculator works with the numbers from the profile."},
+ {q:"How do I find a creator's email?",k:["email","find an email","business email","contact email"],a:"Open any creator's profile in JR Space. If they publish a business email, it is shown there with a copy button. Over 22,000 creators in the database have a public email. Emails are only ever copied from the creator's own public pages, never guessed."},
+ {q:"How do lists work?",k:["lists","save creators","shortlist","create a list"],a:"Lists are your shortlists. Open a creator and add them to a list, or manage lists per campaign from the Lists section. When you are signed in, your lists save to your account and sync across your devices."},
+ {q:"Can I share a list?",k:["share a list","share list","send a list"],a:"Yes. Open a list and use the Share link button. Anyone opening the link sees those creators in JR Space and can save a copy to their own lists."},
+ {q:"How do I find similar creators?",k:["similar creators","lookalike","similar","more like this"],a:"Open a creator's profile and scroll to the similar creators section. It suggests creators with a similar niche and size, drawn from the same database."},
+ {q:"Can I hide creators I already know?",k:["exclude","hide creators","already contacted","already know"],a:"Yes. On a creator's profile use the exclude option and they will no longer appear in your search results or be addable to your lists. Excluded creators are managed in Settings, and the setting syncs with your account."},
+ {q:"How do I contact creators?",k:["outreach","contact creators","send a message","templates"],a:"Open a creator's profile for their public email and social links. The outreach box gives you ready to use first message, follow-up and final note templates for email and DM, with the creator's name and niche filled in."},
+ {q:"What is the Chrome extension?",k:["extension","chrome"],a:"The free JR Space Chrome extension puts a small card on Instagram, TikTok, YouTube and X profiles: the creator's JR Space data, public email and live engagement. It is linked from the Platform section of this page; download it and load it in Chrome's extension settings."},
+ {q:"How do I create an account?",k:["sign up","create account","register","account"],a:"Use the sign up option and register with your email. Accounts are real cloud accounts: your lists, campaigns and settings save online and follow you across devices."},
+ {q:"I forgot my password",k:["forgot password","reset password","password"],a:"On the sign in screen choose the reset option and enter your account email. If the account exists, a reset link is sent to that email; open it on this device to set a new password."},
+ {q:"Do you show audience demographics?",k:["demographics","audience age","audience gender","audience country"],a:"No. Audience age, gender and country splits live inside the platforms' own analytics and cannot be read from public pages, so JR Space does not offer them rather than invent numbers."},
+ {q:"Can you detect fake followers?",k:["fake followers","fake follower","bots"],a:"JR Space does not publish a fake follower score, because an honest one cannot be built from public data alone. What you can do here is compare a creator's followers with their average views and engagement rate: a very big gap is a useful warning sign."},
+ {q:"Where does the data come from?",k:["where does the data come from","data source","how do you get the data"],a:"Every creator in JR Space was found and checked on their own public profile or in public creator sheets. Nothing is copied from other finder tools, and a number is only recorded when it is plainly shown on the creator's own page."},
+ {q:"How fresh is the data?",k:["how fresh","how often updated","data updated","refresh"],a:"New creators are added every day, and existing profiles are re-checked on a rolling basis, biggest creators first. Each profile shows the date its data was last refreshed."},
+ {q:"Why can I not find a creator?",k:["cannot find","not found","missing creator","why is a creator not"],a:"The database grows every day but does not hold everyone yet. Try searching by name as well as by handle, since the two can differ, and use the username checker on this page for a live look at any TikTok or YouTube creator."},
+ {q:"Who made JR Space?",k:["who made","who developed","developed by","founder"],a:"JR Space is developed by Jawad Rehman."}
+];
+var HELP_CHIPS=["Is JR Space free?","How do I find creators?","What is an engagement rate?","How do I find a creator's email?","What are average views?","How do lists work?"];
+function helpAdd(cls, html){
+  var b=document.getElementById("helpBody"); if(!b) return null;
+  var d=document.createElement("div"); d.className="help-msg "+cls; d.innerHTML=html; b.appendChild(d); b.scrollTop=b.scrollHeight; return d;
+}
+function helpChips(){
+  var b=document.getElementById("helpBody"); if(!b) return;
+  var w=document.createElement("div"); w.className="help-chips";
+  w.innerHTML=HELP_CHIPS.map(function(c){ return '<button type="button" class="help-chip">'+esc(c)+'</button>'; }).join("");
+  w.querySelectorAll(".help-chip").forEach(function(ch){ ch.addEventListener("click", function(){ helpAsk(ch.textContent); }); });
+  b.appendChild(w); b.scrollTop=b.scrollHeight;
+}
+function helpScore(qw, keys){
+  var sc=0;
+  keys.forEach(function(kp){
+    var kw=kp.split(" "), ok=true;
+    kw.forEach(function(w){ if(qw.indexOf(w)<0) ok=false; });
+    if(ok) sc+=kw.length*2;
+  });
+  return sc;
+}
+
+var HELP_NICHES={
+ fitness:{k:["fitness","gym","workout","bodybuilding","weight loss","home workout","fitness coach","personal trainer","crossfit","yoga","calisthenics","muscle building"],t:["#fitness","#gym","#workout","#fitnessmotivation","#bodybuilding","#fitfam","#gymlife","#personaltrainer","#weightloss","#crossfit"]},
+ beauty:{k:["makeup","beauty","makeup artist","glam","cosmetics","beauty tips","makeup tutorial","beauty blogger"],t:["#beauty","#makeup","#mua","#makeuptutorial","#glam","#cosmetics","#beautytips","#makeupartist"]},
+ skincare:{k:["skincare","skin care","dermatology","acne care","korean skincare","skincare routine","esthetician","glow up"],t:["#skincare","#skincareroutine","#glowingskin","#acne","#kbeauty","#esthetician","#dermatology","#skinhealth"]},
+ fashion:{k:["fashion","style","ootd","fashion blogger","street style","modest fashion","fashion designer","outfit ideas"],t:["#fashion","#ootd","#style","#fashionblogger","#streetstyle","#outfitideas","#modestfashion","#fashionista"]},
+ food:{k:["food","cooking","recipes","foodie","baking","chef","home cooking","meal prep","street food"],t:["#food","#foodie","#cooking","#recipes","#baking","#chef","#mealprep","#streetfood"]},
+ travel:{k:["travel","travel vlog","backpacking","solo travel","travel tips","adventure travel","van life","digital nomad"],t:["#travel","#travelvlog","#backpacking","#solotravel","#vanlife","#digitalnomad","#adventure","#wanderlust"]},
+ gaming:{k:["gaming","gamer","esports","game streaming","fps games","rpg games","gaming highlights","pro gamer"],t:["#gaming","#gamer","#esports","#gamestreaming","#fps","#rpg","#videogames","#gamingcommunity"]},
+ tech:{k:["technology","tech reviews","gadgets","ai","software","coding","startups","tech tips"],t:["#tech","#technology","#gadgets","#ai","#coding","#software","#startups","#techtips"]},
+ comedy:{k:["comedy","funny videos","stand up comedy","memes","comedy skits","humor"],t:["#comedy","#funny","#standupcomedy","#memes","#comedyskits","#humor","#funnyvideos"]},
+ music:{k:["music","singer","music producer","song covers","dj","musician","live music"],t:["#music","#singer","#musicproducer","#covers","#dj","#musician","#livemusic","#newmusic"]},
+ dance:{k:["dance","dancer","choreography","hip hop dance","dance tutorial","ballet"],t:["#dance","#dancer","#choreography","#hiphopdance","#dancetutorial","#ballet","#dancelife"]},
+ sports:{k:["sports","football","soccer","basketball","cricket","mma","boxing","athletes"],t:["#sports","#football","#soccer","#basketball","#cricket","#mma","#boxing","#athlete"]},
+ business:{k:["business","entrepreneur","marketing","small business","business tips","startups","sales","branding"],t:["#business","#entrepreneur","#marketing","#smallbusiness","#startups","#branding","#sales","#businesstips"]},
+ finance:{k:["finance","investing","personal finance","stocks","crypto","trading","money tips","financial freedom"],t:["#finance","#investing","#personalfinance","#stocks","#crypto","#trading","#moneytips","#financialfreedom"]},
+ education:{k:["education","study tips","online learning","teachers","exam prep","language learning","science facts"],t:["#education","#studytips","#onlinelearning","#teachers","#examprep","#languagelearning","#science"]},
+ pets:{k:["pets","dogs","cats","pet care","dog training","puppies","kittens","pet lovers"],t:["#pets","#dogs","#cats","#petcare","#dogtraining","#puppies","#kittens","#petlovers"]},
+ cars:{k:["cars","automotive","car reviews","supercars","car mods","electric cars","classic cars","car detailing"],t:["#cars","#automotive","#carreviews","#supercars","#carmods","#ev","#classiccars","#cardetailing"]},
+ health:{k:["health","wellness","mental health","nutrition","healthy living","meditation","self care"],t:["#health","#wellness","#mentalhealth","#nutrition","#healthyliving","#meditation","#selfcare"]},
+ home:{k:["home decor","interior design","home improvement","diy home","home organization","cleaning tips"],t:["#homedecor","#interiordesign","#homeimprovement","#diyhome","#organization","#cleaningtips"]},
+ photography:{k:["photography","photographer","photo tips","portrait photography","street photography","videography"],t:["#photography","#photographer","#phototips","#portraitphotography","#streetphotography","#videography"]},
+ wedding:{k:["wedding","weddings","bride","wedding planning","wedding photography","bridal"],t:["#wedding","#weddings","#bride","#weddingplanning","#weddingphotography","#bridal"]},
+ muslim:{k:["muslim creators","islamic content","modest fashion","hijab style","ramadan","muslim lifestyle"],t:["#muslim","#islamic","#hijabstyle","#ramadan","#muslimlifestyle","#modestfashion"]},
+ parenting:{k:["parenting","mom life","dad life","family vlog","parenting tips","kids activities"],t:["#parenting","#momlife","#dadlife","#familyvlog","#parentingtips","#kidsactivities"]},
+ art:{k:["art","artist","drawing","painting","digital art","illustration","art tutorial"],t:["#art","#artist","#drawing","#painting","#digitalart","#illustration","#arttutorial"]}
+};
+var HELP_NICHE_ALIAS={gym:"fitness",workout:"fitness",makeup:"beauty",cooking:"food",recipes:"food",football:"sports",soccer:"sports",coding:"tech",ai:"tech",decor:"home",interior:"home",dogs:"pets",cats:"pets",islamic:"muslim",hijab:"muslim",money:"finance",investing:"finance",entrepreneur:"business",funny:"comedy",study:"education",learning:"education",photo:"photography",auto:"cars",wellness:"health",style:"fashion"};
+function helpGenFor(niche){
+  var words=niche.split(" ").filter(Boolean);
+  var sq=words.join(""), camel=words.map(function(w){ return w.charAt(0).toUpperCase()+w.slice(1); }).join("");
+  var kw=[niche,niche+" creator",niche+" influencer",niche+" coach",niche+" expert",niche+" tips",niche+" tutorials",niche+" community","best "+niche,niche+" daily",niche+" life"];
+  var tg=["#"+sq,"#"+sq+"creator","#"+sq+"influencer","#"+sq+"tips","#"+sq+"community","#best"+sq,"#"+sq+"daily","#"+sq+"life"];
+  if(camel.toLowerCase()!==sq) tg.push("#"+camel);
+  return {k:kw,t:tg};
+}
+function helpTryGenerate(text){
+  var low=" "+text.toLowerCase().replace(/[^a-z0-9 ]/g," ")+" ";
+  if(!/(keyword|hashtag|hash tag|tags|search terms)/.test(low)) return false;
+  var niche="";
+  var m=low.match(/ for (?:the )?(.+)$/) || low.match(/ about (.+)$/) || low.match(/ of (.+)$/);
+  if(m) niche=m[1];
+  else niche=low.replace(/keyword|hashtag|hash tag|tags|tag|search terms|give me|make|create|generate|new|some|please|niche|related|generate/g," ");
+  niche=niche.replace(/keywords?|hashtags?|niche/g," ").replace(/\s+/g," ").trim();
+  if(!niche || niche.length<2){
+    helpAdd("bot","Sure, I can build keywords and hashtags for any niche. Tell me the niche, for example: fitness, travel, skincare, gaming or wedding.");
+    return true;
+  }
+  var key=HELP_NICHE_ALIAS[niche] || niche;
+  var set=HELP_NICHES[key] || helpGenFor(niche);
+  helpAdd("bot","<b>Keywords for "+esc(niche)+":</b><br>"+set.k.map(function(x){ return esc(x); }).join(", ")+"<br><br><b>Hashtags:</b><br>"+set.t.join(" ")+"<br><br>Tip: paste any of these into the Discover search box or the Topics filter to find matching creators.");
+  return true;
+}
+function helpAnswer(text){
+  if(helpTryGenerate(text)) return;
+  var q=" "+text.toLowerCase().replace(/[^a-z0-9 ]/g," ")+" ";
+  var qw=q.trim().split(/\s+/);
+  if(/^(hi|hello|hey|salam|aoa)$/.test(qw[0]) && qw.length<=3){
+    helpAdd("bot","Hello, and welcome to JR Space. Ask me anything about finding creators, emails, engagement rates or lists.");
+    helpChips(); return;
+  }
+  var best=null, bs=0;
+  HELP_QA.forEach(function(e){ var sc=helpScore(qw, e.k); if(sc>bs){ bs=sc; best=e; } });
+  if(best && bs>=2){ helpAdd("bot", esc(best.a)); return; }
+  helpAdd("bot","I do not have that in my help notes yet. The guides and the FAQ on this page cover the main topics, or try one of these:");
+  helpChips();
+}
+function helpAsk(text){
+  var t=String(text||"").trim(); if(!t) return;
+  helpAdd("user", esc(t));
+  var inp=document.getElementById("helpQ"); if(inp) inp.value="";
+  setTimeout(function(){ helpAnswer(t); }, 250);
+}
+(function(){
+  var fab=document.getElementById("helpFab"), panel=document.getElementById("helpPanel"), close=document.getElementById("helpClose"), send=document.getElementById("helpSend"), inp=document.getElementById("helpQ");
+  if(!fab || !panel) return;
+  var greeted=false;
+  function openHelp(){
+    panel.classList.add("open");
+    if(!greeted){ greeted=true; helpAdd("bot","Hello, I am the JR Space help assistant. Ask me a question, or tap one of these:"); helpChips(); }
+    if(inp) inp.focus();
+  }
+  fab.addEventListener("click", function(){ panel.classList.contains("open")? panel.classList.remove("open") : openHelp(); });
+  if(close) close.addEventListener("click", function(){ panel.classList.remove("open"); });
+  if(send) send.addEventListener("click", function(){ helpAsk(inp? inp.value : ""); });
+  if(inp) inp.addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); helpAsk(inp.value); } });
+})();
 </script>
 </body>
 </html>
