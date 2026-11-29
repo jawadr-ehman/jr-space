@@ -5001,10 +5001,17 @@ function helpTrySearch(text){
     helpAdd("bot","The creator database is still loading. Give it a few seconds and ask again, or use the search box in Discover.");
     return true;
   }
-  var words=topic.split(" ").filter(Boolean);
+  var words=topic.split(" ").filter(function(w){ return w && ["in","on","at","of","the","a","an","and","or","for","with","from","to","by"].indexOf(w)<0; });
+  if(!words.length){
+    helpAdd("bot","Tell me a keyword or a niche and I will search the JR Space database for matching creators, for example: fitness, travel, skincare or gaming.");
+    return true;
+  }
   var hits=CREATORS.filter(function(c){
     var hay=helpMatchWords(c);
-    return words.every(function(w){ return hay.indexOf(w)>-1; });
+    return words.every(function(w){
+      if(w.length<=2) return new RegExp("\\b"+w+"\\b").test(hay);
+      return hay.indexOf(w)>-1;
+    });
   }).sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
   if(!hits.length){
     helpAdd("bot","No creators in JR Space match <b>"+esc(topic)+"</b> yet. The database grows every day. Try a shorter or broader keyword, or ask me for keywords for this niche and search with those.");
