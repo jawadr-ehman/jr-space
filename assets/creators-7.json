@@ -45051,7 +45051,14 @@
       "location": "United States",
       "name": "Gordon Walker",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@fascinatedbyfungi"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "visualarts@namyco.org",
@@ -49632,7 +49639,14 @@
       "platform": "YouTube",
       "status": "verified_pass",
       "avatar": "https://yt3.googleusercontent.com/sZkFckHXDYNPvvOobR_gnjh9nl-1-3w2Eq5ASV3FGGEf3uQQIknolvJ9PaAOF8ZiEOSOBesilFY=s900-c-k-c0x00ffffff-no-rj",
-      "bio": "Dr. Fun Guy aka Gordon Walker. I am a PhD Biochemist with a passion for all things fungi and fermentation related.\n\nI am a scientist with a passion for science communication making educational mushroom content on Instagram, Facebook, TikTok, iNaturalist, Threads, Pinterest ,and YouTube.\n\nI have written a book “Passport to Kingdom Fungi” it’s the perfect resource for beginners and experts alike to learn about mushrooms and all the ways that fungi impact our lives.\n\nPlease consider subbing to my Patreon to help me in making more great mushroom content. You'll get access to my mushroom recipes and more exclusive content.\n\nCheck out www.fascinatedbyfungi.com for Fascinated By Fungi Merch and FAQ/Resources\n\nAll links: https://fascinatedbyfungi.me/"
+      "bio": "Dr. Fun Guy aka Gordon Walker. I am a PhD Biochemist with a passion for all things fungi and fermentation related.\n\nI am a scientist with a passion for science communication making educational mushroom content on Instagram, Facebook, TikTok, iNaturalist, Threads, Pinterest ,and YouTube.\n\nI have written a book “Passport to Kingdom Fungi” it’s the perfect resource for beginners and experts alike to learn about mushrooms and all the ways that fungi impact our lives.\n\nPlease consider subbing to my Patreon to help me in making more great mushroom content. You'll get access to my mushroom recipes and more exclusive content.\n\nCheck out www.fascinatedbyfungi.com for Fascinated By Fungi Merch and FAQ/Resources\n\nAll links: https://fascinatedbyfungi.me/",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@fascinatedbyfungi"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "bio": "Living Traditions Homestead is all about living a simple and sustainable way of life. We believe the world has gotten too “busy” and that people are missing ... [truncated in fetch]",
@@ -52949,14 +52963,26 @@
     {
       "bio": "Dr. Gordon Walker (FunGuy)\n\n🍄 👑\n\n🧬 PhD Scientist 🔬\n\nPassport to Kingdom Fungi",
       "email": "fascinatedbyfungi@gmail.com",
-      "followers": 2000000,
+      "followers": 2032020,
       "handle": "@fascinatedbyfungi",
-      "likes": 57000000,
+      "likes": 57036708,
       "link": "https://www.tiktok.com/@fascinatedbyfungi",
       "location": "United States",
       "name": "Dr. Gordon Walker (FunGuy)",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-fascinatedbyfungi.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@fascinatedbyfungi"
+        },
+        {
+          "platform": "YouTube",
+          "handle": "@FascinatedByFungi"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "jon@mushroomnerds.ca",

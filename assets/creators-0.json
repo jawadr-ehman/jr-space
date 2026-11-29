@@ -1437,7 +1437,29 @@
       "platform": "YouTube",
       "status": "verified_pass",
       "views": 406300,
-      "email": "humphreytalkspartnerships@gmail.com"
+      "email": "humphreytalkspartnerships@gmail.com",
+      "avatar": "assets/avatars/youtube-humphrey.jpg",
+      "reels": [
+        {
+          "title": "10 Mind-Blowing Money Stats of the Average Person (2027 Edition)",
+          "url": "https://www.youtube.com/watch?v=LBO3L57D6kI",
+          "views": 252000,
+          "thumb": null
+        },
+        {
+          "title": "I am (Politely) Begging You To Start Investing in 2027",
+          "url": "https://www.youtube.com/watch?v=pdsN6vcT7to",
+          "views": 429000,
+          "thumb": null
+        },
+        {
+          "title": "9 Things You MUST Do Before 2027 (Financially)",
+          "url": "https://www.youtube.com/watch?v=leL3mVvucy0",
+          "views": 635000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-ishowspeed.jpg",
@@ -1538,7 +1560,7 @@
         {
           "title": "BLACKPINK 10TH ANNIVERSARY",
           "url": "https://www.youtube.com/watch?v=k--lCrP69hg",
-          "views": 4600000,
+          "views": 4700000,
           "thumb": null
         },
         {
@@ -2224,7 +2246,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162885602,
+      "followers": 162883916,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2246,12 +2268,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2697973628,
+      "likes": 2698027566,
       "updated": "2026-11-29"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160356004,
+      "followers": 160369916,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2265,14 +2287,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12391972207,
+      "likes": 12393880860,
       "updated": "2026-11-29"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 148413528,
+      "followers": 148464856,
       "handle": "@mrbeast",
-      "likes": 1579802384,
+      "likes": 1579961584,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -3056,15 +3078,17 @@
     },
     {
       "bio": "food science master's student\n\nrecipes, book & all links on my site!",
-      "followers": 2000000,
+      "followers": 2010721,
       "handle": "@scheckeats",
-      "likes": 83000000,
+      "likes": 82976602,
       "link": "https://www.tiktok.com/@scheckeats",
       "location": "Brooklyn, United States",
       "name": "jeremy @scheckeats",
       "niche": "food",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-scheckeats.jpg",
+      "updated": "2026-11-29"
     },
     {
       "bio": "🏆 UK’s Number One Food Reviewer\n🌍 Enq: foodreviewclub@zodiacglobal.com",
@@ -5003,7 +5027,35 @@
       "niche": "DIY",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 356800
+      "views": 356800,
+      "avatar": "assets/avatars/youtube-thesorrygirls.jpg",
+      "reels": [
+        {
+          "title": "this couple deserves a COZY bedroom sanctuary (and I actually made it happen)",
+          "url": "https://www.youtube.com/watch?v=EetbXDtNS0g",
+          "views": 256000,
+          "thumb": null
+        },
+        {
+          "title": "I gave my husband TOTAL control of this makeover...almost",
+          "url": "https://www.youtube.com/watch?v=QFt77O6VdXQ",
+          "views": 361000,
+          "thumb": null
+        },
+        {
+          "title": "I decorated my bestie's ENTIRE apartment | very renter-friendly",
+          "url": "https://www.youtube.com/watch?v=vGo3cC8EaRw",
+          "views": 470000,
+          "thumb": null
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@thesorrygirls"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "avatar": "assets/avatars/youtube-supercarblondie.jpg",
@@ -6461,14 +6513,14 @@
     },
     {
       "bio": "Your next discovery is waiting on TikTok.",
-      "followers": 97221607,
+      "followers": 97229174,
       "handle": "@tiktok",
       "hashtags": [
         "#SongsofTheSummer2026",
         "#TheVoice",
         "#spidermanmovie"
       ],
-      "likes": 470490923,
+      "likes": 470523680,
       "link": "https://www.tiktok.com/@tiktok",
       "location": "China",
       "name": "TikTok",
@@ -6789,21 +6841,21 @@
       ],
       "reels": [
         {
+          "title": "Raabta: Lambiyaan Si Judaiyaan 8K Video Song | Arijit Singh | Sushant Rajput | Kriti Sanon",
+          "url": "https://www.youtube.com/watch?v=RMtsn_HdFY0",
+          "views": 11000,
+          "thumb": null
+        },
+        {
           "title": "418 Dialogue Jukebox (Hindi) | Naveen Yerneni | Ravi Shankar | Kirtan Nadagouda | Venky GG",
           "url": "https://www.youtube.com/watch?v=0LCIG1mQi7Q",
-          "views": 103000,
+          "views": 139000,
           "thumb": null
         },
         {
           "title": "418: Devika's Accident (Dialogue) | Naveen Yerneni | Ravi Shankar | Kirtan Nadagouda | Venky GG",
           "url": "https://www.youtube.com/watch?v=rSthB75cL-w",
-          "views": 8800,
-          "thumb": null
-        },
-        {
-          "title": "418: Devika Meets The Tantrik (Dialogue) | Naveen Yerneni | Ravi Shankar| Kirtan Nadagouda| Venky GG",
-          "url": "https://www.youtube.com/watch?v=JiZSze6VMe4",
-          "views": 8900,
+          "views": 11000,
           "thumb": null
         }
       ],
@@ -6824,13 +6876,13 @@
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 71000,
+          "views": 99000,
           "thumb": null
         },
         {
           "title": "Are We There Yet? | Family Road Trip | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=auAcsvBCIN0",
-          "views": 1800000,
+          "views": 1900000,
           "thumb": null
         },
         {
@@ -6858,19 +6910,19 @@
         {
           "title": "The Unexpected Hostage | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=UuM71RGt3FY",
-          "views": 1600,
+          "views": 4200,
           "thumb": null
         },
         {
           "title": "The Chained Hostage | Crime Patrol City Crimes | Crimes By Women | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=wSNhwgxyVBs",
-          "views": 230,
+          "views": 341,
           "thumb": null
         },
         {
           "title": "The Devious Plan | Crime Patrol City Crimes | Full Episode 06 | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=JpmLREX-9F4",
-          "views": 266,
+          "views": 413,
           "thumb": null
         }
       ],
@@ -6889,19 +6941,19 @@
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 413000,
+          "views": 536000,
           "thumb": null
         },
         {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 168000,
+          "views": 178000,
           "thumb": null
         },
         {
           "title": "Magic Giant Vacuum Adventure for kids",
           "url": "https://www.youtube.com/watch?v=oO2mcphaBS4",
-          "views": 3500000,
+          "views": 3800000,
           "thumb": null
         }
       ],
@@ -6928,7 +6980,7 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 2900000,
+          "views": 3100000,
           "thumb": null
         },
         {
@@ -6964,19 +7016,19 @@
         {
           "title": "Kids Find a Secret Treehouse!",
           "url": "https://www.youtube.com/watch?v=Fp4Y5ahegg8",
-          "views": 438000,
+          "views": 456000,
           "thumb": null
         },
         {
           "title": "Kids Pretend to Be Adults! Fun Stories for Kids",
           "url": "https://www.youtube.com/watch?v=OJQdsSy1v2Y",
-          "views": 729000,
+          "views": 766000,
           "thumb": null
         },
         {
           "title": "Color vs. Black and White! Kids Learn to Respect Differences",
           "url": "https://www.youtube.com/watch?v=yJ8DGLldq5s",
-          "views": 739000,
+          "views": 743000,
           "thumb": null
         }
       ],

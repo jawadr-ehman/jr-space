@@ -61411,7 +61411,14 @@
       "link": "https://www.instagram.com/darcymcqueeny/",
       "name": "Darcy",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@darcymcqueenyyy"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 0,

@@ -10506,7 +10506,14 @@
       "link": "https://www.instagram.com/absolutelylisaofficial",
       "name": "👉",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@absolutely.lisa"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "teamsawalha@jet-hq.com",
