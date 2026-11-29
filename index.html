@@ -878,7 +878,7 @@
     <div class="land-groups">
       <div class="land-group"><span class="tag g1">Free forever</span><span class="item">Email finder</span><span class="dot">&middot;</span><span class="item">Lists &amp; CRM</span><span class="dot">&middot;</span><span class="item">CSV export</span></div>
       <div class="land-group"><span class="tag g2">Most popular</span><span class="item">AI Search</span><span class="dot">&middot;</span><span class="item">Similar creators</span><span class="dot">&middot;</span><span class="item">Tracking</span></div>
-      <div class="land-group"><span class="tag g3">Just added</span><span class="item">Cloud accounts</span><span class="dot">&middot;</span><span class="item">Median views</span><span class="dot">&middot;</span><span class="item">Topic match modes</span></div>
+      <div class="land-group"><span class="tag g3">Just added</span><span class="item">Cloud accounts</span><span class="dot">&middot;</span><span class="item">Average views</span><span class="dot">&middot;</span><span class="item">Topic match modes</span></div>
     </div>
   </section>
   <section class="land-sec" id="landPlatform">
@@ -903,7 +903,7 @@
         </div>
         <div class="land-kv3">
           <div class="cell"><div class="k">Followers</div><div class="v">525M</div></div>
-          <div class="cell"><div class="k">Median views</div><div class="v">108M</div></div>
+          <div class="cell"><div class="k">Average views</div><div class="v">82M</div></div>
           <div class="cell"><div class="k">Latest videos</div><div class="v">3</div></div>
         </div>
         <div style="font-weight:800;color:#111;margin:14px 0 8px">Business email</div>
@@ -1007,7 +1007,7 @@
       <div>
         <h2>How engagement rate is calculated</h2>
         <p class="land-lead" style="margin-bottom:14px">Take the likes and comments a creator&rsquo;s recent posts earn, divide by their followers, and multiply by 100. That percentage is the share of the audience that actually reacts, the number brands check before they pay anyone.</p>
-        <p class="land-lead" style="margin-bottom:14px">Two habits make the number trustworthy. Use the <b>median</b> post rather than the average when you can. One viral post can drag a mean up and make an ordinary account look exceptional. And use <b>recent</b> posts: the last few weeks say far more about a creator today than their best month last year.</p>
+        <p class="land-lead" style="margin-bottom:14px">Two habits make the number trustworthy. Use the <b>average</b> of the latest posts rather than any single post: one viral video or one flop on its own never tells the whole story. And use <b>recent</b> posts: the last few weeks say far more about a creator today than their best month last year.</p>
         <p class="land-lead">Worked example: a creator with 100,000 followers whose typical post earns 5,000 likes and 200 comments sits at 5.20%, a strong rate for an account that size. Try it in the calculator above.</p>
       </div>
       <div>
@@ -1115,7 +1115,7 @@
       <div class="land-acc-item"><button class="land-acc-q" type="button">Will I find the creators I&rsquo;m looking for?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>JR Space searches creators across 8 platforms by topic, platform and numbers. If a creator is in the database, the search finds them, and the database grows every day.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">Where do creator emails come from?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>From the creators&rsquo; own public profiles and linked pages, the address they publish for brand work. If a creator publishes no email, the field stays blank; JR Space never guesses or generates addresses.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">How fresh is the data?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>New creators are added every day, and profiles are re-checked on a rolling basis, the biggest creators daily. Every profile shows the date its data was last refreshed.</p></div></div>
-      <div class="land-acc-item"><button class="land-acc-q" type="button">What are Median views and Topic match?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Median views is the middle value of a creator&rsquo;s recent video views, steadier than an average that one viral video can distort. Topic match controls how strictly a topic must fit: Strict checks the creator&rsquo;s niche and hashtags only, Balanced also checks bios and video titles, and Fuzzy searches everywhere.</p></div></div>
+      <div class="land-acc-item"><button class="land-acc-q" type="button">What are Average views and Topic match?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Average views is the mean of a creator&rsquo;s recent video views: the views of the latest videos added up and divided by how many there are, so it reflects the reach a creator typically gets. Topic match controls how strictly a topic must fit: Strict checks the creator&rsquo;s niche and hashtags only, Balanced also checks bios and video titles, and Fuzzy searches everywhere.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">Can I see a creator&rsquo;s accounts on other platforms?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Yes. When the same creator is in the database on another platform, their profile shows an &ldquo;Also on&rdquo; row linking to it.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">Does JR Space show audience demographics or fake-follower scores?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Not yet. Those numbers come from platform-internal data that public profiles do not expose, and JR Space only shows figures it can stand behind, everything displayed comes from the creator&rsquo;s own public profile.</p></div></div>
       <div class="land-acc-item"><button class="land-acc-q" type="button">How do you calculate engagement rate?<span class="land-acc-ic">+</span></button><div class="land-acc-a"><p>Add a creator&rsquo;s average likes and average comments per post, divide by their followers, and multiply by 100. The free calculator on this page, and the ER Calculator inside JR Space, does it for you.</p></div></div>
@@ -2623,10 +2623,10 @@ function openDetail(c){
   if(rh) h += rh + '<div style="height:12px"></div>';
   var medRow="";
   if(c.reels && c.reels.length){
-    var vs=c.reels.map(function(r){ return (r && r.views!==null && r.views!==undefined && r.views!=="") ? Number(r.views) : NaN; }).filter(function(v){ return !isNaN(v) && v>0; }).sort(function(a,b){ return a-b; });
+    var vs=c.reels.map(function(r){ return (r && r.views!==null && r.views!==undefined && r.views!=="") ? Number(r.views) : NaN; }).filter(function(v){ return !isNaN(v) && v>0; });
     if(vs.length>=2){
-      var mv=vs.length%2 ? vs[(vs.length-1)/2] : Math.round((vs[vs.length/2-1]+vs[vs.length/2])/2);
-      medRow=row("Median views (last "+vs.length+" videos)", fmtInt(mv)+" ("+fmtNum(mv)+" compact)");
+      var mv=Math.round(vs.reduce(function(a,b){ return a+b; },0)/vs.length);
+      medRow=row("Average views (last "+vs.length+" videos)", fmtInt(mv)+" ("+fmtNum(mv)+" compact)");
     }
   }
   h += '<dl class="kv">'+
@@ -4495,7 +4495,7 @@ function erResultHTML(d){
   if(d.fallback){
     var fkv='<div class="land-kv3">'
       +'<div class="land-kv"><span>'+(d.platform==="YouTube"?"Subscribers":"Followers")+'</span><b>'+fmtInt(d.followers||0)+'</b></div>'
-      +'<div class="land-kv"><span>Median views</span><b>'+(d.median_views!=null? fmtInt(d.median_views) : "-")+'</b></div></div>';
+      +'<div class="land-kv"><span>Average views</span><b>'+(d.avg_views!=null? fmtInt(d.avg_views) : "-")+'</b></div></div>';
     var ftop="";
     if(d.top && d.top.length){
       ftop='<div class="p-head" style="margin-top:16px"><span class="p-title">Top videos on record</span></div>'+d.top.map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views" : "")+'</span></div>'; }).join("");
@@ -4505,9 +4505,9 @@ function erResultHTML(d){
   }
   var kv='<div class="land-kv3">'
     +'<div class="land-kv"><span>'+(d.platform==="YouTube"?"Subscribers":"Followers")+'</span><b>'+fmtInt(d.followers||0)+'</b></div>'
-    +'<div class="land-kv"><span>Median likes</span><b>'+(d.median_likes!=null? fmtInt(d.median_likes) : "-")+'</b></div>'
-    +'<div class="land-kv"><span>Median comments</span><b>'+(d.median_comments!=null? fmtInt(d.median_comments) : "-")+'</b></div>'
-    +'<div class="land-kv"><span>Median views</span><b>'+(d.median_views!=null? fmtInt(d.median_views) : "-")+'</b></div></div>';
+    +'<div class="land-kv"><span>Average likes</span><b>'+(d.avg_likes!=null? fmtInt(d.avg_likes) : "-")+'</b></div>'
+    +'<div class="land-kv"><span>Average comments</span><b>'+(d.avg_comments!=null? fmtInt(d.avg_comments) : "-")+'</b></div>'
+    +'<div class="land-kv"><span>Average views</span><b>'+(d.avg_views!=null? fmtInt(d.avg_views) : "-")+'</b></div></div>';
   var erBlock= d.er!=null
     ? '<div class="calc-out" style="margin-top:14px"><div class="big">'+Number(d.er).toFixed(2)+'%</div><div><div class="band">'+esc(erBand(d.er))+'</div><div class="sub">Engagement rate · '+esc(d.platform)+'</div></div><div class="note">'+esc(d.er_basis||"")+'</div></div>'
     : '<div class="check-err" style="margin-top:14px">'+esc(d.er_basis||"")+'</div>';
@@ -4531,7 +4531,7 @@ function erFallbackLookup(platform, username){
     for(var i=0;i<list.length;i++){
       if(list[i].p===platform && list[i].h===h){
         var r=list[i];
-        return { ok:true, fallback:true, platform:platform, username:String(username).replace(/^@/,""), name:r.n||username, followers:r.f, median_views:r.mv, top:r.top||[], source_url:r.u||"#", updated:r.upd||"" };
+        return { ok:true, fallback:true, platform:platform, username:String(username).replace(/^@/,""), name:r.n||username, followers:r.f, avg_views:r.mv, top:r.top||[], source_url:r.u||"#", updated:r.upd||"" };
       }
     }
     return null;
@@ -4592,9 +4592,9 @@ function calcViewsUpdate(){
 });
 function acAfterLookup(d){
   document.getElementById("calcFol").value=d.followers||"";
-  document.getElementById("calcLikes").value=(d.median_likes!=null? d.median_likes : "");
-  document.getElementById("calcCom").value=(d.median_comments!=null? d.median_comments : "");
-  calcPicked={ _avgViews: d.median_views||0, _n: d.posts_checked|| (d.top? d.top.length:0) };
+  document.getElementById("calcLikes").value=(d.avg_likes!=null? d.avg_likes : "");
+  document.getElementById("calcCom").value=(d.avg_comments!=null? d.avg_comments : "");
+  calcPicked={ _avgViews: d.avg_views||0, _n: d.posts_checked|| (d.top? d.top.length:0) };
   document.getElementById("calcSrc").textContent= d.fallback? ("From JR Space's records for "+(d.name||d.username)+", the live check did not answer this time.") : ("Live from "+(d.name||d.username)+"'s public "+d.platform+" profile, "+(d.er_basis||""));
   var tv=document.getElementById("calcTopVideos");
   if(tv){
