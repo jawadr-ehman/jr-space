@@ -1252,7 +1252,15 @@
       "location": "United Kingdom",
       "name": "Mulligan",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mulliganbrothers.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@dj_shipley85"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "info@forexvillapro.com",
@@ -2148,7 +2156,9 @@
       "location": "United States",
       "name": "TradingLab",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tradinglabofficial.jpg",
+      "updated": "2026-11-29"
     },
     {
       "email": "benedict@finanzfokus.blog",
@@ -10878,7 +10888,14 @@
       "handle": "@niche-pursuits",
       "link": "https://youtube.com/@niche-pursuits",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@iamkhalidfarhan"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "followers": 9000,

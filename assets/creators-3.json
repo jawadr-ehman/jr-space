@@ -59646,7 +59646,14 @@
       "link": "https://www.instagram.com/myriamestrella8/",
       "name": "Myriam",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@myriamestrella8"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "allietassano@gmail.com",
@@ -62004,7 +62011,14 @@
       "link": "https://www.instagram.com/madeleineabeid/",
       "name": "madeleine",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@madeleineabeid"
+        }
+      ],
+      "updated": "2026-11-29"
     },
     {
       "email": "teamfit@yoofgroup.com",
