@@ -4997,12 +4997,12 @@ function helpTrySearch(text){
     helpAdd("bot","Tell me a keyword or a niche and I will search the JR Space database for matching creators, for example: fitness, travel, skincare or gaming.");
     return true;
   }
-  if(typeof CREATORS_DB==="undefined" || !CREATORS_DB || !CREATORS_DB.length){
+  if(typeof CREATORS==="undefined" || !CREATORS || !CREATORS.length){
     helpAdd("bot","The creator database is still loading. Give it a few seconds and ask again, or use the search box in Discover.");
     return true;
   }
   var words=topic.split(" ").filter(Boolean);
-  var hits=CREATORS_DB.filter(function(c){
+  var hits=CREATORS.filter(function(c){
     var hay=helpMatchWords(c);
     return words.every(function(w){ return hay.indexOf(w)>-1; });
   }).sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
