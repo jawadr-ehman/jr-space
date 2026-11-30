@@ -55,8 +55,6 @@
   .side-btn:hover{background:var(--surface2);color:var(--ink)}
   .side-btn svg{transition:transform .15s}
   .side-btn:hover svg{transform:scale(1.1)}
-  .side-btn.aihelp-btn{background:linear-gradient(135deg,var(--accent),#6d28d9);color:#fff;box-shadow:0 6px 16px rgba(37,99,235,.35)}
-  .side-btn.aihelp-btn:hover{background:linear-gradient(135deg,var(--accent-dark),#5b21b6);color:#fff}
   .side-btn.active{background:var(--accent-soft);color:var(--accent-dark)}
   .side-btn .cnt{position:absolute;top:4px;right:6px;background:var(--accent);color:#fff;font-size:10px;font-weight:800;border-radius:999px;min-width:17px;height:17px;display:flex;align-items:center;justify-content:center;padding:0 4px}
   .side-foot{margin-top:auto;font-size:10px;font-weight:800;color:var(--accent-dark);background:var(--accent-soft);border-radius:999px;text-align:center;padding:6px 4px;line-height:1.3}
@@ -610,16 +608,6 @@
   .excl-box h3{font-size:16px;margin-bottom:2px}
 
   /* ===== AI Help chat ===== */
-  .aihelp-sheet{max-width:440px}
-  .aihelp-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-  .aihelp-head h3{font-size:21px}
-  .aihelp-msgs{display:flex;flex-direction:column;gap:8px;margin:16px 0;max-height:420px;overflow:auto;padding-right:4px}
-  .aihelp-msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.5;white-space:pre-line}
-  .aihelp-msg.bot{background:var(--surface2);border:1px solid var(--line);align-self:flex-start}
-  .aihelp-msg.user{background:var(--accent);color:#fff;align-self:flex-end}
-  .aihelp-form{display:flex;gap:8px}
-  .aihelp-form input{flex:1;min-width:0;font-size:14.5px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:0}
-  .aihelp-form input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 
 
   /* ---------- Landing page (shown when logged out) ---------- */
@@ -1240,10 +1228,6 @@
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 4.9"/><path d="M3.5 12l1.2 1.2L7 10.9"/><path d="M3.5 18l1.2 1.2L7 16.9"/></svg>
       <span>Tasks</span>
       <span class="cnt" id="sideTaskCount" hidden>0</span>
-    </button>
-    <button class="side-btn aihelp-btn" type="button" id="navAiHelp">
-      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.4 2.1.9-2.1.9-.9 2.4-.9-2.4-2.1-.9 2.1-.9.9-2.4z"/></svg>
-      <span>AI Help</span>
     </button>
     <button class="side-btn" type="button" id="navSettings">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19 12a7 7 0 0 0-.14-1.4l2-1.55-2-3.46-2.36.95A7 7 0 0 0 14.1 5.1L13.7 2.6h-3.4l-.4 2.5a7 7 0 0 0-2.4 1.44l-2.36-.95-2 3.46 2 1.55a7 7 0 0 0 0 2.8l-2 1.55 2 3.46 2.36-.95a7 7 0 0 0 2.4 1.44l.4 2.5h3.4l.4-2.5a7 7 0 0 0 2.4-1.44l2.36.95 2-3.46-2-1.55c.1-.45.14-.92.14-1.4z"/></svg>
@@ -1920,22 +1904,6 @@
     </form>
     <p class="auth-note">Email sign-up and login are real JR Space accounts, your lists, campaigns and settings are saved to your account and follow you across devices. The Google/GitHub/Apple buttons above are still browser-only shortcuts that save a name and email in this browser. Forgot your password? Use the reset link above.</p>
     <button class="btn2" type="button" id="authClose" style="width:100%;margin-top:10px">Close</button>
-  </div>
-</div>
-
-<div class="overlay" id="aiHelpOverlay" role="dialog" aria-modal="true" aria-label="AI Help">
-  <div class="sheet aihelp-sheet" id="aiHelpSheet">
-    <div class="aihelp-head">
-      <div>
-        <h3>AI Help</h3>
-      </div>
-      <button class="btn2" type="button" id="aiHelpClose">Close</button>
-    </div>
-    <div class="aihelp-msgs" id="aiHelpMsgs"></div>
-    <form class="aihelp-form" id="aiHelpForm">
-      <input id="aiHelpInput" type="text" placeholder="Type your question…" autocomplete="off" />
-      <button class="btn2 solid" type="submit">Send</button>
-    </form>
   </div>
 </div>
 
@@ -3420,25 +3388,7 @@ document.getElementById("navSaved").addEventListener("click", function(){ showVi
 document.getElementById("navSettings").addEventListener("click", function(){ showView("settings"); window.scrollTo({top:0, behavior:"smooth"}); });
 
 /* ===== AI Help chat, built-in helper, no server, nothing sent anywhere ===== */
-var AIHELP_FAQ=[
- {k:["search","find","hashtag","topic","keyword","discover"],a:"To find creators, use the AI Search tab or the simple search box at the top of Discover. Type any topic, a #hashtag, a name, @handle, city or email. Use the left filters to narrow by platform, followers, views, engagement, location or status, then press Search."},
- {k:["filter","followers","views","engagement","location","status","platform"],a:"Filters live in the left panel on Discover: pick a platform, type a topic, set free From–To numbers for Followers, Views, Likes or Engagement %, choose a country and a status. Press Search to apply, or Clear filters to reset everything."},
- {k:["list","save"],a:"To save a creator, open their profile and press 'Save to list', or use 'Save to list' on a table row. Lists live under Saved Lists in the sidebar. A creator can only appear once in a list, duplicates are blocked automatically."},
- {k:["campaign"],a:"Campaigns live under Campaigns in the sidebar. Add creators to a campaign, set its status, and keep notes per creator. Campaign performance cards and CSV export are on the Campaigns page."},
- {k:["login","log in","sign in","password","account","log out"],a:"Email sign-up and login are real JR Space accounts: your lists, campaigns and settings are saved to your account and follow you across devices. The Google/GitHub/Apple buttons are still browser-only shortcuts. If you forget your password, use the reset link on the login screen."},
- {k:["export","csv","download"],a:"Use the CSV button in the filter panel to export the creators currently shown. Exports are unlimited and free."},
- {k:["track","tracked"],a:"Press 'Track' on a creator row to watch them. Tracked creators live under Tracked in the sidebar."},
- {k:["verif"],a:"'Verified pass' means the creator's profile was checked against their live profile. 'Unverified' means not checked yet, the profile is still shown, with missing details left blank, never invented."},
- {k:["email","outreach","contact"],a:"If a creator has a public email, it shows on their profile and in the table. Use it for outreach, or draft a message from the creator's profile, JR Space only uses emails the creator published themselves."},
- {k:["platform","instagram","tiktok","youtube","facebook","threads","twitch","linkedin"],a:"JR Space covers 8 platforms: Instagram, TikTok, YouTube, X, Twitch, LinkedIn, Threads and Facebook. Pick one in the platform tabs on the left of Discover, or 'All' for every platform."}
-];
-function aiHelpAnswer(q){ var t=(" "+q.toLowerCase()+" "); for(var i=0;i<AIHELP_FAQ.length;i++){ var f=AIHELP_FAQ[i]; for(var j=0;j<f.k.length;j++){ if(t.indexOf(f.k[j])!==-1) return f.a; } } return "I can help with searching, filters, lists, campaigns, login, tracking and exports. Try rephrasing, for example 'How do I save a creator to a list?'"; }
-function aiHelpAdd(role,text){ var m=document.getElementById("aiHelpMsgs"); if(!m) return; var d=document.createElement("div"); d.className="aihelp-msg "+role; d.textContent=text; m.appendChild(d); m.scrollTop=m.scrollHeight; }
-function aiHelpAsk(q){ if(!q) return; aiHelpAdd("user",q); setTimeout(function(){ aiHelpAdd("bot",aiHelpAnswer(q)); },250); }
-document.getElementById("navAiHelp").addEventListener("click",function(){ document.getElementById("aiHelpOverlay").classList.add("show"); var m=document.getElementById("aiHelpMsgs"); if(m && !m.children.length){ aiHelpAdd("bot","Hi! I'm JR Space's built-in helper. Ask me how to search, filter, save creators, run a campaign, or fix a login."); } });
-document.getElementById("aiHelpClose").addEventListener("click",function(){ document.getElementById("aiHelpOverlay").classList.remove("show"); });
-document.getElementById("aiHelpOverlay").addEventListener("click",function(e){ if(e.target===this) this.classList.remove("show"); });
-document.getElementById("aiHelpForm").addEventListener("submit",function(e){ e.preventDefault(); var inp=document.getElementById("aiHelpInput"); var q=inp.value.trim(); inp.value=""; aiHelpAsk(q); });
+
 
 
 
