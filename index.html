@@ -1236,6 +1236,11 @@
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5V12c0 1.66 3.58 3 8 3s8-1.34 8-3V5.5"/><path d="M4 12v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V12"/></svg>
       <span>Enrich</span>
     </button>
+        <button class="side-btn" type="button" id="navTasks">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 4.9"/><path d="M3.5 12l1.2 1.2L7 10.9"/><path d="M3.5 18l1.2 1.2L7 16.9"/></svg>
+      <span>Tasks</span>
+      <span class="cnt" id="sideTaskCount" hidden>0</span>
+    </button>
     <button class="side-btn aihelp-btn" type="button" id="navAiHelp">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.4 2.1.9-2.1.9-.9 2.4-.9-2.4-2.1-.9 2.1-.9.9-2.4z"/></svg>
       <span>AI Help</span>
@@ -1301,6 +1306,15 @@
       <h3>Recommended for you</h3>
       <p class="mode-note" style="margin:0 0 8px">Picked from the niches and locations of the creators you have saved, real matches from the database only.</p>
       <div id="dashRecommended"></div>
+    </div>
+    <div class="dash-col" style="margin-top:20px">
+      <h3>Suggested leads</h3>
+      <p class="mode-note" style="margin:0 0 8px">Biggest creators with a public email who are not in any of your lists yet, ready to contact.</p>
+      <div class="rows" id="dashSuggested"></div>
+    </div>
+    <div class="dash-col" style="margin-top:20px">
+      <h3>Your tasks</h3>
+      <div id="dashTasks"></div>
     </div>
   </section>
 
@@ -1734,6 +1748,23 @@
     <div hidden>
       <select id="enLivePlat"><option>TikTok</option><option>YouTube</option><option>Instagram</option></select>
       <input id="enLiveUser" type="text" />
+    </div>
+  </section>
+
+    <section class="panel-wrap" id="tasksView" hidden aria-label="Tasks">
+    <div class="panel-head">
+      <h2>Tasks</h2>
+      <p>Your follow-ups in one place. Add a task, link it to a creator when it helps, and tick it off when it is done. Tasks save with your account.</p>
+    </div>
+    <div class="land-panel">
+      <div class="p-head"><span class="p-title">Add a task</span><span class="land-src">Due dates are optional, overdue tasks are marked</span></div>
+      <div class="check-row">
+        <input id="tkText" type="text" placeholder="What needs doing?" autocomplete="off" />
+        <input id="tkCreator" type="text" placeholder="@creator (optional)" autocomplete="off" style="flex:0 1 200px" />
+        <input id="tkDue" type="date" style="flex:0 1 175px;font:inherit;font-size:14.5px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111" />
+        <button class="btn" type="button" id="tkAdd">Add task</button>
+      </div>
+      <div id="tkList"></div>
     </div>
   </section>
 
@@ -3069,9 +3100,9 @@ document.getElementById("sharedExitBtn").addEventListener("click", function(){
 document.getElementById("listEmailsBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
 function showView(which){
   document.body.classList.toggle("discover-on", which==="discover");
-  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView"};
+  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView", tasks:"tasksView"};
   Object.keys(views).forEach(function(k){ var el=document.getElementById(views[k]); if(el) el.hidden = k!==which; });
-  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich"};
+  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich", tasks:"navTasks"};
   Object.keys(navMap).forEach(function(k){ var b=document.getElementById(navMap[k]); if(b) b.classList.toggle("active", k===which); });
   if(which==="lists") renderListCards();
   if(which==="dashboard") renderDashboard();
@@ -3080,6 +3111,7 @@ function showView(which){
   if(which==="saved") renderSavedView();
   if(which==="settings") renderSettingsForm();
   if(which==="enrich") renderEnrich();
+  if(which==="tasks") renderTasks();
 }
 /* ---------- Quick chips / actions ---------- */
 function resetAll(keepChip){
@@ -3642,6 +3674,8 @@ function renderDashboard(){
     rv.innerHTML='<div class="dash-empty">No saved creators yet, use \u201CSave to list\u201D on any creator in Discover.</div>';
   }
   renderRecommended();
+  renderSuggestedLeads();
+  renderDashTasks();
   renderNewDiscoveries();
   renderFreshRefresh();
 }
@@ -4972,6 +5006,7 @@ function enRunHealth(){
     +bar("Has a public email", withEmail)+bar("Has a location", withLoc)+bar("Has a profile photo", withAv)+bar("Has a bio", withBio)+bar("Data refreshed in the last 30 days", fresh)
     +'<p class="land-src" style="margin-top:12px">The score is a simple completeness check of this list against the JR Space database. Missing fields fill in over time through the daily backfill.</p></div>';
 }
+function enToday(){ var d=new Date(); var m=String(d.getMonth()+1); if(m.length<2) m="0"+m; var day=String(d.getDate()); if(day.length<2) day="0"+day; return d.getFullYear()+"-"+m+"-"+day; }
 function enAlertsLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_enrich_alerts_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
 function enAlertsSave(a){ try{ localStorage.setItem("jrs_enrich_alerts_v1", JSON.stringify(a)); }catch(e){} }
 function enAlertCount(q, platform){
@@ -5005,7 +5040,7 @@ function enAddAlert(){
   if(!q){ toast("Type a keyword first"); return; }
   if(!CREATORS.length){ loadCreatorData(); toast("The database is loading, try again in a few seconds"); return; }
   var arr=enAlertsLoad();
-  var today=new Date().toISOString().slice(0,10);
+  var today=enToday();
   arr.unshift({q:q, platform:platform, count:enAlertCount(q, platform), since:today});
   enAlertsSave(arr.slice(0,20));
   document.getElementById("enAlertQ").value="";
@@ -5021,7 +5056,7 @@ document.getElementById("enrichView").addEventListener("click", function(e){
     if(isNaN(idx) || !arr[idx]) return;
     if(t.hasAttribute("data-en-alert-seen")){
       arr[idx].count=enAlertCount(arr[idx].q, arr[idx].platform);
-      arr[idx].since=new Date().toISOString().slice(0,10);
+      arr[idx].since=enToday();
     } else { arr.splice(idx,1); }
     enAlertsSave(arr);
     enRenderAlerts();
@@ -5049,6 +5084,89 @@ document.getElementById("enBulkCsv").addEventListener("click", enBulkExport);
 document.getElementById("enBulkAdd").addEventListener("click", enBulkAdd);
 document.getElementById("enHealthGo").addEventListener("click", enRunHealth);
 document.getElementById("enAlertAdd").addEventListener("click", enAddAlert);
+/* ---------- Tasks + dashboard Suggested leads (Apollo Phase 2) ---------- */
+document.getElementById("navTasks").addEventListener("click", function(){ showView("tasks"); });
+function tkLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_tasks_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
+function tkSave(a){ try{ localStorage.setItem("jrs_tasks_v1", JSON.stringify(a)); }catch(e){} tkUpdateBadge(); }
+function tkUpdateBadge(){ var b=document.getElementById("sideTaskCount"); if(!b) return; var n=tkLoad().filter(function(t){ return !t.done; }).length; b.hidden=(n===0); b.textContent=n; }
+function tkAdd(){
+  var text=document.getElementById("tkText").value.trim();
+  if(!text){ toast("Type the task first"); return; }
+  var creator=document.getElementById("tkCreator").value.trim();
+  var due=document.getElementById("tkDue").value||"";
+  var arr=tkLoad();
+  arr.unshift({id:"tk-"+Date.now(), text:text, creator:creator, due:due, done:false, at:enToday()});
+  tkSave(arr);
+  document.getElementById("tkText").value=""; document.getElementById("tkCreator").value=""; document.getElementById("tkDue").value="";
+  renderTasks(); renderDashTasks();
+  toast("Task added");
+}
+function renderTasks(){
+  var box=document.getElementById("tkList"); if(!box) return;
+  var arr=tkLoad();
+  tkUpdateBadge();
+  if(!arr.length){ box.innerHTML='<p class="land-src" style="margin-top:12px">No tasks yet. Add your first follow-up above.</p>'; return; }
+  var today=enToday();
+  box.innerHTML=arr.map(function(t, idx){
+    var overdue=t.due && !t.done && t.due<today;
+    var h='<div class="en-alert-row">';
+    h+='<input type="checkbox" data-tk-toggle="'+idx+'" '+(t.done? "checked":"")+' style="width:18px;height:18px;cursor:pointer" />';
+    h+='<span style="flex:1;min-width:180px;'+(t.done? "text-decoration:line-through;color:#7a879c":"")+'">'+esc(t.text)+'</span>';
+    if(t.creator) h+='<button class="help-chip" type="button" data-tk-creator="'+esc(t.creator)+'">'+esc(t.creator)+'</button>';
+    if(t.due) h+='<span class="en-badge '+(overdue? "warn":"none")+'">'+(overdue? "Overdue, ":"Due, ")+esc(t.due)+'</span>';
+    h+='<button class="mini" type="button" data-tk-del="'+idx+'">Delete</button>';
+    h+='</div>';
+    return h;
+  }).join("");
+}
+function renderDashTasks(){
+  var box=document.getElementById("dashTasks"); if(!box) return;
+  var open=tkLoad().filter(function(t){ return !t.done; });
+  open.sort(function(a,b){ if(a.due && b.due) return a.due<b.due? -1:1; if(a.due) return -1; if(b.due) return 1; return 0; });
+  if(!open.length){ box.innerHTML='<div class="dash-empty">No open tasks. Add follow-ups in Tasks from the sidebar.</div>'; return; }
+  var today=enToday();
+  box.innerHTML=open.slice(0,5).map(function(t){
+    var overdue=t.due && t.due<today;
+    return '<div class="en-alert-row"><span style="flex:1;min-width:160px">'+esc(t.text)+'</span>'+(t.creator? '<span class="en-sub">'+esc(t.creator)+'</span>':"")+(t.due? '<span class="en-badge '+(overdue? "warn":"none")+'">'+(overdue? "Overdue, ":"Due, ")+esc(t.due)+'</span>':"")+'</div>';
+  }).join("")+'<div style="margin-top:10px"><button class="btn2" type="button" id="dashTasksOpen">Open Tasks</button></div>';
+  var b=document.getElementById("dashTasksOpen");
+  if(b) b.addEventListener("click", function(){ showView("tasks"); });
+}
+function renderSuggestedLeads(){
+  var box=document.getElementById("dashSuggested"); if(!box) return;
+  if(!DATA_READY){ box.innerHTML='<div class="dash-empty">Loading the creator database, suggested leads will appear here in a moment.</div>'; return; }
+  var inLists={};
+  savedLists.forEach(function(l){ l.keys.forEach(function(k){ inLists[k]=1; }); });
+  var pool=CREATORS.filter(function(c){ return c.email && c.followers && !inLists[creatorKey(c)] && !isExcluded(c); })
+    .sort(function(a,b){ return (b.followers||0)-(a.followers||0); }).slice(0,6);
+  if(!pool.length){ box.innerHTML='<div class="dash-empty">No new leads to suggest right now.</div>'; return; }
+  box.innerHTML=pool.map(function(c,i){ return rowHTML(c,i); }).join("");
+  wireCardGrid(box, pool);
+}
+document.getElementById("tasksView").addEventListener("click", function(e){
+  var t=(e.target && e.target.closest)? e.target.closest("[data-tk-del],[data-tk-creator]") : null;
+  if(!t) return;
+  if(t.hasAttribute("data-tk-del")){
+    var arr=tkLoad(); var idx=parseInt(t.getAttribute("data-tk-del"),10);
+    if(!isNaN(idx) && arr[idx]){ arr.splice(idx,1); tkSave(arr); renderTasks(); renderDashTasks(); }
+    return;
+  }
+  if(t.hasAttribute("data-tk-creator")){
+    var h=t.getAttribute("data-tk-creator");
+    var p=enParseInput(h);
+    if(p){ var m=enFindMatches(p, "Auto"); if(m.length) openDetail(m[0]); else toast(h+" is not in the database yet"); }
+  }
+});
+document.getElementById("tasksView").addEventListener("change", function(e){
+  var t=e.target;
+  if(!t || !t.hasAttribute || !t.hasAttribute("data-tk-toggle")) return;
+  var arr=tkLoad(); var idx=parseInt(t.getAttribute("data-tk-toggle"),10);
+  if(!isNaN(idx) && arr[idx]){ arr[idx].done=!!t.checked; tkSave(arr); renderTasks(); renderDashTasks(); }
+});
+document.getElementById("tkAdd").addEventListener("click", tkAdd);
+document.getElementById("tkText").addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); tkAdd(); } });
+tkUpdateBadge();
+
 
 var calcPicked=null;
 function calcViewsUpdate(){
@@ -5195,7 +5313,7 @@ var sb=null;
 try{ if(window.supabase && window.supabase.createClient) sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON); }catch(e){ sb=null; }
 var cloudUser=null;
 var cloudApplying=false;
-var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_enrich_v1","jrs_enrich_alerts_v1"];
+var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_enrich_v1","jrs_enrich_alerts_v1","jrs_tasks_v1"];
 function cloudBlob(){
   var b={};
   CLOUD_KEYS.forEach(function(k){ try{ var v=localStorage.getItem(k); if(v!==null) b[k]=v; }catch(e){} });
