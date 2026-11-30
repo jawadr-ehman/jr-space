@@ -1236,7 +1236,11 @@
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5V12c0 1.66 3.58 3 8 3s8-1.34 8-3V5.5"/><path d="M4 12v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V12"/></svg>
       <span>Enrich</span>
     </button>
-        <button class="side-btn" type="button" id="navTasks">
+            <button class="side-btn" type="button" id="navAnalytics">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+      <span>Analytics</span>
+    </button>
+    <button class="side-btn" type="button" id="navTasks">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 4.9"/><path d="M3.5 12l1.2 1.2L7 10.9"/><path d="M3.5 18l1.2 1.2L7 16.9"/></svg>
       <span>Tasks</span>
       <span class="cnt" id="sideTaskCount" hidden>0</span>
@@ -1765,6 +1769,27 @@
         <button class="btn" type="button" id="tkAdd">Add task</button>
       </div>
       <div id="tkList"></div>
+    </div>
+  </section>
+
+    <section class="panel-wrap" id="analyticsView" hidden aria-label="Analytics">
+    <div class="panel-head">
+      <h2>Analytics</h2>
+      <p>The database and your work in JR Space, in numbers. Everything below is counted from the real data and your account.</p>
+    </div>
+    <div class="dash-tiles" id="anTiles"></div>
+    <div class="dash-col" style="margin-top:20px">
+      <h3>Creators by platform</h3>
+      <div id="anPlatforms"></div>
+    </div>
+    <div class="dash-col" style="margin-top:20px">
+      <h3>Data coverage</h3>
+      <p class="mode-note" style="margin:0 0 8px">How much of the database carries each kind of information. The daily refresh keeps filling these in.</p>
+      <div id="anCoverage"></div>
+    </div>
+    <div class="dash-col" style="margin-top:20px">
+      <h3>Your activity</h3>
+      <div class="dash-tiles" id="anActivity"></div>
     </div>
   </section>
 
@@ -3100,9 +3125,9 @@ document.getElementById("sharedExitBtn").addEventListener("click", function(){
 document.getElementById("listEmailsBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
 function showView(which){
   document.body.classList.toggle("discover-on", which==="discover");
-  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView", tasks:"tasksView"};
+  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView", tasks:"tasksView", analytics:"analyticsView"};
   Object.keys(views).forEach(function(k){ var el=document.getElementById(views[k]); if(el) el.hidden = k!==which; });
-  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich", tasks:"navTasks"};
+  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich", tasks:"navTasks", analytics:"navAnalytics"};
   Object.keys(navMap).forEach(function(k){ var b=document.getElementById(navMap[k]); if(b) b.classList.toggle("active", k===which); });
   if(which==="lists") renderListCards();
   if(which==="dashboard") renderDashboard();
@@ -3112,6 +3137,7 @@ function showView(which){
   if(which==="settings") renderSettingsForm();
   if(which==="enrich") renderEnrich();
   if(which==="tasks") renderTasks();
+  if(which==="analytics") renderAnalytics();
 }
 /* ---------- Quick chips / actions ---------- */
 function resetAll(keepChip){
@@ -5166,6 +5192,45 @@ document.getElementById("tasksView").addEventListener("change", function(e){
 document.getElementById("tkAdd").addEventListener("click", tkAdd);
 document.getElementById("tkText").addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); tkAdd(); } });
 tkUpdateBadge();
+/* ---------- Analytics (Apollo Phase 3) ---------- */
+document.getElementById("navAnalytics").addEventListener("click", function(){ showView("analytics"); });
+function anPct(n, d){ return d? Math.round(n*1000/d)/10 : 0; }
+function renderAnalytics(){
+  var tiles=document.getElementById("anTiles"); if(!tiles) return;
+  var pBox=document.getElementById("anPlatforms"), cBox=document.getElementById("anCoverage"), aBox=document.getElementById("anActivity");
+  if(!DATA_READY){
+    tiles.innerHTML='<div class="dash-empty">Loading the creator database, analytics will appear here in a moment.</div>';
+    if(pBox) pBox.innerHTML=""; if(cBox) cBox.innerHTML=""; if(aBox) aBox.innerHTML="";
+    return;
+  }
+  var total=CREATORS.length;
+  var withEmail=0, withLoc=0, withAvatar=0, withBio=0;
+  var byPlat={};
+  CREATORS.forEach(function(c){
+    if(c.email) withEmail++;
+    if(c.location) withLoc++;
+    if(c.avatar) withAvatar++;
+    if(c.bio) withBio++;
+    var p=c.platform||"Other"; byPlat[p]=(byPlat[p]||0)+1;
+  });
+  tiles.innerHTML=[["Creators in the database", fmtInt(total)],["With a public email", fmtInt(withEmail)+" ("+anPct(withEmail,total)+"%)"],["With a location", fmtInt(withLoc)+" ("+anPct(withLoc,total)+"%)"],["Platforms covered", Object.keys(byPlat).length]].map(function(t){ return '<div class="dash-tile"><b>'+t[1]+'</b><span>'+t[0]+'</span></div>'; }).join("");
+  var plats=Object.keys(byPlat).map(function(p){ return [p, byPlat[p]]; }).sort(function(a,b){ return b[1]-a[1]; });
+  var maxP=plats.length? plats[0][1] : 1;
+  if(pBox) pBox.innerHTML=plats.map(function(x){
+    return '<div class="en-bar-row"><span class="en-bar-label">'+esc(x[0])+'</span><span class="en-bar"><span style="width:'+Math.max(2, Math.round(x[1]*100/maxP))+'%"></span></span><span class="en-bar-num">'+fmtInt(x[1])+'</span></div>';
+  }).join("");
+  var cov=[["Public email", withEmail],["Location", withLoc],["Profile photo", withAvatar],["Bio", withBio]];
+  if(cBox) cBox.innerHTML=cov.map(function(x){
+    var pc=anPct(x[1], total);
+    return '<div class="en-bar-row"><span class="en-bar-label">'+x[0]+'</span><span class="en-bar"><span style="width:'+pc+'%"></span></span><span class="en-bar-num">'+fmtInt(x[1])+" of "+fmtInt(total)+" ("+pc+'%)</span></div>';
+  }).join("");
+  var savedTotal=0; savedLists.forEach(function(l){ savedTotal+=l.keys.length; });
+  var openTasks=tkLoad().filter(function(t){ return !t.done; }).length;
+  var enCount=0; try{ var ea=JSON.parse(localStorage.getItem("jrs_enrich_v1")||"[]"); if(Array.isArray(ea)) enCount=ea.length; }catch(e){}
+  var acts=[["My lists", savedLists.length],["Saved creators", savedTotal],["Campaigns", campaigns.length],["Searches run", statsSearches],["Tracked creators", trackedKeys.length],["Open tasks", openTasks],["Enrichments done", enCount]];
+  if(aBox) aBox.innerHTML=acts.map(function(t){ return '<div class="dash-tile"><b>'+t[1]+'</b><span>'+t[0]+'</span></div>'; }).join("");
+}
+
 
 
 var calcPicked=null;
@@ -5445,6 +5510,7 @@ showView("dashboard");
 
 /* ---------- Help assistant (answers from JR Space's own help notes) ---------- */
 var HELP_QA=[
+ {q:"What is data enrichment?",k:["enrich","enrichment","data enrichment","enrich a creator","bulk enrich","list health","creator alerts","tasks"],a:"Use the Enrich tool in the sidebar. Paste a creator @handle or a profile link and you get everything JR Space holds on them, with a live check for YouTube, TikTok and Instagram. The Bulk tab enriches many creators at once, List Health shows how complete a list is, and Alerts count new creators matching your keywords. Follow-ups live in Tasks, also in the sidebar."},
  {q:"What is JR Space?",k:["what is jr space","what does jr space do","what is this site","about jr space"],a:"JR Space is a free creator finder. It holds a database of {total} creators across 8 platforms, with their followers, niches, locations and public contact emails, so you can find the right influencers for a campaign in minutes."},
  {q:"Is JR Space free?",k:["free","price","cost","pricing","subscription","paid"],a:"Yes, JR Space is completely free. Searching, lists, the email finder, the engagement calculator and the Chrome extension all cost nothing, and there are no paid plans."},
  {q:"How do I find creators?",k:["find creators","search creators","how to search","find influencers","looking for creators"],a:"Use the search box in Discover. Type a topic, a niche, a hashtag or a name, or open Filters to narrow by platform, followers and location. The AI Search box also understands plain sentences, for example: fitness coaches in the United States with over 100K followers."},
