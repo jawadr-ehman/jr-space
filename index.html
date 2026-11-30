@@ -809,10 +809,14 @@
     .land-cards.c3{grid-template-columns:1fr}
   }
 
-  .help-fab{position:fixed;right:20px;bottom:20px;z-index:92;background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff;border:none;border-radius:999px;padding:12px 20px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:var(--shadow-lg)}
-  .help-fab:hover{filter:brightness(1.12)}
+  .help-fab{position:fixed;right:20px;bottom:20px;z-index:92;display:flex;align-items:center;gap:9px;background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff;border:none;border-radius:999px;padding:13px 22px 13px 18px;font:inherit;font-weight:800;font-size:15.5px;cursor:pointer;box-shadow:0 10px 28px rgba(35,42,107,.45);transition:transform .18s ease,box-shadow .18s ease;animation:helpPulse 2.6s ease-out infinite}
+  .help-fab svg{flex:none}
+  @keyframes helpPulse{0%{box-shadow:0 10px 28px rgba(35,42,107,.45),0 0 0 0 rgba(109,40,217,.45)}70%{box-shadow:0 10px 28px rgba(35,42,107,.45),0 0 0 14px rgba(109,40,217,0)}100%{box-shadow:0 10px 28px rgba(35,42,107,.45),0 0 0 0 rgba(109,40,217,0)}}
+  .help-fab:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(35,42,107,.5);animation:none}
+  .help-fab:active{transform:translateY(0)}
   .help-panel{position:fixed;right:20px;bottom:78px;width:min(92vw,368px);height:min(72vh,540px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);z-index:94;display:none;flex-direction:column;overflow:hidden}
-  .help-panel.open{display:flex}
+  .help-panel.open{display:flex;animation:helpIn .22s ease}
+  @keyframes helpIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
   .help-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:13px 16px;background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff}
   .help-head b{font-size:16px}
   .help-head span{display:block;font-size:12px;opacity:.88;font-weight:600;margin-top:2px}
@@ -1908,7 +1912,7 @@
 </div>
 
 <div class="toast" id="toast" hidden></div>
-<button class="help-fab" id="helpFab" type="button">?&nbsp; Help</button>
+<button class="help-fab" id="helpFab" type="button" aria-label="Open JR Space Help"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Help</span></button>
 <div class="help-panel" id="helpPanel" role="dialog" aria-label="JR Space help assistant">
   <div class="help-head"><div><b>JR Space Help</b><span>Ask about finding creators, emails, engagement and more</span></div><button class="help-close" id="helpClose" type="button" aria-label="Close help">&times;</button></div>
   <div class="help-body" id="helpBody"></div>
