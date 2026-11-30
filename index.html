@@ -5213,16 +5213,18 @@ function renderAnalytics(){
     if(c.bio) withBio++;
     var p=c.platform||"Other"; byPlat[p]=(byPlat[p]||0)+1;
   });
-  tiles.innerHTML=[["Creators in the database", fmtInt(total)],["With a public email", fmtInt(withEmail)+" ("+anPct(withEmail,total)+"%)"],["With a location", fmtInt(withLoc)+" ("+anPct(withLoc,total)+"%)"],["Platforms covered", Object.keys(byPlat).length]].map(function(t){ return '<div class="dash-tile"><b>'+t[1]+'</b><span>'+t[0]+'</span></div>'; }).join("");
+  var MAIN_PLATS=["Instagram","TikTok","YouTube","X","Twitch","LinkedIn","Threads","Facebook"];
+  var mainCount=MAIN_PLATS.filter(function(p){ return byPlat[p]; }).length;
+  tiles.innerHTML=[["Creators in the database", fmtInt(total)],["With a public email", fmtInt(withEmail)+" ("+anPct(withEmail,total)+"%)"],["With a location", fmtInt(withLoc)+" ("+anPct(withLoc,total)+"%)"],["Platforms covered", mainCount]].map(function(t){ return '<div class="dash-tile"><b>'+t[1]+'</b><span>'+t[0]+'</span></div>'; }).join("");
   var plats=Object.keys(byPlat).map(function(p){ return [p, byPlat[p]]; }).sort(function(a,b){ return b[1]-a[1]; });
   var maxP=plats.length? plats[0][1] : 1;
   if(pBox) pBox.innerHTML=plats.map(function(x){
-    return '<div class="en-bar-row"><span class="en-bar-label">'+esc(x[0])+'</span><span class="en-bar"><span style="width:'+Math.max(2, Math.round(x[1]*100/maxP))+'%"></span></span><span class="en-bar-num">'+fmtInt(x[1])+'</span></div>';
+    return '<div style="margin-top:12px"><div class="en-sub" style="display:flex;justify-content:space-between;gap:10px"><span>'+esc(x[0])+'</span><b>'+fmtInt(x[1])+'</b></div><div class="en-bar"><i style="width:'+Math.max(2, Math.round(x[1]*100/maxP))+'%"></i></div></div>';
   }).join("");
   var cov=[["Public email", withEmail],["Location", withLoc],["Profile photo", withAvatar],["Bio", withBio]];
   if(cBox) cBox.innerHTML=cov.map(function(x){
     var pc=anPct(x[1], total);
-    return '<div class="en-bar-row"><span class="en-bar-label">'+x[0]+'</span><span class="en-bar"><span style="width:'+pc+'%"></span></span><span class="en-bar-num">'+fmtInt(x[1])+" of "+fmtInt(total)+" ("+pc+'%)</span></div>';
+    return '<div style="margin-top:12px"><div class="en-sub" style="display:flex;justify-content:space-between;gap:10px"><span>'+x[0]+'</span><b>'+fmtInt(x[1])+" of "+fmtInt(total)+" ("+pc+'%)</b></div><div class="en-bar"><i style="width:'+pc+'%"></i></div></div>';
   }).join("");
   var savedTotal=0; savedLists.forEach(function(l){ savedTotal+=l.keys.length; });
   var openTasks=tkLoad().filter(function(t){ return !t.done; }).length;
