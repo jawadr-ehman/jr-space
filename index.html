@@ -834,6 +834,16 @@
   @media (max-width:640px){.help-panel{right:10px;left:10px;width:auto;bottom:74px}.help-fab{right:14px;bottom:14px}}
   .en-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
   .en-tab{border:1px solid var(--line);background:#fff;color:#20304a;border-radius:999px;padding:9px 18px;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+  .co-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+  .co-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .co-card h3{margin:0 0 2px;font-size:17px}
+  .co-badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;background:#eef2ff;color:#3b4a6b;border:1px solid var(--line);vertical-align:2px}
+  .co-meta{font-size:13.5px;color:#5a6b87;margin:3px 0}
+  .co-about{font-size:14px;color:#20304a;margin:8px 0}
+  .co-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  .co-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .co-chip{border:1px solid var(--line);background:#fff;color:#20304a;border-radius:999px;padding:7px 14px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+  .co-chip.active{background:#20304a;color:#fff}
   .en-tab.active{background:linear-gradient(120deg,#232a6b,#6d28d9);color:#fff;border-color:transparent}
   .en-card{border:1px solid var(--line);border-radius:16px;background:#fff;padding:20px;box-shadow:var(--shadow);margin-top:16px}
   .en-head{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
@@ -1225,6 +1235,10 @@
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 4.9"/><path d="M3.5 12l1.2 1.2L7 10.9"/><path d="M3.5 18l1.2 1.2L7 16.9"/></svg>
       <span>Tasks</span>
       <span class="cnt" id="sideTaskCount" hidden>0</span>
+    </button>
+    <button class="side-btn" type="button" id="navCompanies">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg>
+      <span>Companies</span>
     </button>
     <button class="side-btn" type="button" id="navSettings">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19 12a7 7 0 0 0-.14-1.4l2-1.55-2-3.46-2.36.95A7 7 0 0 0 14.1 5.1L13.7 2.6h-3.4l-.4 2.5a7 7 0 0 0-2.4 1.44l-2.36-.95-2 3.46 2 1.55a7 7 0 0 0 0 2.8l-2 1.55 2 3.46 2.36-.95a7 7 0 0 0 2.4 1.44l.4 2.5h3.4l.4-2.5a7 7 0 0 0 2.4-1.44l2.36.95 2-3.46-2-1.55c.1-.45.14-.92.14-1.4z"/></svg>
@@ -1746,6 +1760,39 @@
         <button class="btn" type="button" id="tkAdd">Add task</button>
       </div>
       <div id="tkList"></div>
+    </div>
+  </section>
+
+    <section class="panel-wrap" id="companiesView" hidden aria-label="Companies">
+    <div class="panel-head">
+      <h2>Companies</h2>
+      <p>Brands, agencies and businesses that work with creators. Search the company database, open a website, copy a public email, and save the companies you want to pitch. New companies are added as they are found.</p>
+    </div>
+    <div class="land-panel">
+      <div class="check-row">
+        <input id="coQ" type="text" placeholder="Search name, industry, location or website" autocomplete="off" />
+        <select id="coIndustry" class="check-sel" aria-label="Industry"></select>
+        <select id="coSize" class="check-sel" aria-label="Company size">
+          <option value="">Any size</option><option>1-10</option><option>11-50</option><option>51-200</option><option>201-500</option><option>501-1000</option><option>1000+</option>
+        </select>
+      </div>
+      <div class="en-tabs" style="margin-top:14px">
+        <button class="en-tab active" type="button" id="coTabTotal">Total</button>
+        <button class="en-tab" type="button" id="coTabNew">Net New</button>
+        <button class="en-tab" type="button" id="coTabSaved">Saved</button>
+      </div>
+      <div class="co-chips" id="coTypeChips">
+        <button class="co-chip active" type="button" data-t="">All</button>
+        <button class="co-chip" type="button" data-t="Brand">Brands</button>
+        <button class="co-chip" type="button" data-t="Agency">Agencies</button>
+        <button class="co-chip" type="button" data-t="Business">Businesses</button>
+      </div>
+      <p class="countline" id="coCount"></p>
+      <div class="co-grid" id="coList"></div>
+      <div class="empty" id="coEmpty" hidden>
+        <h3>No companies match</h3>
+        <p>Try a different search or filter.</p>
+      </div>
     </div>
   </section>
 
@@ -3065,9 +3112,9 @@ document.getElementById("sharedExitBtn").addEventListener("click", function(){
 document.getElementById("listEmailsBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
 function showView(which){
   document.body.classList.toggle("discover-on", which==="discover");
-  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView", tasks:"tasksView"};
+  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView", tasks:"tasksView", companies:"companiesView"};
   Object.keys(views).forEach(function(k){ var el=document.getElementById(views[k]); if(el) el.hidden = k!==which; });
-  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich", tasks:"navTasks"};
+  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich", tasks:"navTasks", companies:"navCompanies"};
   Object.keys(navMap).forEach(function(k){ var b=document.getElementById(navMap[k]); if(b) b.classList.toggle("active", k===which); });
   if(which==="lists") renderListCards();
   if(which==="dashboard") renderDashboard();
@@ -3077,6 +3124,7 @@ function showView(which){
   if(which==="settings") renderSettingsForm();
   if(which==="enrich") renderEnrich();
   if(which==="tasks") renderTasks();
+  if(which==="companies") renderCompanies();
 }
 /* ---------- Quick chips / actions ---------- */
 function resetAll(keepChip){
@@ -5029,6 +5077,81 @@ document.getElementById("navTasks").addEventListener("click", function(){ showVi
 function tkLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_tasks_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
 function tkSave(a){ try{ localStorage.setItem("jrs_tasks_v1", JSON.stringify(a)); }catch(e){} tkUpdateBadge(); }
 function tkUpdateBadge(){ var b=document.getElementById("sideTaskCount"); if(!b) return; var n=tkLoad().filter(function(t){ return !t.done; }).length; b.hidden=(n===0); b.textContent=n; }
+/* ---------- Companies ---------- */
+var COMPANIES=[]; var CO_READY=false; var CO_LOADING=false; var CO_TAB="total"; var CO_TYPE="";
+function coSavedLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_companies_saved_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
+function coSavedSave(a){ try{ localStorage.setItem("jrs_companies_saved_v1", JSON.stringify(a)); }catch(e){} }
+function coLoad(){
+  if(CO_READY || CO_LOADING) return;
+  CO_LOADING=true;
+  fetch("assets/companies-meta.json",{cache:"no-store"}).then(function(r){ return r.json(); }).then(function(meta){
+    var n=(meta && meta.chunks)? meta.chunks:1; var files=[];
+    for(var i=0;i<n;i++) files.push("assets/companies-"+i+".json");
+    return Promise.all(files.map(function(f){ return fetch(f,{cache:"no-store"}).then(function(r){ return r.json(); }); }));
+  }).then(function(parts){
+    COMPANIES=[]; parts.forEach(function(p){ if(p && p.companies) COMPANIES=COMPANIES.concat(p.companies); });
+    CO_READY=true; CO_LOADING=false; coFillIndustries(); renderCompanies();
+  }).catch(function(){ CO_LOADING=false; var c=document.getElementById("coCount"); if(c) c.textContent="Could not load the companies data. Check your connection and reopen this page."; });
+}
+function coFillIndustries(){
+  var sel=document.getElementById("coIndustry"); if(!sel) return;
+  var seen={}, list=[];
+  COMPANIES.forEach(function(c){ if(c.industry && !seen[c.industry]){ seen[c.industry]=1; list.push(c.industry); } });
+  list.sort();
+  sel.innerHTML="<option value=\"\">Any industry</option>"+list.map(function(x){ return "<option>"+esc(x)+"</option>"; }).join("");
+}
+function coIsNew(c){
+  if(!c.added) return false;
+  var t=new Date();
+  var pad=function(x){ return String(x).padStart(2,"0"); };
+  var today=t.getFullYear()+"-"+pad(t.getMonth()+1)+"-"+pad(t.getDate());
+  var cut=new Date(t.getTime()-30*24*3600*1000);
+  var cutS=cut.getFullYear()+"-"+pad(cut.getMonth()+1)+"-"+pad(cut.getDate());
+  return c.added>=cutS && c.added<=today;
+}
+function coFilter(){
+  var q=(document.getElementById("coQ").value||"").toLowerCase().trim();
+  var ind=document.getElementById("coIndustry").value||"";
+  var size=document.getElementById("coSize").value||"";
+  var saved=coSavedLoad();
+  return COMPANIES.filter(function(c){
+    if(CO_TAB==="saved" && saved.indexOf(c.domain)===-1) return false;
+    if(CO_TAB==="new" && !coIsNew(c)) return false;
+    if(CO_TYPE && c.type!==CO_TYPE) return false;
+    if(ind && c.industry!==ind) return false;
+    if(size && c.size!==size) return false;
+    if(q){ var hay=((c.name||"")+" "+(c.industry||"")+" "+(c.location||"")+" "+(c.domain||"")+" "+(c.about||"")).toLowerCase(); if(hay.indexOf(q)===-1) return false; }
+    return true;
+  });
+}
+function coCard(c){
+  var saved=coSavedLoad().indexOf(c.domain)!==-1;
+  var meta=[];
+  if(c.industry) meta.push(esc(c.industry));
+  if(c.location) meta.push(esc(c.location));
+  if(c.size) meta.push(esc(c.size)+" people");
+  var h="<div class=\"co-card\"><h3>"+esc(c.name)+" <span class=\"co-badge\">"+esc(c.type)+"</span></h3>";
+  if(meta.length) h+="<p class=\"co-meta\">"+meta.join(" \u00b7 ")+"</p>";
+  if(c.about) h+="<p class=\"co-about\">"+esc(c.about)+"</p>";
+  h+="<div class=\"co-row\"><a class=\"btn2\" href=\""+esc(c.website)+"\" target=\"_blank\" rel=\"noopener\">Visit website</a>";
+  if(c.email) h+="<button class=\"btn2\" type=\"button\" data-coemail=\""+esc(c.email)+"\">Copy email</button>";
+  h+="<button class=\"btn2\" type=\"button\" data-cosave=\""+esc(c.domain)+"\">"+(saved?"Saved \u2713":"Save")+"</button></div></div>";
+  return h;
+}
+function renderCompanies(){
+  var box=document.getElementById("coList"); if(!box) return;
+  if(!CO_READY){ coLoad(); var c0=document.getElementById("coCount"); if(c0) c0.textContent="Loading companies..."; return; }
+  var list=coFilter();
+  document.getElementById("coCount").textContent=list.length+" of "+COMPANIES.length+" companies";
+  document.getElementById("coEmpty").hidden=list.length>0;
+  box.innerHTML=list.map(coCard).join("");
+  box.querySelectorAll("[data-coemail]").forEach(function(b){ b.addEventListener("click", function(){ var em=b.getAttribute("data-coemail"); if(navigator.clipboard) navigator.clipboard.writeText(em); b.textContent="Copied \u2713"; setTimeout(function(){ b.textContent="Copy email"; },1400); }); });
+  box.querySelectorAll("[data-cosave]").forEach(function(b){ b.addEventListener("click", function(){ var d=b.getAttribute("data-cosave"); var a=coSavedLoad(); var i=a.indexOf(d); if(i===-1) a.push(d); else a.splice(i,1); coSavedSave(a); renderCompanies(); }); });
+}
+document.getElementById("navCompanies").addEventListener("click", function(){ showView("companies"); });
+["coTabTotal","coTabNew","coTabSaved"].forEach(function(id){ var el=document.getElementById(id); if(el) el.addEventListener("click", function(){ CO_TAB=id==="coTabNew"?"new":(id==="coTabSaved"?"saved":"total"); ["coTabTotal","coTabNew","coTabSaved"].forEach(function(x){ document.getElementById(x).classList.toggle("active", x===id); }); renderCompanies(); }); });
+document.getElementById("coTypeChips").addEventListener("click", function(ev){ var b=ev.target.closest("[data-t]"); if(!b) return; CO_TYPE=b.getAttribute("data-t")||""; document.querySelectorAll("#coTypeChips .co-chip").forEach(function(x){ x.classList.toggle("active", x===b); }); renderCompanies(); });
+["coQ","coIndustry","coSize"].forEach(function(id){ var el=document.getElementById(id); if(el){ el.addEventListener("input", renderCompanies); el.addEventListener("change", renderCompanies); } });
 function tkAdd(){
   var text=document.getElementById("tkText").value.trim();
   if(!text){ toast("Type the task first"); return; }
@@ -5255,7 +5378,7 @@ var sb=null;
 try{ if(window.supabase && window.supabase.createClient) sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON); }catch(e){ sb=null; }
 var cloudUser=null;
 var cloudApplying=false;
-var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_enrich_v1","jrs_enrich_alerts_v1","jrs_tasks_v1"];
+var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_enrich_v1","jrs_enrich_alerts_v1","jrs_tasks_v1","jrs_companies_saved_v1"];
 function cloudBlob(){
   var b={};
   CLOUD_KEYS.forEach(function(k){ try{ var v=localStorage.getItem(k); if(v!==null) b[k]=v; }catch(e){} });
