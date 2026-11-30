@@ -1411,7 +1411,29 @@
       "location": "United States",
       "name": "Roland",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-rolandsmartin.jpg",
+      "reels": [
+        {
+          "title": "Scott Colom Walks Into the Lion's Den! Faces Trump Country Before Taking Office",
+          "url": "https://www.youtube.com/watch?v=4tLOdLX-blE",
+          "views": 164000,
+          "thumb": null
+        },
+        {
+          "title": "“We Can't Put a Pretty Bow on It.” Therapist Explains Why Holiday Depression Demands Real Support",
+          "url": "https://www.youtube.com/watch?v=0l4vfbTqUjE",
+          "views": 5700,
+          "thumb": null
+        },
+        {
+          "title": "Democrats Are Choosing to Lose?! Ignore Black Women And The South At Your Own Peril",
+          "url": "https://www.youtube.com/watch?v=7AtY5Bj1Pr4",
+          "views": 27000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "contactfactodream@gmail.com",
@@ -2836,7 +2858,29 @@
       "location": "United States",
       "name": "Paul Barron Network",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-paulbarronnetwork.jpg",
+      "reels": [
+        {
+          "title": "Bitcoin vs Cyber Attack Fears!🔥Sentiment Collapses!🚨",
+          "url": "https://www.youtube.com/watch?v=3DXcMPx0vD8",
+          "views": 47000,
+          "thumb": null
+        },
+        {
+          "title": "December Catalysts 📉 Can Anything Save Crypto?",
+          "url": "https://www.youtube.com/watch?v=p_S6zQOGL2E",
+          "views": 64000,
+          "thumb": null
+        },
+        {
+          "title": "Tariffs 3.0: Third Time's the Charm?📉A.I. Market Crash",
+          "url": "https://www.youtube.com/watch?v=j9XVvKoKr9w",
+          "views": 53000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "klecus.des@gmail.com",
@@ -5278,7 +5322,29 @@
       "location": "United States",
       "name": "DHgate",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-dhgateofficial.jpg",
+      "reels": [
+        {
+          "title": "🖤 Black Friday Is ON! 🛍️ #dhgate",
+          "url": "https://www.youtube.com/watch?v=66gWvOrRd98",
+          "views": 381,
+          "thumb": null
+        },
+        {
+          "title": "🖤 Black Friday Is ON! 🛍️ #blackfriday #dhgate",
+          "url": "https://www.youtube.com/watch?v=mlioeMM2a_Q",
+          "views": 189,
+          "thumb": null
+        },
+        {
+          "title": "🖤 Black Friday Pre-Sale Starts Today! 🛍️",
+          "url": "https://www.youtube.com/watch?v=BOuMbvOOwec",
+          "views": 592,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "kallie@select.co",
@@ -20042,7 +20108,29 @@
       "location": "United States",
       "name": "earnyourleisure Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-earnyourleisure.jpg",
+      "reels": [
+        {
+          "title": "How to Raise Millions Without Giving Up Equity | Kickstarter CEO Everette Taylor",
+          "url": "https://www.youtube.com/watch?v=tqu_QTawbW0",
+          "views": 18000,
+          "thumb": null
+        },
+        {
+          "title": "Who Controls Your Money If You Can’t? The Lesson Behind the Wendy Williams Discussion",
+          "url": "https://www.youtube.com/watch?v=cCfH2KxA5rE",
+          "views": 3700,
+          "thumb": null
+        },
+        {
+          "title": "Prenups Can Fail — Here's How to Protect Your Wealth",
+          "url": "https://www.youtube.com/watch?v=oogxZrCIQ5M",
+          "views": 5100,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "successwithsam100@gmail.com",
@@ -25843,7 +25931,9 @@
       "name": "schoolofhardknocksinfo Team",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-theschoolofhardknocks.jpg",
+      "updated": "2026-11-30"
     },
     {
       "email": "support@yesmasters.com",
@@ -28734,7 +28824,9 @@
       "location": "United States",
       "name": "Aaron",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-altcoindaily.jpg",
+      "updated": "2026-11-30"
     },
     {
       "email": "contact@immikeyu.com",
@@ -32004,7 +32096,14 @@
       "status": "unverified",
       "niche": "Tech",
       "views": 171500,
-      "updated": "2026-11-26"
+      "updated": "2026-11-30",
+      "avatar": "assets/avatars/youtube-zachstechturf.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@zachstechturf"
+        }
+      ]
     },
     {
       "email": "jedyhustles@gmail.com",
@@ -41950,7 +42049,29 @@
       "name": "Financian",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-financian_.jpg",
+      "reels": [
+        {
+          "title": "Why Everything Suddenly Has Protein",
+          "url": "https://www.youtube.com/watch?v=Fx21LhdlUVI",
+          "views": 4300,
+          "thumb": null
+        },
+        {
+          "title": "Guinness Understood Something Other Beer Brands Missed",
+          "url": "https://www.youtube.com/watch?v=swZnbFOLdY8",
+          "views": 6000,
+          "thumb": null
+        },
+        {
+          "title": "Henry Cejudo Reveals His Biggest UFC Payday | Henry Cejudo & CaptainAmericas | Ep7",
+          "url": "https://www.youtube.com/watch?v=ERbI7sbN2Fg",
+          "views": 2400,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "garyguo919@gmail.com",
@@ -42114,7 +42235,29 @@
       "name": "Jessa",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tronicsfix.jpg",
+      "reels": [
+        {
+          "title": "They SCAMMED my Viewer! Let’s Fix it.",
+          "url": "https://www.youtube.com/watch?v=BKCOpUYDjUQ",
+          "views": 421000,
+          "thumb": null
+        },
+        {
+          "title": "Are Expensive LED Light Strips Repairable?",
+          "url": "https://www.youtube.com/watch?v=jE2jBg96OjA",
+          "views": 232000,
+          "thumb": null
+        },
+        {
+          "title": "Is the “Lost Mail” Trend a Scam?",
+          "url": "https://www.youtube.com/watch?v=rXg0gNMZIsc",
+          "views": 333000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "info@korhorn.com",
@@ -45894,7 +46037,29 @@
       "name": "Antler",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-antlerglobal.jpg",
+      "reels": [
+        {
+          "title": "Matt Anderson-Baron: Can Fruit Flies Replace $10M Bioreactors? | The Further, Faster Podcast",
+          "url": "https://www.youtube.com/watch?v=jIjgbG35HtE",
+          "views": 16000,
+          "thumb": null
+        },
+        {
+          "title": "Benedict Evans: How to Think About AI & The Next Paradigm Shift | Antler Global",
+          "url": "https://www.youtube.com/watch?v=vj34VmsjA7k",
+          "views": 3100,
+          "thumb": null
+        },
+        {
+          "title": "Joe Spector: From Refugee to Unicorn Founder | The Further, Faster Podcast",
+          "url": "https://www.youtube.com/watch?v=gBy99NuFjdo",
+          "views": 16000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "foundersoutlook@gmail.com",
@@ -46289,7 +46454,29 @@
       "name": "Pace",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-subtofficial.jpg",
+      "reels": [
+        {
+          "title": "Co-Living for Veterans: 9 Bedrooms Funded by Private Money",
+          "url": "https://www.youtube.com/watch?v=5rH2_x4PPOg",
+          "views": 394,
+          "thumb": null
+        },
+        {
+          "title": "Developing High-End Real Estate: How to Build for the Luxury Avatar",
+          "url": "https://www.youtube.com/watch?v=3dEB6IpwiHg",
+          "views": 899,
+          "thumb": null
+        },
+        {
+          "title": "Inside a $350K Luxury Flip (Hidden Creative Finance Strategy)",
+          "url": "https://www.youtube.com/watch?v=qOjqfqb1KE0",
+          "views": 1100,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "yasmin@propertypeople.co",
@@ -48263,7 +48450,29 @@
       "name": "Jordon",
       "niche": "United Kingdoms",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-couponkinguk.jpg",
+      "reels": [
+        {
+          "title": "THESE Are the Black Friday Deals to Watch",
+          "url": "https://www.youtube.com/watch?v=9LH7DF2siMk",
+          "views": 129000,
+          "thumb": null
+        },
+        {
+          "title": "Don't Miss THESE 10 Bargains in Costco This Month!",
+          "url": "https://www.youtube.com/watch?v=vkxr9BImfWI",
+          "views": 252000,
+          "thumb": null
+        },
+        {
+          "title": "10 Things You SHOULD Buy from Costco This Month",
+          "url": "https://www.youtube.com/watch?v=mipQDpYULGs",
+          "views": 379000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "info@maxwellsgrasscuttingservices.co.uk",
@@ -79046,7 +79255,29 @@
       "name": "MagnatesMedia",
       "niche": "Business Consulting",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-magnatesmedia.jpg",
+      "reels": [
+        {
+          "title": "The INSANE Truth About YouTube",
+          "url": "https://www.youtube.com/watch?v=Qbe0I3X6R-o",
+          "views": 605000,
+          "thumb": null
+        },
+        {
+          "title": "The INSANE Truth About OpenAI",
+          "url": "https://www.youtube.com/watch?v=dsDcQmJHwQc",
+          "views": 1200000,
+          "thumb": null
+        },
+        {
+          "title": "Thomas Edison: The IDIOT Who Changed The World",
+          "url": "https://www.youtube.com/watch?v=AafeUIwSLvw",
+          "views": 263000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "email": "milandayanga66@gmail.com",
