@@ -1956,7 +1956,14 @@
       "name": "Justine Ezarik (iJustine)",
       "niche": "tech",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ijustine"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "avatar": "assets/avatars/instagram-hudabeauty.jpg",
@@ -2246,7 +2253,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162877590,
+      "followers": 162877255,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2268,12 +2275,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2698215475,
+      "likes": 2698299073,
       "updated": "2026-11-30"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160419273,
+      "followers": 160429359,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2287,14 +2294,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12397832432,
+      "likes": 12398516362,
       "updated": "2026-11-30"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 148588157,
+      "followers": 148610917,
       "handle": "@mrbeast",
-      "likes": 1580511546,
+      "likes": 1580684598,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -6846,21 +6853,21 @@
       ],
       "reels": [
         {
-          "title": "Chaar Yaar: Money on My Mind (Full Video) | Purav Jha,Naman,Saqib,Prayrak | HYKE | ForgotMyKeys",
-          "url": "https://www.youtube.com/watch?v=SBNP6GI2Mcs",
-          "views": 282,
+          "title": "Tujhe Bhula Diya 8K Video Song | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra | Vishal - Shekhar",
+          "url": "https://www.youtube.com/watch?v=JUN0yR_NaFo",
+          "views": 3000,
           "thumb": null
         },
         {
-          "title": "Chaar Yaar: Bhaag Bhaag (Full Video) | Purav Jha,Naman,Saqib,Prayrak | EternalRamblings | Nalin V",
-          "url": "https://www.youtube.com/watch?v=oGRXNMdiuMM",
-          "views": 263,
+          "title": "RAAT SAARI (Lyrical Video): Saurav Pardal | Rehat | STXRM | New Hindi Song | T-Series",
+          "url": "https://www.youtube.com/watch?v=VlwHJo8hvs8",
+          "views": 20000,
           "thumb": null
         },
         {
-          "title": "MARHAM (Lyrical Video): Huzaif Nazar | New Hindi Song | T-Series",
-          "url": "https://www.youtube.com/watch?v=q3-iQy1ZJKc",
-          "views": 186000,
+          "title": "Dabangg: Dagabaaz Re 8K Video Song| Salman Khan| Sonakshi Sinha| Rahat Fateh Ali Khan,Shreya Ghoshal",
+          "url": "https://www.youtube.com/watch?v=cwoqFkMCLs0",
+          "views": 71000,
           "thumb": null
         }
       ],
@@ -6881,13 +6888,13 @@
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 170000,
+          "views": 187000,
           "thumb": null
         },
         {
           "title": "Are We There Yet? | Family Road Trip | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=auAcsvBCIN0",
-          "views": 2300000,
+          "views": 2400000,
           "thumb": null
         },
         {
@@ -6913,21 +6920,21 @@
       "views": 1575000,
       "reels": [
         {
-          "title": "Punit's Training |The Kapil Sharma Show |Celebrity Birthday Special |Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=sZGq4Acvn5I",
-          "views": 8,
+          "title": "How Will CID Find the Missing Boys? | CID | Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=3LZ9CldDXO8",
+          "views": 0,
           "thumb": null
         },
         {
-          "title": "The GST Mystery | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=iYeAeo-s2D8",
-          "views": 5200,
+          "title": "Why Does She Fear The Police? | Crime Patrol 2.0 | Crimes By Women | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=iBf19_TUiKg",
+          "views": 12,
           "thumb": null
         },
         {
-          "title": "The Traces Of Poisonous Gas | CID | Full Episode | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=LieQ0kYIy5U",
-          "views": 289,
+          "title": "Family in Crisis | Crime Patrol City Crimes | Full Episode 08 | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=NfkDYMNxvb8",
+          "views": 4,
           "thumb": null
         }
       ],
@@ -6946,19 +6953,19 @@
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 965000,
+          "views": 1100000,
           "thumb": null
         },
         {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 214000,
+          "views": 224000,
           "thumb": null
         },
         {
           "title": "Magic Giant Vacuum Adventure for kids",
           "url": "https://www.youtube.com/watch?v=oO2mcphaBS4",
-          "views": 4900000,
+          "views": 5300000,
           "thumb": null
         }
       ],
@@ -6983,9 +6990,9 @@
       "platform": "YouTube",
       "reels": [
         {
-          "title": "I Survived GTA 6 Stars In Real Life!",
+          "title": "I Learned Extreme Camouflage to Escape 100 Cops!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 4000000,
+          "views": 4300000,
           "thumb": null
         },
         {
@@ -7005,7 +7012,13 @@
       "status": "verified_pass",
       "views": 20683333,
       "avatar": "assets/avatars/youtube-stokestwins.jpg",
-      "updated": "2026-11-30"
+      "updated": "2026-11-30",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@stokestwins"
+        }
+      ]
     },
     {
       "bio": "\"Kids Diana Show\" is the top rated kids' YouTube channel starring Diana and Roma as they constantly engage in fun and crazy adventures. Since launching on YouTube in 2015, Kids Diana Show has attracted over 200+ million worldwide subscribers and 100+ billion views, while on average 10 billion monthly views on 20 channels and translated into 20 languages. Each episode is created with a creative mix of live performances, animation and music to create comedy videos for preschoolers.",
@@ -7021,19 +7034,19 @@
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 106000,
+          "views": 159000,
           "thumb": null
         },
         {
           "title": "Kids Find a Secret Treehouse!",
           "url": "https://www.youtube.com/watch?v=Fp4Y5ahegg8",
-          "views": 504000,
+          "views": 530000,
           "thumb": null
         },
         {
           "title": "Kids Pretend to Be Adults! Fun Stories for Kids",
           "url": "https://www.youtube.com/watch?v=OJQdsSy1v2Y",
-          "views": 906000,
+          "views": 912000,
           "thumb": null
         }
       ],
@@ -7094,13 +7107,13 @@
         {
           "title": "EL PAYASO SIX SEVEN Y LULÚ",
           "url": "https://www.youtube.com/watch?v=GCT1O6Am0Wk",
-          "views": 3500000,
+          "views": 3900000,
           "thumb": null
         },
         {
           "title": "WE SPY ON THE CLOWN SIX SEVEN",
           "url": "https://www.youtube.com/watch?v=8SkvD1p8oVU",
-          "views": 14000000,
+          "views": 15000000,
           "thumb": null
         },
         {

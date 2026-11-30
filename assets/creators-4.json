@@ -19645,7 +19645,14 @@
       "link": "https://www.instagram.com/bonappetitmag/",
       "name": "bonappetitmag",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BonAppetit"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "followers": 0,
