@@ -906,13 +906,6 @@
     <span class="land-plat">Instagram</span><span class="land-plat">TikTok</span><span class="land-plat">YouTube</span><span class="land-plat">X</span><span class="land-plat">Twitch</span><span class="land-plat">LinkedIn</span><span class="land-plat">Threads</span><span class="land-plat">Facebook</span>
   </section>
   <section class="land-sec" id="landStats" style="padding-top:36px;padding-bottom:36px">
-    <div class="land-stats">
-      <div class="land-stat"><div class="num" id="landStatCreators">75,000+</div><div class="lbl">Creators in the database, and it grows every day</div></div>
-      <div class="land-stat"><div class="num">8</div><div class="lbl">Platforms covered: Instagram, TikTok, YouTube, X, Twitch, LinkedIn, Threads and Facebook</div></div>
-      <div class="land-stat"><div class="num" id="landStatEmails">22,000+</div><div class="lbl">Public business emails, taken from the creators&rsquo; own profiles</div></div>
-      <div class="land-stat"><div class="num">Daily</div><div class="lbl">Refreshes: new creators added and top profiles re-checked every day</div></div>
-    </div>
-    <p class="land-src" id="landUpdated" style="text-align:center;margin-top:16px"></p>
     <div class="land-groups">
       <div class="land-group"><span class="tag g1">Free forever</span><span class="item">Email finder</span><span class="dot">&middot;</span><span class="item">Lists &amp; CRM</span><span class="dot">&middot;</span><span class="item">CSV export</span></div>
       <div class="land-group"><span class="tag g2">Most popular</span><span class="item">AI Search</span><span class="dot">&middot;</span><span class="item">Similar creators</span><span class="dot">&middot;</span><span class="item">Tracking</span></div>
@@ -4008,13 +4001,6 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
   }catch(e){}
   fetch("assets/creators-meta.json").then(function(r){ return r.json(); }).then(function(mt){
     window.LAND_META=mt||null;
-    var el=document.getElementById("landUpdated");
-    if(el && mt && mt.updated) el.textContent="Creator data last refreshed "+mt.updated+", new creators are added every day.";
-    function statFloor(n){ return Math.floor(n/1000)*1000; }
-    var sc=document.getElementById("landStatCreators");
-    if(sc && mt && mt.total) sc.textContent=fmtInt(statFloor(mt.total))+"+";
-    var se=document.getElementById("landStatEmails");
-    if(se && mt && mt.emails) se.textContent=fmtInt(statFloor(mt.emails))+"+";
   }).catch(function(){});
   ["landTry","landTry2","landApiTry","landPriceTry"].forEach(function(id){
     var b=document.getElementById(id);
