@@ -5798,7 +5798,14 @@
       "link": "https://www.instagram.com/willtenny/",
       "name": "Will Tennyson",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@WillTennyson"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "followers": 0,
@@ -14071,7 +14078,14 @@
       "link": "https://www.instagram.com/jordanmatter/",
       "name": "Jordan Matter",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@jordanmatter"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "followers": 0,

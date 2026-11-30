@@ -11933,7 +11933,14 @@
       "link": "https://www.instagram.com/stableronaldo",
       "name": "Ronaldo",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@stableronaldo"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "followers": 0,
@@ -46422,7 +46429,14 @@
       "link": "https://www.instagram.com/chrisheria/",
       "name": "Christian",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CHRISHERIA"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "followers": 0,

@@ -35888,7 +35888,14 @@
       "link": "https://instagram.com/hybrid.calisthenics",
       "name": "Hampton",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@HybridCalisthenics"
+        }
+      ],
+      "updated": "2026-11-30"
     },
     {
       "followers": 322800,
