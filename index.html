@@ -4642,6 +4642,81 @@ function erLookup(platId, userId, resId, after){
   attempt(false);
 }
 document.getElementById("navCalc").addEventListener("click", function(){ showView("calc"); });
+/* ---------- Companies ---------- */
+var COMPANIES=[]; var CO_READY=false; var CO_LOADING=false; var CO_TAB="total"; var CO_TYPE="";
+function coSavedLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_companies_saved_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
+function coSavedSave(a){ try{ localStorage.setItem("jrs_companies_saved_v1", JSON.stringify(a)); }catch(e){} }
+function coLoad(){
+  if(CO_READY || CO_LOADING) return;
+  CO_LOADING=true;
+  fetch("assets/companies-meta.json",{cache:"no-store"}).then(function(r){ return r.json(); }).then(function(meta){
+    var n=(meta && meta.chunks)? meta.chunks:1; var files=[];
+    for(var i=0;i<n;i++) files.push("assets/companies-"+i+".json");
+    return Promise.all(files.map(function(f){ return fetch(f,{cache:"no-store"}).then(function(r){ return r.json(); }); }));
+  }).then(function(parts){
+    COMPANIES=[]; parts.forEach(function(p){ if(p && p.companies) COMPANIES=COMPANIES.concat(p.companies); });
+    CO_READY=true; CO_LOADING=false; coFillIndustries(); renderCompanies();
+  }).catch(function(){ CO_LOADING=false; var c=document.getElementById("coCount"); if(c) c.textContent="Could not load the companies data. Check your connection and reopen this page."; });
+}
+function coFillIndustries(){
+  var sel=document.getElementById("coIndustry"); if(!sel) return;
+  var seen={}, list=[];
+  COMPANIES.forEach(function(c){ if(c.industry && !seen[c.industry]){ seen[c.industry]=1; list.push(c.industry); } });
+  list.sort();
+  sel.innerHTML="<option value=\"\">Any industry</option>"+list.map(function(x){ return "<option>"+esc(x)+"</option>"; }).join("");
+}
+function coIsNew(c){
+  if(!c.added) return false;
+  var t=new Date();
+  var pad=function(x){ return String(x).padStart(2,"0"); };
+  var today=t.getFullYear()+"-"+pad(t.getMonth()+1)+"-"+pad(t.getDate());
+  var cut=new Date(t.getTime()-30*24*3600*1000);
+  var cutS=cut.getFullYear()+"-"+pad(cut.getMonth()+1)+"-"+pad(cut.getDate());
+  return c.added>=cutS && c.added<=today;
+}
+function coFilter(){
+  var q=(document.getElementById("coQ").value||"").toLowerCase().trim();
+  var ind=document.getElementById("coIndustry").value||"";
+  var size=document.getElementById("coSize").value||"";
+  var saved=coSavedLoad();
+  return COMPANIES.filter(function(c){
+    if(CO_TAB==="saved" && saved.indexOf(c.domain)===-1) return false;
+    if(CO_TAB==="new" && !coIsNew(c)) return false;
+    if(CO_TYPE && c.type!==CO_TYPE) return false;
+    if(ind && c.industry!==ind) return false;
+    if(size && c.size!==size) return false;
+    if(q){ var hay=((c.name||"")+" "+(c.industry||"")+" "+(c.location||"")+" "+(c.domain||"")+" "+(c.about||"")).toLowerCase(); if(hay.indexOf(q)===-1) return false; }
+    return true;
+  });
+}
+function coCard(c){
+  var saved=coSavedLoad().indexOf(c.domain)!==-1;
+  var meta=[];
+  if(c.industry) meta.push(esc(c.industry));
+  if(c.location) meta.push(esc(c.location));
+  if(c.size) meta.push(esc(c.size)+" people");
+  var h="<div class=\"co-card\"><h3>"+esc(c.name)+" <span class=\"co-badge\">"+esc(c.type)+"</span></h3>";
+  if(meta.length) h+="<p class=\"co-meta\">"+meta.join(" \u00b7 ")+"</p>";
+  if(c.about) h+="<p class=\"co-about\">"+esc(c.about)+"</p>";
+  h+="<div class=\"co-row\"><a class=\"btn2\" href=\""+esc(c.website)+"\" target=\"_blank\" rel=\"noopener\">Visit website</a>";
+  if(c.email) h+="<button class=\"btn2\" type=\"button\" data-coemail=\""+esc(c.email)+"\">Copy email</button>";
+  h+="<button class=\"btn2\" type=\"button\" data-cosave=\""+esc(c.domain)+"\">"+(saved?"Saved \u2713":"Save")+"</button></div></div>";
+  return h;
+}
+function renderCompanies(){
+  var box=document.getElementById("coList"); if(!box) return;
+  if(!CO_READY){ coLoad(); var c0=document.getElementById("coCount"); if(c0) c0.textContent="Loading companies..."; return; }
+  var list=coFilter();
+  document.getElementById("coCount").textContent=list.length+" of "+COMPANIES.length+" companies";
+  document.getElementById("coEmpty").hidden=list.length>0;
+  box.innerHTML=list.map(coCard).join("");
+  box.querySelectorAll("[data-coemail]").forEach(function(b){ b.addEventListener("click", function(){ var em=b.getAttribute("data-coemail"); if(navigator.clipboard) navigator.clipboard.writeText(em); b.textContent="Copied \u2713"; setTimeout(function(){ b.textContent="Copy email"; },1400); }); });
+  box.querySelectorAll("[data-cosave]").forEach(function(b){ b.addEventListener("click", function(){ var d=b.getAttribute("data-cosave"); var a=coSavedLoad(); var i=a.indexOf(d); if(i===-1) a.push(d); else a.splice(i,1); coSavedSave(a); renderCompanies(); }); });
+}
+document.getElementById("navCompanies").addEventListener("click", function(){ showView("companies"); });
+["coTabTotal","coTabNew","coTabSaved"].forEach(function(id){ var el=document.getElementById(id); if(el) el.addEventListener("click", function(){ CO_TAB=id==="coTabNew"?"new":(id==="coTabSaved"?"saved":"total"); ["coTabTotal","coTabNew","coTabSaved"].forEach(function(x){ document.getElementById(x).classList.toggle("active", x===id); }); renderCompanies(); }); });
+document.getElementById("coTypeChips").addEventListener("click", function(ev){ var b=ev.target.closest("[data-t]"); if(!b) return; CO_TYPE=b.getAttribute("data-t")||""; document.querySelectorAll("#coTypeChips .co-chip").forEach(function(x){ x.classList.toggle("active", x===b); }); renderCompanies(); });
+["coQ","coIndustry","coSize"].forEach(function(id){ var el=document.getElementById(id); if(el){ el.addEventListener("input", renderCompanies); el.addEventListener("change", renderCompanies); } });
 function renderSuggestedLeads(){
   var box=document.getElementById("dashSuggested"); if(!box) return;
   if(!DATA_READY){ box.innerHTML='<div class="dash-empty">Loading the creator database, suggested leads will appear here in a moment.</div>'; return; }
