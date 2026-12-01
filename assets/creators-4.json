@@ -12948,7 +12948,14 @@
       "link": "https://www.instagram.com/thesketchreal",
       "name": "Sketch🗣️",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@thesketchreal"
+        }
+      ],
+      "updated": "2026-12-01"
     },
     {
       "followers": 0,

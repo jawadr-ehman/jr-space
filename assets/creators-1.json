@@ -6957,11 +6957,11 @@
         {
           "title": "Drive Around Earth In Lamborghini, Keep It!",
           "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
-          "views": 79000000,
+          "views": 83000000,
           "thumb": null
         },
         {
-          "title": "Last Person Standing Wins $250,000",
+          "title": "$250,000 Hunger Games In Real Life",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
           "views": 112000000,
           "thumb": null
@@ -7010,19 +7010,19 @@
         {
           "title": "Dil Yeh Tumhi Ko - Mr & Mrs Grey | Nithya Menen,Vivek Oberoi,Shreya S| Tanishk Bagchi |Faiz| Saaveri",
           "url": "https://www.youtube.com/watch?v=j659nzGPZwI",
-          "views": 2100000,
+          "views": 2300000,
           "thumb": null
         },
         {
           "title": "Ped Chalta Hai - Official Trailer | Virendra Saxena, Pramod Pathak, Kumar Saurabh | Debaditya B",
           "url": "https://www.youtube.com/watch?v=ZjwLSHYnvi0",
-          "views": 414000,
+          "views": 419000,
           "thumb": null
         },
         {
           "title": "Preet Re - Sakshi Holkar | Dhadak 2 | Siddhant Chaturvedi & Triptii Dimri | Rochak Kohli",
           "url": "https://www.youtube.com/watch?v=ZyiXUSgdIyg",
-          "views": 89000,
+          "views": 92000,
           "thumb": null
         }
       ],
@@ -56196,7 +56196,14 @@
       "link": "https://www.instagram.com/shawstrength/",
       "name": "Brian",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@SHAWSTRENGTH"
+        }
+      ],
+      "updated": "2026-12-01"
     },
     {
       "email": "quinton3004@gmail.com",

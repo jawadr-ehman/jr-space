@@ -36968,16 +36968,16 @@
     },
     {
       "bio": "🔹Emergency Medical Technician🔹\nLet's make saving lives a trend!",
-      "followers": 2211510,
+      "followers": 2213182,
       "handle": "@bavariamedic",
-      "likes": 24571199,
+      "likes": 24578370,
       "link": "https://www.tiktok.com/@bavariamedic",
       "name": "bavariamedic",
       "niche": "Dentist",
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-bavariamedic.jpg",
-      "updated": "2026-11-29"
+      "updated": "2026-12-01"
     },
     {
       "followers": 12200,
@@ -37151,16 +37151,16 @@
     },
     {
       "bio": "Doktorand 👨🏻‍🎓\nSPIEGEL-Bestsellerautor",
-      "followers": 1762857,
+      "followers": 1762859,
       "handle": "@5_sprechwunsch",
-      "likes": 125108018,
+      "likes": 125176434,
       "link": "https://www.tiktok.com/@5_sprechwunsch",
       "name": "sprechwunsch",
       "niche": "Dentist",
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-5_sprechwunsch.jpg",
-      "updated": "2026-11-30"
+      "updated": "2026-12-01"
     },
     {
       "followers": 30000,
@@ -97541,10 +97541,16 @@
       "likes": "",
       "sponsored": false,
       "reels": [],
-      "updated": "2026-11-23",
+      "updated": "2026-12-01",
       "fail_reason": "",
       "last_post": "",
-      "muslim_evidence": ""
+      "muslim_evidence": "",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@nutrientmatters"
+        }
+      ]
     },
     {
       "handle": "@bodmonzaid",
