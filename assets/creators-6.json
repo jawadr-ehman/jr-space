@@ -30606,7 +30606,14 @@
       "link": "https://instagram.com/sarahs_day",
       "name": "Sarah",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@sarahsday"
+        }
+      ],
+      "updated": "2026-12-01"
     },
     {
       "followers": 49000,
@@ -43940,54 +43947,64 @@
     {
       "bio": "World Champion Skimboarder. Editor.\nbusiness@ambertorrealba.com\nFL ➡️ CA",
       "email": "business@ambertorrealba.com",
-      "followers": 1600000,
+      "followers": 1607027,
       "handle": "@ambertorrealba",
-      "likes": 31700000,
+      "likes": 31734985,
       "link": "https://www.tiktok.com/@ambertorrealba",
       "name": "Amber Torrealba",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-ambertorrealba.jpg",
+      "updated": "2026-12-01"
     },
     {
-      "followers": 1600000,
+      "followers": 1895659,
       "handle": "@ahappyfamilyuk",
-      "likes": 16300000,
+      "likes": 16351752,
       "link": "https://www.tiktok.com/@ahappyfamilyuk",
       "name": "ahappyfamilyuk",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-ahappyfamilyuk.jpg",
+      "updated": "2026-12-01"
     },
     {
       "bio": "kripapateljoshipr@gmail.com\n📍New York | New Jersey\n1M on Instagram 🫶",
       "email": "kripapateljoshipr@gmail.com",
-      "followers": 1600000,
+      "followers": 1662356,
       "handle": "@kripapateljoshi",
-      "likes": 103900000,
+      "likes": 104084969,
       "link": "https://www.tiktok.com/@kripapateljoshi",
       "name": "Kripa Patel Joshi",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-kripapateljoshi.jpg",
+      "updated": "2026-12-01"
     },
     {
       "bio": "ھزارين تڪليفن جي باوجود مسڪرائڻ🌍\n    زندگي جي فتح آهي⚜️",
-      "followers": 1600000,
+      "followers": 1737497,
       "handle": "@786babashaikh",
-      "likes": 35300000,
+      "likes": 35377462,
       "link": "https://www.tiktok.com/@786babashaikh",
       "name": "Asif  shaikh",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-786babashaikh.jpg",
+      "updated": "2026-12-01"
     },
     {
       "bio": "raven@waveyagency.com\nceo of wavey agency 🌊",
       "email": "raven@waveyagency.com",
-      "followers": 1600000,
+      "followers": 1550621,
       "handle": "@ravewood",
-      "likes": 1300000,
+      "likes": 1255798,
       "link": "https://www.tiktok.com/@ravewood",
       "name": "raven wood",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-ravewood.jpg",
+      "updated": "2026-12-01"
     },
     {
       "bio": "👑\nBEAUTY CONTENT CREATOR OF THE YEAR 2022🏆 💌 - Humnasamosi@protonmail.com\nVOTE NOW ⬇️ BEAUTY TIKTOK ⬇️",
@@ -57602,13 +57619,15 @@
     {
       "bio": "Sufiyanaa💃antreee\n03004875771",
       "email": "Hhone6680@gmail.com",
-      "followers": 1600000,
+      "followers": 1537851,
       "handle": "@honeydancerteam143",
-      "likes": 30300000,
+      "likes": 30259089,
       "link": "https://www.tiktok.com/@honeydancerteam143?lang=en-GB",
       "name": "Honey",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-honeydancerteam143.jpg",
+      "updated": "2026-12-01"
     },
     {
       "email": "hsardarhammad3@gmail.com",
@@ -59147,13 +59166,15 @@
     },
     {
       "bio": "🎯 Next target 2M 🎯\n💝Keep doing supporting and keep your love💖",
-      "followers": 1600000,
+      "followers": 1618687,
       "handle": "@divyaa_sharma9",
-      "likes": 82600000,
+      "likes": 82710301,
       "link": "https://www.tiktok.com/@divyaa_sharma9",
       "name": "Divya Sharma",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-divyaa_sharma9.jpg",
+      "updated": "2026-12-01"
     },
     {
       "followers": 10900,
@@ -60568,13 +60589,15 @@
     },
     {
       "bio": "_You doubted,I delivered_💅\n*panday*\n\nBackup_@Dija_hashmii",
-      "followers": 1600000,
+      "followers": 1649119,
       "handle": "@khadija_hashmi0",
-      "likes": 58800000,
+      "likes": 58868014,
       "link": "https://www.tiktok.com/@khadija_hashmi0?_r=1&_t=ZS-93hgM5wb6VY",
       "name": "Khadija_hashmii",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-khadija_hashmi0.jpg",
+      "updated": "2026-12-01"
     },
     {
       "followers": 25100,
