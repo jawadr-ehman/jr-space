@@ -1227,15 +1227,6 @@
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg>
       <span>ER Calculator</span>
     </button>
-        <button class="side-btn" type="button" id="navEnrich">
-      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5V12c0 1.66 3.58 3 8 3s8-1.34 8-3V5.5"/><path d="M4 12v6.5c0 1.66 3.58 3 8 3s8-1.34 8-3V12"/></svg>
-      <span>Enrich</span>
-    </button>
-            <button class="side-btn" type="button" id="navTasks">
-      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 4.9"/><path d="M3.5 12l1.2 1.2L7 10.9"/><path d="M3.5 18l1.2 1.2L7 16.9"/></svg>
-      <span>Tasks</span>
-      <span class="cnt" id="sideTaskCount" hidden>0</span>
-    </button>
     <button class="side-btn" type="button" id="navCompanies">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg>
       <span>Companies</span>
@@ -1306,10 +1297,6 @@
       <h3>Suggested leads</h3>
       <p class="mode-note" style="margin:0 0 8px">Biggest creators with a public email who are not in any of your lists yet, ready to contact.</p>
       <div class="rows" id="dashSuggested"></div>
-    </div>
-    <div class="dash-col" style="margin-top:20px">
-      <h3>Your tasks</h3>
-      <div id="dashTasks"></div>
     </div>
   </section>
 
@@ -1673,96 +1660,8 @@
     </div>
   </section>
 
-    <section class="panel-wrap" id="enrichView" hidden aria-label="Data Enrichment">
-    <div class="panel-head">
-      <h2>Data Enrichment</h2>
-      <p>Paste a creator @handle or a profile link and get everything JR Space has on them, with a live check on top. Works for one creator, a whole list at once, and checks how complete your saved lists are.</p>
-    </div>
-    <div class="en-tabs">
-      <button class="en-tab active" type="button" id="enTabSingle">Single</button>
-      <button class="en-tab" type="button" id="enTabBulk">Bulk</button>
-      <button class="en-tab" type="button" id="enTabHealth">List Health</button>
-      <button class="en-tab" type="button" id="enTabAlerts">Alerts</button>
-    </div>
-    <div id="enPaneSingle">
-      <div class="land-panel">
-        <div class="p-head"><span class="p-title">Enrich a creator</span><span class="land-src">From the JR Space database, live check included</span></div>
-        <div class="check-row">
-          <select id="enPlat" class="check-sel"><option value="Auto">Auto detect</option><option>Instagram</option><option>TikTok</option><option>YouTube</option><option>X</option><option>Twitch</option><option>LinkedIn</option><option>Threads</option><option>Facebook</option></select>
-          <input id="enUser" type="text" placeholder="@username or profile link" autocomplete="off" />
-          <button class="btn" type="button" id="enGo">Enrich</button>
-        </div>
-        <div id="enResult"></div>
-        <div class="p-head" id="enLiveTitle" hidden style="margin-top:22px"><span class="p-title">Live check</span><span class="land-src">Live from the creator&rsquo;s own public profile</span></div>
-        <div id="enLiveResult"></div>
-        <div id="enRecentWrap" hidden style="margin-top:22px">
-          <div class="p-head"><span class="p-title">Recent enrichments</span></div>
-          <div class="help-chips" id="enRecent"></div>
-        </div>
-      </div>
-    </div>
-    <div id="enPaneBulk" hidden>
-      <div class="land-panel">
-        <div class="p-head"><span class="p-title">Bulk enrich</span><span class="land-src">One @handle or profile link per line</span></div>
-        <textarea class="en-bulk" id="enBulkText" placeholder="One @handle or profile link per line"></textarea>
-        <div class="check-row">
-          <select id="enBulkPlat" class="check-sel"><option value="Auto">Auto detect</option><option>Instagram</option><option>TikTok</option><option>YouTube</option><option>X</option><option>Twitch</option><option>LinkedIn</option><option>Threads</option><option>Facebook</option></select>
-          <button class="btn" type="button" id="enBulkGo">Enrich all</button>
-        </div>
-        <div id="enBulkSummary"></div>
-        <div id="enBulkOut" style="overflow-x:auto"></div>
-        <div class="en-actions" id="enBulkActions" hidden>
-          <select id="enBulkList" class="check-sel"></select>
-          <input id="enBulkNewList" type="text" placeholder="Or type a new list name" autocomplete="off" style="font:inherit;font-size:14.5px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111" />
-          <button class="btn2" type="button" id="enBulkAdd">Add found to list</button>
-          <button class="btn2" type="button" id="enBulkCsv">Export CSV</button>
-        </div>
-      </div>
-    </div>
-    <div id="enPaneHealth" hidden>
-      <div class="land-panel">
-        <div class="p-head"><span class="p-title">List health</span><span class="land-src">How complete a saved list is in the database</span></div>
-        <div class="check-row">
-          <select id="enHealthList" class="check-sel"></select>
-          <button class="btn" type="button" id="enHealthGo">Check health</button>
-        </div>
-        <div id="enHealthResult"></div>
-      </div>
-    </div>
-    <div id="enPaneAlerts" hidden>
-      <div class="land-panel">
-        <div class="p-head"><span class="p-title">New creator alerts</span><span class="land-src">Counts are checked against the live database each time you open this tab</span></div>
-        <div class="check-row">
-          <input id="enAlertQ" type="text" placeholder="Keyword to watch" autocomplete="off" />
-          <select id="enAlertPlat" class="check-sel"><option value="All">All platforms</option><option>Instagram</option><option>TikTok</option><option>YouTube</option><option>X</option><option>Twitch</option><option>LinkedIn</option><option>Threads</option><option>Facebook</option></select>
-          <button class="btn" type="button" id="enAlertAdd">Add alert</button>
-        </div>
-        <div id="enAlerts"></div>
-      </div>
-    </div>
-    <div hidden>
-      <select id="enLivePlat"><option>TikTok</option><option>YouTube</option><option>Instagram</option></select>
-      <input id="enLiveUser" type="text" />
-    </div>
-  </section>
-
-    <section class="panel-wrap" id="tasksView" hidden aria-label="Tasks">
-    <div class="panel-head">
-      <h2>Tasks</h2>
-      <p>Your follow-ups in one place. Add a task, link it to a creator when it helps, and tick it off when it is done. Tasks save with your account.</p>
-    </div>
-    <div class="land-panel">
-      <div class="p-head"><span class="p-title">Add a task</span><span class="land-src">Due dates are optional, overdue tasks are marked</span></div>
-      <div class="check-row">
-        <input id="tkText" type="text" placeholder="What needs doing?" autocomplete="off" />
-        <input id="tkCreator" type="text" placeholder="@creator (optional)" autocomplete="off" style="flex:0 1 200px" />
-        <input id="tkDue" type="date" style="flex:0 1 175px;font:inherit;font-size:14.5px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111" />
-        <button class="btn" type="button" id="tkAdd">Add task</button>
-      </div>
-      <div id="tkList"></div>
-    </div>
-  </section>
-
+    
+    
     <section class="panel-wrap" id="companiesView" hidden aria-label="Companies">
     <div class="panel-head">
       <h2>Companies</h2>
@@ -3112,9 +3011,9 @@ document.getElementById("sharedExitBtn").addEventListener("click", function(){
 document.getElementById("listEmailsBtn").addEventListener("click", function(){ var l=getList(activeListId); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); });
 function showView(which){
   document.body.classList.toggle("discover-on", which==="discover");
-  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", enrich:"enrichView", tasks:"tasksView", companies:"companiesView"};
+  var views={dashboard:"dashboardView", discover:"discoverView", lists:"listsView", campaigns:"campaignsView", saved:"savedView", settings:"settingsView", tracked:"trackedView", calc:"calcView", companies:"companiesView"};
   Object.keys(views).forEach(function(k){ var el=document.getElementById(views[k]); if(el) el.hidden = k!==which; });
-  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", enrich:"navEnrich", tasks:"navTasks", companies:"navCompanies"};
+  var navMap={dashboard:"navDashboard", discover:"navDiscover", lists:"navListsBtn", campaigns:"navCampaigns", saved:"navSaved", settings:"navSettings", tracked:"navTracked", calc:"navCalc", companies:"navCompanies"};
   Object.keys(navMap).forEach(function(k){ var b=document.getElementById(navMap[k]); if(b) b.classList.toggle("active", k===which); });
   if(which==="lists") renderListCards();
   if(which==="dashboard") renderDashboard();
@@ -3122,8 +3021,6 @@ function showView(which){
   if(which==="tracked") renderTracked();
   if(which==="saved") renderSavedView();
   if(which==="settings") renderSettingsForm();
-  if(which==="enrich") renderEnrich();
-  if(which==="tasks") renderTasks();
   if(which==="companies") renderCompanies();
 }
 /* ---------- Quick chips / actions ---------- */
@@ -3670,7 +3567,6 @@ function renderDashboard(){
   }
   renderRecommended();
   renderSuggestedLeads();
-  renderDashTasks();
   renderNewDiscoveries();
   renderFreshRefresh();
 }
@@ -4746,455 +4642,6 @@ function erLookup(platId, userId, resId, after){
   attempt(false);
 }
 document.getElementById("navCalc").addEventListener("click", function(){ showView("calc"); });
-/* ---------- Enrich (Data Enrichment) ---------- */
-document.getElementById("navEnrich").addEventListener("click", function(){ showView("enrich"); });
-var EN_TEMP_DOMAINS=["tempmail","temp-mail","guerrillamail","10minutemail","mailinator","yopmail","throwaway","dispostable","getnada","sharklasers","maildrop","fakeinbox","trashmail"];
-function enDetectPlatform(s){
-  var t=String(s||"").toLowerCase();
-  if(t.indexOf("instagram.com")!==-1) return "Instagram";
-  if(t.indexOf("tiktok.com")!==-1) return "TikTok";
-  if(t.indexOf("youtube.com")!==-1 || t.indexOf("youtu.be")!==-1) return "YouTube";
-  if(t.indexOf("twitch.tv")!==-1) return "Twitch";
-  if(t.indexOf("threads.net")!==-1 || t.indexOf("threads.com")!==-1) return "Threads";
-  if(t.indexOf("facebook.com")!==-1 || t.indexOf("fb.com")!==-1) return "Facebook";
-  if(t.indexOf("linkedin.com")!==-1) return "LinkedIn";
-  if(t.indexOf("x.com")!==-1 || t.indexOf("twitter.com")!==-1) return "X";
-  return "";
-}
-function enParseInput(raw){
-  var s=String(raw||"").trim();
-  if(!s) return null;
-  var platform=enDetectPlatform(s);
-  var handle="";
-  if(/^https?:\/\//i.test(s) || (s.indexOf(".")!==-1 && s.indexOf(" ")===-1 && platform)){
-    var clean=s.replace(/^https?:\/\//i,"").replace(/[?#].*$/,"");
-    var parts=clean.split("/").filter(function(x){ return !!x; });
-    var segs=parts.slice(1);
-    if(platform==="YouTube"){
-      for(var i=0;i<segs.length;i++){ if(segs[i].charAt(0)==="@"){ handle=segs[i]; break; } }
-      if(!handle && segs.length) handle=segs[segs.length-1];
-    } else if(platform==="LinkedIn"){
-      var idx=-1; for(var j=0;j<segs.length;j++){ if(segs[j]==="in"){ idx=j; break; } }
-      if(idx!==-1 && segs[idx+1]) handle=segs[idx+1]; else if(segs.length) handle=segs[segs.length-1];
-    } else if(segs.length){ handle=segs[0]; }
-    try{ handle=decodeURIComponent(handle||""); }catch(e){}
-  } else {
-    handle=s.replace(/^@/,"").split(/\s+/)[0];
-  }
-  handle=String(handle||"").trim().replace(/^@/,"").replace(/\/+$/,"");
-  if(!handle) return null;
-  return { handle:"@"+handle, platform:platform };
-}
-function enFindMatches(parsed, platChoice){
-  var want=(platChoice && platChoice!=="Auto")? platChoice : (parsed.platform||"");
-  var h=parsed.handle.toLowerCase();
-  var out=[];
-  for(var i=0;i<CREATORS.length;i++){
-    var c=CREATORS[i];
-    if(String(c.handle||"").toLowerCase()===h && (!want || c.platform===want)) out.push(c);
-  }
-  return out;
-}
-function enEmailStatus(email){
-  if(!email) return null;
-  var e=String(email).trim();
-  var m=/^[^\s@]+@([^\s@]+)$/.exec(e);
-  if(!m) return {cls:"warn", label:"Email format looks wrong"};
-  var dom=m[1].toLowerCase();
-  if(!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(dom)) return {cls:"warn", label:"Email domain looks wrong"};
-  for(var i=0;i<EN_TEMP_DOMAINS.length;i++){ if(dom.indexOf(EN_TEMP_DOMAINS[i])!==-1) return {cls:"warn", label:"Temporary email domain"}; }
-  return {cls:"ok", label:"Format and domain look valid, inbox delivery is not checked"};
-}
-function enAvgViews(c){
-  if(!c.reels || !c.reels.length) return null;
-  var vs=c.reels.map(function(r){ return Number(r.views||0); }).filter(function(v){ return v>0; });
-  if(vs.length<2) return null;
-  var sum=0; vs.forEach(function(v){ sum+=v; });
-  return { avg: Math.round(sum/vs.length), n: vs.length };
-}
-function enRecordHistory(c){
-  var arr=[]; try{ arr=JSON.parse(localStorage.getItem("jrs_enrich_v1")||"[]"); if(!Array.isArray(arr)) arr=[]; }catch(e){}
-  var k=creatorKey(c);
-  arr=arr.filter(function(x){ return x!==k; });
-  arr.unshift(k); arr=arr.slice(0,12);
-  try{ localStorage.setItem("jrs_enrich_v1", JSON.stringify(arr)); }catch(e){}
-}
-function enCardHTML(c){
-  var av=avatarURL(c);
-  var folLabel=(c.platform==="YouTube")? "Subscribers" : "Followers";
-  var h='<div class="en-card">';
-  h+='<div class="en-head">';
-  h+= av? '<img class="en-ava" src="'+esc(av)+'" alt="" />' : '<div class="en-ava-fallback">'+esc((displayName(c)||"@").charAt(0).toUpperCase())+'</div>';
-  h+='<div style="flex:1;min-width:200px"><div class="en-name">'+esc(displayName(c))+'</div>';
-  h+='<div class="en-sub">'+esc(c.handle)+' · '+esc(c.platform)+(c.location? ' · '+esc(c.location):'')+'</div>';
-  if(c.bio) h+='<div class="en-sub" style="margin-top:6px">'+esc(c.bio)+'</div>';
-  h+='</div></div>';
-  h+='<div class="en-grid">';
-  h+='<div class="en-stat"><div class="k">'+folLabel+'</div><div class="v">'+(c.followers? fmtInt(c.followers):"Not recorded")+'</div></div>';
-  var avw=enAvgViews(c);
-  h+='<div class="en-stat"><div class="k">Average views</div><div class="v">'+(avw? fmtInt(avw.avg)+" (last "+avw.n+" videos)":"Not recorded")+'</div></div>';
-  h+='<div class="en-stat"><div class="k">Niche</div><div class="v">'+esc(c.niche||"Not recorded")+'</div></div>';
-  if(c.email){
-    var st=enEmailStatus(c.email);
-    h+='<div class="en-stat"><div class="k">Public email</div><div class="v" style="font-size:14.5px">'+esc(c.email)+'<span class="en-badge '+st.cls+'">'+esc(st.label)+'</span></div></div>';
-  } else {
-    h+='<div class="en-stat"><div class="k">Public email</div><div class="v">Not published<span class="en-badge none">No public email recorded</span></div></div>';
-  }
-  h+='</div>';
-  var ao=""; try{ ao=alsoOnHTML(c); }catch(e){}
-  if(ao) h+=ao;
-  if(c.reels && c.reels.length){
-    h+='<div class="p-head" style="margin-top:16px"><span class="p-title">Latest videos</span></div>';
-    h+=c.reels.slice(0,3).map(function(r){ return '<div class="land-result"><b>'+esc(r.title||"Untitled")+'</b><span>'+(r.views? fmtNum(r.views)+" views":"")+'</span></div>'; }).join("");
-  }
-  h+='<p class="land-src" style="margin-top:14px">Source: the JR Space database'+(c.updated? ", data refreshed "+esc(c.updated):"")+'. Values are only what the creator publishes publicly.</p>';
-  h+='<div class="en-actions">';
-  h+='<button class="btn" type="button" data-en-detail="'+esc(creatorKey(c))+'">Full profile</button>';
-  h+='<button class="btn2" type="button" data-en-save="'+esc(creatorKey(c))+'">Add to list</button>';
-  if(c.platform==="YouTube" || c.platform==="TikTok" || c.platform==="Instagram"){
-    h+='<button class="btn2" type="button" data-en-live="'+esc(creatorKey(c))+'">Live check</button>';
-  }
-  if(c.email) h+='<button class="btn2" type="button" data-en-copy="'+esc(c.email)+'">Copy email</button>';
-  h+='</div></div>';
-  return h;
-}
-function enLiveFor(platform, handleNoAt){
-  var lp=document.getElementById("enLivePlat"), lu=document.getElementById("enLiveUser");
-  if(!lp || !lu) return;
-  lp.value=platform; lu.value=handleNoAt;
-  document.getElementById("enLiveTitle").hidden=false;
-  erLookup("enLivePlat","enLiveUser","enLiveResult");
-}
-function enRunSingle(){
-  var box=document.getElementById("enResult");
-  var raw=document.getElementById("enUser").value;
-  var plat=document.getElementById("enPlat").value;
-  var parsed=enParseInput(raw);
-  if(!parsed){ box.innerHTML='<div class="check-err">Paste a @handle or a profile link first.</div>'; return; }
-  if(!CREATORS.length){ loadCreatorData(); box.innerHTML='<div class="land-src" style="margin-top:14px">The creator database is loading now. Give it a few seconds and press Enrich again.</div>'; return; }
-  var matches=enFindMatches(parsed, plat);
-  document.getElementById("enLiveTitle").hidden=true;
-  document.getElementById("enLiveResult").innerHTML="";
-  if(!matches.length){
-    var msg=esc(parsed.handle)+' is not in the JR Space database yet'+(parsed.platform? " on "+esc(parsed.platform):"")+'.';
-    if(parsed.platform==="YouTube" || parsed.platform==="TikTok" || parsed.platform==="Instagram"){
-      msg+=' A live check is running below.';
-    }
-    msg+=' New creators are added every day, so it may appear later.';
-    box.innerHTML='<div class="check-err">'+msg+'</div>';
-    if(parsed.platform==="YouTube" || parsed.platform==="TikTok" || parsed.platform==="Instagram"){
-      enLiveFor(parsed.platform, parsed.handle.replace(/^@/,""));
-    }
-    return;
-  }
-  box.innerHTML=matches.map(enCardHTML).join("");
-  matches.forEach(enRecordHistory);
-  enRenderRecent();
-}
-function enRenderRecent(){
-  var wrap=document.getElementById("enRecentWrap"), box=document.getElementById("enRecent");
-  if(!wrap || !box) return;
-  var arr=[]; try{ arr=JSON.parse(localStorage.getItem("jrs_enrich_v1")||"[]"); }catch(e){}
-  var cs=(Array.isArray(arr)? arr:[]).map(function(k){ return findCreator(k); }).filter(function(c){ return !!c; });
-  if(!cs.length){ wrap.hidden=true; return; }
-  wrap.hidden=false;
-  box.innerHTML=cs.map(function(c){ return '<button class="help-chip" type="button" data-en-recent="'+esc(creatorKey(c))+'">'+esc(c.handle)+' · '+esc(c.platform)+'</button>'; }).join("");
-}
-function enFillListSelects(){
-  var opts=savedLists.map(function(l){ return '<option value="'+esc(l.id)+'">'+esc(l.name)+' ('+l.keys.length+')</option>'; }).join("");
-  var hs=document.getElementById("enHealthList"); if(hs) hs.innerHTML=opts || '<option value="">No lists yet</option>';
-  var bs=document.getElementById("enBulkList"); if(bs) bs.innerHTML=opts || '<option value="">No lists yet</option>';
-}
-function renderEnrich(){
-  enRenderRecent();
-  enFillListSelects();
-}
-function enTab(name){
-  ["Single","Bulk","Health","Alerts"].forEach(function(n){
-    document.getElementById("enTab"+n).classList.toggle("active", n===name);
-    document.getElementById("enPane"+n).hidden=(n!==name);
-  });
-  if(name==="Health") enFillListSelects();
-  if(name==="Alerts") enRenderAlerts();
-}
-var enBulkFound=[];
-function enRunBulk(){
-  var out=document.getElementById("enBulkOut"), sum=document.getElementById("enBulkSummary");
-  var lines=document.getElementById("enBulkText").value.split(/\n+/).map(function(x){ return x.trim(); }).filter(function(x){ return !!x; });
-  var plat=document.getElementById("enBulkPlat").value;
-  enBulkFound=[];
-  document.getElementById("enBulkActions").hidden=true;
-  if(!lines.length){ sum.innerHTML='<div class="check-err">Paste at least one @handle or profile link, one per line.</div>'; out.innerHTML=""; return; }
-  if(!CREATORS.length){ loadCreatorData(); sum.innerHTML='<div class="land-src" style="margin-top:12px">The creator database is loading now. Give it a few seconds and run it again.</div>'; out.innerHTML=""; return; }
-  var rows=lines.map(function(line){
-    var p=enParseInput(line);
-    if(!p) return {input:line, status:"Could not read", c:null};
-    var m=enFindMatches(p, plat);
-    if(!m.length) return {input:line, status:"Not in database", c:null};
-    enBulkFound.push(m[0]);
-    return {input:line, status:(m.length>1? "Found, "+m.length+" platforms":"Found"), c:m[0]};
-  });
-  enBulkFound=dedupeCreators(enBulkFound);
-  sum.innerHTML='<p class="land-src" style="margin-top:12px">'+enBulkFound.length+' of '+lines.length+' found in the JR Space database.</p>';
-  out.innerHTML='<table class="en-table"><thead><tr><th>Input</th><th>Creator</th><th>Platform</th><th>Followers</th><th>Email</th><th>Location</th><th>Status</th></tr></thead><tbody>'+
-    rows.map(function(r){
-      if(!r.c) return '<tr><td>'+esc(r.input)+'</td><td colspan="5"></td><td>'+esc(r.status)+'</td></tr>';
-      var c=r.c;
-      return '<tr><td>'+esc(r.input)+'</td><td><b>'+esc(displayName(c))+'</b><br/>'+esc(c.handle)+'</td><td>'+esc(c.platform)+'</td><td>'+(c.followers? fmtInt(c.followers):"Not recorded")+'</td><td>'+(c.email? esc(c.email):"Not published")+'</td><td>'+esc(c.location||"Not recorded")+'</td><td>'+esc(r.status)+'</td></tr>';
-    }).join("")+'</tbody></table>';
-  document.getElementById("enBulkActions").hidden=(enBulkFound.length===0);
-  if(enBulkFound.length) enFillListSelects();
-}
-function enBulkExport(){
-  if(!enBulkFound.length) return;
-  exportCSV(enBulkFound, "jr-space-enrich.csv");
-  toast("Exported "+enBulkFound.length+" creators to CSV");
-}
-function enBulkAdd(){
-  if(!enBulkFound.length) return;
-  var newName=document.getElementById("enBulkNewList").value.trim();
-  var listId=document.getElementById("enBulkList").value;
-  if(newName){
-    var nl={id:"list-"+Date.now(), name:newName, keys:[]};
-    savedLists.push(nl); listId=nl.id;
-  }
-  var l=getList(listId);
-  if(!l){ toast("Pick a list first, or type a new list name"); return; }
-  var added=0;
-  enBulkFound.forEach(function(c){
-    if(isExcluded(c)) return;
-    var k=creatorKey(c);
-    if(l.keys.indexOf(k)===-1){ l.keys.push(k); added++; }
-  });
-  persistListsUI();
-  document.getElementById("enBulkNewList").value="";
-  toast(added+" creators added to "+l.name);
-}
-function enRunHealth(){
-  var box=document.getElementById("enHealthResult");
-  var l=getList(document.getElementById("enHealthList").value);
-  if(!l){ box.innerHTML='<div class="check-err">You have no saved lists yet. Save some creators to a list first.</div>'; return; }
-  if(!CREATORS.length){ loadCreatorData(); box.innerHTML='<div class="land-src" style="margin-top:12px">The creator database is loading now. Give it a few seconds and check again.</div>'; return; }
-  var members=listMembers(l);
-  var total=members.length;
-  if(!total){ box.innerHTML='<div class="check-err">None of this list is in the current database.</div>'; return; }
-  function pct(n){ return Math.round(n/total*100); }
-  var withEmail=members.filter(function(c){ return !!c.email; }).length;
-  var withLoc=members.filter(function(c){ return !!c.location; }).length;
-  var withBio=members.filter(function(c){ return !!c.bio; }).length;
-  var withAv=members.filter(function(c){ return !!avatarURL(c); }).length;
-  var nowMs=Date.now();
-  var fresh=members.filter(function(c){ if(!c.updated) return false; var t=Date.parse(c.updated); return !isNaN(t) && (nowMs-t)<=30*24*3600*1000; }).length;
-  var seen={}, dup=0;
-  l.keys.forEach(function(k){ if(seen[k]) dup++; seen[k]=1; });
-  var score=Math.round(0.4*pct(withEmail)+0.2*pct(withLoc)+0.15*pct(withAv)+0.1*pct(withBio)+0.15*pct(fresh));
-  function bar(label, n){ var p=pct(n); return '<div style="margin-top:12px"><div class="en-sub" style="display:flex;justify-content:space-between;gap:10px"><span>'+label+'</span><b>'+n+' of '+total+' ('+p+'%)</b></div><div class="en-bar"><i style="width:'+p+'%"></i></div></div>'; }
-  box.innerHTML='<div class="en-card"><div class="en-name">List health score: '+score+' / 100</div>'
-    +'<div class="en-sub">'+esc(l.name)+' · '+total+' creators found in the database'+(dup? ' · '+dup+' duplicate entries in the list':'')+'</div>'
-    +bar("Has a public email", withEmail)+bar("Has a location", withLoc)+bar("Has a profile photo", withAv)+bar("Has a bio", withBio)+bar("Data refreshed in the last 30 days", fresh)
-    +'<p class="land-src" style="margin-top:12px">The score is a simple completeness check of this list against the JR Space database. Missing fields fill in over time through the daily backfill.</p></div>';
-}
-function enToday(){ var d=new Date(); var m=String(d.getMonth()+1); if(m.length<2) m="0"+m; var day=String(d.getDate()); if(day.length<2) day="0"+day; return d.getFullYear()+"-"+m+"-"+day; }
-function enAlertsLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_enrich_alerts_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
-function enAlertsSave(a){ try{ localStorage.setItem("jrs_enrich_alerts_v1", JSON.stringify(a)); }catch(e){} }
-function enAlertCount(q, platform){
-  var needle=String(q||"").trim().toLowerCase(); if(!needle) return 0;
-  var n=0;
-  for(var i=0;i<CREATORS.length;i++){
-    var c=CREATORS[i];
-    if(platform && platform!=="All" && c.platform!==platform) continue;
-    var hay=((c.niche||"")+" "+(c.name||"")+" "+(c.handle||"")+" "+(c.location||"")+" "+(typeof c.hashtags==="string"? c.hashtags : "")).toLowerCase();
-    if(hay.indexOf(needle)!==-1) n++;
-  }
-  return n;
-}
-function enRenderAlerts(){
-  var box=document.getElementById("enAlerts");
-  if(!box) return;
-  var arr=enAlertsLoad();
-  if(!arr.length){ box.innerHTML='<p class="land-src" style="margin-top:12px">No alerts yet. Add a keyword above and JR Space will count matching creators here every time you open this tab, so you can see what discovery added.</p>'; return; }
-  if(!CREATORS.length){ loadCreatorData(); box.innerHTML='<p class="land-src" style="margin-top:12px">The creator database is loading now. Open this tab again in a few seconds.</p>'; return; }
-  box.innerHTML=arr.map(function(a, idx){
-    var now=enAlertCount(a.q, a.platform);
-    var diff=now-(a.count||0);
-    return '<div class="en-alert-row"><b>'+esc(a.q)+'</b><span class="en-sub">'+esc(a.platform==="All"? "All platforms" : a.platform)+'</span><span class="en-sub">'+fmtInt(now)+' creators match</span>'
-      +(diff>0? '<span class="en-badge ok">'+diff+' new since '+esc(a.since||"")+'</span>' : '<span class="en-badge none">No new matches since '+esc(a.since||"")+'</span>')
-      +'<button class="mini" type="button" data-en-alert-seen="'+idx+'">Mark seen</button><button class="mini" type="button" data-en-alert-del="'+idx+'">Remove</button></div>';
-  }).join("");
-}
-function enAddAlert(){
-  var q=document.getElementById("enAlertQ").value.trim();
-  var platform=document.getElementById("enAlertPlat").value;
-  if(!q){ toast("Type a keyword first"); return; }
-  if(!CREATORS.length){ loadCreatorData(); toast("The database is loading, try again in a few seconds"); return; }
-  var arr=enAlertsLoad();
-  var today=enToday();
-  arr.unshift({q:q, platform:platform, count:enAlertCount(q, platform), since:today});
-  enAlertsSave(arr.slice(0,20));
-  document.getElementById("enAlertQ").value="";
-  enRenderAlerts();
-  toast("Alert saved for "+q);
-}
-document.getElementById("enrichView").addEventListener("click", function(e){
-  var t=(e.target && e.target.closest)? e.target.closest("[data-en-detail],[data-en-save],[data-en-live],[data-en-copy],[data-en-recent],[data-en-alert-seen],[data-en-alert-del]") : null;
-  if(!t) return;
-  if(t.hasAttribute("data-en-alert-seen") || t.hasAttribute("data-en-alert-del")){
-    var arr=enAlertsLoad();
-    var idx=parseInt(t.getAttribute("data-en-alert-seen")||t.getAttribute("data-en-alert-del"), 10);
-    if(isNaN(idx) || !arr[idx]) return;
-    if(t.hasAttribute("data-en-alert-seen")){
-      arr[idx].count=enAlertCount(arr[idx].q, arr[idx].platform);
-      arr[idx].since=enToday();
-    } else { arr.splice(idx,1); }
-    enAlertsSave(arr);
-    enRenderAlerts();
-    return;
-  }
-  if(t.hasAttribute("data-en-copy")){
-    var em=t.getAttribute("data-en-copy");
-    if(navigator.clipboard) navigator.clipboard.writeText(em);
-    toast("Email copied");
-    return;
-  }
-  var key=t.getAttribute("data-en-detail")||t.getAttribute("data-en-save")||t.getAttribute("data-en-live")||t.getAttribute("data-en-recent");
-  var c=key? findCreator(key) : null;
-  if(!c) return;
-  if(t.hasAttribute("data-en-detail")) openDetail(c);
-  else if(t.hasAttribute("data-en-save")) openSavePicker(c);
-  else if(t.hasAttribute("data-en-recent")){ document.getElementById("enResult").innerHTML=enCardHTML(c); }
-  else if(t.hasAttribute("data-en-live")) enLiveFor(c.platform, String(c.handle||"").replace(/^@/,""));
-});
-document.getElementById("enGo").addEventListener("click", enRunSingle);
-document.getElementById("enUser").addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); enRunSingle(); } });
-["Single","Bulk","Health","Alerts"].forEach(function(n){ document.getElementById("enTab"+n).addEventListener("click", function(){ enTab(n); }); });
-document.getElementById("enBulkGo").addEventListener("click", enRunBulk);
-document.getElementById("enBulkCsv").addEventListener("click", enBulkExport);
-document.getElementById("enBulkAdd").addEventListener("click", enBulkAdd);
-document.getElementById("enHealthGo").addEventListener("click", enRunHealth);
-document.getElementById("enAlertAdd").addEventListener("click", enAddAlert);
-/* ---------- Tasks + dashboard Suggested leads (Apollo Phase 2) ---------- */
-document.getElementById("navTasks").addEventListener("click", function(){ showView("tasks"); });
-function tkLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_tasks_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
-function tkSave(a){ try{ localStorage.setItem("jrs_tasks_v1", JSON.stringify(a)); }catch(e){} tkUpdateBadge(); }
-function tkUpdateBadge(){ var b=document.getElementById("sideTaskCount"); if(!b) return; var n=tkLoad().filter(function(t){ return !t.done; }).length; b.hidden=(n===0); b.textContent=n; }
-/* ---------- Companies ---------- */
-var COMPANIES=[]; var CO_READY=false; var CO_LOADING=false; var CO_TAB="total"; var CO_TYPE="";
-function coSavedLoad(){ try{ var a=JSON.parse(localStorage.getItem("jrs_companies_saved_v1")||"[]"); return Array.isArray(a)? a:[]; }catch(e){ return []; } }
-function coSavedSave(a){ try{ localStorage.setItem("jrs_companies_saved_v1", JSON.stringify(a)); }catch(e){} }
-function coLoad(){
-  if(CO_READY || CO_LOADING) return;
-  CO_LOADING=true;
-  fetch("assets/companies-meta.json",{cache:"no-store"}).then(function(r){ return r.json(); }).then(function(meta){
-    var n=(meta && meta.chunks)? meta.chunks:1; var files=[];
-    for(var i=0;i<n;i++) files.push("assets/companies-"+i+".json");
-    return Promise.all(files.map(function(f){ return fetch(f,{cache:"no-store"}).then(function(r){ return r.json(); }); }));
-  }).then(function(parts){
-    COMPANIES=[]; parts.forEach(function(p){ if(p && p.companies) COMPANIES=COMPANIES.concat(p.companies); });
-    CO_READY=true; CO_LOADING=false; coFillIndustries(); renderCompanies();
-  }).catch(function(){ CO_LOADING=false; var c=document.getElementById("coCount"); if(c) c.textContent="Could not load the companies data. Check your connection and reopen this page."; });
-}
-function coFillIndustries(){
-  var sel=document.getElementById("coIndustry"); if(!sel) return;
-  var seen={}, list=[];
-  COMPANIES.forEach(function(c){ if(c.industry && !seen[c.industry]){ seen[c.industry]=1; list.push(c.industry); } });
-  list.sort();
-  sel.innerHTML="<option value=\"\">Any industry</option>"+list.map(function(x){ return "<option>"+esc(x)+"</option>"; }).join("");
-}
-function coIsNew(c){
-  if(!c.added) return false;
-  var t=new Date();
-  var pad=function(x){ return String(x).padStart(2,"0"); };
-  var today=t.getFullYear()+"-"+pad(t.getMonth()+1)+"-"+pad(t.getDate());
-  var cut=new Date(t.getTime()-30*24*3600*1000);
-  var cutS=cut.getFullYear()+"-"+pad(cut.getMonth()+1)+"-"+pad(cut.getDate());
-  return c.added>=cutS && c.added<=today;
-}
-function coFilter(){
-  var q=(document.getElementById("coQ").value||"").toLowerCase().trim();
-  var ind=document.getElementById("coIndustry").value||"";
-  var size=document.getElementById("coSize").value||"";
-  var saved=coSavedLoad();
-  return COMPANIES.filter(function(c){
-    if(CO_TAB==="saved" && saved.indexOf(c.domain)===-1) return false;
-    if(CO_TAB==="new" && !coIsNew(c)) return false;
-    if(CO_TYPE && c.type!==CO_TYPE) return false;
-    if(ind && c.industry!==ind) return false;
-    if(size && c.size!==size) return false;
-    if(q){ var hay=((c.name||"")+" "+(c.industry||"")+" "+(c.location||"")+" "+(c.domain||"")+" "+(c.about||"")).toLowerCase(); if(hay.indexOf(q)===-1) return false; }
-    return true;
-  });
-}
-function coCard(c){
-  var saved=coSavedLoad().indexOf(c.domain)!==-1;
-  var meta=[];
-  if(c.industry) meta.push(esc(c.industry));
-  if(c.location) meta.push(esc(c.location));
-  if(c.size) meta.push(esc(c.size)+" people");
-  var h="<div class=\"co-card\"><h3>"+esc(c.name)+" <span class=\"co-badge\">"+esc(c.type)+"</span></h3>";
-  if(meta.length) h+="<p class=\"co-meta\">"+meta.join(" \u00b7 ")+"</p>";
-  if(c.about) h+="<p class=\"co-about\">"+esc(c.about)+"</p>";
-  h+="<div class=\"co-row\"><a class=\"btn2\" href=\""+esc(c.website)+"\" target=\"_blank\" rel=\"noopener\">Visit website</a>";
-  if(c.email) h+="<button class=\"btn2\" type=\"button\" data-coemail=\""+esc(c.email)+"\">Copy email</button>";
-  h+="<button class=\"btn2\" type=\"button\" data-cosave=\""+esc(c.domain)+"\">"+(saved?"Saved \u2713":"Save")+"</button></div></div>";
-  return h;
-}
-function renderCompanies(){
-  var box=document.getElementById("coList"); if(!box) return;
-  if(!CO_READY){ coLoad(); var c0=document.getElementById("coCount"); if(c0) c0.textContent="Loading companies..."; return; }
-  var list=coFilter();
-  document.getElementById("coCount").textContent=list.length+" of "+COMPANIES.length+" companies";
-  document.getElementById("coEmpty").hidden=list.length>0;
-  box.innerHTML=list.map(coCard).join("");
-  box.querySelectorAll("[data-coemail]").forEach(function(b){ b.addEventListener("click", function(){ var em=b.getAttribute("data-coemail"); if(navigator.clipboard) navigator.clipboard.writeText(em); b.textContent="Copied \u2713"; setTimeout(function(){ b.textContent="Copy email"; },1400); }); });
-  box.querySelectorAll("[data-cosave]").forEach(function(b){ b.addEventListener("click", function(){ var d=b.getAttribute("data-cosave"); var a=coSavedLoad(); var i=a.indexOf(d); if(i===-1) a.push(d); else a.splice(i,1); coSavedSave(a); renderCompanies(); }); });
-}
-document.getElementById("navCompanies").addEventListener("click", function(){ showView("companies"); });
-["coTabTotal","coTabNew","coTabSaved"].forEach(function(id){ var el=document.getElementById(id); if(el) el.addEventListener("click", function(){ CO_TAB=id==="coTabNew"?"new":(id==="coTabSaved"?"saved":"total"); ["coTabTotal","coTabNew","coTabSaved"].forEach(function(x){ document.getElementById(x).classList.toggle("active", x===id); }); renderCompanies(); }); });
-document.getElementById("coTypeChips").addEventListener("click", function(ev){ var b=ev.target.closest("[data-t]"); if(!b) return; CO_TYPE=b.getAttribute("data-t")||""; document.querySelectorAll("#coTypeChips .co-chip").forEach(function(x){ x.classList.toggle("active", x===b); }); renderCompanies(); });
-["coQ","coIndustry","coSize"].forEach(function(id){ var el=document.getElementById(id); if(el){ el.addEventListener("input", renderCompanies); el.addEventListener("change", renderCompanies); } });
-function tkAdd(){
-  var text=document.getElementById("tkText").value.trim();
-  if(!text){ toast("Type the task first"); return; }
-  var creator=document.getElementById("tkCreator").value.trim();
-  var due=document.getElementById("tkDue").value||"";
-  var arr=tkLoad();
-  arr.unshift({id:"tk-"+Date.now(), text:text, creator:creator, due:due, done:false, at:enToday()});
-  tkSave(arr);
-  document.getElementById("tkText").value=""; document.getElementById("tkCreator").value=""; document.getElementById("tkDue").value="";
-  renderTasks(); renderDashTasks();
-  toast("Task added");
-}
-function renderTasks(){
-  var box=document.getElementById("tkList"); if(!box) return;
-  var arr=tkLoad();
-  tkUpdateBadge();
-  if(!arr.length){ box.innerHTML='<p class="land-src" style="margin-top:12px">No tasks yet. Add your first follow-up above.</p>'; return; }
-  var today=enToday();
-  box.innerHTML=arr.map(function(t, idx){
-    var overdue=t.due && !t.done && t.due<today;
-    var h='<div class="en-alert-row">';
-    h+='<input type="checkbox" data-tk-toggle="'+idx+'" '+(t.done? "checked":"")+' style="width:18px;height:18px;cursor:pointer" />';
-    h+='<span style="flex:1;min-width:180px;'+(t.done? "text-decoration:line-through;color:#7a879c":"")+'">'+esc(t.text)+'</span>';
-    if(t.creator) h+='<button class="help-chip" type="button" data-tk-creator="'+esc(t.creator)+'">'+esc(t.creator)+'</button>';
-    if(t.due) h+='<span class="en-badge '+(overdue? "warn":"none")+'">'+(overdue? "Overdue, ":"Due, ")+esc(t.due)+'</span>';
-    h+='<button class="mini" type="button" data-tk-del="'+idx+'">Delete</button>';
-    h+='</div>';
-    return h;
-  }).join("");
-}
-function renderDashTasks(){
-  var box=document.getElementById("dashTasks"); if(!box) return;
-  var open=tkLoad().filter(function(t){ return !t.done; });
-  open.sort(function(a,b){ if(a.due && b.due) return a.due<b.due? -1:1; if(a.due) return -1; if(b.due) return 1; return 0; });
-  if(!open.length){ box.innerHTML='<div class="dash-empty">No open tasks. Add follow-ups in Tasks from the sidebar.</div>'; return; }
-  var today=enToday();
-  box.innerHTML=open.slice(0,5).map(function(t){
-    var overdue=t.due && t.due<today;
-    return '<div class="en-alert-row"><span style="flex:1;min-width:160px">'+esc(t.text)+'</span>'+(t.creator? '<span class="en-sub">'+esc(t.creator)+'</span>':"")+(t.due? '<span class="en-badge '+(overdue? "warn":"none")+'">'+(overdue? "Overdue, ":"Due, ")+esc(t.due)+'</span>':"")+'</div>';
-  }).join("")+'<div style="margin-top:10px"><button class="btn2" type="button" id="dashTasksOpen">Open Tasks</button></div>';
-  var b=document.getElementById("dashTasksOpen");
-  if(b) b.addEventListener("click", function(){ showView("tasks"); });
-}
 function renderSuggestedLeads(){
   var box=document.getElementById("dashSuggested"); if(!box) return;
   if(!DATA_READY){ box.innerHTML='<div class="dash-empty">Loading the creator database, suggested leads will appear here in a moment.</div>'; return; }
@@ -5206,29 +4653,7 @@ function renderSuggestedLeads(){
   box.innerHTML=pool.map(function(c,i){ return rowHTML(c,i); }).join("");
   wireCardGrid(box, pool);
 }
-document.getElementById("tasksView").addEventListener("click", function(e){
-  var t=(e.target && e.target.closest)? e.target.closest("[data-tk-del],[data-tk-creator]") : null;
-  if(!t) return;
-  if(t.hasAttribute("data-tk-del")){
-    var arr=tkLoad(); var idx=parseInt(t.getAttribute("data-tk-del"),10);
-    if(!isNaN(idx) && arr[idx]){ arr.splice(idx,1); tkSave(arr); renderTasks(); renderDashTasks(); }
-    return;
-  }
-  if(t.hasAttribute("data-tk-creator")){
-    var h=t.getAttribute("data-tk-creator");
-    var p=enParseInput(h);
-    if(p){ var m=enFindMatches(p, "Auto"); if(m.length) openDetail(m[0]); else toast(h+" is not in the database yet"); }
-  }
-});
-document.getElementById("tasksView").addEventListener("change", function(e){
-  var t=e.target;
-  if(!t || !t.hasAttribute || !t.hasAttribute("data-tk-toggle")) return;
-  var arr=tkLoad(); var idx=parseInt(t.getAttribute("data-tk-toggle"),10);
-  if(!isNaN(idx) && arr[idx]){ arr[idx].done=!!t.checked; tkSave(arr); renderTasks(); renderDashTasks(); }
-});
-document.getElementById("tkAdd").addEventListener("click", tkAdd);
-document.getElementById("tkText").addEventListener("keydown", function(e){ if(e.key==="Enter"){ e.preventDefault(); tkAdd(); } });
-tkUpdateBadge();
+
 
 
 
@@ -5378,7 +4803,7 @@ var sb=null;
 try{ if(window.supabase && window.supabase.createClient) sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON); }catch(e){ sb=null; }
 var cloudUser=null;
 var cloudApplying=false;
-var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_enrich_v1","jrs_enrich_alerts_v1","jrs_tasks_v1","jrs_companies_saved_v1"];
+var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_companies_saved_v1"];
 function cloudBlob(){
   var b={};
   CLOUD_KEYS.forEach(function(k){ try{ var v=localStorage.getItem(k); if(v!==null) b[k]=v; }catch(e){} });
@@ -5510,7 +4935,6 @@ showView("dashboard");
 
 /* ---------- Help assistant (answers from JR Space's own help notes) ---------- */
 var HELP_QA=[
- {q:"What is data enrichment?",k:["enrich","enrichment","data enrichment","enrich a creator","bulk enrich","list health","creator alerts","tasks"],a:"Use the Enrich tool in the sidebar. Paste a creator @handle or a profile link and you get everything JR Space holds on them, with a live check for YouTube, TikTok and Instagram. The Bulk tab enriches many creators at once, List Health shows how complete a list is, and Alerts count new creators matching your keywords. Follow-ups live in Tasks, also in the sidebar."},
  {q:"What is JR Space?",k:["what is jr space","what does jr space do","what is this site","about jr space"],a:"JR Space is a free creator finder. It holds a database of {total} creators across 8 platforms, with their followers, niches, locations and public contact emails, so you can find the right influencers for a campaign in minutes."},
  {q:"Is JR Space free?",k:["free","price","cost","pricing","subscription","paid"],a:"Yes, JR Space is completely free. Searching, lists, the email finder, the engagement calculator and the Chrome extension all cost nothing, and there are no paid plans."},
  {q:"How do I find creators?",k:["find creators","search creators","how to search","find influencers","looking for creators"],a:"Use the search box in Discover. Type a topic, a niche, a hashtag or a name, or open Filters to narrow by platform, followers and location. The AI Search box also understands plain sentences, for example: fitness coaches in the United States with over 100K followers."},
