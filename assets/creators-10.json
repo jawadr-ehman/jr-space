@@ -1382,7 +1382,29 @@
       "location": "United States",
       "name": "Brett In Tech",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-brettintech.jpg",
+      "reels": [
+        {
+          "title": "12 Ways to Open File Explorer in Windows 11",
+          "url": "https://www.youtube.com/watch?v=hBVwxm9lqeI",
+          "views": 4100,
+          "thumb": null
+        },
+        {
+          "title": "Top 10 Best FREE MOVIE WEBSITES to Watch Online! 2026",
+          "url": "https://www.youtube.com/watch?v=t1oiLcAmWhc",
+          "views": 60000,
+          "thumb": null
+        },
+        {
+          "title": "12 Windows Settings You Should Disable Right Now! 2026",
+          "url": "https://www.youtube.com/watch?v=kMboiQdrS_c",
+          "views": 13000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "contact@techwithkunal.com",
@@ -3768,7 +3790,29 @@
       "link": "https://youtube.com/@shahidanwarllc",
       "name": "Shahid Anwar",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-shahidanwarllc.jpg",
+      "reels": [
+        {
+          "title": "TradeNuro Brokerage Is LIVE! Trade Stocks, ETFs & More | Crypto",
+          "url": "https://www.youtube.com/watch?v=BOU5VBYawkU",
+          "views": 29000,
+          "thumb": null
+        },
+        {
+          "title": "I Found a Product Making $2 MILLION a Month! 😱 | FindNuro Wholesale",
+          "url": "https://www.youtube.com/watch?v=SOOfhxFfeXk",
+          "views": 45000,
+          "thumb": null
+        },
+        {
+          "title": "How to Start eBay Dropshipping With $0 Using AI | FindNuro Tutorial",
+          "url": "https://www.youtube.com/watch?v=7POWnDXn_4g",
+          "views": 184000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "followers": 990000,
