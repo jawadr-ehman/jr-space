@@ -2272,7 +2272,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162870752,
+      "followers": 162876164,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2294,12 +2294,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2698423558,
-      "updated": "2026-12-01"
+      "likes": 2698733374,
+      "updated": "2026-12-02"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160465944,
+      "followers": 160472530,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2313,14 +2313,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12401378663,
-      "updated": "2026-12-01"
+      "likes": 12402281805,
+      "updated": "2026-12-02"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 148776587,
+      "followers": 148841495,
       "handle": "@mrbeast",
-      "likes": 1581623840,
+      "likes": 1581893560,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -2328,7 +2328,7 @@
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "bio": "Picnic At The Cemetery",
@@ -5184,7 +5184,14 @@
       "name": "Ryan Serhant",
       "niche": "real estate",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ryanserhant"
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "followers": 1400000,
@@ -6897,23 +6904,23 @@
         {
           "title": "Chaar Yaar: On The Run (Full Video) | Purav Jha,Naman,Saqib,Prayrak | Shravan Mantri",
           "url": "https://www.youtube.com/watch?v=VHd4vbwrDgk",
-          "views": 797,
+          "views": 20000,
           "thumb": null
         },
         {
           "title": "Chaar Yaar: Mauka (Full Video) | Purav Jha,Naman,Saqib,Prayrak | HYKE | ForgotMyKeys",
           "url": "https://www.youtube.com/watch?v=YqSwT3SojDw",
-          "views": 1400,
+          "views": 57000,
           "thumb": null
         },
         {
           "title": "Ishq Samajh Paaye (Full Song Lyrics): Aditya Rikhari | Between Distances | Bhushan Kumar",
           "url": "https://www.youtube.com/watch?v=cBhC22fEyKw",
-          "views": 37000,
+          "views": 145000,
           "thumb": null
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "avatar": "assets/avatars/youtube-cocomelon.jpg",
@@ -6930,23 +6937,23 @@
         {
           "title": "Bingo’s Secret School-Day Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 32000,
+          "views": 110000,
           "thumb": null
         },
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 244000,
+          "views": 264000,
           "thumb": null
         },
         {
           "title": "Are We There Yet? | Family Road Trip | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=auAcsvBCIN0",
-          "views": 2800000,
+          "views": 3000000,
           "thumb": null
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "avatar": "assets/avatars/youtube-setindia.jpg",
@@ -6962,25 +6969,25 @@
       "views": 1575000,
       "reels": [
         {
-          "title": "The Gangester's Trap | Crime Patrol City Crimes | Full Episode 09 | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=QQjP0ZBhlVg",
-          "views": 3,
+          "title": "Investment Fraud | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=hB8gUIqE74Q",
+          "views": 1500,
           "thumb": null
         },
         {
-          "title": "'Tune Mujhe Bulaya' सुनकर भक्ति में डूबे Himesh | Indian Idol Legends Return | Ep 5 |Full Episode",
-          "url": "https://www.youtube.com/watch?v=3wMyHA64D4s",
-          "views": 2700,
+          "title": "Team CID Is On The Chase Through Rough Waters | CID | Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=ROif9SAWRIE",
+          "views": 154,
           "thumb": null
         },
         {
-          "title": "Laisel's Heart Touching Vocals | Superstar Singer 3 | Full Episode | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=iyZ0N8QScnU",
-          "views": 6,
+          "title": "A Criminal Among Her Own | Crime Patrol 2.0 | Crimes By Women | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=vf4Las6I90k",
+          "views": 186,
           "thumb": null
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
@@ -6995,19 +7002,19 @@
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 1400000,
+          "views": 1500000,
           "thumb": null
         },
         {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 243000,
+          "views": 252000,
           "thumb": null
         },
         {
           "title": "Magic Giant Vacuum Adventure for kids",
           "url": "https://www.youtube.com/watch?v=oO2mcphaBS4",
-          "views": 6500000,
+          "views": 7000000,
           "thumb": null
         }
       ],
@@ -7015,7 +7022,7 @@
       "status": "verified_pass",
       "views": 1950667,
       "avatar": "assets/avatars/youtube-vladandniki.jpg",
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "bio": "Alan and Alex Stokes",
@@ -7034,7 +7041,7 @@
         {
           "title": "I Learned Extreme Camouflage to Escape 100 Cops!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 5000000,
+          "views": 5200000,
           "thumb": null
         },
         {
@@ -7054,7 +7061,7 @@
       "status": "verified_pass",
       "views": 20683333,
       "avatar": "assets/avatars/youtube-stokestwins.jpg",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "also_on": [
         {
           "platform": "TikTok",
@@ -7076,19 +7083,19 @@
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 23000,
+          "views": 71000,
           "thumb": null
         },
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 249000,
+          "views": 273000,
           "thumb": null
         },
         {
           "title": "Kids Find a Secret Treehouse!",
           "url": "https://www.youtube.com/watch?v=Fp4Y5ahegg8",
-          "views": 608000,
+          "views": 639000,
           "thumb": null
         }
       ],
@@ -7096,7 +7103,7 @@
       "status": "verified_pass",
       "views": 304333,
       "avatar": "assets/avatars/youtube-kidsdianashow.jpg",
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "followers": 133000000,
@@ -7149,7 +7156,7 @@
         {
           "title": "EL PAYASO SIX SEVEN Y LULÚ",
           "url": "https://www.youtube.com/watch?v=GCT1O6Am0Wk",
-          "views": 5900000,
+          "views": 6700000,
           "thumb": null
         },
         {
@@ -7168,7 +7175,7 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 11070000,
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     {
       "avatar": "assets/avatars/instagram-kyliejenner.jpg",

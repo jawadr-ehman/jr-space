@@ -25326,7 +25326,14 @@
       "link": "https://instagram.com/etthehiphoppreacher",
       "name": "Eric Thomas",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@etthehiphoppreacher"
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "followers": 176000,

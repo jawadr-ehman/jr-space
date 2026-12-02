@@ -2323,7 +2323,26 @@
       "location": "United States",
       "name": "TechLead",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-techlead.jpg",
+      "reels": [
+        {
+          "title": "Overcoming the \"loser mindset\"",
+          "url": "https://www.youtube.com/watch?v=C7u0hzZXvxg",
+          "thumb": null
+        },
+        {
+          "title": "Why I don't want to work at Google.",
+          "url": "https://www.youtube.com/watch?v=JMDvl_uQhSw",
+          "thumb": null
+        },
+        {
+          "title": "Why you should not code.",
+          "url": "https://www.youtube.com/watch?v=AiBt0lzCRL8",
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "contact@biaheza.com",
@@ -2333,7 +2352,29 @@
       "location": "United States",
       "name": "Biaheza",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-biaheza.jpg",
+      "reels": [
+        {
+          "title": "I Tested Every Budget of Sports Car",
+          "url": "https://www.youtube.com/watch?v=zTnghbxW6jU",
+          "views": 2600000,
+          "thumb": null
+        },
+        {
+          "title": "I Regret Buying My Rental Property",
+          "url": "https://www.youtube.com/watch?v=Cp3xlYrysWc",
+          "views": 550000,
+          "thumb": null
+        },
+        {
+          "title": "I Tested Buy it For Life Products",
+          "url": "https://www.youtube.com/watch?v=Xa3ly6XPxNM",
+          "views": 697000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "cryptodarknessads@gmail.com",
@@ -17936,7 +17977,29 @@
       "name": "Collin",
       "niche": "Cloth Hual",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-collinabroadcast.jpg",
+      "reels": [
+        {
+          "title": "Malaysia Fake Bazaar Bonanza!",
+          "url": "https://www.youtube.com/watch?v=49m-5JE-PYs",
+          "views": 298000,
+          "thumb": null
+        },
+        {
+          "title": "Indonesia Fake Market Spree!",
+          "url": "https://www.youtube.com/watch?v=61Rdst5Gfw0",
+          "views": 208000,
+          "thumb": null
+        },
+        {
+          "title": "Turkey Fake Bazaar Bonanza!",
+          "url": "https://www.youtube.com/watch?v=3abWbl3mam8",
+          "views": 460000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "contact@timdessaint.com",
@@ -17947,7 +18010,29 @@
       "name": "Tim",
       "niche": "Cloth Hual",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-timdessaint.jpg",
+      "reels": [
+        {
+          "title": "This is how you actually develop style",
+          "url": "https://www.youtube.com/watch?v=0ilmLux6mPg",
+          "views": 236000,
+          "thumb": null
+        },
+        {
+          "title": "Attempting to create the best oversized T-shirts in the world",
+          "url": "https://www.youtube.com/watch?v=a7FgCE9NPmw",
+          "views": 42000,
+          "thumb": null
+        },
+        {
+          "title": "6 Japanese fashion brands you should know about",
+          "url": "https://www.youtube.com/watch?v=dk1efCZqwos",
+          "views": 218000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "contact@danielsimmonsmedia.com",
@@ -21799,7 +21884,35 @@
       "name": "Ryan",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ryanserhant.jpg",
+      "reels": [
+        {
+          "title": "Lost In Justin Flom's Insane House",
+          "url": "https://www.youtube.com/watch?v=YkO49Ih1VNQ",
+          "views": 1300000,
+          "thumb": null
+        },
+        {
+          "title": "Why You Should Never BREAK INTO MRBEAST's Headquarters",
+          "url": "https://www.youtube.com/watch?v=AiQ1DvcuSP4",
+          "views": 64000,
+          "thumb": null
+        },
+        {
+          "title": "Touring BEAST CITY with MrBeast",
+          "url": "https://www.youtube.com/watch?v=MsNKRsJy0N4",
+          "views": 175000,
+          "thumb": null
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@ryanserhant"
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "mgmt@suleymandolaev.com",
@@ -25051,7 +25164,9 @@
       "name": "Raul",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-investidorsardinha.jpg",
+      "updated": "2026-12-02"
     },
     {
       "email": "danilo.silva@triadefinance.com.br",
@@ -38761,7 +38876,29 @@
       "name": "Sean",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-seanjpan.jpg",
+      "reels": [
+        {
+          "title": "How North Korea Pulled Off the Biggest Crypto Heist Ever",
+          "url": "https://www.youtube.com/watch?v=EqQlECYhhX0",
+          "views": 1300,
+          "thumb": null
+        },
+        {
+          "title": "The Truth About Financial Freedom",
+          "url": "https://www.youtube.com/watch?v=yEh5HiunujY",
+          "views": 843,
+          "thumb": null
+        },
+        {
+          "title": "This Cultural Scam Is Costing You Thousands a Year",
+          "url": "https://www.youtube.com/watch?v=MHYl-W8ZFoo",
+          "views": 1000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "prefer@vipfinancialeducation.com",
@@ -58902,7 +59039,35 @@
       "location": "United States",
       "name": "Eric",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-etthehiphoppreacher.jpg",
+      "reels": [
+        {
+          "title": "Your Worst Self Has Been in Control for Too Long | ERIC THOMAS",
+          "url": "https://www.youtube.com/watch?v=4nA3El9DugA",
+          "views": 16000,
+          "thumb": null
+        },
+        {
+          "title": "The Next Version Of You Requires The Death Of The Old You | Eric Thomas",
+          "url": "https://www.youtube.com/watch?v=kIvqxzk3EZw",
+          "views": 46000,
+          "thumb": null
+        },
+        {
+          "title": "STOP Living Beneath What GOD Created You to Be | Eric Thomas Powerful Motivational Video",
+          "url": "https://www.youtube.com/watch?v=AtwBvzBJ800",
+          "views": 33000,
+          "thumb": null
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@etthehiphoppreacher"
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "email": "jimrohnmedia@gmail.com",
@@ -72911,7 +73076,28 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 133300,
-      "updated": "2026-11-26"
+      "updated": "2026-12-02",
+      "avatar": "assets/avatars/youtube-appleexplained.jpg",
+      "reels": [
+        {
+          "title": "Why Macs Don't Get Viruses",
+          "url": "https://www.youtube.com/watch?v=Bgy9JDHbY40",
+          "views": 150000,
+          "thumb": null
+        },
+        {
+          "title": "Why The Apple TV's Price Keeps Going Up",
+          "url": "https://www.youtube.com/watch?v=HFY5HpwQk8I",
+          "views": 142000,
+          "thumb": null
+        },
+        {
+          "title": "How White Became Apple’s Signature Color",
+          "url": "https://www.youtube.com/watch?v=gqmRJsio854",
+          "views": 92000,
+          "thumb": null
+        }
+      ]
     },
     {
       "email": "cosumercompute@gmail.com",
@@ -75848,7 +76034,31 @@
       "handle": "@driver61",
       "link": "https://youtube.com/@driver61",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Driver61",
+      "email": "scott@ycaagency.com",
+      "avatar": "assets/avatars/youtube-driver61.jpg",
+      "reels": [
+        {
+          "title": "Why This Formula 1 Car Was Impossible to Beat",
+          "url": "https://www.youtube.com/watch?v=Ga3AjEN0U2I",
+          "views": 1800000,
+          "thumb": null
+        },
+        {
+          "title": "The Insane Engineering of the World's Fastest Car",
+          "url": "https://www.youtube.com/watch?v=xkXvL8YCtIE",
+          "views": 4100000,
+          "thumb": null
+        },
+        {
+          "title": "0 to 345mph in 3.7 Seconds",
+          "url": "https://www.youtube.com/watch?v=x8AQK4rXTuA",
+          "views": 4400000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "followers": 22000,
@@ -75876,7 +76086,30 @@
       "handle": "@wholesaleted",
       "link": "https://youtube.com/@wholesaleted",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Wholesale Ted",
+      "avatar": "assets/avatars/youtube-wholesaleted.jpg",
+      "reels": [
+        {
+          "title": "How I'd Start An Online Store In 2027 (if I had to start over)",
+          "url": "https://www.youtube.com/watch?v=Dwv6XputkkU",
+          "views": 17000,
+          "thumb": null
+        },
+        {
+          "title": "The Lazy AI Digital Products Making People RICH",
+          "url": "https://www.youtube.com/watch?v=d7vM0wZEVPA",
+          "views": 58000,
+          "thumb": null
+        },
+        {
+          "title": "My 8 Income Sources That Earn Me $1M+/Year (In My 30s)",
+          "url": "https://www.youtube.com/watch?v=Eux-VGsdw8o",
+          "views": 45000,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "followers": 225000,
@@ -76019,7 +76252,30 @@
       "handle": "@yahoofinance",
       "link": "https://youtube.com/@yahoofinance",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Yahoo Finance",
+      "avatar": "assets/avatars/youtube-yahoofinance.jpg",
+      "reels": [
+        {
+          "title": "Warren Buffett dies at 96",
+          "url": "https://www.youtube.com/watch?v=Zb-jn18c6iE",
+          "views": 492,
+          "thumb": null
+        },
+        {
+          "title": "Why Damodaran values Anthropic at $1.4 trillion",
+          "url": "https://www.youtube.com/watch?v=UgcGqsw3CKs",
+          "views": 176,
+          "thumb": null
+        },
+        {
+          "title": "A money manager says Amazon, not Google, is the bigger threat to Nvidia | Sozzi Unleashed",
+          "url": "https://www.youtube.com/watch?v=PyZASYnKU4U",
+          "views": 2400,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "followers": 11800,

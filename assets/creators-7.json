@@ -49892,7 +49892,29 @@
       "name": "NutritionFactsOrg",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 13850
+      "views": 13850,
+      "avatar": "assets/avatars/youtube-nutritionfactsorg.jpg",
+      "reels": [
+        {
+          "title": "The Science That Gives Back to You",
+          "url": "https://www.youtube.com/watch?v=g-jZlEg-G7w",
+          "views": 2300,
+          "thumb": null
+        },
+        {
+          "title": "A Plant-Based Diet for Osteoarthritis and Rheumatoid Arthritis",
+          "url": "https://www.youtube.com/watch?v=UBfj44cgRys",
+          "views": 17000,
+          "thumb": null
+        },
+        {
+          "title": "Support Independent Nutrition Science on December 1",
+          "url": "https://www.youtube.com/watch?v=o1TFEbGrf_U",
+          "views": 4900,
+          "thumb": null
+        }
+      ],
+      "updated": "2026-12-02"
     },
     {
       "bio": "The Physicians Committee for Responsible Medicine promotes prevention, especially good nutrition, conducts clinical research, and advocates for higher standa... (truncated by source)",
@@ -69153,15 +69175,16 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/756f825ca67f2dfafa6e74b87d257223~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4d1ed6f1&x-expires=1794333600&x-signature=j1045AfkUHTcNFLLApZ%2FreLOl7E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-manicoleress.jpg",
       "bio": "🎤Radio Moderator \n🗣Synchronsprecher \n📩Anfragen:marcel@weareera.com",
-      "followers": 1500000,
+      "followers": 1544686,
       "handle": "@manicoleress",
-      "likes": 53800000,
+      "likes": 53996916,
       "link": "https://tiktok.com/@manicoleress",
       "name": "Mani",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-02"
     },
     {
       "email": "zahnarzt.bani@hotmail.com",
