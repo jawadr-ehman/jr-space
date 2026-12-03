@@ -8422,7 +8422,14 @@
       "link": "https://www.instagram.com/archdigest/",
       "name": "Influencers in the Wild",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ArchDigest"
+        }
+      ],
+      "updated": "2026-12-03"
     },
     {
       "followers": 0,
