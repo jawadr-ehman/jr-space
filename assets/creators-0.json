@@ -2212,7 +2212,14 @@
       "name": "Tyler Blevins (Ninja)",
       "niche": "gaming",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Ninja"
+        }
+      ],
+      "updated": "2026-12-03"
     },
     {
       "followers": 9747476,
@@ -2243,7 +2250,14 @@
       "name": "Cassey Ho (Blogilates)",
       "niche": "fitness",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Blogilates"
+        }
+      ],
+      "updated": "2026-12-03"
     },
     {
       "followers": 33279331,
@@ -2272,7 +2286,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162896217,
+      "followers": 162908733,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2294,12 +2308,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2699440389,
-      "updated": "2026-12-02"
+      "likes": 2699856960,
+      "updated": "2026-12-03"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160495620,
+      "followers": 160509721,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2313,14 +2327,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12403520184,
-      "updated": "2026-12-02"
+      "likes": 12404025323,
+      "updated": "2026-12-03"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 148906070,
+      "followers": 148979365,
       "handle": "@mrbeast",
-      "likes": 1582323067,
+      "likes": 1584984569,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -2328,7 +2342,7 @@
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "bio": "Picnic At The Cemetery",
@@ -3505,7 +3519,8 @@
       "name": "Elon Musk",
       "niche": "business",
       "platform": "X",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-03"
     },
     {
       "avatar": "assets/avatars/x-barackobama.jpg",
@@ -3743,7 +3758,14 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "views": 83420
+      "views": 83420,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Ninja"
+        }
+      ],
+      "updated": "2026-12-03"
     },
     {
       "avatar": "assets/avatars/twitch-auronplay.png",
@@ -6910,23 +6932,23 @@
         {
           "title": "AOT FULL ALBUM (HINDI): Dulquer Salmaan | Satvika | GV Prakash | Pavan Sadineni",
           "url": "https://www.youtube.com/watch?v=e3SOI1cLDP0",
-          "views": 26000,
+          "views": 74000,
           "thumb": null
         },
         {
           "title": "SAN SAN HAWA PE (Hindi Audio): Dulquer Salmaan | Satvika | GV Prakash | Pavan Sadineni | AOT",
           "url": "https://www.youtube.com/watch?v=BpDMo5h_2BM",
-          "views": 7300,
+          "views": 32000,
           "thumb": null
         },
         {
           "title": "SWARTH HAI YA (Hindi Audio): Dulquer Salmaan | Satvika | GV Prakash | Pavan Sadineni | AOT",
           "url": "https://www.youtube.com/watch?v=ijxyV72ctXA",
-          "views": 3800,
+          "views": 14000,
           "thumb": null
         }
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "avatar": "assets/avatars/youtube-cocomelon.jpg",
@@ -6943,23 +6965,23 @@
         {
           "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 216000,
+          "views": 250000,
           "thumb": null
         },
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 291000,
+          "views": 307000,
           "thumb": null
         },
         {
           "title": "Are We There Yet? | Family Road Trip | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=auAcsvBCIN0",
-          "views": 3200000,
+          "views": 3300000,
           "thumb": null
         }
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "avatar": "assets/avatars/youtube-setindia.jpg",
@@ -6975,25 +6997,25 @@
       "views": 1575000,
       "reels": [
         {
+          "title": "A Disappearance | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=fDeUxbcqGT4",
+          "views": 1400,
+          "thumb": null
+        },
+        {
+          "title": "DCP Chitrole Is Being Watched By Abhijeet | CID | Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=GiLfDrppLO0",
+          "views": 126,
+          "thumb": null
+        },
+        {
           "title": "Justice For Siddhi | Crime Patrol City Crimes | Full Episode 10 | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=jlLS4ir5Vs8",
-          "views": 10,
-          "thumb": null
-        },
-        {
-          "title": "Himesh ने Mayuri के लिए गाया 'Teri Chunariya Dil' | Indian Idol Legends Return | Ep 6 | Full Episode",
-          "url": "https://www.youtube.com/watch?v=deOj5Cd2PNA",
-          "views": 3800,
-          "thumb": null
-        },
-        {
-          "title": "एक जोड़ी जूतों से कैसे खोला Team CID ने Barboza Gang का राज़? | CID | New Season | Full Episode",
-          "url": "https://www.youtube.com/watch?v=BG8NYi7tGJY",
-          "views": 10000,
+          "views": 127,
           "thumb": null
         }
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
@@ -7008,19 +7030,19 @@
         {
           "title": "Kids Learn Mall Safety Rules and Other Useful Stories",
           "url": "https://www.youtube.com/watch?v=p5ttc0BRcro",
-          "views": 131000,
+          "views": 312000,
           "thumb": null
         },
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 1600000,
+          "views": 1700000,
           "thumb": null
         },
         {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 264000,
+          "views": 270000,
           "thumb": null
         }
       ],
@@ -7028,7 +7050,7 @@
       "status": "verified_pass",
       "views": 1950667,
       "avatar": "assets/avatars/youtube-vladandniki.jpg",
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "bio": "Alan and Alex Stokes",
@@ -7047,7 +7069,7 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 5600000,
+          "views": 5800000,
           "thumb": null
         },
         {
@@ -7067,7 +7089,7 @@
       "status": "verified_pass",
       "views": 20683333,
       "avatar": "assets/avatars/youtube-stokestwins.jpg",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "also_on": [
         {
           "platform": "TikTok",
@@ -7089,19 +7111,19 @@
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 176000,
+          "views": 216000,
           "thumb": null
         },
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 295000,
+          "views": 311000,
           "thumb": null
         },
         {
           "title": "Kids Find a Secret Treehouse!",
           "url": "https://www.youtube.com/watch?v=Fp4Y5ahegg8",
-          "views": 682000,
+          "views": 702000,
           "thumb": null
         }
       ],
@@ -7109,7 +7131,7 @@
       "status": "verified_pass",
       "views": 304333,
       "avatar": "assets/avatars/youtube-kidsdianashow.jpg",
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "followers": 133000000,
