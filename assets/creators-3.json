@@ -40221,7 +40221,14 @@
       "link": "https://www.instagram.com/carolinegirvan",
       "name": "Caroline Girvan",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CarolineGirvan"
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "followers": 813000,

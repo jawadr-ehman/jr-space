@@ -1509,7 +1509,14 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 1594500
+      "views": 1594500,
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@ishowspeedsui"
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "avatar": "assets/avatars/youtube-markiplier.jpg",
@@ -2286,7 +2293,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162942009,
+      "followers": 162957908,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2308,12 +2315,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2701052086,
-      "updated": "2026-12-03"
+      "likes": 2701569827,
+      "updated": "2026-12-04"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160529118,
+      "followers": 160540146,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2327,14 +2334,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12404732459,
-      "updated": "2026-12-03"
+      "likes": 12405138355,
+      "updated": "2026-12-04"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 149100227,
+      "followers": 149160340,
       "handle": "@mrbeast",
-      "likes": 1587920663,
+      "likes": 1588824993,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -2342,7 +2349,7 @@
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "bio": "Picnic At The Cemetery",
@@ -3520,7 +3527,7 @@
       "niche": "business",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "avatar": "assets/avatars/x-barackobama.jpg",
@@ -4010,9 +4017,13 @@
         {
           "platform": "YouTube",
           "handle": "@Pokimane"
+        },
+        {
+          "platform": "X",
+          "handle": "@pokimanelol"
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "followers": 9077288,
@@ -6952,23 +6963,23 @@
         {
           "title": "Soulful Love Mashup: IAMPRATHEEK | Te Amo, Dil Royi Jaye, Tujhe Kitna Chahne Lage, Kinna Sona",
           "url": "https://www.youtube.com/watch?v=NawEnx1crt4",
-          "views": 3000,
+          "views": 94000,
           "thumb": null
         },
         {
           "title": "Tinku Jiya (8K Video Song): Yamla Pagla Deewana | Dharmendra, Bobby Deol | Anu Malik",
           "url": "https://www.youtube.com/watch?v=Z6Bfpldz_3k",
-          "views": 25000,
+          "views": 110000,
           "thumb": null
         },
         {
           "title": "Kabira (8K Video Song): Yeh Jawaani Hai Deewani | Ranbir Kapoor, Deepika Padukone| Pritam",
           "url": "https://www.youtube.com/watch?v=Zv_zBDkzXqc",
-          "views": 163000,
+          "views": 242000,
           "thumb": null
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "avatar": "assets/avatars/youtube-cocomelon.jpg",
@@ -6985,23 +6996,23 @@
         {
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 60000,
+          "views": 498000,
           "thumb": null
         },
         {
           "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 291000,
+          "views": 328000,
           "thumb": null
         },
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 330000,
+          "views": 348000,
           "thumb": null
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "avatar": "assets/avatars/youtube-setindia.jpg",
@@ -7017,25 +7028,25 @@
       "views": 1575000,
       "reels": [
         {
+          "title": "Unmasking the Culprit | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=lFXwv30o990",
+          "views": 1100,
+          "thumb": null
+        },
+        {
+          "title": "Will ACP Pradyuman Expose The Corrupt Officers? |CID |Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=wIyn8YwV1LY",
+          "views": 85,
+          "thumb": null
+        },
+        {
           "title": "Justice After 11 Years |Crime Patrol City Crimes | Full Episode 11 | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=mbdOGQU-Rxk",
-          "views": 12,
-          "thumb": null
-        },
-        {
-          "title": "Grand Launch के बीच Team CID के सामने आई बड़ी चुनौती! | CID | New Season | Full Episode",
-          "url": "https://www.youtube.com/watch?v=5mvZfTV6mrw",
-          "views": 1900,
-          "thumb": null
-        },
-        {
-          "title": "A Mastermind's Game Begins | CID | New Season | Thrilling Cases",
-          "url": "https://www.youtube.com/watch?v=xkCQ3Ipocwk",
-          "views": 3200,
+          "views": 167,
           "thumb": null
         }
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
@@ -7050,19 +7061,19 @@
         {
           "title": "Kids Learn Mall Safety Rules and Other Useful Stories",
           "url": "https://www.youtube.com/watch?v=p5ttc0BRcro",
-          "views": 542000,
+          "views": 703000,
           "thumb": null
         },
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 1800000,
+          "views": 1900000,
           "thumb": null
         },
         {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 277000,
+          "views": 283000,
           "thumb": null
         }
       ],
@@ -7070,7 +7081,7 @@
       "status": "verified_pass",
       "views": 1950667,
       "avatar": "assets/avatars/youtube-vladandniki.jpg",
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "bio": "Alan and Alex Stokes",
@@ -7089,7 +7100,7 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 6000000,
+          "views": 6200000,
           "thumb": null
         },
         {
@@ -7109,7 +7120,7 @@
       "status": "verified_pass",
       "views": 20683333,
       "avatar": "assets/avatars/youtube-stokestwins.jpg",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "also_on": [
         {
           "platform": "TikTok",
@@ -7131,19 +7142,19 @@
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 9100,
+          "views": 40000,
           "thumb": null
         },
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 259000,
+          "views": 298000,
           "thumb": null
         },
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 329000,
+          "views": 370000,
           "thumb": null
         }
       ],
@@ -7151,7 +7162,7 @@
       "status": "verified_pass",
       "views": 304333,
       "avatar": "assets/avatars/youtube-kidsdianashow.jpg",
-      "updated": "2026-12-03"
+      "updated": "2026-12-04"
     },
     {
       "followers": 133000000,
