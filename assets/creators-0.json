@@ -2293,7 +2293,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162957908,
+      "followers": 162969531,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2315,12 +2315,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2701569827,
+      "likes": 2701996437,
       "updated": "2026-12-04"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160540146,
+      "followers": 160549557,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2334,14 +2334,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12405138355,
+      "likes": 12405430205,
       "updated": "2026-12-04"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 149160340,
+      "followers": 149206303,
       "handle": "@mrbeast",
-      "likes": 1588824993,
+      "likes": 1589340583,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -3736,7 +3736,14 @@
       "platform": "Twitch",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1225100
+      "views": 1225100,
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@KaiCenat"
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "avatar": "assets/avatars/twitch-ibai.png",
@@ -4705,7 +4712,14 @@
       "name": "TimTheTatman",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@TimTheTatman"
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "followers": 6800000,
@@ -4756,9 +4770,13 @@
         {
           "platform": "Instagram",
           "handle": "@valkyrae"
+        },
+        {
+          "platform": "X",
+          "handle": "@Valkyrae"
         }
       ],
-      "updated": "2026-11-30"
+      "updated": "2026-12-04"
     },
     {
       "followers": 3000000,
@@ -6431,7 +6449,14 @@
       "name": "Tubbo",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Tubbo"
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "followers": 4300000,
@@ -6961,21 +6986,21 @@
       ],
       "reels": [
         {
+          "title": "Maa Behen: Yeh Kaisi Raat (Lyrical Video) | Madhuri D, Triptii D | Shreya J,Akashdeep,Shubham S",
+          "url": "https://www.youtube.com/watch?v=nIpVYiMfoB8",
+          "views": 667,
+          "thumb": null
+        },
+        {
+          "title": "VEER HANUMANA : Jubin Nautiyal | Manoj Muntashir | Shobhinaw Satyaa | Bhushan Kumar",
+          "url": "https://www.youtube.com/watch?v=A0h3ZdzbyBY",
+          "views": 16000,
+          "thumb": null
+        },
+        {
           "title": "Soulful Love Mashup: IAMPRATHEEK | Te Amo, Dil Royi Jaye, Tujhe Kitna Chahne Lage, Kinna Sona",
           "url": "https://www.youtube.com/watch?v=NawEnx1crt4",
-          "views": 94000,
-          "thumb": null
-        },
-        {
-          "title": "Tinku Jiya (8K Video Song): Yamla Pagla Deewana | Dharmendra, Bobby Deol | Anu Malik",
-          "url": "https://www.youtube.com/watch?v=Z6Bfpldz_3k",
-          "views": 110000,
-          "thumb": null
-        },
-        {
-          "title": "Kabira (8K Video Song): Yeh Jawaani Hai Deewani | Ranbir Kapoor, Deepika Padukone| Pritam",
-          "url": "https://www.youtube.com/watch?v=Zv_zBDkzXqc",
-          "views": 242000,
+          "views": 95000,
           "thumb": null
         }
       ],
@@ -6996,19 +7021,19 @@
         {
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 498000,
+          "views": 738000,
           "thumb": null
         },
         {
           "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 328000,
+          "views": 347000,
           "thumb": null
         },
         {
           "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 348000,
+          "views": 359000,
           "thumb": null
         }
       ],
@@ -7028,21 +7053,21 @@
       "views": 1575000,
       "reels": [
         {
+          "title": "Javed's Fitness |The Kapil Sharma Show | Celebrity Birthday Special| Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=_5c3YWo4Zko",
+          "views": 7,
+          "thumb": null
+        },
+        {
           "title": "Unmasking the Culprit | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=lFXwv30o990",
-          "views": 1100,
+          "views": 5000,
           "thumb": null
         },
         {
           "title": "Will ACP Pradyuman Expose The Corrupt Officers? |CID |Full Episode | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=wIyn8YwV1LY",
-          "views": 85,
-          "thumb": null
-        },
-        {
-          "title": "Justice After 11 Years |Crime Patrol City Crimes | Full Episode 11 | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=mbdOGQU-Rxk",
-          "views": 167,
+          "views": 163,
           "thumb": null
         }
       ],
@@ -7061,7 +7086,7 @@
         {
           "title": "Kids Learn Mall Safety Rules and Other Useful Stories",
           "url": "https://www.youtube.com/watch?v=p5ttc0BRcro",
-          "views": 703000,
+          "views": 749000,
           "thumb": null
         },
         {
@@ -7073,7 +7098,7 @@
         {
           "title": "Kids play with imoo Minions Smartwatches and save the day!",
           "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 283000,
+          "views": 286000,
           "thumb": null
         }
       ],
@@ -7100,7 +7125,7 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 6200000,
+          "views": 6400000,
           "thumb": null
         },
         {
@@ -7142,19 +7167,19 @@
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 40000,
+          "views": 59000,
           "thumb": null
         },
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 298000,
+          "views": 311000,
           "thumb": null
         },
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 370000,
+          "views": 389000,
           "thumb": null
         }
       ],
@@ -13125,7 +13150,14 @@
       "status": "verified_pass",
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/598654823_18064381958631295_3129668055583879160_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GGe-riN-L7utdS1AAPjv9s2D0G4rbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzIifQ%3D%3D&_nc_ohc=JShB9Eac4rIQ7kNvwGdDkhX&_nc_oc=Adp5Ra7_bOCFYy-lZ9cC3CaHGTv8uHeerTULIMHLLCRCYLiPzbWp9Tp2VN_RB53wu-ofNiXajRmZQrmy0mYsljC5&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=P5WodQwMJSDeyb-jAvhVEg&_nc_ss=7260f&oh=00_AQQJFH0sDcEikmK8ljMzfxTrpJOdVejN-hGbf-1kp-RNCw&oe=6AF8604F",
       "bio": "Fitness & Lifestlye Creators\n2.6 Million on YouTube \nJoin Our Summer Challenge! 🔽",
-      "likes": 3127
+      "likes": 3127,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@JuiceAndToya"
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "followers": 115544,
