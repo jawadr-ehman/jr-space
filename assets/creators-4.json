@@ -5176,7 +5176,13 @@
       "name": "Pedro Pascal he/him",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@SabrinaCarpenter"
+        }
+      ]
     },
     {
       "followers": 0,
@@ -5467,7 +5473,13 @@
       "name": "Dan Churchill M.S. Chef",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheWeeknd"
+        }
+      ]
     },
     {
       "followers": 0,

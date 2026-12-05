@@ -8072,7 +8072,13 @@
       "name": "",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@LadyGaga"
+        }
+      ]
     },
     {
       "followers": 0,

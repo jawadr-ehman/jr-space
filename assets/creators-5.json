@@ -18412,7 +18412,14 @@
       "link": "https://www.instagram.com/siamusic/",
       "name": "SIA",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Sia"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "followers": 0,
@@ -18933,7 +18940,13 @@
       "name": "⋆𐙚₊˚⊹♡ camila",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CamilaCabello"
+        }
+      ]
     },
     {
       "followers": 0,
@@ -19022,7 +19035,13 @@
       "name": "Shawn Mendes",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ShawnMendes"
+        }
+      ]
     },
     {
       "followers": 0,

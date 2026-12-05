@@ -1869,7 +1869,13 @@
       "status": "verified_pass",
       "views": 39230000,
       "bio": "BILLIE EILISH",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BillieEilish"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/instagram-arianagrande.jpg",
@@ -1887,7 +1893,13 @@
       "hashtags": [
         "#theeternalsunshinetour"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ArianaGrande"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/instagram-chiaraferragni.jpg",
@@ -2293,7 +2305,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 163009570,
+      "followers": 163022298,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2315,12 +2327,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2703100293,
+      "likes": 2703789565,
       "updated": "2026-12-05"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160573183,
+      "followers": 160581793,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2334,14 +2346,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12406049294,
+      "likes": 12406207802,
       "updated": "2026-12-05"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 149320964,
+      "followers": 149352893,
       "handle": "@mrbeast",
-      "likes": 1590831663,
+      "likes": 1591245564,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -3595,7 +3607,14 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 2207827
+      "views": 2207827,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Rihanna"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "avatar": "assets/avatars/x-nasa.jpg",
@@ -3620,7 +3639,14 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 5058531
+      "views": 5058531,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@JustinBieber"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "avatar": "assets/avatars/x-katyperry.jpg",
@@ -3633,7 +3659,14 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1809535
+      "views": 1809535,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@KatyPerry"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "avatar": "assets/avatars/x-taylorswift13.jpg",
@@ -3659,7 +3692,14 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1793830
+      "views": 1793830,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@LadyGaga"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "avatar": "assets/avatars/x-imvkohli.jpg",
@@ -6753,7 +6793,14 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 11500000,
-      "avatar": "assets/avatars/tiktok-bts_official_bighit.jpg"
+      "avatar": "assets/avatars/tiktok-bts_official_bighit.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BTS"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "bio": "⚽️ The official Real Madrid C.F. account / 🏆 15 times European Champions",
@@ -6867,7 +6914,14 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 42870000,
-      "avatar": "assets/avatars/tiktok-billieeilish.jpg"
+      "avatar": "assets/avatars/tiktok-billieeilish.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BillieEilish"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "bio": "𝗕𝗔𝗧𝗘𝗖 𝗕𝗟𝗔𝗨𝗚𝗥𝗔𝗡𝗔 / One club. One rhythm 🫀 / BARÇA STORE 🛍️",
@@ -6909,7 +6963,14 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 894370,
-      "avatar": "assets/avatars/tiktok-fcbarcelona.jpg"
+      "avatar": "assets/avatars/tiktok-fcbarcelona.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@FCBarcelona"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "followers": 70500000,
@@ -6986,22 +7047,22 @@
       ],
       "reels": [
         {
+          "title": "Vrushakarma:Enchanted Devi(Lyrical Song):Naga Chaitanya,Meenakshi|B Ajaneesh Loknath ,Abby,Aniruddha",
+          "url": "https://www.youtube.com/watch?v=W_x8LCNuTMw",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/W_x8LCNuTMw/hq720.jpg"
+        },
+        {
+          "title": "Tenu Leke Jaana (Behind The Scenes): Tiger Shroff| The Rish| Ketika S| Shreya J|Ri Alia|Bappa Lahiri",
+          "url": "https://www.youtube.com/watch?v=EvuOW3NrgTs",
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/EvuOW3NrgTs/hq720.jpg"
+        },
+        {
           "title": "FOSHO (Lyrical Video): GURU RANDHAWA | BHUSHAN KUMAR",
           "url": "https://www.youtube.com/watch?v=Z9Ysr8HmrR8",
-          "views": 14000,
+          "views": 131000,
           "thumb": "https://i.ytimg.com/vi/Z9Ysr8HmrR8/hq720.jpg"
-        },
-        {
-          "title": "Heartless: Soniye 8K Video Song | Adhyayan Suman | KK | Ariana Ayam | T-Series",
-          "url": "https://www.youtube.com/watch?v=5s98HIarW8A",
-          "views": 137000,
-          "thumb": "https://i.ytimg.com/vi/5s98HIarW8A/hq720.jpg"
-        },
-        {
-          "title": "Vrushakarma (Full Album) Hindi | Naga Chaitanya, Meenakshi | Kartik Dandu | B. Ajaneesh Loknath",
-          "url": "https://www.youtube.com/watch?v=OJQQVFQgt7I",
-          "views": 138000,
-          "thumb": "https://i.ytimg.com/vi/OJQQVFQgt7I/hq720.jpg"
         }
       ],
       "updated": "2026-12-05"
@@ -7019,22 +7080,22 @@
       "views": 2385900,
       "reels": [
         {
+          "title": "Ol' MacDonald | JJ and Bingo Meet the Farm Animals | CoComelon Nursery Rhymes & Kids Songs",
+          "url": "https://www.youtube.com/watch?v=cQMp_6XyCmg",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg"
+        },
+        {
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 1800000,
+          "views": 2200000,
           "thumb": "https://i.ytimg.com/vi/seDeVYHihLs/hq720.jpg"
         },
         {
           "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 442000,
+          "views": 473000,
           "thumb": "https://i.ytimg.com/vi/fUexCd2jzdU/hq720.jpg"
-        },
-        {
-          "title": "Home Sweet Home | Big Brother Cody’s House Tour | CoComelon Nursery Rhymes & Kids Songs",
-          "url": "https://www.youtube.com/watch?v=mOUpTWXMitM",
-          "views": 402000,
-          "thumb": "https://i.ytimg.com/vi/mOUpTWXMitM/hq720.jpg"
         }
       ],
       "updated": "2026-12-05"
@@ -7053,22 +7114,22 @@
       "views": 1575000,
       "reels": [
         {
-          "title": "Indian Idol | New Season | Himesh Reshammiya | Streaming Now | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=EqLMsaDx2sk",
-          "views": 851,
-          "thumb": "https://i.ytimg.com/vi/EqLMsaDx2sk/hq720.jpg"
+          "title": "Daya का यह रुप देखकर Team CID हुई हैरान | CID | Most Viewed | New Year Countdown 2027",
+          "url": "https://www.youtube.com/watch?v=6y_b2QgIboE",
+          "views": 841,
+          "thumb": "https://i.ytimg.com/vi/6y_b2QgIboE/hq720.jpg"
         },
         {
-          "title": "Indian Idol | New Season | Himesh Reshammiya | Streaming Now | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=2osy4-FcuDo",
-          "views": 603,
-          "thumb": "https://i.ytimg.com/vi/2osy4-FcuDo/hq720.jpg"
+          "title": "Barboza Case में Team CID के अंदर कौन दे रहा है धोखा? | CID | New Season | Full Episode",
+          "url": "https://www.youtube.com/watch?v=cpbXdvzcMmI",
+          "views": 5700,
+          "thumb": "https://i.ytimg.com/vi/cpbXdvzcMmI/hq720.jpg"
         },
         {
-          "title": "Family Full House With Rohit Sharma | Streaming Now | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=XaanWOMnK_w",
-          "views": 279,
-          "thumb": "https://i.ytimg.com/vi/XaanWOMnK_w/hq720.jpg"
+          "title": "CID Investigates Citywide YPI Payment Failures | CID | New Season | Thrilling Cases",
+          "url": "https://www.youtube.com/watch?v=XeKusRqUmLw",
+          "views": 5800,
+          "thumb": "https://i.ytimg.com/vi/XeKusRqUmLw/hq720.jpg"
         }
       ],
       "updated": "2026-12-05"
@@ -7084,22 +7145,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "Kid Wants a New Toy Car and opens a Car Wash!",
+          "url": "https://www.youtube.com/watch?v=id-ihHyIYIA",
+          "views": 144000,
+          "thumb": "https://i.ytimg.com/vi/id-ihHyIYIA/hq720.jpg"
+        },
+        {
           "title": "Kids Learn Mall Safety Rules and Other Useful Stories",
           "url": "https://www.youtube.com/watch?v=p5ttc0BRcro",
-          "views": 1000000,
+          "views": 1100000,
           "thumb": "https://i.ytimg.com/vi/p5ttc0BRcro/hq720.jpg"
         },
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 2000000,
+          "views": 2100000,
           "thumb": "https://i.ytimg.com/vi/r8PAPy7bLaQ/hq720.jpg"
-        },
-        {
-          "title": "Kids play with imoo Minions Smartwatches and save the day!",
-          "url": "https://www.youtube.com/watch?v=2UXz_cw9HAw",
-          "views": 300000,
-          "thumb": "https://i.ytimg.com/vi/2UXz_cw9HAw/hq720.jpg"
         }
       ],
       "sponsored": true,
@@ -7125,8 +7186,8 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 7000000,
-          "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720_custom_3.jpg"
+          "views": 7200000,
+          "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720.jpg"
         },
         {
           "title": "10 Levels Of Futuristic Tech That Shouldn't Exist!",
@@ -7167,19 +7228,19 @@
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 149000,
+          "views": 221000,
           "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg"
         },
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 367000,
+          "views": 385000,
           "thumb": "https://i.ytimg.com/vi/matMBhDUnc0/hq720.jpg"
         },
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 471000,
+          "views": 505000,
           "thumb": "https://i.ytimg.com/vi/bC91oOifsXY/hq720.jpg"
         }
       ],
