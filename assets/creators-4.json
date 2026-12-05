@@ -12888,7 +12888,14 @@
       "link": "https://www.instagram.com/trevorwallace",
       "name": "Trevor Wallace",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TrevorWallace"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "followers": 0,
@@ -13695,7 +13702,14 @@
       "link": "https://www.instagram.com/theovon",
       "name": "Theo Von",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheoVon"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "followers": 0,
