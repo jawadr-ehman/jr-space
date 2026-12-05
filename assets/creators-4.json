@@ -11872,7 +11872,14 @@
       "link": "https://www.instagram.com/zane",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ZaneHijazi"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "followers": 0,
