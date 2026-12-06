@@ -897,6 +897,28 @@
   .gender-row{grid-template-columns:repeat(6,1fr)}
   .gender-row .gbtn{grid-column:span 2}
   .gender-row .gbtn:nth-child(4),.gender-row .gbtn:nth-child(5){grid-column:span 3}
+/* ===== Overall polish + bulk select (2026-12-06) ===== */
+.thead{grid-template-columns:minmax(0,1fr) 108px 84px 92px 228px}
+.trow{grid-template-columns:minmax(0,1fr) 112px 88px 96px 232px;padding:12px 16px}
+.trow .ract{gap:5px}
+.trow .ract .mini,.ccard .cact .mini{padding:4px 8px;font-size:12px}
+.selbox{display:inline-flex;align-items:center;flex:none}
+.selbox input{width:17px;height:17px;margin:0;accent-color:var(--accent);cursor:pointer}
+#bulkBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#eef4ff;border:1px solid #c7dbff;border-radius:12px;padding:9px 12px;margin:0 0 10px;font-size:13.5px}
+#bulkBar[hidden]{display:none}
+#bulkBar .bc{font-weight:800;color:#1e3a5f}
+#dashboardView,#discoverView,#listsView,#trackedView,#calcView,#companiesView,#campaignsView,#savedView,#settingsView{padding-bottom:84px}
+.land-foot{padding-bottom:104px}
+.recent-item .ri-name{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recent-item .ri-sub{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.remail{display:block;font-size:12.5px;color:#2563eb;font-weight:600;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.land-hero{display:flex;gap:40px;align-items:center;justify-content:space-between}
+.land-hero-main{max-width:640px}
+.land-hero-card{flex:none;width:290px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:22px 22px 14px;color:#fff}
+.land-hero-card h3{margin:0 0 12px;font-size:15px;letter-spacing:.02em}
+.land-hero-card .hrow{display:flex;justify-content:space-between;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
+.land-hero-card .hrow b{font-size:19px}
+@media (max-width:760px){.land-hero{flex-direction:column;align-items:stretch}.land-hero-card{width:auto}}
 
 </style>
 </head>
@@ -933,6 +955,7 @@
     </div>
   </header>
   <section class="land-hero">
+    <div class="land-hero-main">
     <h1>Find creators worth<br>working with.</h1>
     <p class="land-sub">JR Space is the free creator finder. Search across 8 platforms, filter by followers, views and engagement, and run your outreach from one place, no paywall, no monthly cap.</p>
     <div class="land-ctas">
@@ -941,6 +964,8 @@
     </div>
     <p class="land-micro">Free forever &bull; No credit card required</p>
     <p class="land-micro" id="landSharedNote" hidden style="color:var(--accent-dark);font-weight:700"></p>
+    </div>
+    <div class="land-hero-card"><h3>The database, live</h3><div class="hrow"><span>Creators tracked</span><b id="landHeroTotal">-</b></div><div class="hrow"><span>Public emails</span><b id="landHeroEmails">-</b></div><div class="hrow"><span>Platforms</span><b>8</b></div><div class="hrow"><span>Price</span><b>Free</b></div></div>
   </section>
   <section class="land-plats" aria-label="Platforms">
     <span class="land-plat">Instagram</span><span class="land-plat">TikTok</span><span class="land-plat">YouTube</span><span class="land-plat">X</span><span class="land-plat">Twitch</span><span class="land-plat">LinkedIn</span><span class="land-plat">Threads</span><span class="land-plat">Facebook</span>
@@ -974,8 +999,8 @@
         </div>
         <div class="land-kv3">
           <div class="cell"><div class="k">Followers</div><div class="v">525M</div></div>
-          <div class="cell"><div class="k">Average views</div><div class="v">82M</div></div>
-          <div class="cell"><div class="k">Latest videos</div><div class="v">3</div></div>
+          <div class="cell"><div class="k">Average views</div><div class="v">178.5M</div></div>
+          <div class="cell"><div class="k">Latest videos averaged</div><div class="v">3</div></div>
         </div>
         <div style="font-weight:800;color:#111;margin:14px 0 8px">Business email</div>
         <div class="land-email-row"><code>chucky@mrbeastbusiness.com</code><button class="land-copy" id="landCopyEmail" type="button">Copy</button></div>
@@ -992,9 +1017,9 @@
     <h2>Meet the creators on JR Space.</h2>
     <p class="land-lead">From the world&rsquo;s biggest stars to rising names, real profiles, real numbers, free to explore. Tap any creator to start.</p>
     <div class="land-top">
-      <button class="land-top-card" type="button"><img src="assets/avatars/instagram-cristiano.jpg" alt="Cristiano Ronaldo"><span><span class="nm">Cristiano Ronaldo</span><span class="hd">@cristiano &middot; Instagram</span><span class="fl">679.6M <span>followers</span></span></span></button>
+      <button class="land-top-card" type="button"><img src="assets/avatars/instagram-cristiano.jpg" alt="Cristiano Ronaldo"><span><span class="nm">Cristiano Ronaldo</span><span class="hd">@cristiano &middot; Instagram</span><span class="fl">679.5M <span>followers</span></span></span></button>
       <button class="land-top-card" type="button"><img src="assets/avatars/youtube-mrbeast.jpg" alt="MrBeast"><span><span class="nm">MrBeast</span><span class="hd">@mrbeast &middot; YouTube</span><span class="fl">525M <span>followers</span></span></span></button>
-      <button class="land-top-card" type="button"><img src="assets/avatars/instagram-leomessi.jpg" alt="Lionel Messi"><span><span class="nm">Lionel Messi</span><span class="hd">@leomessi &middot; Instagram</span><span class="fl">517.6M <span>followers</span></span></span></button>
+      <button class="land-top-card" type="button"><img src="assets/avatars/instagram-leomessi.jpg" alt="Lionel Messi"><span><span class="nm">Lionel Messi</span><span class="hd">@leomessi &middot; Instagram</span><span class="fl">515.7M <span>followers</span></span></span></button>
       <button class="land-top-card" type="button"><img src="assets/avatars/instagram-selenagomez.jpg" alt="Selena Gomez"><span><span class="nm">Selena Gomez</span><span class="hd">@selenagomez &middot; Instagram</span><span class="fl">402.3M <span>followers</span></span></span></button>
       <button class="land-top-card" type="button"><img src="assets/avatars/instagram-kyliejenner.jpg" alt="Kylie Jenner"><span><span class="nm">Kylie Jenner</span><span class="hd">@kyliejenner &middot; Instagram</span><span class="fl">381M <span>followers</span></span></span></button>
       <button class="land-top-card" type="button"><img src="assets/avatars/instagram-therock.jpg" alt="Dwayne Johnson"><span><span class="nm">Dwayne Johnson</span><span class="hd">@therock &middot; Instagram</span><span class="fl">380.2M <span>followers</span></span></span></button>
@@ -1122,7 +1147,7 @@
     <p class="land-lead">The big creator platforms charge hundreds a month for the same core job, finding creators and contacting them. Here is the honest side-by-side, using their published pricing.</p>
     <table class="bench-table">
       <tr><th></th><th>JR Space</th><th>Paid platforms</th></tr>
-      <tr><td>Price</td><td class="cmp-us">$0, free forever, no card</td><td>From $299/month; API access from &euro;14,900/year</td></tr>
+      <tr><td>Price</td><td class="cmp-us">$0, free forever, no card</td><td>From $299/month<br>API access from &euro;14,900/year</td></tr>
       <tr><td>Creator search</td><td class="cmp-us">AI search and deep filters, unlimited</td><td>Included on paid plans</td></tr>
       <tr><td>Engagement by username</td><td class="cmp-us">Live check by username (TikTok &amp; YouTube)</td><td>On paid plans</td></tr>
       <tr><td>Public creator emails</td><td class="cmp-us">22,000+ included, free</td><td>On paid plans</td></tr>
@@ -1585,10 +1610,11 @@
         <div class="thead" aria-hidden="true">
           <div class="th" id="thCreator">Creator</div>
           <div class="th num"><button class="sortbtn" type="button" id="sortFolBtn">Followers <span class="arr" id="sortFolArr">▼</span></button></div>
-          <div class="th num"><button class="sortbtn" type="button" id="sortERBtn">ER% <span class="arr" id="sortERArr">↕</span></button></div>
+          <div class="th num"><button class="sortbtn" type="button" id="sortERBtn">ER% <span class="arr" id="sortERArr"></span></button></div>
           <div class="th num">Views</div>
           <div class="th"></div>
         </div>
+        <div id="bulkBar" hidden><span class="bc" id="bulkCount"></span><button class="mini" type="button" id="bulkAdd">Add to list</button><button class="mini" type="button" id="bulkExport">Export selected CSV</button><button class="mini" type="button" id="bulkPage">Select this page</button><button class="mini" type="button" id="bulkClear">Clear selection</button></div>
         <div class="rows" id="grid" aria-live="polite"></div>
         <div class="empty" id="emptyBox" hidden>
           <h3 id="emptyTitle">No creator matched</h3>
@@ -2173,6 +2199,7 @@ function erValue(c){ if(c.er==null||c.er==="") return null; if(/hidden/i.test(c.
 function erText(c){ if(c.er==null||c.er==="") return "-"; var s=String(c.er); if(/[\d.]+%/.test(s)) return esc(s); if(/^\s*[\d.]+\s*$/.test(s)) return esc(s.trim())+"%"; return "-"; }
 function statusMeta(s){ if(s==="verified_pass") return {cls:"b-pass",label:"✓ Verified pass"}; if(s==="verified_fail") return {cls:"b-fail",label:"✕ Verified fail"}; if(s==="unverified") return {cls:"b-unv",label:"○ Unverified"}; return {cls:"b-pend",label:"◐ Pending check"}; }
 function initials(c){ var n=(c.name||c.handle.replace("@","")).trim(); var parts=n.split(/\s+/); var s=(parts[0]?parts[0].charAt(0):"")+(parts[1]?parts[1].charAt(0):""); return s.toUpperCase()||"-"; }
+function cap1(s){ s=String(s||""); return s? s.charAt(0).toUpperCase()+s.slice(1) : s; }
 function displayName(c){ return c.name && c.name.trim() ? c.name : c.handle; }
 function avatarClass(c){ if(c.platform==="Instagram") return "av-ig"; if(c.platform==="YouTube") return "av-yt"; if(c.platform==="X") return "av-x"; if(c.platform==="Twitch") return "av-tw"; if(c.platform==="LinkedIn") return "av-li"; if(c.platform==="Threads") return "av-th"; if(c.platform==="Facebook") return "av-fb"; return "av-tt"; }
 var LOCAL_AVATARS = {"instagram|@cristiano":"assets/avatars/cristiano.jpg","instagram|@selenagomez":"assets/avatars/selenagomez.jpg","x|@elonmusk":"assets/avatars/elonmusk.jpg","youtube|@tseries":"assets/avatars/tseries.jpg","youtube|@setindia":"assets/avatars/setindia.jpg","youtube|@mrbeast":"assets/avatars/mrbeast.jpg","instagram|@kourtneykardash":"assets/avatars/kourtneykardash.jpg","instagram|@leomessi":"assets/avatars/leomessi.jpg","instagram|@therock":"assets/avatars/therock.jpg","instagram|@arianagrande":"assets/avatars/arianagrande.jpg","instagram|@kyliejenner":"assets/avatars/kyliejenner.jpg","instagram|@kimkardashian":"assets/avatars/kimkardashian.jpg","instagram|@beyonce":"assets/avatars/beyonce.jpg","instagram|@khloekardashian":"assets/avatars/khloekardashian.jpg","instagram|@kendalljenner":"assets/avatars/kendalljenner.jpg","instagram|@taylorswift":"assets/avatars/taylorswift.jpg","instagram|@jlo":"assets/avatars/jlo.jpg","instagram|@lilbieber":"assets/avatars/lilbieber.jpg","instagram|@virat.kohli":"assets/avatars/virat.kohli.jpg"};
@@ -2206,8 +2233,9 @@ function reelsHTML(c, lg){
         var dl=(img===u && live && live!==u)? ' data-live="'+esc(live)+'"' : '';
         inner+='<img class="rtile-img" src="'+esc(img)+'"'+fb+dl+' alt="" loading="lazy" referrerpolicy="no-referrer" onerror="reelImgErr(this)" />';
       }
+      var ttl=String(r.title||""); if(/^reel\s+[A-Za-z0-9_-]{5,}$/i.test(ttl)) ttl=(c.platform==="Instagram"?"Instagram reel":"Reel");
       var views=r.views? fmtNum(r.views)+" views" : "";
-      return '<a class="rtile" href="'+esc(r.url)+'" target="_blank" rel="noopener" title="'+esc(r.title||"")+'">'+inner+'<span class="rtile-shade"></span><span class="rtile-play">&#9654;</span><span class="rtile-meta"><span class="rtile-title">'+esc(r.title||"")+'</span>'+(views? '<span class="rtile-views">'+esc(views)+'</span>' : '')+'</span></a>';
+      return '<a class="rtile" href="'+esc(r.url)+'" target="_blank" rel="noopener" title="'+esc(ttl)+'">'+inner+'<span class="rtile-shade"></span><span class="rtile-play">&#9654;</span><span class="rtile-meta"><span class="rtile-title">'+esc(ttl)+'</span>'+(views? '<span class="rtile-views">'+esc(views)+'</span>' : '')+'</span></a>';
     }).join("");
     return '<div class="reels-wrap'+(lg?" reels-lg":"")+'"><div class="reels-head">&#9654; '+label+'</div><div class="reels-strip">'+tiles+'</div></div>';
   }
@@ -2542,7 +2570,7 @@ function cardHTML(c, idx){
   var erTxt = erText(c);
   var savedIn = listsContaining(c).length;
   return '<div class="ccard">'+
-    '<div class="chead">'+avatarHTML(c)+''+
+    '<div class="chead"><label class="selbox" title="Select creator"><input type="checkbox" data-sel="'+idx+'"'+(bulkSel[creatorKey(c)]?' checked':'')+'></label>'+avatarHTML(c)+''+
     '<span class="rwho"><span class="rname">'+esc(displayName(c))+(c.status==="verified_pass"?VBADGE:"")+'</span>'+
     '<a class="rhandle" href="'+esc(c.link)+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a></span></div>'+
     '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span>'+tagBadges(c)+screenBadge(c)+'</span>'+
@@ -2594,6 +2622,7 @@ function render(resetLimit){
   if(currentPage<1) currentPage=1;
   var start=(currentPage-1)*pageSize;
   var shown=currentList.slice(start, start+pageSize);
+  lastShown=shown;
   var grid=document.getElementById("grid");
   grid.className = viewMode==="card" ? "cards-grid" : "rows";
   grid.innerHTML=shown.map(viewMode==="card" ? cardHTML : rowHTML).join("");
@@ -2607,14 +2636,16 @@ function render(resetLimit){
     if(platformFilter && platformCount(platformFilter)===0){ document.getElementById("emptyTitle").textContent = platformFilter+" has no creators in the database yet"; document.getElementById("emptyText").textContent = "This platform is covered in the finder (count 0), as soon as creators for this platform are added to the database, they will appear here."; }
     else { document.getElementById("emptyTitle").textContent="No creator matched"; document.getElementById("emptyText").textContent="Try loosening the filters or changing your search term."; }
   }
-  var thc=document.getElementById("thCreator"); if(thc) thc.textContent="Creator "+fmtInt(currentList.length);
+  var thc=document.getElementById("thCreator"); if(thc) thc.textContent="Creators "+fmtInt(currentList.length);
   var noteTxt = currentList.length===dedupTotal() ? "" : "Filters are active, use Clear filters to reset.";
+  if(viewMode==="card") noteTxt = fmtInt(currentList.length)+" creators matched"+(noteTxt? ". "+noteTxt : "");
   if(!DATA_COMPLETE) noteTxt = (noteTxt ? noteTxt+" " : "") + "More creators are still loading, results update automatically.";
   document.getElementById("resultsNote").textContent = noteTxt;
   var sv=document.getElementById("fSort").value;
-  document.getElementById("sortFolArr").textContent = sv==="followers-desc" ? "▼" : (sv==="followers-asc" ? "▲" : "↕");
-  document.getElementById("sortERArr").textContent = sv==="er-desc" ? "▼" : (sv==="er-asc" ? "▲" : "↕");
+  document.getElementById("sortFolArr").textContent = sv==="followers-desc" ? "▼" : (sv==="followers-asc" ? "▲" : "");
+  document.getElementById("sortERArr").textContent = sv==="er-desc" ? "▼" : (sv==="er-asc" ? "▲" : "");
   renderPager(totalPages);
+  updateBulkBar();
 }
 
 function rowHTML(c, idx){
@@ -2622,10 +2653,10 @@ function rowHTML(c, idx){
   var erTxt = erText(c);
   var savedIn = listsContaining(c).length;
   return '<div class="trow">'+
-    '<div class="rcell">'+avatarHTML(c)+''+
+    '<div class="rcell"><label class="selbox" title="Select creator"><input type="checkbox" data-sel="'+idx+'"'+(bulkSel[creatorKey(c)]?' checked':'')+'></label>'+avatarHTML(c)+''+
     '<span class="rwho"><span class="rname">'+esc(displayName(c))+(c.status==="verified_pass"?VBADGE:"")+'</span>'+
     '<a class="rhandle" href="'+esc(c.link)+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a>'+
-    '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span><span>'+(c.location?esc(c.location):"Location not recorded")+'</span>'+tagBadges(c)+screenBadge(c)+'</span></span></div>'+
+    '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span><span>'+(c.location?esc(c.location):"Location not recorded")+'</span>'+tagBadges(c)+screenBadge(c)+'</span>'+(c.email?'<span class="remail">'+esc(c.email)+'</span>':'')+'</span></div>'+
     '<div class="rfol" title="'+(c.followers?fmtInt(c.followers):"0")+' followers">'+fmtNum(c.followers)+'</div>'+
     '<div class="rer">'+erTxt+'</div>'+
     '<div class="rviews" title="'+(c.views?fmtInt(c.views)+" average views":"Average views not recorded")+'">'+fmtNum(c.views)+'</div>'+
@@ -2645,6 +2676,14 @@ function wireCardGrid(scope, list){
   });
   scope.querySelectorAll("[data-save]").forEach(function(btn){
     btn.addEventListener("click", function(){ openSavePicker(list[parseInt(btn.getAttribute("data-save"),10)]); });
+  });
+  scope.querySelectorAll("[data-sel]").forEach(function(cb){
+    cb.addEventListener("change", function(){
+      var c=list[parseInt(cb.getAttribute("data-sel"),10)]; if(!c) return;
+      var k=creatorKey(c);
+      if(cb.checked) bulkSel[k]=1; else delete bulkSel[k];
+      updateBulkBar();
+    });
   });
   scope.querySelectorAll("[data-remove]").forEach(function(btn){
     btn.addEventListener("click", function(){
@@ -2691,22 +2730,20 @@ function freshnessLabel(c){
 function contentFlags(c){
   var fr=c.fail_reason||""; var flags=[];
   if(/music/i.test(fr)) flags.push({t:"Music found, fail", cls:"b-fail"});
-  else if(c.status==="verified_pass") flags.push({t:"No music ✓", cls:"b-pass"});
   if(/flex/i.test(fr)) flags.push({t:"Flexing / physique show, fail", cls:"b-fail"});
-  else if(c.status==="verified_pass") flags.push({t:"No flexing ✓", cls:"b-pass"});
   if(/(fighter|fighting|boxing)/i.test(fr)) flags.push({t:"Fighter / boxing content, fail", cls:"b-fail"});
-  else if(c.status==="verified_pass") flags.push({t:"No fighting content ✓", cls:"b-pass"});
   var n=(c.niche||"").toLowerCase();
   if(n.indexOf("routine")!==-1 || n.indexOf("day-in-the-life")!==-1 || n.indexOf("vlog")!==-1) flags.push({t:"Daily routine content", cls:"b-pend"});
-  else if(c.status==="verified_pass") flags.push({t:"Daily routine ✓", cls:"b-pass"});
   return flags;
 }
 function nicheTokens(c){ return String(c.niche||"").toLowerCase().split(/[\/,]+/).map(function(s){ return s.trim(); }).filter(function(s){ return !!s; }); }
 function getSimilar(c){
   var toks=nicheTokens(c); var base=c.followers||0;
+  var myH=String(c.handle||"").toLowerCase().replace(/^@/,"").trim();
   var scored=[];
   CREATORS.forEach(function(o){
     if(creatorKey(o)===creatorKey(c)) return;
+    if(myH && String(o.handle||"").toLowerCase().replace(/^@/,"").trim()===myH) return;
     if(isExcluded(o)) return;
     var ot=nicheTokens(o); var shared=0;
     toks.forEach(function(t){ if(ot.indexOf(t)!==-1) shared++; });
@@ -2747,7 +2784,7 @@ function openDetail(c){
   var sheet=document.getElementById("sheet");
   var h = '<div class="detail-head">'+avatarHTML(c,"avatar-lg")+'<div><h3>'+esc(displayName(c))+(c.status==="verified_pass"?" "+VBADGE:"")+'</h3>'+
     '<div class="sub" style="margin-bottom:0"><a href="'+esc(c.link)+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a> · '+esc(c.platform)+' · '+esc(fl.txt)+(fl.fresh?' <span class="badge b-pass">Fresh today</span>':'')+'</div></div></div>';
-  h += '<div class="badges" style="margin-bottom:12px"><span class="badge b-platform">'+esc(c.platform)+'</span><span class="badge '+sm.cls+'">'+sm.label+'</span><span class="badge b-niche">Niche: '+esc(c.niche)+'</span></div>';
+  h += '<div class="badges" style="margin-bottom:12px"><span class="badge b-platform">'+esc(c.platform)+'</span><span class="badge '+sm.cls+'">'+sm.label+'</span>'+(c.niche?'<span class="badge b-niche">Niche: '+esc(c.niche)+'</span>':'')+'</div>';
   h += alsoOnHTML(c);
   if(c.status==="verified_fail" && c.fail_reason) h += '<div class="detail-fail"><span class="k">Fail reason</span>'+esc(c.fail_reason)+'</div>';
   if(c.muslim_evidence) h += '<div class="detail-ev"><span class="k">Evidence</span>'+esc(c.muslim_evidence)+'</div>';
@@ -2760,17 +2797,17 @@ function openDetail(c){
     var vs=c.reels.map(function(r){ return (r && r.views!==null && r.views!==undefined && r.views!=="") ? Number(r.views) : NaN; }).filter(function(v){ return !isNaN(v) && v>0; });
     if(vs.length>=2){
       var mv=Math.round(vs.reduce(function(a,b){ return a+b; },0)/vs.length);
-      medRow=row("Average views (last "+vs.length+" videos)", fmtInt(mv)+" ("+fmtNum(mv)+" compact)");
+      if(mv!==Number(c.views||0)) medRow=row("Average views (last "+vs.length+" "+((c.platform==="Instagram"||c.platform==="Facebook"||c.platform==="Threads")?"posts":"videos")+")", fmtInt(mv)+" ("+fmtNum(mv)+" compact)");
     }
   }
   h += '<dl class="kv">'+
     row("Status", sm.label.replace("✓ ","").replace("✕ ","").replace("◐ ","").replace("○ ",""))+
-    row("Followers (exact)", (c.followers? c.followers.toLocaleString("en-GB") : "-")+" ("+fmtNum(c.followers)+" compact)")+
+    row("Followers (exact)", c.followers? fmtInt(c.followers)+" ("+fmtNum(c.followers)+" compact)" : "Not recorded")+
     row("Location", c.location||"Not recorded")+
     row("Engagement (ER)", erText(c)==="-"?"Not checked":erText(c))+
     row("Average views", c.views? fmtInt(c.views)+" ("+fmtNum(c.views)+" compact)" : "-")+
     medRow+
-    row("Niche", c.niche)+
+    row("Niche", cap1(c.niche))+
     row("Last post", c.last_post? fmtDate(c.last_post) : "Not checked")+
     row("Freshness", fl.txt)+
     row("Email", c.email||"Not available")+
@@ -2778,7 +2815,7 @@ function openDetail(c){
     row("Profile link", c.link)+
     row("Average likes", c.likes? fmtInt(c.likes)+" ("+fmtNum(c.likes)+" compact)" : "-")+
     "</dl>"+
-    '<p class="mode-note" style="margin:0 0 4px">Fields marked, are not part of this database and are never estimated or invented.</p>'+
+    '<p class="mode-note" style="margin:0 0 4px">Fields shown as - or Not recorded are not in this database yet. JR Space never estimates or invents data.</p>'+
     '<div class="sheet-actions">'+
     (c.email? '<button class="mini" type="button" id="sheetCopyEmail">Copy email</button>' : '')+
     (c.email? '<button class="mini" type="button" id="sheetOutreach">Draft outreach email</button>' : '<button class="mini" type="button" id="sheetOutreach">DM template</button>')+
@@ -2798,7 +2835,7 @@ function openDetail(c){
       h += '<div class="sim-item"><button class="sim-main" type="button" data-sim="'+esc(creatorKey(s))+'">'+avatarHTML(s)+'<span><span class="sn">'+esc(displayName(s))+'</span><br><span class="sh">'+esc(s.handle)+' · '+esc(s.platform)+'</span></span><span class="sm"><span class="f">'+fmtNum(s.followers)+'</span><br><span class="l">'+esc(s.location||"Location not recorded")+'</span></span></button><span class="sim-actions"><button class="mini like-btn" type="button" data-like="'+esc(creatorKey(s))+'">♥ Like</button><button class="mini super-btn" type="button" data-superlike="'+esc(creatorKey(s))+'">★ SuperLike</button></span></div>';
     });
   } else {
-    h += '<div class="sim-head">Similar creators, lookalike</div><div class="sim-sub">No other creator in this niche is in the database yet.</div>';
+    h += '<div class="sim-head">Similar creators, lookalike</div><div class="sim-sub">'+(c.niche? "No other creator in this niche is in the database yet." : "This creator has no niche recorded yet, so similar creators cannot be shown.")+'</div>';
   }
   h += '<button class="close" type="button" id="sheetClose">Close</button>';
   sheet.innerHTML = h;
@@ -2867,6 +2904,48 @@ function addToList(listId, c){
   toast(displayName(c)+" saved to \u201C"+l.name+"\u201D");
   persistListsUI();
   return true;
+}
+var bulkSel={};
+var lastShown=[];
+function bulkCount(){ return Object.keys(bulkSel).length; }
+function updateBulkBar(){ var bar=document.getElementById("bulkBar"); if(!bar) return; var n=bulkCount(); bar.hidden = n===0; if(n) document.getElementById("bulkCount").textContent = n+" selected"; }
+function selectedCreators(){ return dedupeCreators(CREATORS.filter(function(c){ return bulkSel[creatorKey(c)]; })); }
+function addManyToList(listId, creators){
+  var l=getList(listId); if(!l) return;
+  var added=0, dup=0, excl=0;
+  creators.forEach(function(c){
+    if(isExcluded(c)){ excl++; return; }
+    var k=creatorKey(c);
+    if(l.keys.indexOf(k)!==-1){ dup++; return; }
+    l.keys.push(k); recordRecentSaved(c); added++;
+  });
+  persistListsUI();
+  toast("Added "+added+" to \u201C"+l.name+"\u201D"+(dup? ", "+dup+" already in list":"")+(excl? ", "+excl+" excluded":""));
+}
+function openBulkPicker(){
+  var creators=selectedCreators(); if(!creators.length) return;
+  var sheet=document.getElementById("sheet");
+  var h="<h3>Add "+creators.length+" selected creators to a list</h3>"+
+    '<div class="sub" style="margin-bottom:4px">Pick a list. Duplicates and excluded creators are skipped automatically.</div>';
+  savedLists.forEach(function(l){
+    var inside=0; creators.forEach(function(c){ if(l.keys.indexOf(creatorKey(c))!==-1) inside++; });
+    h+='<div class="pick-row"><span class="pn">'+esc(l.name)+'</span><span class="pc">'+l.keys.length+' creators</span>'+(inside? '<span class="badge b-pend">'+inside+' already in</span>':'')+'<button class="mini" type="button" data-bulkpick="'+esc(l.id)+'">Add all</button></div>';
+  });
+  h+='<div class="pick-row"><input id="bulkNewName" type="text" placeholder="New list name" style="flex:1;font:inherit;font-size:14.5px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)" /><button class="mini" type="button" id="bulkCreate">+ Create and add</button></div>';
+  h+='<button class="close" type="button" id="sheetClose">Close</button>';
+  sheet.innerHTML=h;
+  document.getElementById("overlay").classList.add("show");
+  document.getElementById("sheetClose").addEventListener("click", closeDetail);
+  sheet.querySelectorAll("[data-bulkpick]").forEach(function(btn){
+    btn.addEventListener("click", function(){ addManyToList(btn.getAttribute("data-bulkpick"), creators); closeDetail(); render(false); });
+  });
+  document.getElementById("bulkCreate").addEventListener("click", function(){
+    var nm=document.getElementById("bulkNewName").value.trim(); if(!nm) return;
+    var id="list-"+Date.now();
+    savedLists.push({id:id, name:nm, keys:[]});
+    addManyToList(id, creators);
+    closeDetail(); render(false);
+  });
 }
 function removeFromList(listId, c){
   var l=getList(listId); if(!l||!c) return;
@@ -3108,6 +3187,13 @@ document.querySelectorAll("[data-ptab]").forEach(function(b){
 });
 document.getElementById("resetBtn").addEventListener("click", function(){ resetAll(false); render(); });
 document.getElementById("exportBtn").addEventListener("click", function(){ exportCSV(currentList, "jr-space-creators.csv"); toast("Exported "+fmtInt(currentList.length)+" creators to CSV"); });
+(function(){
+  var bAdd=document.getElementById("bulkAdd"); if(!bAdd) return;
+  bAdd.addEventListener("click", openBulkPicker);
+  document.getElementById("bulkExport").addEventListener("click", function(){ var s=selectedCreators(); if(!s.length) return; exportCSV(s, "jr-space-selected.csv"); toast("Exported "+fmtInt(s.length)+" selected creators to CSV"); });
+  document.getElementById("bulkPage").addEventListener("click", function(){ lastShown.forEach(function(c){ bulkSel[creatorKey(c)]=1; }); render(false); });
+  document.getElementById("bulkClear").addEventListener("click", function(){ bulkSel={}; render(false); });
+})();
 
 /* ---------- Search modes: AI Search / Search ---------- */
 function switchMode(m){
@@ -3637,12 +3723,23 @@ function renderFreshRefresh(){
 function renderNewDiscoveries(){
   var box=document.getElementById("dashNewDiscoveries"); if(!box) return;
   if(!DATA_READY){ box.innerHTML='<div class="dash-empty">Loading the creator database, the newest creators will appear here in a moment.</div>'; return; }
-  var fresh=[];
-  for(var i=CREATORS.length-1;i>=0 && fresh.length<10;i--){
-    var c=CREATORS[i];
-    if(isExcluded(c)) continue;
-    if(!c.followers) continue;
-    fresh.push(c);
+  var byPlat={}, platOrder=[];
+  for(var i=CREATORS.length-1;i>=0;i--){
+    var c0=CREATORS[i];
+    if(isExcluded(c0) || !c0.followers) continue;
+    var p0=c0.platform||"Other";
+    if(!byPlat[p0]){ byPlat[p0]=[]; platOrder.push(p0); }
+    if(byPlat[p0].length<10) byPlat[p0].push(c0);
+  }
+  var fresh=[], round=0;
+  while(fresh.length<10){
+    var added=false;
+    for(var pi=0; pi<platOrder.length && fresh.length<10; pi++){
+      var arr=byPlat[platOrder[pi]];
+      if(arr && arr[round]){ fresh.push(arr[round]); added=true; }
+    }
+    if(!added) break;
+    round++;
   }
   if(!fresh.length){
     box.innerHTML='<div class="dash-empty">No new discoveries yet, newly found creators will appear here after the next database sync.</div>';
@@ -3995,6 +4092,8 @@ document.getElementById("authClose").addEventListener("click", closeAuth);
   }catch(e){}
   fetch("assets/creators-meta.json").then(function(r){ return r.json(); }).then(function(mt){
     window.LAND_META=mt||null;
+    var lht=document.getElementById("landHeroTotal"); if(lht && mt && mt.total) lht.textContent=Number(mt.total).toLocaleString("en-GB");
+    var lhe=document.getElementById("landHeroEmails"); if(lhe && mt && mt.emails) lhe.textContent=Number(mt.emails).toLocaleString("en-GB");
   }).catch(function(){});
   ["landTry","landTry2","landApiTry","landPriceTry"].forEach(function(id){
     var b=document.getElementById(id);
@@ -4897,7 +4996,7 @@ function renderRecommended(){
     if(score>0) scored.push({c:c, score:score});
   });
   scored.sort(function(a,b){ if(b.score!==a.score) return b.score-a.score; return (b.c.followers||0)-(a.c.followers||0); });
-  var top=dedupeCreators(scored.map(function(s){ return s.c; })).slice(0,8);
+  var seenH={}, top=dedupeCreators(scored.map(function(s){ return s.c; })).filter(function(c){ var hh=String(c.handle||"").toLowerCase().replace(/^@/,"").trim(); if(hh && seenH[hh]) return false; if(hh) seenH[hh]=1; return true; }).slice(0,8);
   if(!top.length){
     box.innerHTML='<div class="dash-empty">No other creators in the database match your saved niches and locations yet.</div>';
     return;
