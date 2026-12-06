@@ -891,6 +891,12 @@
   .f-actions{position:sticky;bottom:-20px;background:#fbfcfe;border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
   .f-actions .btn2{justify-content:center;text-align:center}
   #exportBtn{white-space:nowrap;font-size:13.5px}
+  .fsec{border-bottom-color:#cbd5e1}
+  .f-actions{border-top-color:#cbd5e1}
+  .plat-tabs .ptab:first-child{grid-column:1/-1}
+  .gender-row{grid-template-columns:repeat(6,1fr)}
+  .gender-row .gbtn{grid-column:span 2}
+  .gender-row .gbtn:nth-child(4),.gender-row .gbtn:nth-child(5){grid-column:span 3}
 
 </style>
 </head>
@@ -1461,15 +1467,15 @@
             </div>
             <div class="field">
               <label for="fHash">Hashtag</label>
-              <input id="fHash" type="text" placeholder="Type a #hashtag, press Enter to add" autocomplete="off" />
+              <input id="fHash" type="text" placeholder="Type a #hashtag, press Enter" autocomplete="off" />
               <div class="tag-chips" id="hashChips"></div>
             </div>
             <div class="field">
               <label for="fPrecision">Topic match</label>
               <select id="fPrecision">
-                <option value="balanced" selected>Balanced, niche first, then bio &amp; titles</option>
-                <option value="strict">Strict, niche / hashtags only</option>
-                <option value="fuzzy">Fuzzy, anywhere in profile text</option>
+                <option value="balanced" selected>Balanced: niche, bio, titles</option>
+                <option value="strict">Strict: niche, hashtags only</option>
+                <option value="fuzzy">Fuzzy: all profile text</option>
               </select>
             </div>
           </div>
