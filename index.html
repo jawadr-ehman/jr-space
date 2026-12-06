@@ -868,6 +868,30 @@
   .en-alert-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin-top:10px;background:#fff}
   textarea.en-bulk{width:100%;min-height:130px;font:inherit;font-size:14.5px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#111;box-sizing:border-box}
 
+  /* ===== Filter panel polish (2026-12-06) ===== */
+  .leftcol{background:#fbfcfe;scrollbar-width:thin}
+  .leftcol::-webkit-scrollbar{width:8px}
+  .leftcol::-webkit-scrollbar-thumb{background:#d3dce6;border-radius:8px}
+  .plat-tabs{border-radius:16px;padding:7px;gap:7px;box-shadow:0 1px 2px rgba(10,30,51,.05)}
+  .ptab{border-radius:10px;padding:9px 6px}
+  .ptab.active{box-shadow:0 3px 10px rgba(10,30,51,.14)}
+  .fsec{margin-bottom:0;padding:16px 0 18px;border-bottom:1px solid var(--line)}
+  .fsec-head{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;padding:0 0 12px}
+  .leftcol .field{margin-bottom:13px}
+  .leftcol .field label{font-size:12.5px;color:#40506a;margin-bottom:6px}
+  .leftcol .field select,.leftcol .field input[type="text"],.leftcol .field input[type="search"]{border-radius:10px;border-color:#d7dfea;padding:9px 11px;transition:border-color .15s,box-shadow .15s}
+  .leftcol .field select:focus,.leftcol .field input:focus{box-shadow:0 0 0 3px rgba(37,99,235,.13)}
+  .fromto input{border-radius:10px;border-color:#d7dfea;padding:9px 10px;transition:border-color .15s,box-shadow .15s}
+  .fromto input:focus{box-shadow:0 0 0 3px rgba(37,99,235,.13)}
+  .toggle-row{padding:6px 8px;margin-left:-8px;margin-right:-8px;border-radius:9px}
+  .toggle-row:hover{background:var(--surface2)}
+  .gender-row{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+  .gender-row .gbtn{flex:none;border-radius:10px;font-size:13.5px;padding:9px 4px}
+  .leftcol .f-hint{background:var(--surface2);border-radius:9px;padding:8px 10px;margin-top:9px}
+  .f-actions{position:sticky;bottom:-20px;background:#fbfcfe;border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+  .f-actions .btn2{justify-content:center;text-align:center}
+  #exportBtn{white-space:nowrap;font-size:13.5px}
+
 </style>
 </head>
 <body>
@@ -1522,7 +1546,7 @@
         </div>
 
         <div class="f-actions">
-          <button class="btn2 solid" id="exportBtn" type="button">Filtered List CSV Download / Export</button>
+          <button class="btn2 solid" id="exportBtn" type="button">Download filtered list (CSV)</button>
           <button class="btn2" id="resetBtn" type="button">Clear filters</button>
           <button class="btn2" id="saveSearchBtn2" type="button">Save current search</button>
         </div>
