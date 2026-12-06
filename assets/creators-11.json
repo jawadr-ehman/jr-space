@@ -32588,7 +32588,14 @@
       "name": "Marvel Entertainment",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Marvel"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/threads-hbo.jpg",
@@ -51405,7 +51412,13 @@
       "status": "unverified",
       "niche": "Finance",
       "avatar": "assets/avatars/x-cnbc.jpg",
-      "updated": "2026-12-03"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CNBC"
+        }
+      ]
     },
     {
       "name": "Financial Times",
@@ -61093,7 +61106,14 @@
       "followers": 31839382,
       "status": "unverified",
       "niche": "Technology",
-      "avatar": "assets/avatars/x-google.jpg"
+      "avatar": "assets/avatars/x-google.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Google"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Apple",
@@ -70424,7 +70444,13 @@
       "niche": "Entertainment",
       "status": "unverified",
       "location": "United States",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Marvel"
+        }
+      ]
     },
     {
       "name": "Zlatan Ibrahimović",
@@ -77109,7 +77135,13 @@
       "followers": 38224083,
       "status": "unverified",
       "location": "United States",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Apple"
+        }
+      ]
     },
     {
       "name": "DJ Khaled",
@@ -86738,7 +86770,13 @@
       "platform": "Instagram",
       "followers": 29762609,
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@adidas"
+        }
+      ]
     },
     {
       "name": "Juliana Paes",
@@ -88528,7 +88566,13 @@
       "niche": "Music",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Eminem"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/x-usher.jpg",
@@ -96244,7 +96288,13 @@
         }
       ],
       "avatar": "assets/avatars/x-pixar.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Pixar"
+        }
+      ]
     },
     {
       "name": "Marvel Entertainment",
@@ -96278,7 +96328,13 @@
         }
       ],
       "avatar": "assets/avatars/x-marvel.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Marvel"
+        }
+      ]
     },
     {
       "name": "Nintendo of America",
@@ -96311,7 +96367,13 @@
         }
       ],
       "avatar": "assets/avatars/x-nintendoamerica.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NintendoAmerica"
+        }
+      ]
     },
     {
       "name": "IGN",
@@ -98381,7 +98443,13 @@
       "niche": "Entertainment",
       "bio": "Marvel social media manager",
       "avatar": "assets/avatars/tiktok-marvel.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Marvel"
+        }
+      ]
     },
     {
       "name": "Bruno Mars",
@@ -98585,7 +98653,13 @@
       "niche": "Sports",
       "bio": "Meet the new #GoProMISSION1 Series 📸",
       "avatar": "assets/avatars/tiktok-gopro.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@GoPro"
+        }
+      ]
     },
     {
       "name": "Cody Ko",
@@ -102330,7 +102404,13 @@
       "niche": "Sports",
       "status": "unverified",
       "avatar": "assets/avatars/tiktok-adidas.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@adidas"
+        }
+      ]
     },
     {
       "name": "apple",
@@ -102420,7 +102500,13 @@
       "status": "unverified",
       "bio": "Register for The First Look 2027↓",
       "avatar": "assets/avatars/tiktok-samsung.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Samsung"
+        }
+      ]
     },
     {
       "name": "Spotify",
@@ -103852,7 +103938,13 @@
         }
       ],
       "avatar": "assets/avatars/x-mtv.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@MTV"
+        }
+      ]
     },
     {
       "name": "comedycentral",
@@ -106368,7 +106460,13 @@
       "status": "unverified",
       "bio": "Experience Star Wars: Starfighter in theaters May 28, 2027.",
       "avatar": "assets/avatars/tiktok-starwars.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@StarWars"
+        }
+      ]
     },
     {
       "name": "BBC",
@@ -106446,7 +106544,13 @@
       "status": "unverified",
       "bio": "The official Food Network TikTok!",
       "avatar": "assets/avatars/tiktok-foodnetwork.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@FoodNetwork"
+        }
+      ]
     },
     {
       "name": "metallica",
@@ -108720,7 +108824,14 @@
           "thumb": "assets/reelthumbs/x-nbcsports-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-nbcsports.jpg"
+      "avatar": "assets/avatars/x-nbcsports.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NBCSports"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Sky Sports News",
@@ -109446,7 +109557,13 @@
       "status": "unverified",
       "niche": "Cricket",
       "avatar": "assets/avatars/threads-icc.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ICC"
+        }
+      ]
     },
     {
       "name": "PGA Tour",

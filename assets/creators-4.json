@@ -5312,7 +5312,13 @@
       "name": "Nineties Anxiety",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Eminem"
+        }
+      ]
     },
     {
       "followers": 0,
@@ -19909,7 +19915,14 @@
       "link": "https://www.instagram.com/vice/",
       "name": "VICE",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@VICE"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "followers": 0,

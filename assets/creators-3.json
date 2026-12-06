@@ -7607,7 +7607,13 @@
       "name": "",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@RedBull"
+        }
+      ]
     },
     {
       "followers": 0,
