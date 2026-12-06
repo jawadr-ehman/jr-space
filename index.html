@@ -2416,7 +2416,14 @@ function applyFilters(){
     if(f.folTo!==null && !(c.followers<=f.folTo)) return false;
     if(f.viewsFrom!==null || f.viewsTo!==null){
       var vv=(c.views===null || c.views===undefined || c.views==="") ? null : Number(c.views);
-      if(vv===null || isNaN(vv)) return false;
+      if(vv===null || isNaN(vv)){
+        vv=null;
+        if(c.reels && c.reels.length){
+          var rvs=c.reels.map(function(r){ return (r && r.views!==null && r.views!==undefined && r.views!=="") ? Number(r.views) : NaN; }).filter(function(v){ return !isNaN(v) && v>0; });
+          if(rvs.length>=2) vv=Math.round(rvs.reduce(function(a,b){ return a+b; },0)/rvs.length);
+        }
+      }
+      if(vv===null) return false;
       if(f.viewsFrom!==null && vv<f.viewsFrom) return false;
       if(f.viewsTo!==null && vv>f.viewsTo) return false;
     }
