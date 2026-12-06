@@ -14282,7 +14282,14 @@
       "name": "Arun Maini",
       "niche": "Tech",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@mrwhosethebossplus"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "followers": 5230413,
@@ -34958,9 +34965,13 @@
         {
           "platform": "YouTube",
           "handle": "@Mrwhosetheboss"
+        },
+        {
+          "platform": "YouTube",
+          "handle": "@mrwhosethebossplus"
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-brian_armstrong.jpg",
@@ -61152,7 +61163,14 @@
       "followers": 36921927,
       "status": "unverified",
       "niche": "Sports",
-      "avatar": "assets/avatars/x-nfl.jpg"
+      "avatar": "assets/avatars/x-nfl.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NFL"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "FIFA World Cup",
@@ -67086,7 +67104,14 @@
       "followers": 525858,
       "niche": "Tech",
       "status": "unverified",
-      "name": "David Bombal"
+      "name": "David Bombal",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@davidbombal"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "handle": "@teknofest",
@@ -73975,7 +74000,13 @@
       "followers": 34836565,
       "niche": "Gaming",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@RockstarGames"
+        }
+      ]
     },
     {
       "name": "Victoria Beckham",
@@ -74015,7 +74046,13 @@
       "followers": 27594447,
       "niche": "Gaming",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Fortnite"
+        }
+      ]
     },
     {
       "name": "THORFINN",
@@ -80656,7 +80693,8 @@
       "likes": 95100000,
       "niche": "Food",
       "bio": "Your Chinese Mom/ cookbook \nChina had instant noodles 2000 year ago, \nFull story time here👇",
-      "avatar": "assets/avatars/tiktok-cookingbomb.jpg"
+      "avatar": "assets/avatars/tiktok-cookingbomb.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Nisha Melvani MS, RD",
@@ -80853,7 +80891,14 @@
       "likes": 131100000,
       "email": "Danzyhd108@gmail.com",
       "bio": "⚠️NOT A SHEIKH⚠️\nDaily Islamic Vids❤️\nDanzyhd108@gmail.com\nFood Reviews page➡️ @DanzyyReviews  😋\nFootball Content page➡️@DanzyTalksFootball",
-      "avatar": "assets/avatars/tiktok-its_danzy.jpg"
+      "avatar": "assets/avatars/tiktok-its_danzy.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@its_danzy"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Internet Historian",
@@ -82959,7 +83004,8 @@
       "followers": 2999312,
       "status": "unverified",
       "niche": "Football",
-      "avatar": "assets/avatars/threads-europaleague.jpg"
+      "avatar": "assets/avatars/threads-europaleague.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "marshmello",
@@ -83071,7 +83117,8 @@
       "followers": 2928321,
       "status": "unverified",
       "niche": "Basketball",
-      "avatar": "assets/avatars/threads-giannis_an34.jpg"
+      "avatar": "assets/avatars/threads-giannis_an34.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Earvin \"Magic\" Johnson",
@@ -83950,12 +83997,13 @@
       "handle": "@heartthrobert",
       "link": "https://www.tiktok.com/@heartthrobert",
       "platform": "TikTok",
-      "followers": 2900000,
+      "followers": 2866552,
       "niche": "Comedy",
       "status": "unverified",
-      "likes": 126400000,
+      "likes": 126558429,
       "bio": "In NYC in front of a TV, probably \nWatch my movie recap show ⬇️",
-      "avatar": "assets/avatars/tiktok-heartthrobert.jpg"
+      "avatar": "assets/avatars/tiktok-heartthrobert.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Stanzi",
@@ -83976,12 +84024,13 @@
       "handle": "@ben_brainard",
       "link": "https://www.tiktok.com/@ben_brainard",
       "platform": "TikTok",
-      "followers": 2900000,
+      "followers": 2941383,
       "niche": "Comedy",
       "status": "unverified",
-      "likes": 214600000,
+      "likes": 214627663,
       "bio": "30 // L.A. // Comedian // “The States Guy”\n\nTour dates below:",
-      "avatar": "assets/avatars/tiktok-ben_brainard.jpg"
+      "avatar": "assets/avatars/tiktok-ben_brainard.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "snitchery",
@@ -84632,26 +84681,27 @@
       "views": 1572432587,
       "reels": [
         {
+          "title": "I Made A Hellish Disaster City for Charity in Cities Skylines 2",
+          "url": "https://www.youtube.com/watch?v=lve3Op42q_U",
+          "views": 198000,
+          "thumb": "https://i.ytimg.com/vi/lve3Op42q_U/hq720.jpg"
+        },
+        {
           "title": "JOHN PALADIN: The Most Famous Hero in World of Warcraft Forever",
           "url": "https://www.youtube.com/watch?v=zTOgT02hHRk",
-          "thumb": "https://i.ytimg.com/vi/zTOgT02hHRk/hqdefault.jpg",
-          "views": 114000
+          "views": 247000,
+          "thumb": "https://i.ytimg.com/vi/zTOgT02hHRk/hq720.jpg"
         },
         {
           "title": "I Broke Slay the Spire 2 by Modding Myself into the Game",
           "url": "https://www.youtube.com/watch?v=v4Xu88nWMu0",
-          "thumb": "https://i.ytimg.com/vi/v4Xu88nWMu0/hqdefault.jpg",
-          "views": 535000
-        },
-        {
-          "title": "Santa is in Hitman. I Must Become Hitman Santa",
-          "url": "https://www.youtube.com/watch?v=BoUXSjCyHaM",
-          "thumb": "https://i.ytimg.com/vi/BoUXSjCyHaM/hqdefault.jpg",
-          "views": 404000
+          "views": 574000,
+          "thumb": "https://i.ytimg.com/vi/v4Xu88nWMu0/hq720.jpg"
         }
       ],
       "last_post": "13h ago",
-      "avatar": "assets/avatars/youtube-rtgame.jpg"
+      "avatar": "assets/avatars/youtube-rtgame.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Call Me Kevin",
@@ -85273,7 +85323,8 @@
       "name": "Lawrence O'Donnell",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-tylerflorence.jpg",
@@ -85540,7 +85591,8 @@
       "name": "Martha Stewart",
       "niche": "Lifestyle",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-harari_yuval.jpg",
@@ -87908,24 +87960,26 @@
         {
           "title": "Deadly Twister 2",
           "url": "https://www.youtube.com/watch?v=OfKosBXxhxo",
-          "thumb": "https://i.ytimg.com/vi/OfKosBXxhxo/hqdefault.jpg",
-          "views": 19000000
+          "views": 19000000,
+          "thumb": "https://i.ytimg.com/vi/OfKosBXxhxo/hq720.jpg"
         },
         {
           "title": "SHOCK COLLAR COOKING",
           "url": "https://www.youtube.com/watch?v=XimptzPmSkg",
-          "thumb": "https://i.ytimg.com/vi/XimptzPmSkg/hqdefault.jpg",
-          "views": 6400000
+          "views": 6400000,
+          "thumb": "https://i.ytimg.com/vi/XimptzPmSkg/hq720.jpg"
         },
         {
           "title": "Edward Watermelon-hands",
           "url": "https://www.youtube.com/watch?v=CnNT88aISu8",
-          "thumb": "https://i.ytimg.com/vi/CnNT88aISu8/hqdefault.jpg",
-          "views": 9900000
+          "views": 9900000,
+          "thumb": "https://i.ytimg.com/vi/CnNT88aISu8/hq720.jpg"
         }
       ],
       "last_post": "10y ago",
-      "avatar": "assets/avatars/youtube-maxmoefoe.jpg"
+      "avatar": "assets/avatars/youtube-maxmoefoe.jpg",
+      "email": "maxmoefoe@gmail.com",
+      "updated": "2026-12-06"
     },
     {
       "name": "HowToBasic",
@@ -88434,7 +88488,8 @@
       "name": "Adam Sandler",
       "niche": "Comedy",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-benstiller.jpg",
@@ -90449,13 +90504,14 @@
       "handle": "@thekoreanvegan",
       "link": "https://www.tiktok.com/@thekoreanvegan",
       "platform": "TikTok",
-      "followers": 3000000,
+      "followers": 2985112,
       "niche": "Food",
       "status": "unverified",
-      "likes": 116400000,
+      "likes": 116393320,
       "bio": "All opinions are my own and no legal advice.\n📩: joanne@thekoreanvegan.com",
       "email": "joanne@thekoreanvegan.com",
-      "avatar": "assets/avatars/tiktok-thekoreanvegan.jpg"
+      "avatar": "assets/avatars/tiktok-thekoreanvegan.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Maya Leinenbach",
@@ -94329,12 +94385,13 @@
       "handle": "@johnlegend",
       "link": "https://www.tiktok.com/@johnlegend",
       "platform": "TikTok",
-      "followers": 3100000,
+      "followers": 3050573,
       "niche": "Music",
       "status": "unverified",
-      "likes": 21300000,
+      "likes": 21342371,
       "bio": "New Album 'Muse' out now",
-      "avatar": "assets/avatars/tiktok-johnlegend.jpg"
+      "avatar": "assets/avatars/tiktok-johnlegend.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Sam Smith",
@@ -98292,7 +98349,13 @@
       "niche": "Sports",
       "bio": "football szn is the best szn 🏈",
       "avatar": "assets/avatars/tiktok-nfl.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NFL"
+        }
+      ]
     },
     {
       "name": "Jennifer Lopez",
@@ -98503,24 +98566,26 @@
       "handle": "@raye",
       "link": "https://www.tiktok.com/@raye",
       "platform": "TikTok",
-      "followers": 3900000,
+      "followers": 3875622,
       "status": "unverified",
-      "likes": 150300000,
+      "likes": 150347311,
       "niche": "Music",
       "bio": "𝐓𝐇𝐈𝐒 𝐌𝐔𝐒𝐈𝐂 𝐌𝐀𝐘 𝐂𝐎𝐍𝐓𝐀𝐈𝐍 𝐇𝐎𝐏𝐄.\nIs now yours ⛅️🌨️🥹🫀",
-      "avatar": "assets/avatars/tiktok-raye.jpg"
+      "avatar": "assets/avatars/tiktok-raye.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "GoPro",
       "handle": "@gopro",
       "link": "https://www.tiktok.com/@gopro",
       "platform": "TikTok",
-      "followers": 3500000,
+      "followers": 3504113,
       "status": "unverified",
-      "likes": 73200000,
+      "likes": 73166623,
       "niche": "Sports",
       "bio": "Meet the new #GoProMISSION1 Series 📸",
-      "avatar": "assets/avatars/tiktok-gopro.jpg"
+      "avatar": "assets/avatars/tiktok-gopro.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Cody Ko",
@@ -99518,7 +99583,8 @@
       "bio": "ELVIS - the man, the music, the movie star! Influenced by the pop and country music of the time, Elvis' roots run deep in the gospel music he heard in church, including the all-night gospel sings he frequently attended and the black R&B he absorbed on the historic Beale Street as a Memphis teenager. His talent, good looks, sensuality, charisma, and good humor endeared him to millions, as did the humility and human kindness he demonstrated throughout his life. Known the world over by his first name, he is regarded as one of the most important figures of 20th century popular culture.\n\nLooking to plan a trip to Elvis Presley's Graceland? Check out the links below for great savings and how you can stay connected with Elvis on all of our social media channels! Fans can also receive monthly updates with our Elvis.com newsletters or check out our weekly Rubberneckin' podcast, featuring special guests and Elvis news around the world.",
       "location": "United States",
       "views": 4467597797,
-      "avatar": "assets/avatars/youtube-elvispresley.jpg"
+      "avatar": "assets/avatars/youtube-elvispresley.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Queen Official",
@@ -99765,7 +99831,13 @@
         }
       ],
       "avatar": "assets/avatars/x-mlb.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@MLB"
+        }
+      ]
     },
     {
       "name": "NHL",
@@ -99799,7 +99871,13 @@
         }
       ],
       "avatar": "assets/avatars/x-nhl.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NHL"
+        }
+      ]
     },
     {
       "name": "Wimbledon",
@@ -99832,7 +99910,8 @@
           "thumb": "assets/reelthumbs/x-wimbledon-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-wimbledon.jpg"
+      "avatar": "assets/avatars/x-wimbledon.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "WWE",
@@ -100280,7 +100359,8 @@
           "thumb": "assets/reelthumbs/x-foofighters-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-foofighters.jpg"
+      "avatar": "assets/avatars/x-foofighters.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Pearl Jam",
@@ -100312,7 +100392,9 @@
           "views": 18489,
           "thumb": "assets/reelthumbs/x-pearljam-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-pearljam.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Radiohead",
@@ -100398,7 +100480,8 @@
           "thumb": "assets/reelthumbs/x-thekillers-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-thekillers.jpg"
+      "avatar": "assets/avatars/x-thekillers.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "ONEREPUBLIC",
@@ -100469,7 +100552,8 @@
           "views": 64914
         }
       ],
-      "avatar": "assets/avatars/x-thechainsmokers.jpg"
+      "avatar": "assets/avatars/x-thechainsmokers.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Calvin Harris",
@@ -100619,7 +100703,8 @@
           "thumb": "assets/reelthumbs/x-mclarenf1-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-mclarenf1.jpg"
+      "avatar": "assets/avatars/x-mclarenf1.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "UEFA Champions League",
@@ -102368,48 +102453,52 @@
       "handle": "@markrober",
       "link": "https://www.tiktok.com/@markrober",
       "platform": "TikTok",
-      "followers": 4000000,
-      "likes": 54100000,
+      "followers": 3982287,
+      "likes": 54101868,
       "niche": "Science",
       "status": "unverified",
       "bio": "Former NASA engineer. Current YouTuber and friend of science.",
-      "avatar": "assets/avatars/tiktok-markrober.jpg"
+      "avatar": "assets/avatars/tiktok-markrober.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Seventeen",
       "handle": "@seventeen",
       "link": "https://www.tiktok.com/@seventeen",
       "platform": "TikTok",
-      "followers": 3700000,
-      "likes": 94500000,
+      "followers": 3730997,
+      "likes": 94546724,
       "niche": "Music",
       "status": "unverified",
       "bio": "It all starts at 17.\nhttps://tinyurl.com/3uyvve2r",
-      "avatar": "assets/avatars/tiktok-seventeen.jpg"
+      "avatar": "assets/avatars/tiktok-seventeen.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Starbucks",
       "handle": "@starbucks",
       "link": "https://www.tiktok.com/@starbucks",
       "platform": "TikTok",
-      "followers": 3700000,
-      "likes": 34600000,
+      "followers": 3695323,
+      "likes": 34603380,
       "niche": "Food",
       "status": "unverified",
       "bio": "snowcap marshmallow menu is here ❄️",
-      "avatar": "assets/avatars/tiktok-starbucks.jpg"
+      "avatar": "assets/avatars/tiktok-starbucks.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Pepsi",
       "handle": "@pepsi",
       "link": "https://www.tiktok.com/@pepsi",
       "platform": "TikTok",
-      "followers": 3300000,
-      "likes": 23800000,
+      "followers": 3337632,
+      "likes": 23837304,
       "niche": "Food",
       "status": "unverified",
       "bio": "The cola choice is yours but if you're here, you're right.",
-      "avatar": "assets/avatars/tiktok-pepsi.jpg"
+      "avatar": "assets/avatars/tiktok-pepsi.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Zayn",
@@ -103796,7 +103885,14 @@
           "thumb": "assets/reelthumbs/x-comedycentral-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-comedycentral.jpg"
+      "avatar": "assets/avatars/x-comedycentral.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ComedyCentral"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Prime Video",
@@ -103869,7 +103965,8 @@
           "thumb": "assets/reelthumbs/x-appletv-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-appletv.jpg"
+      "avatar": "assets/avatars/x-appletv.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "TED Talks",
@@ -104002,7 +104099,8 @@
           "thumb": "assets/reelthumbs/x-nasaearth-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-nasaearth.jpg"
+      "avatar": "assets/avatars/x-nasaearth.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Google AI",
@@ -104100,7 +104198,8 @@
           "thumb": "assets/reelthumbs/x-uefacom-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-uefacom.jpg"
+      "avatar": "assets/avatars/x-uefacom.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "LALIGA",
@@ -104445,7 +104544,8 @@
           "thumb": "assets/reelthumbs/x-nascar-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-nascar.jpg"
+      "avatar": "assets/avatars/x-nascar.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "ATP Tour",
@@ -106366,46 +106466,51 @@
       "handle": "@imaginedragons",
       "link": "https://www.tiktok.com/@imaginedragons",
       "platform": "TikTok",
-      "followers": 4100000,
-      "likes": 29100000,
+      "followers": 4084979,
+      "likes": 29239156,
       "niche": "Music",
       "status": "unverified",
-      "bio": "LOOM & Reflections (from the Vault of Smoke + Mirrors) out now."
+      "bio": "LOOM & Reflections (from the Vault of Smoke + Mirrors) out now.",
+      "avatar": "assets/avatars/tiktok-imaginedragons.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Linkin Park",
       "handle": "@linkinpark",
       "link": "https://www.tiktok.com/@linkinpark",
       "platform": "TikTok",
-      "followers": 3900000,
-      "likes": 38100000,
+      "followers": 3858207,
+      "likes": 38141562,
       "niche": "Music",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-linkinpark.jpg"
+      "avatar": "assets/avatars/tiktok-linkinpark.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Diplo",
       "handle": "@diplo",
       "link": "https://www.tiktok.com/@diplo",
       "platform": "TikTok",
-      "followers": 2900000,
-      "likes": 93300000,
+      "followers": 2920083,
+      "likes": 93317296,
       "niche": "Music",
       "status": "unverified",
       "bio": "KEEP YOUR HEAD UP out now",
-      "avatar": "assets/avatars/tiktok-diplo.jpg"
+      "avatar": "assets/avatars/tiktok-diplo.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "HBO",
       "handle": "@hbo",
       "link": "https://www.tiktok.com/@hbo",
       "platform": "TikTok",
-      "followers": 2900000,
-      "likes": 101200000,
+      "followers": 2872275,
+      "likes": 101165991,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "all adventurous women do...come back \n@HBO Max",
-      "avatar": "assets/avatars/tiktok-hbo.jpg"
+      "avatar": "assets/avatars/tiktok-hbo.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Martin Garrix",
@@ -106656,24 +106761,25 @@
         {
           "title": "Bill Gates: massive AI cyber attacks are inevitable | The Economist",
           "url": "https://www.youtube.com/watch?v=6Qyp2vygWo4",
-          "thumb": "https://i.ytimg.com/vi/6Qyp2vygWo4/hqdefault.jpg",
-          "views": 1000000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/6Qyp2vygWo4/hq720_custom_2.jpg"
         },
         {
           "title": "Nick Clegg: Betting on Trump was “a huge mistake” for big tech | The Economist",
           "url": "https://www.youtube.com/watch?v=iDe2Gdc6mVc",
-          "thumb": "https://i.ytimg.com/vi/iDe2Gdc6mVc/hqdefault.jpg",
-          "views": 233000
+          "views": 251000,
+          "thumb": "https://i.ytimg.com/vi/iDe2Gdc6mVc/hq720.jpg"
         },
         {
           "title": "What a Marine Le Pen presidency would mean for Europe",
           "url": "https://www.youtube.com/watch?v=XVRy-tDWBA8",
-          "thumb": "https://i.ytimg.com/vi/XVRy-tDWBA8/hqdefault.jpg",
-          "views": 822000
+          "views": 835000,
+          "thumb": "https://i.ytimg.com/vi/XVRy-tDWBA8/hq720.jpg"
         }
       ],
       "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-theeconomist.jpg"
+      "avatar": "assets/avatars/youtube-theeconomist.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "The Tonight Show Starring Jimmy Fallon",
@@ -106775,24 +106881,25 @@
         {
           "title": "C.B. Strike: The Running Grave | Official Trailer | HBO",
           "url": "https://www.youtube.com/watch?v=3fr1pHrgL_A",
-          "thumb": "https://i.ytimg.com/vi/3fr1pHrgL_A/hqdefault.jpg",
-          "views": 18000
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/3fr1pHrgL_A/hq720.jpg"
         },
         {
           "title": "The Official Gilded Age Podcast | Episode 5, “Dinner Is Served” | HBO",
           "url": "https://www.youtube.com/watch?v=9v9-jGaKiR4",
-          "thumb": "https://i.ytimg.com/vi/9v9-jGaKiR4/hqdefault.jpg",
-          "views": 102000
+          "views": 104000,
+          "thumb": "https://i.ytimg.com/vi/9v9-jGaKiR4/hq720.jpg"
         },
         {
           "title": "The Official Gilded Age Podcast | Episode 4, “Good Taste” | HBO",
           "url": "https://www.youtube.com/watch?v=GYms2owR-9A",
-          "thumb": "https://i.ytimg.com/vi/GYms2owR-9A/hqdefault.jpg",
-          "views": 65000
+          "views": 66000,
+          "thumb": "https://i.ytimg.com/vi/GYms2owR-9A/hq720.jpg"
         }
       ],
       "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-hbo.jpg"
+      "avatar": "assets/avatars/youtube-hbo.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Prime Video",
@@ -107145,24 +107252,31 @@
         {
           "title": "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats",
           "url": "https://www.youtube.com/watch?v=QQntqYj04yQ",
-          "thumb": "https://i.ytimg.com/vi/QQntqYj04yQ/hqdefault.jpg",
-          "views": 265
+          "views": 6800,
+          "thumb": "https://i.ytimg.com/vi/QQntqYj04yQ/hq720.jpg"
         },
         {
           "title": "'I don't know how to go on living:' 80-year-old in Kyiv after Russian strike",
           "url": "https://www.youtube.com/watch?v=M3jnpNXo0Yg",
-          "thumb": "https://i.ytimg.com/vi/M3jnpNXo0Yg/hqdefault.jpg",
-          "views": 438
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/M3jnpNXo0Yg/hq720.jpg"
         },
         {
           "title": "Cubans react after plane dropped pamphlets over Havana",
           "url": "https://www.youtube.com/watch?v=kvAJxuqGPIw",
-          "thumb": "https://i.ytimg.com/vi/kvAJxuqGPIw/hqdefault.jpg",
-          "views": 16000
+          "views": 57000,
+          "thumb": "https://i.ytimg.com/vi/kvAJxuqGPIw/hqdefault.jpg"
         }
       ],
       "last_post": "1h ago",
-      "avatar": "assets/avatars/youtube-reuters.jpg"
+      "avatar": "assets/avatars/youtube-reuters.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@Reuters"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Associated Press",
@@ -107177,26 +107291,27 @@
       "views": 4768235627,
       "reels": [
         {
-          "title": "British spy chief issues warnings over Russia and AI at Doha Forum",
-          "url": "https://www.youtube.com/watch?v=TDyGcatfrbs",
-          "thumb": "https://i.ytimg.com/vi/TDyGcatfrbs/hqdefault.jpg",
-          "views": 1900
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+          "url": "https://www.youtube.com/watch?v=5ONbgBzfsv4",
+          "views": 0,
+          "thumb": "https://i.ytimg.com/vi/5ONbgBzfsv4/hq720.jpg"
         },
         {
-          "title": "A night out before the Pearl Harbor attack 85 years ago may have saved an Army private's life",
-          "url": "https://www.youtube.com/watch?v=aSys9zREs68",
-          "thumb": "https://i.ytimg.com/vi/aSys9zREs68/hqdefault.jpg",
-          "views": 7100
+          "title": "Families of victims speak as firing squad executes former Army Maj. Nidal Hasan at Fort Hood",
+          "url": "https://www.youtube.com/watch?v=P5bq8es_cY4",
+          "views": 3600,
+          "thumb": "https://i.ytimg.com/vi/P5bq8es_cY4/hq720.jpg"
         },
         {
-          "title": "ICE officer shoots a man near a San Antonio strip mall",
-          "url": "https://www.youtube.com/watch?v=7bB61vR8Z6g",
-          "thumb": "https://i.ytimg.com/vi/7bB61vR8Z6g/hqdefault.jpg",
-          "views": 55000
+          "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
+          "url": "https://www.youtube.com/watch?v=QzwntH1fM5Q",
+          "views": 6400,
+          "thumb": "https://i.ytimg.com/vi/QzwntH1fM5Q/hq720.jpg"
         }
       ],
       "last_post": "2h ago",
-      "avatar": "assets/avatars/youtube-associatedpress.jpg"
+      "avatar": "assets/avatars/youtube-associatedpress.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "The New York Times",
@@ -107248,24 +107363,26 @@
         {
           "title": "My husband seems to resent the time I spend being grandma",
           "url": "https://www.youtube.com/watch?v=lli5N34my2Y",
-          "thumb": "https://i.ytimg.com/vi/lli5N34my2Y/hqdefault.jpg",
-          "views": 6000
+          "views": 6300,
+          "thumb": "https://i.ytimg.com/vi/lli5N34my2Y/hq720.jpg"
         },
         {
           "title": "The assassination that changed America’s role in the Middle East",
           "url": "https://www.youtube.com/watch?v=FPVP6QKXXVk",
-          "thumb": "https://i.ytimg.com/vi/FPVP6QKXXVk/hqdefault.jpg",
-          "views": 2300
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/FPVP6QKXXVk/hq720.jpg"
         },
         {
-          "title": "How AI lets companies charge you more for holiday shopping",
+          "title": "AI is making you pay more than other holiday shoppers",
           "url": "https://www.youtube.com/watch?v=xD0SXKdENvs",
-          "thumb": "https://i.ytimg.com/vi/xD0SXKdENvs/hqdefault.jpg",
-          "views": 3400
+          "views": 3500,
+          "thumb": "https://i.ytimg.com/vi/xD0SXKdENvs/hq720.jpg"
         }
       ],
       "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-washingtonpost.jpg"
+      "avatar": "assets/avatars/youtube-washingtonpost.jpg",
+      "email": "dollarsandsense@washpost.com",
+      "updated": "2026-12-06"
     },
     {
       "name": "Beyoncé",
@@ -107769,7 +107886,8 @@
           "thumb": "assets/reelthumbs/x-snapchat-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-snapchat.jpg"
+      "avatar": "assets/avatars/x-snapchat.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Pinterest",
@@ -107932,7 +108050,8 @@
           "thumb": "assets/reelthumbs/x-discord-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-discord.jpg"
+      "avatar": "assets/avatars/x-discord.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Marvel Studios",
@@ -108359,7 +108478,13 @@
         }
       ],
       "avatar": "assets/avatars/x-reuters.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Reuters"
+        }
+      ]
     },
     {
       "name": "The Associated Press",
@@ -108528,7 +108653,8 @@
           "thumb": "assets/reelthumbs/x-latimes-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-latimes.jpg"
+      "avatar": "assets/avatars/x-latimes.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "LPGA",
