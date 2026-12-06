@@ -2305,7 +2305,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 163022298,
+      "followers": 163030415,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2327,12 +2327,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2703789565,
-      "updated": "2026-12-05"
+      "likes": 2704085663,
+      "updated": "2026-12-06"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160581793,
+      "followers": 160590140,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2346,14 +2346,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12406207802,
-      "updated": "2026-12-05"
+      "likes": 12407102888,
+      "updated": "2026-12-06"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 149352893,
+      "followers": 149402150,
       "handle": "@mrbeast",
-      "likes": 1591245564,
+      "likes": 1591552336,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -2361,7 +2361,7 @@
       "platform": "TikTok",
       "status": "verified_pass",
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "bio": "Picnic At The Cemetery",
@@ -3539,7 +3539,7 @@
       "niche": "business",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-barackobama.jpg",
@@ -5373,7 +5373,18 @@
       "platform": "Instagram",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 318650
+      "views": 318650,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BBCNews"
+        },
+        {
+          "platform": "X",
+          "handle": "@BBCNews"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/instagram-cnn.jpg",
@@ -5387,7 +5398,14 @@
       "platform": "Instagram",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 409150
+      "views": 409150,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CNN"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/instagram-nytimes.jpg",
@@ -7047,25 +7065,25 @@
       ],
       "reels": [
         {
+          "title": "Ramayana: Sita's Aspiration (Full Video) | Namit M,Nitesh T | AR Rahman | Ranbir,Yash,Sai P |Kumar V",
+          "url": "https://www.youtube.com/watch?v=AoA9ygUkteo",
+          "views": 250000,
+          "thumb": "https://i.ytimg.com/vi/AoA9ygUkteo/hq720.jpg"
+        },
+        {
           "title": "Vrushakarma:Enchanted Devi(Lyrical Song):Naga Chaitanya,Meenakshi|B Ajaneesh Loknath ,Abby,Aniruddha",
           "url": "https://www.youtube.com/watch?v=W_x8LCNuTMw",
-          "views": 27000,
+          "views": 85000,
           "thumb": "https://i.ytimg.com/vi/W_x8LCNuTMw/hq720.jpg"
         },
         {
           "title": "Tenu Leke Jaana (Behind The Scenes): Tiger Shroff| The Rish| Ketika S| Shreya J|Ri Alia|Bappa Lahiri",
           "url": "https://www.youtube.com/watch?v=EvuOW3NrgTs",
-          "views": 112000,
+          "views": 184000,
           "thumb": "https://i.ytimg.com/vi/EvuOW3NrgTs/hq720.jpg"
-        },
-        {
-          "title": "FOSHO (Lyrical Video): GURU RANDHAWA | BHUSHAN KUMAR",
-          "url": "https://www.youtube.com/watch?v=Z9Ysr8HmrR8",
-          "views": 131000,
-          "thumb": "https://i.ytimg.com/vi/Z9Ysr8HmrR8/hq720.jpg"
         }
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/youtube-cocomelon.jpg",
@@ -7082,23 +7100,29 @@
         {
           "title": "Ol' MacDonald | JJ and Bingo Meet the Farm Animals | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=cQMp_6XyCmg",
-          "views": 11000,
+          "views": 44000,
           "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg"
         },
         {
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 2200000,
+          "views": 2500000,
           "thumb": "https://i.ytimg.com/vi/seDeVYHihLs/hq720.jpg"
         },
         {
           "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 473000,
+          "views": 506000,
           "thumb": "https://i.ytimg.com/vi/fUexCd2jzdU/hq720.jpg"
         }
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@cocomelon"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-setindia.jpg",
@@ -7114,25 +7138,25 @@
       "views": 1575000,
       "reels": [
         {
+          "title": "Unmasking the Culprit | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=YEh50HSzUG4",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/YEh50HSzUG4/hq720.jpg"
+        },
+        {
+          "title": "How Will CID Solve Car Explosion Mystery? | CID | Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=YYs07Cd0Rp8",
+          "views": 122,
+          "thumb": "https://i.ytimg.com/vi/YYs07Cd0Rp8/hq720.jpg"
+        },
+        {
           "title": "Daya का यह रुप देखकर Team CID हुई हैरान | CID | Most Viewed | New Year Countdown 2027",
           "url": "https://www.youtube.com/watch?v=6y_b2QgIboE",
-          "views": 841,
+          "views": 16000,
           "thumb": "https://i.ytimg.com/vi/6y_b2QgIboE/hq720.jpg"
-        },
-        {
-          "title": "Barboza Case में Team CID के अंदर कौन दे रहा है धोखा? | CID | New Season | Full Episode",
-          "url": "https://www.youtube.com/watch?v=cpbXdvzcMmI",
-          "views": 5700,
-          "thumb": "https://i.ytimg.com/vi/cpbXdvzcMmI/hq720.jpg"
-        },
-        {
-          "title": "CID Investigates Citywide YPI Payment Failures | CID | New Season | Thrilling Cases",
-          "url": "https://www.youtube.com/watch?v=XeKusRqUmLw",
-          "views": 5800,
-          "thumb": "https://i.ytimg.com/vi/XeKusRqUmLw/hq720.jpg"
         }
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
@@ -7147,7 +7171,7 @@
         {
           "title": "Kid Wants a New Toy Car and opens a Car Wash!",
           "url": "https://www.youtube.com/watch?v=id-ihHyIYIA",
-          "views": 144000,
+          "views": 395000,
           "thumb": "https://i.ytimg.com/vi/id-ihHyIYIA/hq720.jpg"
         },
         {
@@ -7167,7 +7191,7 @@
       "status": "verified_pass",
       "views": 1950667,
       "avatar": "assets/avatars/youtube-vladandniki.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "bio": "Alan and Alex Stokes",
@@ -7186,11 +7210,11 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 7200000,
+          "views": 7300000,
           "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720.jpg"
         },
         {
-          "title": "10 Levels Of Futuristic Tech That Shouldn't Exist!",
+          "title": "$1 vs $500,000,000 Futuristic Tech!",
           "url": "https://www.youtube.com/watch?v=Hkjp36hjzqo",
           "views": 21000000,
           "thumb": "https://i.ytimg.com/vi/Hkjp36hjzqo/hq720.jpg"
@@ -7206,7 +7230,7 @@
       "status": "verified_pass",
       "views": 20683333,
       "avatar": "assets/avatars/youtube-stokestwins.jpg",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "also_on": [
         {
           "platform": "TikTok",
@@ -7228,19 +7252,19 @@
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 221000,
+          "views": 293000,
           "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg"
         },
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 385000,
+          "views": 404000,
           "thumb": "https://i.ytimg.com/vi/matMBhDUnc0/hq720.jpg"
         },
         {
           "title": "Sink or Float? Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=bC91oOifsXY",
-          "views": 505000,
+          "views": 544000,
           "thumb": "https://i.ytimg.com/vi/bC91oOifsXY/hq720.jpg"
         }
       ],
@@ -7248,7 +7272,7 @@
       "status": "verified_pass",
       "views": 304333,
       "avatar": "assets/avatars/youtube-kidsdianashow.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     {
       "followers": 133000000,
@@ -7367,7 +7391,13 @@
       "status": "verified_pass",
       "sponsored": false,
       "views": 17075000,
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@beyonce"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/instagram-khloekardashian.jpg",
