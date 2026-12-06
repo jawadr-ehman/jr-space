@@ -1951,6 +1951,7 @@ function warmDeepText(){
   setTimeout(step, 900);
 }
 function refreshAfterData(){
+  renderPlatCounts();
   warmDeepText();
   renderCompareBar();
   updateListsTab();
@@ -2082,6 +2083,18 @@ function dedupeCreators(list){
   return out;
 }
 function fmtInt(n){ return Number(n||0).toLocaleString("en-GB"); }
+function renderPlatCounts(){
+  if(!DATA_READY || !CREATORS.length) return;
+  var counts={}, total=0;
+  dedupeCreators(CREATORS).forEach(function(c){ var p=c.platform||""; counts[p]=(counts[p]||0)+1; total++; });
+  document.querySelectorAll("[data-ptab]").forEach(function(b){
+    var p=b.getAttribute("data-ptab");
+    var n=p ? (counts[p]||0) : total;
+    var s=b.querySelector(".pc");
+    if(!s){ s=document.createElement("span"); s.className="pc"; b.appendChild(s); }
+    s.textContent=fmtNum(n);
+  });
+}
 /* Smart (natural-language) filter state, set by parseSmartQuery */
 var smartLoc="", smartUK=false, smartMuslim=false, smartNoMusic=false, smartNoFlex=false, smartNoFight=false;
 var smartMin=null, smartMax=null, smartERmin=null;
