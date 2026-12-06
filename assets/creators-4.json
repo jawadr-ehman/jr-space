@@ -10678,7 +10678,14 @@
       "link": "https://www.instagram.com/patrickbarnesvine/",
       "name": "Liz Eswein",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@patrickbarnes"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "followers": 0,
@@ -11842,7 +11849,13 @@
       "name": "Moïse Alexandre Scott",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Nike"
+        }
+      ]
     },
     {
       "followers": 0,

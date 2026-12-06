@@ -2305,7 +2305,7 @@
     },
     {
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 163037814,
+      "followers": 163037537,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2327,12 +2327,12 @@
       "status": "verified_pass",
       "views": 18027070,
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
-      "likes": 2704464941,
+      "likes": 2704230787,
       "updated": "2026-12-06"
     },
     {
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160607946,
+      "followers": 160612950,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
@@ -2346,14 +2346,14 @@
       "status": "verified_pass",
       "views": 2719530,
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
-      "likes": 12407975538,
+      "likes": 12408154871,
       "updated": "2026-12-06"
     },
     {
       "bio": "Checkout My New Book! 👇",
-      "followers": 149461899,
+      "followers": 149467044,
       "handle": "@mrbeast",
-      "likes": 1592038103,
+      "likes": 1592174848,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -5689,7 +5689,14 @@
       "name": "OpenAI",
       "niche": "AI",
       "platform": "X",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@OpenAI"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "followers": 660000,
@@ -7074,23 +7081,24 @@
         {
           "title": "DUA (Lyrical Video): Prabhakar Raj | New Hindi Song | T-Series",
           "url": "https://www.youtube.com/watch?v=fpQd9dP-DkA",
-          "views": 28000,
+          "views": 66000,
           "thumb": "https://i.ytimg.com/vi/fpQd9dP-DkA/hq720.jpg"
         },
         {
           "title": "Chaar Yaar: Checkmate (Full Video) | Purav Jha,Naman,Saqib,Prayrak | Rishab | ForgotMyKeys",
           "url": "https://www.youtube.com/watch?v=LbyCV_hC2PA",
-          "views": 17000,
+          "views": 21000,
           "thumb": "https://i.ytimg.com/vi/LbyCV_hC2PA/hq720.jpg"
         },
         {
           "title": "Chaar Yaar: Paisa (Full Video) | Purav Jha,Naman,Saqib,Prayrak | Nalin Vinayak | EternalRamblings",
           "url": "https://www.youtube.com/watch?v=6Fb2cV9t7YQ",
-          "views": 69000,
+          "views": 81000,
           "thumb": "https://i.ytimg.com/vi/6Fb2cV9t7YQ/hq720.jpg"
         }
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "last_post": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/youtube-cocomelon.jpg",
@@ -7107,7 +7115,7 @@
         {
           "title": "Ol' MacDonald | JJ and Bingo Meet the Farm Animals | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=cQMp_6XyCmg",
-          "views": 103000,
+          "views": 122000,
           "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg"
         },
         {
@@ -7119,7 +7127,7 @@
         {
           "title": "Bingo’s Secret Adventure | Super Hero Dog | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=fUexCd2jzdU",
-          "views": 562000,
+          "views": 578000,
           "thumb": "https://i.ytimg.com/vi/fUexCd2jzdU/hq720.jpg"
         }
       ],
@@ -7129,7 +7137,8 @@
           "platform": "TikTok",
           "handle": "@cocomelon"
         }
-      ]
+      ],
+      "last_post": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/youtube-setindia.jpg",
@@ -7145,25 +7154,26 @@
       "views": 1575000,
       "reels": [
         {
+          "title": "The Innocent Victim | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=IK6whAi0P14",
+          "views": 263,
+          "thumb": "https://i.ytimg.com/vi/IK6whAi0P14/hq720.jpg"
+        },
+        {
+          "title": "The Mystery Of The CCTV Footage | CID | Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=_EeC5pCAA1s",
+          "views": 7,
+          "thumb": "https://i.ytimg.com/vi/_EeC5pCAA1s/hq720.jpg"
+        },
+        {
           "title": "Daya पर लगे आरोपों को कैसे Defend करेगा Abhijeet? | CID | Most Viewed | New Year Countdown 2027",
           "url": "https://www.youtube.com/watch?v=tR05OKsyf-c",
-          "views": 1800,
+          "views": 19000,
           "thumb": "https://i.ytimg.com/vi/tR05OKsyf-c/hq720.jpg"
-        },
-        {
-          "title": "Reality Show Celebrities की मौत का राज़ कैसे सुलझाएगी CID? | CID | New Season | Full Episode",
-          "url": "https://www.youtube.com/watch?v=k4yg4OrwHjU",
-          "views": 9600,
-          "thumb": "https://i.ytimg.com/vi/k4yg4OrwHjU/hq720.jpg"
-        },
-        {
-          "title": "CID Finds a Crucial Clue in Principal’s Nails | CID | New Season | Thrilling Cases",
-          "url": "https://www.youtube.com/watch?v=d0WXrEd1HDQ",
-          "views": 15000,
-          "thumb": "https://i.ytimg.com/vi/d0WXrEd1HDQ/hq720.jpg"
         }
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "last_post": "2026-12-06"
     },
     {
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
@@ -7178,7 +7188,7 @@
         {
           "title": "Kid Wants a New Toy Car and opens a Car Wash!",
           "url": "https://www.youtube.com/watch?v=id-ihHyIYIA",
-          "views": 717000,
+          "views": 800000,
           "thumb": "https://i.ytimg.com/vi/id-ihHyIYIA/hq720.jpg"
         },
         {
@@ -7190,7 +7200,7 @@
         {
           "title": "Vlad and Niki’s friends are making healthy ice cream",
           "url": "https://www.youtube.com/watch?v=r8PAPy7bLaQ",
-          "views": 2200000,
+          "views": 2300000,
           "thumb": "https://i.ytimg.com/vi/r8PAPy7bLaQ/hq720.jpg"
         }
       ],
@@ -7198,7 +7208,8 @@
       "status": "verified_pass",
       "views": 1950667,
       "avatar": "assets/avatars/youtube-vladandniki.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "last_post": "2026-12-06"
     },
     {
       "bio": "Alan and Alex Stokes",
@@ -7218,7 +7229,7 @@
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
           "views": 7700000,
-          "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720_custom_1.jpg"
+          "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720.jpg"
         },
         {
           "title": "$1 vs $500,000,000 Futuristic Tech!",
@@ -7243,7 +7254,8 @@
           "platform": "TikTok",
           "handle": "@stokestwins"
         }
-      ]
+      ],
+      "last_post": "2026-11-28"
     },
     {
       "bio": "\"Kids Diana Show\" is the top rated kids' YouTube channel starring Diana and Roma as they constantly engage in fun and crazy adventures. Since launching on YouTube in 2015, Kids Diana Show has attracted over 200+ million worldwide subscribers and 100+ billion views, while on average 10 billion monthly views on 20 channels and translated into 20 languages. Each episode is created with a creative mix of live performances, animation and music to create comedy videos for preschoolers.",
@@ -7259,19 +7271,19 @@
         {
           "title": "10 Best Stories for Kids | Diana and Roma",
           "url": "https://www.youtube.com/watch?v=GIl8az8pkZs",
-          "views": 47000,
+          "views": 97000,
           "thumb": "https://i.ytimg.com/vi/GIl8az8pkZs/hq720.jpg"
         },
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 361000,
+          "views": 376000,
           "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg"
         },
         {
           "title": "Learn Shapes with Fun Challenges! Best Kids Videos",
           "url": "https://www.youtube.com/watch?v=matMBhDUnc0",
-          "views": 428000,
+          "views": 434000,
           "thumb": "https://i.ytimg.com/vi/matMBhDUnc0/hq720.jpg"
         }
       ],
@@ -7279,7 +7291,8 @@
       "status": "verified_pass",
       "views": 304333,
       "avatar": "assets/avatars/youtube-kidsdianashow.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "last_post": "2026-12-06"
     },
     {
       "followers": 133000000,

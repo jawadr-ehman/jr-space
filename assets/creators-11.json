@@ -5245,7 +5245,14 @@
       "status": "unverified",
       "email": "nathanespinoza@rakugomedia.com",
       "views": 155300,
-      "er": "2.2%"
+      "er": "2.2%",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@nathanespinoza"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "The Tech Chap",
@@ -40614,28 +40621,30 @@
       "niche": "Fitness",
       "reels": [
         {
-          "title": "Straight Bar Dips vs Parallel Bar Dips",
+          "title": "5 Amazing Calisthenics Skills Anyone Can Learn",
+          "url": "https://www.youtube.com/watch?v=-u8kPNs2cSA",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/-u8kPNs2cSA/hq720.jpg"
+        },
+        {
+          "title": "Stop Ignoring Straight Bar Dips",
           "url": "https://www.youtube.com/watch?v=ljC-qdlYktM",
-          "thumb": "https://i.ytimg.com/vi/ljC-qdlYktM/hqdefault.jpg",
-          "views": 16000
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/ljC-qdlYktM/hq720.jpg"
         },
         {
           "title": "Brutal Arm Workout With Geoffrey Verity Schofield",
           "url": "https://www.youtube.com/watch?v=lBi976xIbrE",
-          "thumb": "https://i.ytimg.com/vi/lBi976xIbrE/hqdefault.jpg"
-        },
-        {
-          "title": "Start Doing Pull-Ups Like This",
-          "url": "https://www.youtube.com/watch?v=hsJAwV_W7k4",
-          "thumb": "https://i.ytimg.com/vi/hsJAwV_W7k4/hqdefault.jpg",
-          "views": 25000
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/lBi976xIbrE/hq720.jpg"
         }
       ],
-      "last_post": "2026-11-30",
+      "last_post": "2026-12-02",
       "avatar": "assets/avatars/youtube-fitnessfaqs.jpg",
       "views": 483286707,
       "location": "Australia",
-      "bio": "Hybrid Calisthenics with Physio Daniel Vadnal."
+      "bio": "Hybrid Calisthenics with Physio Daniel Vadnal.",
+      "updated": "2026-12-06"
     },
     {
       "handle": "@TheBioneer",
@@ -41750,7 +41759,10 @@
       "name": "mazellovvv",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "искренность это красиво ღ / tg - https://t.me/mazellovvv / Business only: mazellovvv@gca.holdings / РКН - https://clck.ru/3G6SEC",
+      "email": "mazellovvv@gca.holdings",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/twitch-zackrawrr.jpg",
@@ -42787,7 +42799,29 @@
       "niche": "AI",
       "status": "unverified",
       "email": "info@nvidia.com",
-      "avatar": "assets/avatars/youtube-nvidia.jpg"
+      "avatar": "assets/avatars/youtube-nvidia.jpg",
+      "reels": [
+        {
+          "title": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
+          "url": "https://www.youtube.com/watch?v=aW-ehZLLXQY",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/aW-ehZLLXQY/hq720.jpg"
+        },
+        {
+          "title": "How American Workers Are Powering a Manufacturing Comeback",
+          "url": "https://www.youtube.com/watch?v=25I8ht0uqmg",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/25I8ht0uqmg/hq720.jpg"
+        },
+        {
+          "title": "Super Agents Put Enterprise Expertise to Work With NVIDIA Agent Toolkit",
+          "url": "https://www.youtube.com/watch?v=_2VmshgnBWQ",
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/_2VmshgnBWQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-06"
     },
     {
       "name": "IBM Technology",
@@ -43400,28 +43434,30 @@
       "handle": "@chef__tyler",
       "link": "https://www.tiktok.com/@chef__tyler",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 85100000,
+      "followers": 2262978,
+      "likes": 85654238,
       "bio": "The Grilled Cheese Guy",
       "email": "Tyler@verticaltalent.co",
       "location": "North Carolina, USA",
       "niche": "Food",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-chef__tyler.jpg"
+      "avatar": "assets/avatars/tiktok-chef__tyler.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Paytons Makeup",
       "handle": "@paytons.makeup",
       "link": "https://www.tiktok.com/@paytons.makeup",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 132400000,
+      "followers": 2298588,
+      "likes": 132394836,
       "bio": "Chicago makeup artist & esthetician",
       "email": "paytons.makeup@grail-talent.com",
       "location": "Chicago, USA",
       "niche": "Beauty",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-paytons.makeup.jpg"
+      "avatar": "assets/avatars/tiktok-paytons.makeup.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "kevikodra",
@@ -43575,13 +43611,14 @@
       "handle": "@theoshakes",
       "link": "https://www.tiktok.com/@theoshakes",
       "platform": "TikTok",
-      "followers": 2200000,
-      "likes": 258400000,
+      "followers": 2186541,
+      "likes": 258590610,
       "bio": "Skit comedy with theatrical flair",
       "email": "harrie@sharpergrp.com",
       "niche": "Comedy",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-theoshakes.jpg"
+      "avatar": "assets/avatars/tiktok-theoshakes.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Jake Shane",
@@ -43781,28 +43818,29 @@
       "followers": 2240000,
       "niche": "Science",
       "status": "unverified",
-      "last_post": "10d ago",
+      "last_post": "2026-11-23",
       "reels": [
         {
           "title": "Thermite Powered Instant Phone Charger (now reusable!)",
           "url": "https://www.youtube.com/watch?v=mZyeMsLL26E",
-          "views": 1000000,
-          "thumb": "https://i.ytimg.com/vi/mZyeMsLL26E/hqdefault.jpg"
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/mZyeMsLL26E/hq720.jpg"
         },
         {
           "title": "The component that keeps the nukes spicy.",
           "url": "https://www.youtube.com/watch?v=qAG2hhjHcA0",
-          "views": 644000,
-          "thumb": "https://i.ytimg.com/vi/qAG2hhjHcA0/hqdefault.jpg"
+          "views": 650000,
+          "thumb": "https://i.ytimg.com/vi/qAG2hhjHcA0/hq720.jpg"
         },
         {
           "title": "Can slime molds get stoned?",
           "url": "https://www.youtube.com/watch?v=E-TF2d2WKwk",
           "views": 2000000,
-          "thumb": "https://i.ytimg.com/vi/E-TF2d2WKwk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/E-TF2d2WKwk/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-thethoughtemporium.jpg"
+      "avatar": "assets/avatars/youtube-thethoughtemporium.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Clint's Reptiles",
@@ -43843,28 +43881,29 @@
       "followers": 2180000,
       "niche": "Tech",
       "status": "unverified",
-      "last_post": "8d ago",
+      "last_post": "2026-12-06",
       "reels": [
+        {
+          "title": "You can Now Print PCBs at Home! (And They're Actually Good)",
+          "url": "https://www.youtube.com/watch?v=VDpcs_HGvsM",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/VDpcs_HGvsM/hq720.jpg"
+        },
         {
           "title": "I Built the Perfect Desktop Companion! (Obviously E-Ink)",
           "url": "https://www.youtube.com/watch?v=Ds0qNMiMrrQ",
-          "views": 362000,
-          "thumb": "https://i.ytimg.com/vi/Ds0qNMiMrrQ/hqdefault.jpg"
+          "views": 385000,
+          "thumb": "https://i.ytimg.com/vi/Ds0qNMiMrrQ/hq720.jpg"
         },
         {
           "title": "Point at Anything and Control It — Did I Build the Future Remote?",
           "url": "https://www.youtube.com/watch?v=N15lYh-jwaA",
-          "views": 240000,
-          "thumb": "https://i.ytimg.com/vi/N15lYh-jwaA/hqdefault.jpg"
-        },
-        {
-          "title": "I tried finding Hidden Gems on AliExpress AGAIN! (Part 21)",
-          "url": "https://www.youtube.com/watch?v=wiTGuvSBNP4",
-          "views": 637000,
-          "thumb": "https://i.ytimg.com/vi/wiTGuvSBNP4/hqdefault.jpg"
+          "views": 242000,
+          "thumb": "https://i.ytimg.com/vi/N15lYh-jwaA/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-greatscottlab.jpg"
+      "avatar": "assets/avatars/youtube-greatscottlab.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "HistoryMarche",
@@ -44405,28 +44444,29 @@
       "followers": 2340000,
       "niche": "Sports",
       "status": "unverified",
-      "last_post": "5d ago",
+      "last_post": "2026-12-04",
       "reels": [
+        {
+          "title": "South Carolina and Clemson brawl after a late hit, a breakdown",
+          "url": "https://www.youtube.com/watch?v=7l045uhGhLM",
+          "views": 859000,
+          "thumb": "https://i.ytimg.com/vi/7l045uhGhLM/hq720.jpg"
+        },
         {
           "title": "Man on motorcycle makes improbable catch while riding by cricket match, a breakdown",
           "url": "https://www.youtube.com/watch?v=d8_rhwWf_Oc",
-          "views": 258000,
-          "thumb": "https://i.ytimg.com/vi/d8_rhwWf_Oc/hqdefault.jpg"
+          "views": 296000,
+          "thumb": "https://i.ytimg.com/vi/d8_rhwWf_Oc/hq720.jpg"
         },
         {
           "title": "Intentionally dropping darts turns into an altercation | Things You Missed",
           "url": "https://www.youtube.com/watch?v=tz8RE3Sc0Dk",
-          "views": 371000,
-          "thumb": "https://i.ytimg.com/vi/tz8RE3Sc0Dk/hqdefault.jpg"
-        },
-        {
-          "title": "Teenage cricket players celebrate aggressively, a breakdown",
-          "url": "https://www.youtube.com/watch?v=uaQdE7mrJHk",
-          "views": 562000,
-          "thumb": "https://i.ytimg.com/vi/uaQdE7mrJHk/hqdefault.jpg"
+          "views": 426000,
+          "thumb": "https://i.ytimg.com/vi/tz8RE3Sc0Dk/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-jomboymedia.jpg"
+      "avatar": "assets/avatars/youtube-jomboymedia.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Snake Discovery",
@@ -46563,14 +46603,15 @@
       "avatar": "assets/avatars/tiktok-trellthetrainer.jpg",
       "bio": "Guiding You In Finance, Etiquette, & Masculinity. Learn My $100K Month Framework",
       "email": "teamtrell@trellthetrainer.com",
-      "followers": 2300000,
+      "followers": 2312602,
       "handle": "@trellthetrainer",
-      "likes": 77200000,
+      "likes": 77570367,
       "link": "https://www.tiktok.com/@trellthetrainer",
       "name": "trellthetrainer",
       "niche": "Finance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/tiktok-mrmoneyjar.jpg",
@@ -47270,23 +47311,24 @@
         {
           "title": "La Révolution française expliquée en 9 minutes",
           "url": "https://www.youtube.com/watch?v=tRTga-znac4",
-          "thumb": "https://i.ytimg.com/vi/tRTga-znac4/hqdefault.jpg",
-          "views": 5600
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/tRTga-znac4/hq720.jpg"
         },
         {
           "title": "Peux-tu trouver ces 5 erreurs en français ?",
           "url": "https://www.youtube.com/watch?v=RtfI2OJgQ5w",
-          "thumb": "https://i.ytimg.com/vi/RtfI2OJgQ5w/hqdefault.jpg",
-          "views": 12000
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/RtfI2OJgQ5w/hq720.jpg"
         },
         {
           "title": "Et si la France quittait l'Union européenne ? (Café Avec Johan 23)",
           "url": "https://www.youtube.com/watch?v=_lu1rDsf3oc",
-          "thumb": "https://i.ytimg.com/vi/_lu1rDsf3oc/hqdefault.jpg",
-          "views": 22000
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/_lu1rDsf3oc/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-francaisauthentique.jpg"
+      "avatar": "assets/avatars/youtube-francaisauthentique.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "innerFrench",
@@ -50050,15 +50092,16 @@
     {
       "avatar": "assets/avatars/tiktok-devina.hermawan.jpg",
       "bio": "Official Brand Ambassador Mie Sedaap, FILMA, YOUC1000 - 🇮🇩",
-      "followers": 2300000,
+      "followers": 2343396,
       "handle": "@devina.hermawan",
-      "likes": 30800000,
+      "likes": 30886138,
       "link": "https://www.tiktok.com/@devina.hermawan",
       "location": "Indonesia",
       "name": "Devina Hermawan",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/tiktok-ashbaber.jpg",
@@ -51566,7 +51609,10 @@
       "niche": "Gaming",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-jonvlogs.jpg"
+      "avatar": "assets/avatars/twitch-jonvlogs.jpg",
+      "bio": "Meu nome Ã© Luan Kovarik, mais conhecido como \"Jon Vlogs\", tenho 25 anos e escolhi como profissÃ£o de vida fazer o que eu amo. Meus viewers sÃ£o minha famÃ­lia na Twitch, se torne um SUB e entre para o \"BONDE DO JON\" ð",
+      "name": "JonVlogs",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2364613,
@@ -51577,7 +51623,8 @@
       "niche": "Fortnite",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-chica.jpg"
+      "avatar": "assets/avatars/twitch-chica.jpg",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2376699,
@@ -51587,7 +51634,9 @@
       "niche": "Gaming",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-ampeterby7.jpg"
+      "avatar": "assets/avatars/twitch-ampeterby7.jpg",
+      "name": "Ampeterby7",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2331895,
@@ -51598,7 +51647,9 @@
       "niche": "GTA",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-djmariio.jpg"
+      "avatar": "assets/avatars/twitch-djmariio.jpg",
+      "bio": "http://www.youtube.com/DjMaRiiO",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2258650,
@@ -51608,7 +51659,9 @@
       "niche": "Counter-Strike",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-bystaxx.jpg"
+      "avatar": "assets/avatars/twitch-bystaxx.jpg",
+      "name": "bysTaXx",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2194968,
@@ -51618,7 +51671,9 @@
       "niche": "QSMP, Minecraft",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-aldo_geo.jpg"
+      "avatar": "assets/avatars/twitch-aldo_geo.jpg",
+      "name": "aldo_geo",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2165539,
@@ -51629,7 +51684,8 @@
       "niche": "League of Legends, Deadlock",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-boxbox.jpg"
+      "avatar": "assets/avatars/twitch-boxbox.jpg",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2145373,
@@ -51638,7 +51694,11 @@
       "niche": "Fortnite",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-k1ng.jpg"
+      "avatar": "assets/avatars/twitch-k1ng.jpg",
+      "bio": "contact: kingiwnl04@gmail.com",
+      "name": "k1ng",
+      "email": "kingiwnl04@gmail.com",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2143014,
@@ -51647,7 +51707,9 @@
       "niche": "GTA VI",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-im_dontai.jpg"
+      "avatar": "assets/avatars/twitch-im_dontai.jpg",
+      "name": "Im_Dontai",
+      "updated": "2026-12-06"
     },
     {
       "followers": 2068414,
@@ -53520,24 +53582,28 @@
       "niche": "History",
       "reels": [
         {
+          "title": "France: From a Germanic Tribe to a Global Empire - The Entire History",
+          "url": "https://www.youtube.com/watch?v=FxOPVcS6HL8",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/FxOPVcS6HL8/hq720_custom_2.jpg"
+        },
+        {
+          "title": "The Creation and Troubles of Ireland",
+          "url": "https://www.youtube.com/watch?v=M3xOuB8H6cQ",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/M3xOuB8H6cQ/hq720_custom_2.jpg"
+        },
+        {
           "title": "Why Romans Didn’t Want To Conquer More - ALL PARTS",
           "url": "https://www.youtube.com/watch?v=rdzi1BdjG3Y",
-          "thumb": "https://i.ytimg.com/vi/rdzi1BdjG3Y/hqdefault.jpg",
-          "views": 301000
-        },
-        {
-          "title": "History of Ireland",
-          "url": "https://www.youtube.com/watch?v=W679Ehbxmxw",
-          "thumb": "https://i.ytimg.com/vi/W679Ehbxmxw/hqdefault.jpg"
-        },
-        {
-          "title": "The Spanish-American War: Why Didn’t Spain Stand a Chance?",
-          "url": "https://www.youtube.com/watch?v=yT0xiTvZF3Q",
-          "thumb": "https://i.ytimg.com/vi/yT0xiTvZF3Q/hqdefault.jpg",
-          "views": 114000
+          "views": 451000,
+          "thumb": "https://i.ytimg.com/vi/rdzi1BdjG3Y/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-knowledgia.jpg"
+      "avatar": "assets/avatars/youtube-knowledgia.jpg",
+      "email": "infoknowledgia@gmail.com",
+      "last_post": "2026-12-06",
+      "updated": "2026-12-06"
     },
     {
       "name": "Renaissance Periodization",
@@ -53973,24 +54039,27 @@
       "niche": "Cooking",
       "reels": [
         {
+          "title": "The Easiest Char Siu Chinese BBQ Pork Recipe (No Oven Or Air Fryer Needed!)",
+          "url": "https://www.youtube.com/watch?v=JWBQICcWMnU",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/JWBQICcWMnU/hq720.jpg"
+        },
+        {
           "title": "Six Amazing Green Bean Recipes You Must Try (Easy String Bean Recipes)",
           "url": "https://www.youtube.com/watch?v=2HOVHZ2OWX0",
-          "thumb": "https://i.ytimg.com/vi/2HOVHZ2OWX0/hqdefault.jpg",
-          "views": 16000
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/2HOVHZ2OWX0/hq720.jpg"
         },
         {
           "title": "Better Than Takeout - Authentic Cantonese Wonton Lo Mein Noodles",
           "url": "https://www.youtube.com/watch?v=KJm3yLk4pO0",
-          "thumb": "https://i.ytimg.com/vi/KJm3yLk4pO0/hqdefault.jpg",
-          "views": 29000
-        },
-        {
-          "title": "Easy Crispy Daikon Radish Fritters",
-          "url": "https://www.youtube.com/watch?v=6hSITlDLak4",
-          "thumb": "https://i.ytimg.com/vi/6hSITlDLak4/hqdefault.jpg"
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/KJm3yLk4pO0/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-soupeduprecipes.jpg"
+      "avatar": "assets/avatars/youtube-soupeduprecipes.jpg",
+      "last_post": "2026-12-03",
+      "updated": "2026-12-06"
     },
     {
       "name": "Pick Up Limes",
@@ -54262,21 +54331,23 @@
         {
           "title": "20 Min Dumbbell Full Body Workout at Home - No Repeat Weight Training for Weight Loss & Strength",
           "url": "https://www.youtube.com/watch?v=xpCupvfF5G0",
-          "thumb": "https://i.ytimg.com/vi/xpCupvfF5G0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/xpCupvfF5G0/hq720.jpg"
         },
         {
           "title": "45 Min Full Body Weight Training at Home with Dumbbells Workout - Resistance Training with Weights",
           "url": "https://www.youtube.com/watch?v=PwQ2qpaNNms",
-          "thumb": "https://i.ytimg.com/vi/PwQ2qpaNNms/hqdefault.jpg",
-          "views": 49000
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/PwQ2qpaNNms/hq720.jpg"
         },
         {
           "title": "20 Min Standing Dumbbell Full Body Workout - Beginner Weight Training for Women, Men, Over 50, 40",
           "url": "https://www.youtube.com/watch?v=9IxPbNSUblM",
-          "thumb": "https://i.ytimg.com/vi/9IxPbNSUblM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/9IxPbNSUblM/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-hasfit.jpg"
+      "avatar": "assets/avatars/youtube-hasfit.jpg",
+      "last_post": "2026-11-26",
+      "updated": "2026-12-06"
     },
     {
       "name": "Sorelle Amore",
@@ -54519,7 +54590,8 @@
       "followers": 2139294,
       "status": "unverified",
       "niche": "Finance",
-      "avatar": "assets/avatars/x-michaeljburry.jpg"
+      "avatar": "assets/avatars/x-michaeljburry.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "db",
@@ -54697,7 +54769,8 @@
       "link": "https://www.twitch.tv/taylor_jevaux",
       "niche": "Pools, Hot Tubs, and Beaches",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/twitch-dmitry_lixxx.jpg",
@@ -55882,7 +55955,28 @@
       "location": "United States",
       "niche": "AI",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-photoshoptrainingchannel.jpg"
+      "avatar": "assets/avatars/youtube-photoshoptrainingchannel.jpg",
+      "reels": [
+        {
+          "title": "How a Hollywood Poster Artist Retouches with Generative Fill",
+          "url": "https://www.youtube.com/watch?v=7O7KXtKX1Ig",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/7O7KXtKX1Ig/hq720.jpg"
+        },
+        {
+          "title": "Quickly Turn Client Photos into 100s of Concepts - Then Create It In Photoshop",
+          "url": "https://www.youtube.com/watch?v=_LM9tkFYWt0",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/_LM9tkFYWt0/hq720.jpg"
+        },
+        {
+          "title": "RGB vs CMYK: What's the Difference? (And Why Prints Look Dull)",
+          "url": "https://www.youtube.com/watch?v=tGdIZPw-_ZY",
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/tGdIZPw-_ZY/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Mayankshah",
@@ -57979,7 +58073,8 @@
       "followers": 2148865,
       "status": "unverified",
       "niche": "Sports",
-      "avatar": "assets/avatars/x-simone_biles.jpg"
+      "avatar": "assets/avatars/x-simone_biles.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Tiger Woods",
@@ -61135,7 +61230,13 @@
       "status": "unverified",
       "niche": "Technology",
       "avatar": "assets/avatars/x-microsoft.jpg",
-      "updated": "2026-12-03"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Microsoft"
+        }
+      ]
     },
     {
       "name": "Netflix",
@@ -61365,7 +61466,9 @@
       "name": "HoneyMad",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Стример",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/twitch-zarbex.jpg",
@@ -63548,26 +63651,27 @@
       "status": "unverified",
       "reels": [
         {
-          "title": "This Old House | Camelbacks, Bargeboard, Toxic Mold (S29 E18) FULL EPISODE",
-          "url": "https://www.youtube.com/watch?v=zAbR4w3I6ag",
-          "thumb": "https://i.ytimg.com/vi/zAbR4w3I6ag/hqdefault.jpg",
-          "views": 21000
+          "title": "Deadliest Catch Meets TOH | This Old House",
+          "url": "https://www.youtube.com/watch?v=zPUwkAwQVzw",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/zPUwkAwQVzw/hq720.jpg"
         },
         {
-          "title": "Holidays | Ask This Old House | Ask 25 Best of",
-          "url": "https://www.youtube.com/watch?v=KNDKF4GrrOA",
-          "thumb": "https://i.ytimg.com/vi/KNDKF4GrrOA/hqdefault.jpg",
-          "views": 14000
+          "title": "Victorian Colors | This Old House",
+          "url": "https://www.youtube.com/watch?v=hCEGTN7l3EE",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/hCEGTN7l3EE/hq720.jpg"
         },
         {
-          "title": "Why PEX Won Over Copper | This Old House",
-          "url": "https://www.youtube.com/watch?v=wrlttWvWdnQ",
-          "thumb": "https://i.ytimg.com/vi/wrlttWvWdnQ/hqdefault.jpg",
-          "views": 268000
+          "title": "ASK This Old House | R-Value, Overflow (S14 E18) FULL EPISODE",
+          "url": "https://www.youtube.com/watch?v=Kz0VhFUKW7o",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/Kz0VhFUKW7o/hq720.jpg"
         }
       ],
-      "last_post": "20h ago",
-      "avatar": "assets/avatars/youtube-thisoldhouse.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-thisoldhouse.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Home Repair Tutor",
@@ -63935,26 +64039,27 @@
       "status": "unverified",
       "reels": [
         {
+          "title": "2026 Gift Guide and GIVEAWAY!",
+          "url": "https://www.youtube.com/watch?v=sw9vzYgEmLY",
+          "views": 111000,
+          "thumb": "https://i.ytimg.com/vi/sw9vzYgEmLY/hq720.jpg"
+        },
+        {
           "title": "The New Bespoke Chapter of Rouge Experience",
           "url": "https://www.youtube.com/watch?v=uAlmNiSNcqQ",
-          "thumb": "https://i.ytimg.com/vi/uAlmNiSNcqQ/hqdefault.jpg",
-          "views": 28000
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/uAlmNiSNcqQ/hq720.jpg"
         },
         {
           "title": "New Shades, New Colours and The Ultimate Bespoke Gift",
           "url": "https://www.youtube.com/watch?v=NK8RJYu5PWw",
-          "thumb": "https://i.ytimg.com/vi/NK8RJYu5PWw/hqdefault.jpg",
-          "views": 133000
-        },
-        {
-          "title": "NEW LAUNCH! Mimetic Lips and Gemstone Eyes",
-          "url": "https://www.youtube.com/watch?v=3lhvwDoCcCk",
-          "thumb": "https://i.ytimg.com/vi/3lhvwDoCcCk/hqdefault.jpg",
-          "views": 202000
+          "views": 135000,
+          "thumb": "https://i.ytimg.com/vi/NK8RJYu5PWw/hq720.jpg"
         }
       ],
-      "last_post": "10d ago",
-      "avatar": "assets/avatars/youtube-lisaeldridge.jpg"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-lisaeldridge.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Pokimane",
@@ -64265,26 +64370,28 @@
       "status": "unverified",
       "reels": [
         {
+          "title": "50 Hours on a Train to POLAR BEAR Capital of the World 🇨🇦",
+          "url": "https://www.youtube.com/watch?v=Uaha389qUEA",
+          "views": 861000,
+          "thumb": "https://i.ytimg.com/vi/Uaha389qUEA/hq720.jpg"
+        },
+        {
           "title": "First Time in CANADA! 🇨🇦(Polar Bear Adventure Begins)",
           "url": "https://www.youtube.com/watch?v=Aal-hEnjJ_0",
-          "thumb": "https://i.ytimg.com/vi/Aal-hEnjJ_0/hqdefault.jpg",
-          "views": 1200000
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/Aal-hEnjJ_0/hq720.jpg"
         },
         {
           "title": "INDIAN Inside BALOCHISTAN (Shocking Experience!) 🇮🇷",
           "url": "https://www.youtube.com/watch?v=ZS-BUnNB-Uk",
-          "thumb": "https://i.ytimg.com/vi/ZS-BUnNB-Uk/hqdefault.jpg",
-          "views": 1800000
-        },
-        {
-          "title": "Indian Entering Balochistan (I Was Shocked!)",
-          "url": "https://www.youtube.com/watch?v=SQ3HG6f76aU",
-          "thumb": "https://i.ytimg.com/vi/SQ3HG6f76aU/hqdefault.jpg",
-          "views": 3100000
+          "views": 2000000,
+          "thumb": "https://i.ytimg.com/vi/ZS-BUnNB-Uk/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-travelwithak.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-travelwithak.jpg",
+      "email": "travelwithak01@gmail.com",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-darioamodei.jpg",
@@ -65420,7 +65527,8 @@
       "followers": 2288472,
       "niche": "Football",
       "status": "unverified",
-      "avatar": "assets/avatars/threads-inter.jpg"
+      "avatar": "assets/avatars/threads-inter.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "AC Milan",
@@ -65923,7 +66031,15 @@
       "niche": "AI",
       "status": "unverified",
       "email": "nathanespinoza@rakugomedia.com",
-      "location": "United States"
+      "location": "United States",
+      "avatar": "assets/avatars/youtube-nathanespinoza.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@nathanespinozayt"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Cameron Hamilton",
@@ -69977,7 +70093,8 @@
       "platform": "Threads",
       "followers": 2247719,
       "status": "unverified",
-      "avatar": "assets/avatars/threads-tommyhilfiger.jpg"
+      "avatar": "assets/avatars/threads-tommyhilfiger.jpg",
+      "updated": "2026-12-06"
     },
     {
       "followers": 31930359,
@@ -70276,7 +70393,14 @@
       "niche": "AI",
       "status": "unverified",
       "email": "support@openai.com",
-      "avatar": "assets/avatars/youtube-openai.jpg"
+      "avatar": "assets/avatars/youtube-openai.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@openai"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "handle": "@googleantigravity",
@@ -71962,25 +72086,27 @@
       "bio": "I'm a partially deaf musician from Toronto working with lots of different genres and instruments. Created Transit 2 in collaboration with Baby Audio, which won Best Plugin of 2025 from Sound On Sound, as well as the iOS and Android music making app Flip Sampler. I have an online music production class, a book called Make Your Own Rules, and 40+ albums out which you can find at the links below.",
       "reels": [
         {
-          "title": "Vowel synthesis is fascinating",
+          "title": "Vowel synthesis blew my mind",
           "url": "https://www.youtube.com/watch?v=a1FPoOtrEQk",
-          "thumb": "https://i.ytimg.com/vi/a1FPoOtrEQk/hqdefault.jpg"
+          "views": 90000,
+          "thumb": "https://i.ytimg.com/vi/a1FPoOtrEQk/hq720.jpg"
         },
         {
           "title": "Banger experimental drum machine (CyDrums ′)",
           "url": "https://www.youtube.com/watch?v=QGWtRUTQsNk",
-          "views": 66000,
-          "thumb": "https://i.ytimg.com/vi/QGWtRUTQsNk/hqdefault.jpg"
+          "views": 68000,
+          "thumb": "https://i.ytimg.com/vi/QGWtRUTQsNk/hq720.jpg"
         },
         {
           "title": "The most innovative music tools of the year",
           "url": "https://www.youtube.com/watch?v=tJOmw4eM2HI",
-          "views": 372000,
-          "thumb": "https://i.ytimg.com/vi/tJOmw4eM2HI/hqdefault.jpg"
+          "views": 383000,
+          "thumb": "https://i.ytimg.com/vi/tJOmw4eM2HI/hq720.jpg"
         }
       ],
-      "last_post": "and Undulae Music",
-      "avatar": "assets/avatars/youtube-andrewhuang.jpg"
+      "last_post": "2026-11-28",
+      "avatar": "assets/avatars/youtube-andrewhuang.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Jens Larsen",
@@ -72289,7 +72415,8 @@
       "name": "Dara Ó Briain",
       "niche": "Comedy",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-caseynewton.jpg",
@@ -73149,7 +73276,8 @@
       "followers": 2274934,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/threads-hermes.jpg"
+      "avatar": "assets/avatars/threads-hermes.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Cartier Official",
@@ -75361,7 +75489,8 @@
       "niche": "Space, Science",
       "status": "unverified",
       "bio": "Retired Canadian astronaut, former commander of the International Space Station, author of An Astronaut's Guide to Life on Earth.",
-      "avatar": "assets/avatars/x-cmdr_hadfield.jpg"
+      "avatar": "assets/avatars/x-cmdr_hadfield.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Jeff Bezos",
@@ -77567,14 +77696,15 @@
       "handle": "@ladyyasmina1",
       "link": "https://www.tiktok.com/@ladyyasmina1",
       "platform": "TikTok",
-      "followers": 2400000,
+      "followers": 2367551,
       "status": "unverified",
-      "likes": 257500000,
+      "likes": 257582878,
       "niche": "Entertainment",
       "location": "United States",
       "email": "teamyasmine@untitledent.com",
       "bio": "teamyasmine@untitledent.com",
-      "avatar": "assets/avatars/tiktok-ladyyasmina1.jpg"
+      "avatar": "assets/avatars/tiktok-ladyyasmina1.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "zerobrainer0",
@@ -77834,28 +77964,30 @@
       "status": "unverified",
       "views": 356309239,
       "bio": "Welcome to GoodTimesWithScar YouTube channel page. My Youtube channel is dedicated to entertaining and helping other gamers.",
-      "last_post": "6d ago",
+      "last_post": "2026-12-05",
       "reels": [
+        {
+          "title": "The Boogeyman's RED CHRISTMAS! – Final Life: Episode 6",
+          "url": "https://www.youtube.com/watch?v=eQMDR8qDM0w",
+          "views": 250000,
+          "thumb": "https://i.ytimg.com/vi/eQMDR8qDM0w/hq720.jpg"
+        },
         {
           "title": "They SACRIFICED me To The Boogeyman!– Final Life: Episode 5",
           "url": "https://www.youtube.com/watch?v=AflhB81SRVQ",
-          "views": 300000,
-          "thumb": "https://i.ytimg.com/vi/AflhB81SRVQ/hqdefault.jpg"
+          "views": 317000,
+          "thumb": "https://i.ytimg.com/vi/AflhB81SRVQ/hq720.jpg"
         },
         {
           "title": "Betraying The Server To The Boogeyman! – Final Life: Episode 4",
           "url": "https://www.youtube.com/watch?v=r1B_XETHF38",
-          "views": 523000,
-          "thumb": "https://i.ytimg.com/vi/r1B_XETHF38/hqdefault.jpg"
-        },
-        {
-          "title": "I Built an ENTIRE GALAXY Inside My Mountain! – Hermitcraft 11",
-          "url": "https://www.youtube.com/watch?v=UNuSlOBh-o4",
-          "views": 512000,
-          "thumb": "https://i.ytimg.com/vi/UNuSlOBh-o4/hqdefault.jpg"
+          "views": 530000,
+          "thumb": "https://i.ytimg.com/vi/r1B_XETHF38/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-goodtimeswithscar.jpg"
+      "avatar": "assets/avatars/youtube-goodtimeswithscar.jpg",
+      "email": "pea@peaspod.gg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Keralis",
@@ -77868,28 +78000,29 @@
       "status": "unverified",
       "views": 545060267,
       "bio": "Hey everyone! I’m Keralis — I build cool things in Minecraft, dive deep into city-builders, and occasionally pretend I know strategy games. Whether you're into sleek modern cities, cozy medieval towns, or just here for some chill building vibes, you’re in good company.",
-      "last_post": "7d ago",
+      "last_post": "2026-11-27",
       "reels": [
         {
           "title": "Hermitcraft 11: This Seems Historically Accurate! | Ep.29",
           "url": "https://www.youtube.com/watch?v=XKqddwHgvVs",
-          "views": 127000,
-          "thumb": "https://i.ytimg.com/vi/XKqddwHgvVs/hqdefault.jpg"
+          "views": 132000,
+          "thumb": "https://i.ytimg.com/vi/XKqddwHgvVs/hq720.jpg"
         },
         {
           "title": "Hermitcraft 11: My Roman City Is Coming to Life! | Ep.28",
           "url": "https://www.youtube.com/watch?v=aXT2rviPv90",
-          "views": 190000,
-          "thumb": "https://i.ytimg.com/vi/aXT2rviPv90/hqdefault.jpg"
+          "views": 192000,
+          "thumb": "https://i.ytimg.com/vi/aXT2rviPv90/hq720.jpg"
         },
         {
           "title": "Our Biggest Railway Expansion Yet! | Transport Fever 3 | Ep.11",
           "url": "https://www.youtube.com/watch?v=t7QBEyMJUNc",
           "views": 65000,
-          "thumb": "https://i.ytimg.com/vi/t7QBEyMJUNc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/t7QBEyMJUNc/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-keralis.jpg"
+      "avatar": "assets/avatars/youtube-keralis.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "xisumavoid",
@@ -78571,24 +78704,27 @@
       "bio": "Hi, I'm Charles and my goal is to create a positive bass community where all musicians can be inspired, learn from each other and make each other laugh.\n\nSubscribe if you want bass videos every week!\n\nIf you want to learn how to play bass, check out my 2nd channel, BassCamp: https://www.youtube.com/@BassCampOfficial\n\nIG: @charles_berthoud\nOnline Bass Academy: https://www.patreon.com/CharlesBerthoud\nWebsite: http://www.charlesberthoud.com\nMailing List: http://eepurl.com/b60WPL\nFB: http://facebook.com/charlesberthoudbassist",
       "reels": [
         {
-          "title": "How Musicians FAKE Their Live Performances",
+          "title": "How Fake Guitar Playing Works (feat. Mike Dawes)",
           "url": "https://www.youtube.com/watch?v=lv6STePPMsg",
-          "thumb": "https://i.ytimg.com/vi/lv6STePPMsg/hqdefault.jpg"
+          "views": 106000,
+          "thumb": "https://i.ytimg.com/vi/lv6STePPMsg/hq720.jpg"
         },
         {
           "title": "GTA VI Soundtrack On Bass Sounds ILLEGAL",
           "url": "https://www.youtube.com/watch?v=aO4wLi4qdug",
-          "views": 78000,
-          "thumb": "https://i.ytimg.com/vi/aO4wLi4qdug/hqdefault.jpg"
+          "views": 81000,
+          "thumb": "https://i.ytimg.com/vi/aO4wLi4qdug/hq720.jpg"
         },
         {
           "title": "I Messed Up My Biggest Song LIVE",
           "url": "https://www.youtube.com/watch?v=MPDOnTW9Jd8",
           "views": 68000,
-          "thumb": "https://i.ytimg.com/vi/MPDOnTW9Jd8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/MPDOnTW9Jd8/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-charlesberthoud.jpg"
+      "avatar": "assets/avatars/youtube-charlesberthoud.jpg",
+      "last_post": "2026-12-04",
+      "updated": "2026-12-06"
     },
     {
       "name": "William Osman",
@@ -80845,7 +80981,8 @@
       "niche": "Food",
       "email": "Sullivans@the.team",
       "bio": "Honey what do we got pregnancy cookbook 🍓\n\nInquiries: Sullivans@the.team",
-      "avatar": "assets/avatars/tiktok-rachsullivan__.jpg"
+      "avatar": "assets/avatars/tiktok-rachsullivan__.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Jack’s Dining Room",
@@ -80858,7 +80995,8 @@
       "niche": "Food",
       "email": "Partnerships@jacksdiningroom.com",
       "bio": "Finding the best food & experiences 🌎 \nPartnerships@jacksdiningroom.com @Yes Chef Food Festival @YES CHEF SUPPLY CO. @YesChefReserve \nFOOD FEST TICKETS 👇",
-      "avatar": "assets/avatars/tiktok-jacksdiningroom.jpg"
+      "avatar": "assets/avatars/tiktok-jacksdiningroom.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Mayra Wendolyne",
@@ -80870,7 +81008,8 @@
       "likes": 28400000,
       "niche": "Food",
       "bio": "⭐️Pre-order my first cookbook NOW!! \n🥑 Lost 100 lbs • Kept it off 15+ years  \n🔥Low-carb recipes for real weight loss  \n🧡Simple & family-friendly",
-      "avatar": "assets/avatars/tiktok-lowcarblove.jpg"
+      "avatar": "assets/avatars/tiktok-lowcarblove.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "foodgod",
@@ -81260,24 +81399,25 @@
         {
           "title": "getting tortured by 4DX",
           "url": "https://www.youtube.com/watch?v=grIs6lXzp7Y",
-          "thumb": "https://i.ytimg.com/vi/grIs6lXzp7Y/hqdefault.jpg",
-          "views": 3000000
+          "views": 3100000,
+          "thumb": "https://i.ytimg.com/vi/grIs6lXzp7Y/hq720.jpg"
         },
         {
           "title": "I did RFK's carnivore diet for a month",
           "url": "https://www.youtube.com/watch?v=MIs8FulBgfM",
-          "thumb": "https://i.ytimg.com/vi/MIs8FulBgfM/hqdefault.jpg",
-          "views": 2900000
+          "views": 2900000,
+          "thumb": "https://i.ytimg.com/vi/MIs8FulBgfM/hq720.jpg"
         },
         {
           "title": "ChatGPT made me delusional",
           "url": "https://www.youtube.com/watch?v=VRjgNgJms3Q",
-          "thumb": "https://i.ytimg.com/vi/VRjgNgJms3Q/hqdefault.jpg",
-          "views": 6300000
+          "views": 6300000,
+          "thumb": "https://i.ytimg.com/vi/VRjgNgJms3Q/hq720.jpg"
         }
       ],
-      "last_post": "3w ago",
-      "avatar": "assets/avatars/youtube-eddyburback.jpg"
+      "last_post": "2026-11-16",
+      "avatar": "assets/avatars/youtube-eddyburback.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "nickisnotgreen",
@@ -81437,24 +81577,25 @@
         {
           "title": "Every Frame x Lackadaisy - Interview with Tracy J. Butler & Fable Siegel",
           "url": "https://www.youtube.com/watch?v=ZXUBoI9eHfQ",
-          "thumb": "https://i.ytimg.com/vi/ZXUBoI9eHfQ/hqdefault.jpg",
-          "views": 41000
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/ZXUBoI9eHfQ/hq720.jpg"
         },
         {
           "title": "THE SECOND | Animatic vs. Final (Bonus Video)",
           "url": "https://www.youtube.com/watch?v=CahiJhFxrTE",
-          "thumb": "https://i.ytimg.com/vi/CahiJhFxrTE/hqdefault.jpg",
-          "views": 64000
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/CahiJhFxrTE/hq720.jpg"
         },
         {
           "title": "THE SECOND | Short Film",
           "url": "https://www.youtube.com/watch?v=Mfz6tj_Ep1E",
-          "thumb": "https://i.ytimg.com/vi/Mfz6tj_Ep1E/hqdefault.jpg",
-          "views": 255000
+          "views": 255000,
+          "thumb": "https://i.ytimg.com/vi/Mfz6tj_Ep1E/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-everyframeapainting.jpg"
+      "avatar": "assets/avatars/youtube-everyframeapainting.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "kaptainkristian",
@@ -81811,24 +81952,25 @@
         {
           "title": "Fake YouTube Videos",
           "url": "https://www.youtube.com/watch?v=uAnKLDd7uzA",
-          "thumb": "https://i.ytimg.com/vi/uAnKLDd7uzA/hqdefault.jpg",
-          "views": 253000
+          "views": 263000,
+          "thumb": "https://i.ytimg.com/vi/uAnKLDd7uzA/hq720.jpg"
         },
         {
           "title": "Best of CallMeCarson (2025 Edition)",
           "url": "https://www.youtube.com/watch?v=U5VoZWrWLVY",
-          "thumb": "https://i.ytimg.com/vi/U5VoZWrWLVY/hqdefault.jpg",
-          "views": 502000
+          "views": 504000,
+          "thumb": "https://i.ytimg.com/vi/U5VoZWrWLVY/hq720.jpg"
         },
         {
           "title": "AI Phone Calls Gone Wrong",
           "url": "https://www.youtube.com/watch?v=PdnZWrHkm0Y",
-          "thumb": "https://i.ytimg.com/vi/PdnZWrHkm0Y/hqdefault.jpg",
-          "views": 515000
+          "views": 516000,
+          "thumb": "https://i.ytimg.com/vi/PdnZWrHkm0Y/hq720.jpg"
         }
       ],
-      "last_post": "12d ago",
-      "avatar": "assets/avatars/youtube-callmecarson.jpg"
+      "last_post": "2026-11-23",
+      "avatar": "assets/avatars/youtube-callmecarson.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "jschlatt",
@@ -82075,7 +82217,8 @@
       "niche": "Journalism",
       "status": "unverified",
       "bio": "Journalist and broadcaster, founder of Zeteo; former MSNBC host",
-      "avatar": "assets/avatars/x-mehdirhasan.jpg"
+      "avatar": "assets/avatars/x-mehdirhasan.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Ana Kasparian",
@@ -82111,7 +82254,8 @@
       "niche": "Food",
       "status": "unverified",
       "bio": "Chef, restaurateur and television personality",
-      "avatar": "assets/avatars/x-bflay.jpg"
+      "avatar": "assets/avatars/x-bflay.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "José Andrés",
@@ -82186,7 +82330,8 @@
       "niche": "Comedy",
       "status": "unverified",
       "bio": "Stand-up comedian, actor and author",
-      "avatar": "assets/avatars/x-jimgaffigan.jpg"
+      "avatar": "assets/avatars/x-jimgaffigan.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Elton John",
@@ -83128,7 +83273,8 @@
       "followers": 2311352,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-charlieputh.jpg"
+      "avatar": "assets/avatars/threads-charlieputh.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Leonardo DiCaprio",
@@ -83190,7 +83336,8 @@
       "followers": 2473422,
       "status": "unverified",
       "niche": "Sports",
-      "avatar": "assets/avatars/threads-simonebiles.jpg"
+      "avatar": "assets/avatars/threads-simonebiles.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Charles Leclerc",
@@ -83271,7 +83418,8 @@
       "followers": 2335050,
       "status": "unverified",
       "niche": "Gaming",
-      "avatar": "assets/avatars/threads-auronplay.jpg"
+      "avatar": "assets/avatars/threads-auronplay.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Park Inn by Radisson",
@@ -84110,25 +84258,33 @@
       "handle": "@patrickbarnes",
       "link": "https://www.tiktok.com/@patrickbarnes",
       "platform": "TikTok",
-      "followers": 2600000,
+      "followers": 2587215,
       "niche": "Comedy",
       "status": "unverified",
-      "likes": 84100000,
+      "likes": 84077474,
       "bio": "🎥 YouTube: Patrick Barnes\n👻Snapchat: peebasaur\n🔵Facebook: Patrick Barnes \n📸Instagram: patrickbarnesvine\n📕 Quincy's Rainbow Road Trip ⬇️",
-      "avatar": "assets/avatars/tiktok-patrickbarnes.jpg"
+      "avatar": "assets/avatars/tiktok-patrickbarnes.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@patrickbarnesvine"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Jenn Melon",
       "handle": "@jennmelon",
       "link": "https://www.tiktok.com/@jennmelon",
       "platform": "TikTok",
-      "followers": 2600000,
+      "followers": 2622081,
       "niche": "Comedy",
       "status": "unverified",
-      "likes": 224100000,
+      "likes": 224363544,
       "bio": "chicago ☆\njennm@sunandskyentertainment.com",
       "email": "jennm@sunandskyentertainment.com",
-      "avatar": "assets/avatars/tiktok-jennmelon.jpg"
+      "avatar": "assets/avatars/tiktok-jennmelon.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "JOSHUA GARCIA",
@@ -84188,12 +84344,13 @@
       "handle": "@captaindvc2",
       "link": "https://www.tiktok.com/@captaindvc2",
       "platform": "TikTok",
-      "followers": 2500000,
+      "followers": 2554709,
       "niche": "Comedy",
       "status": "unverified",
-      "likes": 25100000,
+      "likes": 25179219,
       "bio": "2D_Animator",
-      "avatar": "assets/avatars/tiktok-captaindvc2.jpg"
+      "avatar": "assets/avatars/tiktok-captaindvc2.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Willdotcom",
@@ -84276,14 +84433,15 @@
       "handle": "@glamzilla",
       "link": "https://www.tiktok.com/@glamzilla",
       "platform": "TikTok",
-      "followers": 2800000,
+      "followers": 2753034,
       "niche": "Beauty",
       "status": "unverified",
-      "likes": 174100000,
+      "likes": 174099259,
       "bio": "the internet's beauty big sis 💋\ngiving unsolicited beauty advice since forever\n📍toronto flexxxx \nglamzilla@glamzillapro.com",
       "email": "glamzilla@glamzillapro.com",
       "location": "toronto flexxxx",
-      "avatar": "assets/avatars/tiktok-glamzilla.jpg"
+      "avatar": "assets/avatars/tiktok-glamzilla.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Eddsworld",
@@ -84785,24 +84943,25 @@
         {
           "title": "The Absolute Debacle of 'Person of the Century'",
           "url": "https://www.youtube.com/watch?v=X8nwrzf0OzA",
-          "thumb": "https://i.ytimg.com/vi/X8nwrzf0OzA/hqdefault.jpg",
-          "views": 2800000
+          "views": 3000000,
+          "thumb": "https://i.ytimg.com/vi/X8nwrzf0OzA/hq720.jpg"
         },
         {
           "title": "Defunctland: The Abandoning of Celebration City",
           "url": "https://www.youtube.com/watch?v=eqYhNrdIedI",
-          "thumb": "https://i.ytimg.com/vi/eqYhNrdIedI/hqdefault.jpg",
-          "views": 2100000
+          "views": 2200000,
+          "thumb": "https://i.ytimg.com/vi/eqYhNrdIedI/hq720.jpg"
         },
         {
           "title": "Disney's Living Characters: A Broken Promise",
           "url": "https://www.youtube.com/watch?v=NyIgV84fudM",
-          "thumb": "https://i.ytimg.com/vi/NyIgV84fudM/hqdefault.jpg",
-          "views": 4800000
+          "views": 4800000,
+          "thumb": "https://i.ytimg.com/vi/NyIgV84fudM/hq720.jpg"
         }
       ],
-      "last_post": "11d ago",
-      "avatar": "assets/avatars/youtube-defunctland.jpg"
+      "last_post": "2026-11-24",
+      "avatar": "assets/avatars/youtube-defunctland.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Jazza",
@@ -87238,13 +87397,14 @@
       "handle": "@tammyhembrow",
       "link": "https://www.tiktok.com/@tammyhembrow",
       "platform": "TikTok",
-      "followers": 2300000,
+      "followers": 2318510,
       "niche": "Fitness",
       "status": "unverified",
-      "likes": 96800000,
+      "likes": 96979750,
       "bio": "Hiii (◕‿◕✿) \nContact: toby@22.com.au\nInstagram: @tammyhembrow @tammyfitapp\nSnapchat: Tammy_hembrow\nYouTube: Tammy Hembrow",
       "email": "toby@22.com.au",
-      "avatar": "assets/avatars/tiktok-tammyhembrow.jpg"
+      "avatar": "assets/avatars/tiktok-tammyhembrow.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Mark Wiens",
@@ -87735,24 +87895,25 @@
         {
           "title": "They Offered Me $1,500,000",
           "url": "https://www.youtube.com/watch?v=SJ27zprmLSI",
-          "thumb": "https://i.ytimg.com/vi/SJ27zprmLSI/hqdefault.jpg",
-          "views": 189000
+          "views": 199000,
+          "thumb": "https://i.ytimg.com/vi/SJ27zprmLSI/hq720.jpg"
         },
         {
           "title": "I'm Selling Everything I Own",
           "url": "https://www.youtube.com/watch?v=upzKOCJNQag",
-          "thumb": "https://i.ytimg.com/vi/upzKOCJNQag/hqdefault.jpg",
-          "views": 176000
+          "views": 177000,
+          "thumb": "https://i.ytimg.com/vi/upzKOCJNQag/hq720.jpg"
         },
         {
           "title": "I'm Going To Save Animation",
           "url": "https://www.youtube.com/watch?v=7tjpdy1lBw4",
-          "thumb": "https://i.ytimg.com/vi/7tjpdy1lBw4/hqdefault.jpg",
-          "views": 307000
+          "views": 308000,
+          "thumb": "https://i.ytimg.com/vi/7tjpdy1lBw4/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-timtom.jpg"
+      "last_post": "2026-11-30",
+      "avatar": "assets/avatars/youtube-timtom.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "RedLetterMedia",
@@ -88141,24 +88302,26 @@
         {
           "title": "Monkeys \"R\" Us",
           "url": "https://www.youtube.com/watch?v=3xXsWuLqYpM",
-          "thumb": "https://i.ytimg.com/vi/3xXsWuLqYpM/hqdefault.jpg",
-          "views": 8400000
+          "views": 8400000,
+          "thumb": "https://i.ytimg.com/vi/3xXsWuLqYpM/hq720.jpg"
         },
         {
           "title": "SNOWBOARD BLUES - Oney Cartoons",
           "url": "https://www.youtube.com/watch?v=Cqz9x5JD-aQ",
-          "thumb": "https://i.ytimg.com/vi/Cqz9x5JD-aQ/hqdefault.jpg",
-          "views": 2200000
+          "views": 2200000,
+          "thumb": "https://i.ytimg.com/vi/Cqz9x5JD-aQ/hq720.jpg"
         },
         {
           "title": "Easy Cartoon Backgrounds Tutorial",
           "url": "https://www.youtube.com/watch?v=xn27rfC1BK8",
-          "thumb": "https://i.ytimg.com/vi/xn27rfC1BK8/hqdefault.jpg",
-          "views": 2900000
+          "views": 2900000,
+          "thumb": "https://i.ytimg.com/vi/xn27rfC1BK8/hq720.jpg"
         }
       ],
       "last_post": "6y ago",
-      "avatar": "assets/avatars/youtube-oneyng.jpg"
+      "avatar": "assets/avatars/youtube-oneyng.jpg",
+      "email": "oneysmailbox@gmail.com",
+      "updated": "2026-12-06"
     },
     {
       "name": "MeatCanyon",
@@ -88277,24 +88440,25 @@
         {
           "title": "First day ON THE JOB, what could go wrong...? ► NoPixel 5.0 Ep. 14",
           "url": "https://www.youtube.com/watch?v=PGXnbSIfstk",
-          "thumb": "https://i.ytimg.com/vi/PGXnbSIfstk/hqdefault.jpg",
-          "views": 6400
+          "views": 7500,
+          "thumb": "https://i.ytimg.com/vi/PGXnbSIfstk/hq720.jpg"
         },
         {
           "title": "Grand Theft Auto 6 - Part 2 ► And Lucia is Back!!",
           "url": "https://www.youtube.com/watch?v=3QIOC-nIGzM",
-          "thumb": "https://i.ytimg.com/vi/3QIOC-nIGzM/hqdefault.jpg",
-          "views": 13000
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/3QIOC-nIGzM/hq720.jpg"
         },
         {
           "title": "Grand Theft Auto 6 - Part 1 ► Back to Vice City",
           "url": "https://www.youtube.com/watch?v=PkGetw2ILc8",
-          "thumb": "https://i.ytimg.com/vi/PkGetw2ILc8/hqdefault.jpg",
-          "views": 20000
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/PkGetw2ILc8/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-sykkuno.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-sykkuno.jpg",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-galgadot.jpg",
@@ -88337,7 +88501,8 @@
       "name": "Guillermo del Toro",
       "niche": "Filmmaking",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-taikawaititi.jpg",
@@ -88629,7 +88794,8 @@
       "name": "Dr. Dre",
       "niche": "Music",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/x-50cent.jpg",
@@ -89413,7 +89579,9 @@
       "platform": "Threads",
       "followers": 2218159,
       "status": "unverified",
-      "niche": "Beauty"
+      "niche": "Beauty",
+      "avatar": "assets/avatars/threads-kyliecosmetics.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "SKIMS",
@@ -90574,13 +90742,14 @@
       "handle": "@healthygirlkitchen",
       "link": "https://www.tiktok.com/@healthygirlkitchen",
       "platform": "TikTok",
-      "followers": 2800000,
+      "followers": 2806865,
       "niche": "Food",
       "status": "unverified",
-      "likes": 24800000,
+      "likes": 24792653,
       "bio": "helping you live your healthiest (plant-based) life\nhealthygirlkitchen@gmail.com",
       "email": "healthygirlkitchen@gmail.com",
-      "avatar": "assets/avatars/tiktok-healthygirlkitchen.jpg"
+      "avatar": "assets/avatars/tiktok-healthygirlkitchen.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "The Body Coach",
@@ -90644,24 +90813,25 @@
         {
           "title": "I Ate the Weirdest Meals in America",
           "url": "https://www.youtube.com/watch?v=s8VIVvjQLe8",
-          "thumb": "https://i.ytimg.com/vi/s8VIVvjQLe8/hqdefault.jpg",
-          "views": 3200000
+          "views": 3300000,
+          "thumb": "https://i.ytimg.com/vi/s8VIVvjQLe8/hq720.jpg"
         },
         {
           "title": "We Created The Funniest Billboards (Again)",
           "url": "https://www.youtube.com/watch?v=pEmu8xe3gDw",
-          "thumb": "https://i.ytimg.com/vi/pEmu8xe3gDw/hqdefault.jpg",
-          "views": 2300000
+          "views": 2300000,
+          "thumb": "https://i.ytimg.com/vi/pEmu8xe3gDw/hq720.jpg"
         },
         {
           "title": "The Most Unhinged Kids Movie of The 1990's",
           "url": "https://www.youtube.com/watch?v=3Me2pDXAtAA",
-          "thumb": "https://i.ytimg.com/vi/3Me2pDXAtAA/hqdefault.jpg",
-          "views": 1000000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/3Me2pDXAtAA/hq720.jpg"
         }
       ],
       "last_post": "4mo ago",
-      "avatar": "assets/avatars/youtube-tednivison.jpg"
+      "avatar": "assets/avatars/youtube-tednivison.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Slimecicle",
@@ -91288,24 +91458,25 @@
         {
           "title": "STARBOMB IS GOING ON TOUR!!!",
           "url": "https://www.youtube.com/watch?v=Axg9C6qO2a0",
-          "thumb": "https://i.ytimg.com/vi/Axg9C6qO2a0/hqdefault.jpg",
-          "views": 62000
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/Axg9C6qO2a0/hq720.jpg"
         },
         {
           "title": "We're the Double Dragons - River City Girls 2 Music Video",
           "url": "https://www.youtube.com/watch?v=xjGRuGUmyPk",
-          "thumb": "https://i.ytimg.com/vi/xjGRuGUmyPk/hqdefault.jpg",
-          "views": 214000
+          "views": 214000,
+          "thumb": "https://i.ytimg.com/vi/xjGRuGUmyPk/hq720.jpg"
         },
         {
           "title": "Starbomb - Sonic's Last Ring (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=eTHxtfaMbZI",
-          "thumb": "https://i.ytimg.com/vi/eTHxtfaMbZI/hqdefault.jpg",
-          "views": 595000
+          "views": 595000,
+          "thumb": "https://i.ytimg.com/vi/eTHxtfaMbZI/hq720.jpg"
         }
       ],
       "last_post": "6mo ago",
-      "avatar": "assets/avatars/youtube-egoraptor.jpg"
+      "avatar": "assets/avatars/youtube-egoraptor.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "GameGrumps",
@@ -91456,22 +91627,25 @@
         {
           "title": "7 Games Where ONE Choice REALLY Mattered: Commenter Edition",
           "url": "https://www.youtube.com/watch?v=aFS6Badu1W8",
-          "thumb": "https://i.ytimg.com/vi/aFS6Badu1W8/hqdefault.jpg",
-          "views": 153000
+          "views": 231000,
+          "thumb": "https://i.ytimg.com/vi/aFS6Badu1W8/hq720_custom_1.jpg"
         },
         {
           "title": "So We've Been Playing GTA 6 (Chapter 1 Spoilers Only)",
           "url": "https://www.youtube.com/watch?v=DqA2w1NN-KU",
-          "thumb": "https://i.ytimg.com/vi/DqA2w1NN-KU/hqdefault.jpg"
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/DqA2w1NN-KU/hq720_custom_3.jpg"
         },
         {
           "title": "7 Side Characters Who Stole the Whole Dang Show",
           "url": "https://www.youtube.com/watch?v=zc3-Hn11EGU",
-          "thumb": "https://i.ytimg.com/vi/zc3-Hn11EGU/hqdefault.jpg",
-          "views": 209000
+          "views": 215000,
+          "thumb": "https://i.ytimg.com/vi/zc3-Hn11EGU/hq720.jpg"
         }
       ],
-      "last_post": "1d ago"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-outsidexbox.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "The Escapist",
@@ -92265,7 +92439,8 @@
           "thumb": "assets/reelthumbs/x-melindagates-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-melindagates.jpg"
+      "avatar": "assets/avatars/x-melindagates.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Pope Leo XIV",
@@ -94261,12 +94436,13 @@
       "handle": "@chrisellelim",
       "link": "https://www.tiktok.com/@chrisellelim",
       "platform": "TikTok",
-      "followers": 2600000,
+      "followers": 2644879,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 132300000,
+      "likes": 132344866,
       "bio": "PHLUR",
-      "avatar": "assets/avatars/tiktok-chrisellelim.jpg"
+      "avatar": "assets/avatars/tiktok-chrisellelim.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "StarTalk",
@@ -94286,12 +94462,13 @@
       "handle": "@bullyjuice",
       "link": "https://www.tiktok.com/@bullyjuice",
       "platform": "TikTok",
-      "followers": 2400000,
+      "followers": 2433081,
       "niche": "Fitness",
       "status": "unverified",
-      "likes": 39100000,
+      "likes": 39156739,
       "bio": "✝️God 1st\n🏡Family 2nd\n💛Faith - Family -Fitness💙",
-      "avatar": "assets/avatars/tiktok-bullyjuice.jpg"
+      "avatar": "assets/avatars/tiktok-bullyjuice.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Ryan Humiston",
@@ -94605,26 +94782,27 @@
       "views": 1201391181,
       "reels": [
         {
-          "title": "10 Greatest Unspoken Sci-Fi Movie Plot Points",
-          "url": "https://www.youtube.com/watch?v=l4yoeOwzDKo",
-          "thumb": "https://i.ytimg.com/vi/l4yoeOwzDKo/hqdefault.jpg",
-          "views": 11000
+          "title": "10 Movies Only Made With WEIRDLY SPECIFIC Conditions",
+          "url": "https://www.youtube.com/watch?v=2WUhMorSIXw",
+          "views": 103,
+          "thumb": "https://i.ytimg.com/vi/2WUhMorSIXw/hq720_custom_1.jpg"
         },
         {
-          "title": "10 Movies Within Movies Everyone Wanted To See",
-          "url": "https://www.youtube.com/watch?v=F06iSyV33wA",
-          "thumb": "https://i.ytimg.com/vi/F06iSyV33wA/hqdefault.jpg",
-          "views": 16000
+          "title": "10 Subtle Signs Movie Characters Weren't Telling The Truth",
+          "url": "https://www.youtube.com/watch?v=5MgL9w7IvQ0",
+          "views": 9900,
+          "thumb": "https://i.ytimg.com/vi/5MgL9w7IvQ0/hq720.jpg"
         },
         {
-          "title": "10 Movie Moments Impossible To Unsee After This",
-          "url": "https://www.youtube.com/watch?v=CIDbHFIgrCE",
-          "thumb": "https://i.ytimg.com/vi/CIDbHFIgrCE/hqdefault.jpg",
-          "views": 41000
+          "title": "10 Movies You Really Wanted To Hate (But Actually Couldn’t)",
+          "url": "https://www.youtube.com/watch?v=NxzYJz3k1sU",
+          "views": 54000,
+          "thumb": "https://i.ytimg.com/vi/NxzYJz3k1sU/hq720.jpg"
         }
       ],
-      "last_post": "5h ago",
-      "avatar": "assets/avatars/youtube-whatculture.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-whatculture.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "WatchMojo.com",
@@ -94674,25 +94852,26 @@
         {
           "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
           "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
-          "thumb": "https://i.ytimg.com/vi/2xupbb_ULxg/hqdefault.jpg",
-          "views": 471000
+          "views": 550000,
+          "thumb": "https://i.ytimg.com/vi/2xupbb_ULxg/hq720.jpg"
         },
         {
           "title": "Bank Encryption is Not Broken! - Computerphile",
           "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
-          "thumb": "https://i.ytimg.com/vi/1rQEGKjcVEM/hqdefault.jpg",
-          "views": 1100000
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/1rQEGKjcVEM/hq720.jpg"
         },
         {
           "title": "Java4Shell Exploit - Computerphile",
           "url": "https://www.youtube.com/watch?v=4nFA4zntF7I",
-          "thumb": "https://i.ytimg.com/vi/4nFA4zntF7I/hqdefault.jpg",
-          "views": 121000
+          "views": 123000,
+          "thumb": "https://i.ytimg.com/vi/4nFA4zntF7I/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
+      "last_post": "2026-12-04",
       "location": "United Kingdom",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "avatar": "assets/avatars/youtube-computerphile.jpg"
     },
     {
       "name": "vlogbrothers",
@@ -95581,7 +95760,8 @@
           "thumb": "assets/reelthumbs/x-nas-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-nas.jpg"
+      "avatar": "assets/avatars/x-nas.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Brené Brown",
@@ -96047,7 +96227,13 @@
         }
       ],
       "avatar": "assets/avatars/x-spotify.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Spotify"
+        }
+      ]
     },
     {
       "name": "ESPN",
@@ -98573,7 +98759,13 @@
       "email": "partnerships@nowthismedia.com",
       "bio": "enjoy the glow\n📧 partnerships@nowthismedia.com",
       "avatar": "assets/avatars/tiktok-nowthis.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NowThis"
+        }
+      ]
     },
     {
       "name": "Doug the Pug",
@@ -98666,36 +98858,39 @@
       "handle": "@codyko",
       "link": "https://www.tiktok.com/@codyko",
       "platform": "TikTok",
-      "followers": 2400000,
+      "followers": 2398718,
       "status": "unverified",
-      "likes": 47000000,
+      "likes": 47011110,
       "niche": "Comedy",
       "bio": "@codyfinalv4actualfinal.mp3\n@Two Hot People",
-      "avatar": "assets/avatars/tiktok-codyko.jpg"
+      "avatar": "assets/avatars/tiktok-codyko.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "NASA",
       "handle": "@nasa",
       "link": "https://www.tiktok.com/@nasa",
       "platform": "TikTok",
-      "followers": 2400000,
+      "followers": 2394658,
       "status": "unverified",
-      "likes": 12200000,
+      "likes": 12245897,
       "niche": "Science",
       "bio": "Making the seemingly impossible, possible.✨",
-      "avatar": "assets/avatars/tiktok-nasa.jpg"
+      "avatar": "assets/avatars/tiktok-nasa.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Marques Brownlee",
       "handle": "@mkbhd",
       "link": "https://www.tiktok.com/@mkbhd",
       "platform": "TikTok",
-      "followers": 2300000,
+      "followers": 2344137,
       "status": "unverified",
-      "likes": 32900000,
+      "likes": 32884414,
       "niche": "Tech",
       "bio": "Welcome to techtok",
-      "avatar": "assets/avatars/tiktok-mkbhd.jpg"
+      "avatar": "assets/avatars/tiktok-mkbhd.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Wallows",
@@ -99985,7 +100180,13 @@
         }
       ],
       "avatar": "assets/avatars/x-wimbledon.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Wimbledon"
+        }
+      ]
     },
     {
       "name": "WWE",
@@ -100159,7 +100360,8 @@
           "url": "https://x.com/lizzo/status/2129050880674849102"
         }
       ],
-      "avatar": "assets/avatars/x-lizzo.jpg"
+      "avatar": "assets/avatars/x-lizzo.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "TRAVIS SCOTT",
@@ -100220,7 +100422,8 @@
           "url": "https://x.com/donaldglover/status/98438702610653184"
         }
       ],
-      "avatar": "assets/avatars/x-donaldglover.jpg"
+      "avatar": "assets/avatars/x-donaldglover.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Queen",
@@ -100400,7 +100603,8 @@
           "thumb": "assets/reelthumbs/x-chilipeppers-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-chilipeppers.jpg"
+      "avatar": "assets/avatars/x-chilipeppers.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Foo Fighters",
@@ -102448,7 +102652,13 @@
       "status": "unverified",
       "bio": "Just Do It.",
       "avatar": "assets/avatars/tiktok-nike.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Nike"
+        }
+      ]
     },
     {
       "name": "McDonald’s",
@@ -102519,7 +102729,13 @@
       "status": "unverified",
       "bio": "owning what we listened to in 2026",
       "avatar": "assets/avatars/tiktok-spotify.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Spotify"
+        }
+      ]
     },
     {
       "name": "Coca-Cola",
@@ -102591,12 +102807,13 @@
       "handle": "@zayn",
       "link": "https://www.tiktok.com/@zayn",
       "platform": "TikTok",
-      "followers": 2500000,
-      "likes": 35200000,
+      "followers": 2548355,
+      "likes": 35191547,
       "niche": "Music",
       "status": "unverified",
       "bio": "KONNAKOL out now🌪️",
-      "avatar": "assets/avatars/tiktok-zayn.jpg"
+      "avatar": "assets/avatars/tiktok-zayn.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "SZA",
@@ -102729,24 +102946,25 @@
         {
           "title": "David Bowie - Today (Demo) Official Visualiser",
           "url": "https://www.youtube.com/watch?v=fKJN4qYcoUE",
-          "thumb": "https://i.ytimg.com/vi/fKJN4qYcoUE/hqdefault.jpg",
-          "views": 100000
+          "views": 101000,
+          "thumb": "https://i.ytimg.com/vi/fKJN4qYcoUE/hqdefault.jpg"
         },
         {
           "title": "Tony Visconti explains how David Bowie's final album 'Blackstar' was made",
           "url": "https://www.youtube.com/watch?v=5AEwSH8B-mc",
-          "thumb": "https://i.ytimg.com/vi/5AEwSH8B-mc/hqdefault.jpg",
-          "views": 181000
+          "views": 181000,
+          "thumb": "https://i.ytimg.com/vi/5AEwSH8B-mc/hq720.jpg"
         },
         {
           "title": "How David Bowie made 'The Next Day' in New York in secret",
           "url": "https://www.youtube.com/watch?v=qgWJg6E23fc",
-          "thumb": "https://i.ytimg.com/vi/qgWJg6E23fc/hqdefault.jpg",
-          "views": 55000
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/qgWJg6E23fc/hq720.jpg"
         }
       ],
       "last_post": "3mo ago",
-      "avatar": "assets/avatars/youtube-davidbowie.jpg"
+      "avatar": "assets/avatars/youtube-davidbowie.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Madonna",
@@ -103904,7 +104122,8 @@
           "thumb": "assets/reelthumbs/x-deadmau5-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-deadmau5.jpg"
+      "avatar": "assets/avatars/x-deadmau5.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "MTV",
@@ -104125,7 +104344,8 @@
           "thumb": "assets/reelthumbs/x-history-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-history.jpg"
+      "avatar": "assets/avatars/x-history.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Discovery Channel UK",
@@ -104223,7 +104443,8 @@
           "thumb": "assets/reelthumbs/x-googleai-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-googleai.jpg"
+      "avatar": "assets/avatars/x-googleai.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "FIFA",
@@ -104702,7 +104923,14 @@
           "thumb": "assets/reelthumbs/x-wta-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-wta.jpg"
+      "avatar": "assets/avatars/x-wta.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@WTA"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "Sabrina Carpenter",
@@ -104928,7 +105156,8 @@
       "name": "DisguisedToast",
       "niche": "Teamfight Tactics",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-06"
     },
     {
       "avatar": "assets/avatars/twitch-itsryanhiga.jpg",
@@ -106621,24 +106850,26 @@
       "handle": "@martingarrix",
       "link": "https://www.tiktok.com/@martingarrix",
       "platform": "TikTok",
-      "followers": 2800000,
-      "likes": 48800000,
+      "followers": 2781948,
+      "likes": 48870230,
       "niche": "Music",
       "status": "unverified",
       "bio": "MARTY\n05.03.27",
-      "avatar": "assets/avatars/tiktok-martingarrix.jpg"
+      "avatar": "assets/avatars/tiktok-martingarrix.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Calvin Harris",
       "handle": "@calvinharris",
       "link": "https://www.tiktok.com/@calvinharris",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 46100000,
+      "followers": 2284316,
+      "likes": 46199970,
       "niche": "Music",
       "status": "unverified",
       "bio": "Music Producer",
-      "avatar": "assets/avatars/tiktok-calvinharris.jpg"
+      "avatar": "assets/avatars/tiktok-calvinharris.jpg",
+      "updated": "2026-12-06"
     },
     {
       "name": "Airrack",
@@ -107168,26 +107399,33 @@
       "views": 1698179868,
       "reels": [
         {
-          "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
-          "url": "https://www.youtube.com/watch?v=Daoonr8cqBM",
-          "thumb": "https://i.ytimg.com/vi/Daoonr8cqBM/hqdefault.jpg",
-          "views": 10
+          "title": "Europe has 'no intention' of blockading Kaliningrad, French FM says",
+          "url": "https://www.youtube.com/watch?v=A8uK-uyJ99I",
+          "views": 28,
+          "thumb": "https://i.ytimg.com/vi/A8uK-uyJ99I/hqdefault.jpg"
         },
         {
-          "title": "Uzbekistan’s ruling party adopts new name, leadership and programme",
-          "url": "https://www.youtube.com/watch?v=aNvCvdbB9q4",
-          "thumb": "https://i.ytimg.com/vi/aNvCvdbB9q4/hqdefault.jpg",
-          "views": 26
+          "title": "Latest news bulletin | December 6th, 2026 – Evening",
+          "url": "https://www.youtube.com/watch?v=Aqv70K9M8EI",
+          "views": 440,
+          "thumb": "https://i.ytimg.com/vi/Aqv70K9M8EI/hqdefault.jpg"
         },
         {
-          "title": "Latest news bulletin | December 5th, 2026 – Evening",
-          "url": "https://www.youtube.com/watch?v=z1rXadhMaak",
-          "thumb": "https://i.ytimg.com/vi/z1rXadhMaak/hqdefault.jpg",
-          "views": 709
+          "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+          "url": "https://www.youtube.com/watch?v=rWZ2qrwvuA0",
+          "views": 98,
+          "thumb": "https://i.ytimg.com/vi/rWZ2qrwvuA0/hqdefault.jpg"
         }
       ],
-      "last_post": "31 min ago",
-      "avatar": "assets/avatars/youtube-euronews.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-euronews.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@euronews"
+        }
+      ],
+      "updated": "2026-12-06"
     },
     {
       "name": "ABC News",
