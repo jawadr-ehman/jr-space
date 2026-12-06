@@ -6800,13 +6800,25 @@
       "handle": "@techroomuk",
       "link": "https://www.youtube.com/@TechRoomUK",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Tech Room UK",
+      "email": "techroomuk@gmail.com",
+      "location": "United Kingdom",
+      "niche": "Tech",
+      "followers": 100000,
+      "updated": "2026-12-06"
     },
     {
       "handle": "@scancomputers",
       "link": "https://www.youtube.com/@ScanComputers",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Scan Computers",
+      "email": "sales@scan.co.uk",
+      "location": "United Kingdom",
+      "niche": "Tech",
+      "followers": 73800,
+      "updated": "2026-12-06"
     },
     {
       "handle": "@techinthecar",
@@ -6818,7 +6830,13 @@
       "handle": "@trustedreviews",
       "link": "https://www.youtube.com/@TrustedReviews",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Trusted Reviews",
+      "email": "info@trustedreviews.com",
+      "location": "United Kingdom",
+      "niche": "Tech",
+      "followers": 124000,
+      "updated": "2026-12-06"
     },
     {
       "handle": "@mo-chen",
@@ -6830,7 +6848,12 @@
       "handle": "@stuff",
       "link": "https://www.youtube.com/@Stuff",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Stuff",
+      "location": "United Kingdom",
+      "niche": "Tech",
+      "followers": 40900,
+      "updated": "2026-12-06"
     },
     {
       "handle": "@channel/UCRq-i7ZJsH7ECEAeUzkhVOw",
@@ -6860,7 +6883,13 @@
       "handle": "@gadgetrevnow",
       "link": "https://www.youtube.com/@gadgetrevnow",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "GadgetRevNow",
+      "email": "gadgetrevnow@gmail.com",
+      "location": "United Kingdom",
+      "niche": "Tech",
+      "followers": 187000,
+      "updated": "2026-12-06"
     },
     {
       "handle": "@markspurrell",
@@ -7866,7 +7895,9 @@
       "status": "unverified",
       "email": "gordon@cameralabs.com",
       "views": 53100,
-      "er": "23.42%"
+      "er": "23.42%",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "Mash IT",
@@ -7878,7 +7909,9 @@
       "status": "unverified",
       "email": "dave@mashababa.co.uk",
       "views": 79400,
-      "er": "8.84%"
+      "er": "8.84%",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "Eric Welander",
@@ -7988,7 +8021,9 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "info@kylemcdougallphoto.com",
-      "views": 45600
+      "views": 45600,
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "Omar Gonzalez Photography",
@@ -14061,7 +14096,9 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "terryellis@pursuitperfectsystem.com",
-      "avatar": "assets/avatars/youtube-pursuitperfectsystem.jpg"
+      "avatar": "assets/avatars/youtube-pursuitperfectsystem.jpg",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "Nebula Photos",
@@ -14105,7 +14142,9 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "Bookings@WhatGearReviews.com",
-      "avatar": "assets/avatars/youtube-whatgear.jpg"
+      "avatar": "assets/avatars/youtube-whatgear.jpg",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "The Display Guy",
@@ -14138,7 +14177,9 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "info@adamantit.co.ukread",
-      "avatar": "assets/avatars/youtube-adamant_it.jpg"
+      "avatar": "assets/avatars/youtube-adamant_it.jpg",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "SavvyNik",
@@ -14171,7 +14212,9 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "hello@jongadget.com",
-      "views": 2
+      "views": 2,
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "followers": 717602,
@@ -30543,7 +30586,10 @@
           "views": 9000
         }
       ],
-      "avatar": "assets/avatars/youtube-britec09.jpg"
+      "avatar": "assets/avatars/youtube-britec09.jpg",
+      "email": "brian@briteccomputers.co.uk",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "Michael MJD",
@@ -90970,7 +91016,9 @@
         }
       ],
       "last_post": "1h ago",
-      "avatar": "assets/avatars/youtube-bigclivedotcom.jpg"
+      "avatar": "assets/avatars/youtube-bigclivedotcom.jpg",
+      "email": "bigclive1@gmail.com",
+      "updated": "2026-12-06"
     },
     {
       "name": "Liza Koshy",
@@ -94541,7 +94589,9 @@
           "views": 121000
         }
       ],
-      "last_post": "1d ago"
+      "last_post": "1d ago",
+      "location": "United Kingdom",
+      "updated": "2026-12-06"
     },
     {
       "name": "vlogbrothers",
