@@ -41532,7 +41532,8 @@
       "name": "Domingo",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-gronkh.jpg",
@@ -41748,7 +41749,8 @@
       "name": "Tumblurr",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-mazellovvv.jpg",
@@ -50107,14 +50109,15 @@
       "avatar": "assets/avatars/tiktok-ashbaber.jpg",
       "bio": "i like to eat full recipes on ashbaber.com ash@babs.agency",
       "email": "ash@babs.agency",
-      "followers": 2100000,
+      "followers": 2125104,
       "handle": "@ashbaber",
-      "likes": 96900000,
+      "likes": 97019232,
       "link": "https://www.tiktok.com/@ashbaber",
       "name": "ash",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-haileecatalano.jpg",
@@ -51150,24 +51153,27 @@
       "status": "unverified",
       "reels": [
         {
+          "title": "Mirrors In Space Sounds Like A Bad Idea... Right?",
+          "url": "https://www.youtube.com/watch?v=TsjE6C8BlRw",
+          "views": 173000,
+          "thumb": "https://i.ytimg.com/vi/TsjE6C8BlRw/hq720.jpg"
+        },
+        {
           "title": "Starship Flight 15 4K Slow Mo Super Cut with Raw Audio!",
           "url": "https://www.youtube.com/watch?v=rfiXcucN-2E",
-          "thumb": "https://i.ytimg.com/vi/rfiXcucN-2E/hqdefault.jpg"
+          "views": 374000,
+          "thumb": "https://i.ytimg.com/vi/rfiXcucN-2E/hq720.jpg"
         },
         {
           "title": "See the Artemis III Rocket w/ NASA Administrator Jared Isaacman",
           "url": "https://www.youtube.com/watch?v=ujfF_SnxvZQ",
-          "views": 765000,
-          "thumb": "https://i.ytimg.com/vi/ujfF_SnxvZQ/hqdefault.jpg"
-        },
-        {
-          "title": "The Genius Reason Why SpaceX Deleted A Grid Fin",
-          "url": "https://www.youtube.com/watch?v=suZNTDISXKw",
-          "views": 1300000,
-          "thumb": "https://i.ytimg.com/vi/suZNTDISXKw/hqdefault.jpg"
+          "views": 781000,
+          "thumb": "https://i.ytimg.com/vi/ujfF_SnxvZQ/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-everydayastronaut.jpg"
+      "avatar": "assets/avatars/youtube-everydayastronaut.jpg",
+      "last_post": "2026-12-05",
+      "updated": "2026-12-07"
     },
     {
       "name": "Brian Sozzi",
@@ -51367,7 +51373,8 @@
       "followers": 2043490,
       "status": "unverified",
       "niche": "Finance",
-      "avatar": "assets/avatars/x-markets.jpg"
+      "avatar": "assets/avatars/x-markets.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Jim Cramer",
@@ -51719,7 +51726,11 @@
       "niche": "Just Chatting",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-bisteconee.jpg"
+      "avatar": "assets/avatars/twitch-bisteconee.jpg",
+      "bio": "Salve, Meu nome é Davi rodrigues , faço live todos os dias as 19:00 Contato comercia: bisteconelive@gmail.com",
+      "name": "Bisteconee",
+      "email": "bisteconelive@gmail.com",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2035348,
@@ -51729,7 +51740,9 @@
       "niche": "Virtual Casino",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-luquet4.jpg"
+      "avatar": "assets/avatars/twitch-luquet4.jpg",
+      "name": "LuquEt4",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2035174,
@@ -51739,7 +51752,10 @@
       "niche": "GTA VI",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-recrent.jpg"
+      "avatar": "assets/avatars/twitch-recrent.jpg",
+      "bio": "Стример FPS и BR игр. Амбассадор PARI",
+      "name": "Recrent",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2033308,
@@ -51750,7 +51766,10 @@
       "niche": "Deadlock",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-sinatraa.jpg"
+      "avatar": "assets/avatars/twitch-sinatraa.jpg",
+      "bio": "Business email: sinatraa@evolved.gg",
+      "email": "sinatraa@evolved.gg",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2023145,
@@ -51760,7 +51779,8 @@
       "niche": "Just Chatting",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-robertocein.jpg"
+      "avatar": "assets/avatars/twitch-robertocein.jpg",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2021119,
@@ -51770,7 +51790,10 @@
       "niche": "GTA VI",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-gensyxa.jpg"
+      "avatar": "assets/avatars/twitch-gensyxa.jpg",
+      "bio": "ку! https://clck.ru/3QWBrc",
+      "name": "GENSYXA",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2015254,
@@ -51781,7 +51804,9 @@
       "niche": "Counter-Strike",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-izakooo.jpg"
+      "avatar": "assets/avatars/twitch-izakooo.jpg",
+      "bio": "Oficjalny kanał Piotra 'izak' Skowyrskiego. Streamuje ciekawe mecze CS2 z polskiej i europejskiej sceny Counter-Strike 2.",
+      "updated": "2026-12-07"
     },
     {
       "followers": 2003157,
@@ -51791,7 +51816,9 @@
       "niche": "Just Chatting",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-peereira7.jpg"
+      "avatar": "assets/avatars/twitch-peereira7.jpg",
+      "name": "Peereira7",
+      "updated": "2026-12-07"
     },
     {
       "followers": 1987719,
@@ -56592,12 +56619,13 @@
       "handle": "@natoo",
       "link": "https://www.tiktok.com/@natoo",
       "platform": "TikTok",
-      "followers": 2000000,
-      "likes": 57500000,
+      "followers": 1997410,
+      "likes": 57514702,
       "location": "France",
       "niche": "Entertainment",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-natoo.jpg"
+      "avatar": "assets/avatars/tiktok-natoo.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "sundy jules",
@@ -58003,7 +58031,8 @@
       "followers": 2072130,
       "status": "unverified",
       "niche": "Science",
-      "avatar": "assets/avatars/x-erdayastronaut.jpg"
+      "avatar": "assets/avatars/x-erdayastronaut.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Stephen Curry",
@@ -60456,25 +60485,28 @@
       "niche": "Finance",
       "reels": [
         {
-          "title": "The First Domino *JUST* Fell.",
-          "url": "https://www.youtube.com/watch?v=UCoZt1sCgjA",
-          "thumb": "https://i.ytimg.com/vi/UCoZt1sCgjA/hqdefault.jpg",
-          "views": 135000
+          "title": "Firing the CEO of Nvidia Again | 10Q Scandal",
+          "url": "https://www.youtube.com/watch?v=Zzcr9IICcc0",
+          "views": 156000,
+          "thumb": "https://i.ytimg.com/vi/Zzcr9IICcc0/hq720_custom_3.jpg"
         },
         {
-          "title": "SELL STOCKS NOW or buy",
-          "url": "https://www.youtube.com/watch?v=IlTHGU-zoj8",
-          "thumb": "https://i.ytimg.com/vi/IlTHGU-zoj8/hqdefault.jpg",
-          "views": 103000
+          "title": "The Economy JUST Sh*t its Pants.",
+          "url": "https://www.youtube.com/watch?v=C5YY9jr2gv0",
+          "views": 160000,
+          "thumb": "https://i.ytimg.com/vi/C5YY9jr2gv0/hq720_custom_2.jpg"
         },
         {
-          "title": "Friday's Major Bank Failure was WORSE than Thought.",
-          "url": "https://www.youtube.com/watch?v=nrCgxDSiNLc",
-          "thumb": "https://i.ytimg.com/vi/nrCgxDSiNLc/hqdefault.jpg",
-          "views": 188000
+          "title": "We need to Talk about Tesla (and SpaceX).",
+          "url": "https://www.youtube.com/watch?v=zzBBWzF1LVs",
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/zzBBWzF1LVs/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-meetkevin.jpg"
+      "avatar": "assets/avatars/youtube-meetkevin.jpg",
+      "email": "kevin@reinvestone.com",
+      "last_post": "2026-12-05",
+      "updated": "2026-12-07"
     },
     {
       "name": "GeorgeNotFound",
@@ -61092,7 +61124,8 @@
       "followers": 2010090,
       "status": "unverified",
       "niche": "Technology",
-      "avatar": "assets/avatars/x-anthropicai.jpg"
+      "avatar": "assets/avatars/x-anthropicai.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Google DeepMind",
@@ -63560,24 +63593,26 @@
         {
           "title": "That Time I Went to North Korea as a Tourist (Full Documentary)",
           "url": "https://www.youtube.com/watch?v=Rp2pJ9EfFAU",
-          "thumb": "https://i.ytimg.com/vi/Rp2pJ9EfFAU/hqdefault.jpg",
-          "views": 2300000
+          "views": 2400000,
+          "thumb": "https://i.ytimg.com/vi/Rp2pJ9EfFAU/hq720.jpg"
         },
         {
           "title": "72 Hours Covering the Sudan War (I have no words)",
           "url": "https://www.youtube.com/watch?v=BPHjquSgzMQ",
-          "thumb": "https://i.ytimg.com/vi/BPHjquSgzMQ/hqdefault.jpg",
-          "views": 1400000
+          "views": 1500000,
+          "thumb": "https://i.ytimg.com/vi/BPHjquSgzMQ/hq720.jpg"
         },
         {
           "title": "Walking into Peru's Roughest Neighborhood",
           "url": "https://www.youtube.com/watch?v=LiIraJl0bBU",
-          "thumb": "https://i.ytimg.com/vi/LiIraJl0bBU/hqdefault.jpg",
-          "views": 373000
+          "views": 375000,
+          "thumb": "https://i.ytimg.com/vi/LiIraJl0bBU/hq720.jpg"
         }
       ],
       "last_post": "1mo ago",
-      "avatar": "assets/avatars/youtube-indigotraveller.jpg"
+      "avatar": "assets/avatars/youtube-indigotraveller.jpg",
+      "email": "nick@indigotraveller.org",
+      "updated": "2026-12-07"
     },
     {
       "name": "Eamon & Bec",
@@ -65666,7 +65701,8 @@
       "followers": 2105888,
       "niche": "Football",
       "status": "unverified",
-      "avatar": "assets/avatars/threads-seriea.jpg"
+      "avatar": "assets/avatars/threads-seriea.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Major League Soccer",
@@ -75566,7 +75602,8 @@
       "niche": "Comedy",
       "status": "unverified",
       "bio": "Stand-up comedian, podcaster and actor; host of the Monday Morning Podcast.",
-      "avatar": "assets/avatars/x-billburr.jpg"
+      "avatar": "assets/avatars/x-billburr.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Niall Ferguson",
@@ -77194,7 +77231,13 @@
       "status": "unverified",
       "niche": "Entertainment",
       "location": "United States",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Disney"
+        }
+      ]
     },
     {
       "name": "Luka Modrić",
@@ -77405,13 +77448,14 @@
       "handle": "@ibnhattuta",
       "link": "https://www.tiktok.com/@ibnhattuta",
       "platform": "TikTok",
-      "followers": 2100000,
+      "followers": 2096406,
       "status": "unverified",
-      "likes": 16200000,
+      "likes": 16159085,
       "niche": "Travel",
       "location": "Jordan",
       "bio": "مشرد بدوام كامل منذ 2017 ✈️\nتابعوا قناتي بيوتيوب!",
-      "avatar": "assets/avatars/tiktok-ibnhattuta.jpg"
+      "avatar": "assets/avatars/tiktok-ibnhattuta.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Logan",
@@ -77477,13 +77521,14 @@
       "handle": "@amrelhady_",
       "link": "https://www.tiktok.com/@amrelhady_",
       "platform": "TikTok",
-      "followers": 2100000,
+      "followers": 2100152,
       "status": "unverified",
-      "likes": 51400000,
+      "likes": 51409020,
       "niche": "Food",
       "location": "Egypt",
       "bio": "Mena Visionary creator of the year'25🏆\nMena Food Creator of the Year'22 🥉\nOnly Arab on TikTok Discover Top 50 list 🌍\nBest food content creator in Mena'25🥈",
-      "avatar": "assets/avatars/tiktok-amrelhady_.jpg"
+      "avatar": "assets/avatars/tiktok-amrelhady_.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "The Rapping Chef 🎤👨🏾‍🍳",
@@ -80058,7 +80103,9 @@
       "platform": "Threads",
       "followers": 2029490,
       "status": "unverified",
-      "niche": "Beauty"
+      "niche": "Beauty",
+      "avatar": "assets/avatars/threads-fentybeauty.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "NYX Professional Makeup",
@@ -81119,26 +81166,27 @@
       "views": 248847587,
       "reels": [
         {
-          "title": "It's Getting Hard to Ignore AI",
+          "title": "It's getting hard to ignore AI",
           "url": "https://www.youtube.com/watch?v=cj9MZ3xItao",
-          "thumb": "https://i.ytimg.com/vi/cj9MZ3xItao/hqdefault.jpg",
-          "views": 1700000
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/cj9MZ3xItao/hq720.jpg"
         },
         {
           "title": "How Mods Changed Video Games Forever",
           "url": "https://www.youtube.com/watch?v=vkYu3seV9FI",
-          "thumb": "https://i.ytimg.com/vi/vkYu3seV9FI/hqdefault.jpg",
-          "views": 2300000
+          "views": 2300000,
+          "thumb": "https://i.ytimg.com/vi/vkYu3seV9FI/hq720.jpg"
         },
         {
           "title": "The Best Sports Game Nobody Played",
           "url": "https://www.youtube.com/watch?v=7cMc4M5QJvM",
-          "thumb": "https://i.ytimg.com/vi/7cMc4M5QJvM/hqdefault.jpg",
-          "views": 2100000
+          "views": 2100000,
+          "thumb": "https://i.ytimg.com/vi/7cMc4M5QJvM/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-nakeyjakey.jpg"
+      "last_post": "2026-12-02",
+      "avatar": "assets/avatars/youtube-nakeyjakey.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Raycevick",
@@ -81813,26 +81861,27 @@
       "email": "partnerships@manatalentgroup.com",
       "reels": [
         {
+          "title": "This Is The GAYEST Movie Ever Made...",
+          "url": "https://www.youtube.com/watch?v=LTNRkUK2OLs",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/LTNRkUK2OLs/hq720.jpg"
+        },
+        {
           "title": "Disney's Hexed Is a MESS...",
           "url": "https://www.youtube.com/watch?v=Lpmjjpv84k0",
-          "thumb": "https://i.ytimg.com/vi/Lpmjjpv84k0/hqdefault.jpg",
-          "views": 464000
+          "views": 489000,
+          "thumb": "https://i.ytimg.com/vi/Lpmjjpv84k0/hq720.jpg"
         },
         {
           "title": "Netflix's New Cinderella Movie Is About...What??",
           "url": "https://www.youtube.com/watch?v=KVEOoF8Fth8",
-          "thumb": "https://i.ytimg.com/vi/KVEOoF8Fth8/hqdefault.jpg",
-          "views": 262000
-        },
-        {
-          "title": "Can We Stop Doing This?",
-          "url": "https://www.youtube.com/watch?v=TbV4WwfV_r4",
-          "thumb": "https://i.ytimg.com/vi/TbV4WwfV_r4/hqdefault.jpg",
-          "views": 192000
+          "views": 271000,
+          "thumb": "https://i.ytimg.com/vi/KVEOoF8Fth8/hq720.jpg"
         }
       ],
-      "last_post": "7d ago",
-      "avatar": "assets/avatars/youtube-saberspark.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-saberspark.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "JREG",
@@ -83223,7 +83272,8 @@
       "followers": 2009651,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-davidguetta.jpg"
+      "avatar": "assets/avatars/threads-davidguetta.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Zedd",
@@ -84495,24 +84545,25 @@
         {
           "title": "British Man Tries Every American Costco Snack",
           "url": "https://www.youtube.com/watch?v=LBVMfOmJGi0",
-          "thumb": "https://i.ytimg.com/vi/LBVMfOmJGi0/hqdefault.jpg",
-          "views": 312000
+          "views": 313000,
+          "thumb": "https://i.ytimg.com/vi/LBVMfOmJGi0/hq720.jpg"
         },
         {
           "title": "British Men Try Banned American Snacks",
           "url": "https://www.youtube.com/watch?v=4PitxJ31uug",
-          "thumb": "https://i.ytimg.com/vi/4PitxJ31uug/hqdefault.jpg",
-          "views": 416000
+          "views": 417000,
+          "thumb": "https://i.ytimg.com/vi/4PitxJ31uug/hq720.jpg"
         },
         {
           "title": "British Man Tries Irish Snacks (Ft. JackSepticEye)",
           "url": "https://www.youtube.com/watch?v=juf5SH3STlo",
-          "thumb": "https://i.ytimg.com/vi/juf5SH3STlo/hqdefault.jpg",
-          "views": 609000
+          "views": 609000,
+          "thumb": "https://i.ytimg.com/vi/juf5SH3STlo/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-jamesmarriott.jpg"
+      "avatar": "assets/avatars/youtube-jamesmarriott.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Adam Something",
@@ -85012,24 +85063,25 @@
         {
           "title": "Every Smash Bros Stage Ranked",
           "url": "https://www.youtube.com/watch?v=oWNXRLV_HQs",
-          "thumb": "https://i.ytimg.com/vi/oWNXRLV_HQs/hqdefault.jpg",
-          "views": 177000
+          "views": 411000,
+          "thumb": "https://i.ytimg.com/vi/oWNXRLV_HQs/hqdefault.jpg"
         },
         {
           "title": "Ranking the 23rd Episode of Various TV Shows",
           "url": "https://www.youtube.com/watch?v=mdGuDvg5eqY",
-          "thumb": "https://i.ytimg.com/vi/mdGuDvg5eqY/hqdefault.jpg",
-          "views": 687000
+          "views": 712000,
+          "thumb": "https://i.ytimg.com/vi/mdGuDvg5eqY/hqdefault.jpg"
         },
         {
           "title": "Ocarina of Time Remake - Is It Good or Nah?",
           "url": "https://www.youtube.com/watch?v=__G2WQwAy68",
-          "thumb": "https://i.ytimg.com/vi/__G2WQwAy68/hqdefault.jpg",
-          "views": 430000
+          "views": 434000,
+          "thumb": "https://i.ytimg.com/vi/__G2WQwAy68/hqdefault.jpg"
         }
       ],
-      "last_post": "11h ago",
-      "avatar": "assets/avatars/youtube-schaffrillasproductions.jpg"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-schaffrillasproductions.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Atrocity Guide",
@@ -87411,12 +87463,13 @@
       "handle": "@markwiens",
       "link": "https://www.tiktok.com/@markwiens",
       "platform": "TikTok",
-      "followers": 2100000,
+      "followers": 2075984,
       "niche": "Travel",
       "status": "unverified",
-      "likes": 25300000,
+      "likes": 25340556,
       "bio": "Mark Wiens Official - Travel for Food!",
-      "avatar": "assets/avatars/tiktok-markwiens.jpg"
+      "avatar": "assets/avatars/tiktok-markwiens.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Bryce Hall",
@@ -87960,24 +88013,25 @@
         {
           "title": "Focker In-Law - Movie Review",
           "url": "https://www.youtube.com/watch?v=7FYZXSZoVAU",
-          "thumb": "https://i.ytimg.com/vi/7FYZXSZoVAU/hqdefault.jpg",
-          "views": 125000
+          "views": 131000,
+          "thumb": "https://i.ytimg.com/vi/7FYZXSZoVAU/hq720.jpg"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth - Movie Review",
           "url": "https://www.youtube.com/watch?v=Hz6byObooEE",
-          "thumb": "https://i.ytimg.com/vi/Hz6byObooEE/hqdefault.jpg",
-          "views": 315000
+          "views": 319000,
+          "thumb": "https://i.ytimg.com/vi/Hz6byObooEE/hq720.jpg"
         },
         {
           "title": "Godzilla Minus Zero - Movie Review",
           "url": "https://www.youtube.com/watch?v=dFcJiOM-z9s",
-          "thumb": "https://i.ytimg.com/vi/dFcJiOM-z9s/hqdefault.jpg",
-          "views": 601000
+          "views": 602000,
+          "thumb": "https://i.ytimg.com/vi/dFcJiOM-z9s/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-chrisstuckmann.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-chrisstuckmann.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Knowing Better",
@@ -88537,7 +88591,8 @@
       "name": "James Gunn",
       "niche": "Filmmaking",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-edgarwright.jpg",
@@ -90991,24 +91046,25 @@
         {
           "title": "Wii U: Trilogy of a Tragedy (Complete Series) - Scott The Woz",
           "url": "https://www.youtube.com/watch?v=4GQnfDEsvqA",
-          "thumb": "https://i.ytimg.com/vi/4GQnfDEsvqA/hqdefault.jpg",
-          "views": 569000
+          "views": 579000,
+          "thumb": "https://i.ytimg.com/vi/4GQnfDEsvqA/hq720.jpg"
         },
         {
           "title": "Modern Retro Gaming - Scott The Woz",
           "url": "https://www.youtube.com/watch?v=beY6AsIg6SI",
-          "thumb": "https://i.ytimg.com/vi/beY6AsIg6SI/hqdefault.jpg",
-          "views": 2600000
+          "views": 2700000,
+          "thumb": "https://i.ytimg.com/vi/beY6AsIg6SI/hq720.jpg"
         },
         {
           "title": "The Golden Age of Mobile Gaming - Scott The Woz",
           "url": "https://www.youtube.com/watch?v=SHWFnO7xR_E",
-          "thumb": "https://i.ytimg.com/vi/SHWFnO7xR_E/hqdefault.jpg",
-          "views": 2300000
+          "views": 2300000,
+          "thumb": "https://i.ytimg.com/vi/SHWFnO7xR_E/hq720.jpg"
         }
       ],
-      "last_post": "3w ago",
-      "avatar": "assets/avatars/youtube-scottthewoz.jpg"
+      "last_post": "2026-11-09",
+      "avatar": "assets/avatars/youtube-scottthewoz.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Ryan George",
@@ -94337,12 +94393,13 @@
       "handle": "@yestheory",
       "link": "https://www.tiktok.com/@yestheory",
       "platform": "TikTok",
-      "followers": 2100000,
+      "followers": 2057232,
       "niche": "Travel",
       "status": "unverified",
-      "likes": 37100000,
+      "likes": 37064747,
       "bio": "We believe the best things in life exist \noutside your comfort zone ⚡️",
-      "avatar": "assets/avatars/tiktok-yestheory.jpg"
+      "avatar": "assets/avatars/tiktok-yestheory.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Erin Sullivan",
@@ -95539,24 +95596,25 @@
         {
           "title": "The Legend of Zelda Ocarina of Time Remake - PBG",
           "url": "https://www.youtube.com/watch?v=6XU1dv1Adq4",
-          "thumb": "https://i.ytimg.com/vi/6XU1dv1Adq4/hqdefault.jpg",
-          "views": 529000
+          "views": 540000,
+          "thumb": "https://i.ytimg.com/vi/6XU1dv1Adq4/hq720.jpg"
         },
         {
           "title": "Gambling in Non-Gambling Games - PBG",
           "url": "https://www.youtube.com/watch?v=ePvpV7Tuj3E",
-          "thumb": "https://i.ytimg.com/vi/ePvpV7Tuj3E/hqdefault.jpg",
-          "views": 283000
+          "views": 284000,
+          "thumb": "https://i.ytimg.com/vi/ePvpV7Tuj3E/hq720.jpg"
         },
         {
           "title": "Tomodachi Life Living the Dream - PBG",
           "url": "https://www.youtube.com/watch?v=4xWJhdvmaWY",
-          "thumb": "https://i.ytimg.com/vi/4xWJhdvmaWY/hqdefault.jpg",
-          "views": 282000
+          "views": 283000,
+          "thumb": "https://i.ytimg.com/vi/4xWJhdvmaWY/hq720.jpg"
         }
       ],
-      "last_post": "13d ago",
-      "avatar": "assets/avatars/youtube-peanutbuttergamer.jpg"
+      "last_post": "2026-11-23",
+      "avatar": "assets/avatars/youtube-peanutbuttergamer.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Caddicarus",
@@ -96440,7 +96498,13 @@
         }
       ],
       "avatar": "assets/avatars/x-disney.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Disney"
+        }
+      ]
     },
     {
       "name": "Pixar",
@@ -98680,7 +98744,13 @@
       "niche": "Entertainment",
       "bio": "Make the holidays magic ✨",
       "avatar": "assets/avatars/tiktok-disney.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Disney"
+        }
+      ]
     },
     {
       "name": "Laufey",
@@ -98897,11 +98967,12 @@
       "handle": "@wallows",
       "link": "https://www.tiktok.com/@wallows",
       "platform": "TikTok",
-      "followers": 2100000,
+      "followers": 2072306,
       "status": "unverified",
-      "likes": 29600000,
+      "likes": 29605938,
       "niche": "Music",
-      "avatar": "assets/avatars/tiktok-wallows.jpg"
+      "avatar": "assets/avatars/tiktok-wallows.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Hey Nadine",
@@ -99394,26 +99465,28 @@
       "views": 677673283,
       "reels": [
         {
-          "title": "Pro Race Driver Reacts to GTA 6 Street Racing | Ben Collins",
+          "title": "The REAL Stig Reacts to GTA 6 Street Racing | Ben Collins",
           "url": "https://www.youtube.com/watch?v=6Y2wgYmQyXw",
-          "thumb": "https://i.ytimg.com/vi/6Y2wgYmQyXw/hqdefault.jpg",
-          "views": 18000
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/6Y2wgYmQyXw/hq720_custom_2.jpg"
         },
         {
           "title": "Real Surgeon Reacts to GTA VI Injuries | Experts React",
           "url": "https://www.youtube.com/watch?v=ktIUEL_acX4",
-          "thumb": "https://i.ytimg.com/vi/ktIUEL_acX4/hqdefault.jpg",
-          "views": 50000
+          "views": 60000,
+          "thumb": "https://i.ytimg.com/vi/ktIUEL_acX4/hq720.jpg"
         },
         {
           "title": "Former Bank Robber Reacts to GTA VI Heists | Experts React",
           "url": "https://www.youtube.com/watch?v=GZdcA_Pig1s",
-          "thumb": "https://i.ytimg.com/vi/GZdcA_Pig1s/hqdefault.jpg",
-          "views": 19000
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/GZdcA_Pig1s/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-gamology.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-gamology.jpg",
+      "email": "partnerships@wearebluefoxes.com",
+      "updated": "2026-12-07"
     },
     {
       "name": "thegameawards",
@@ -100066,7 +100139,13 @@
         }
       ],
       "avatar": "assets/avatars/x-billboard.jpg",
-      "updated": "2026-12-05"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Billboard"
+        }
+      ]
     },
     {
       "name": "MLB",
@@ -100463,7 +100542,7 @@
           "handle": "@Queen"
         }
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-07"
     },
     {
       "name": "U2",
@@ -104858,7 +104937,13 @@
         }
       ],
       "avatar": "assets/avatars/x-nascar.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NASCAR"
+        }
+      ]
     },
     {
       "name": "ATP Tour",
@@ -106876,12 +106961,13 @@
       "handle": "@airrack",
       "link": "https://www.tiktok.com/@airrack",
       "platform": "TikTok",
-      "followers": 2100000,
-      "likes": 49200000,
+      "followers": 2111414,
+      "likes": 48343840,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "YouTuber but TikTok is my main side hustle",
-      "avatar": "assets/avatars/tiktok-airrack.jpg"
+      "avatar": "assets/avatars/tiktok-airrack.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Blippi",
@@ -108161,7 +108247,9 @@
           "views": 4615,
           "thumb": "assets/reelthumbs/x-natgeotv-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-natgeotv.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Instagram",
@@ -108260,7 +108348,8 @@
           "views": 193332
         }
       ],
-      "avatar": "assets/avatars/x-pinterest.jpg"
+      "avatar": "assets/avatars/x-pinterest.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "LinkedIn",

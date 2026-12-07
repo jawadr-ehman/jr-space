@@ -1326,24 +1326,25 @@
         {
           "title": "Fallout 76: World Pets – Launch Trailer",
           "url": "https://www.youtube.com/watch?v=7GaEozv8BA4",
-          "thumb": "https://i.ytimg.com/vi/7GaEozv8BA4/hqdefault.jpg",
-          "views": 11000
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/7GaEozv8BA4/hq720.jpg"
         },
         {
           "title": "DOOM: The Dark Ages | Revelations - Slaughter Mode Official Trailer | Available November 16",
           "url": "https://www.youtube.com/watch?v=GCehmwCXurI",
-          "thumb": "https://i.ytimg.com/vi/GCehmwCXurI/hqdefault.jpg",
-          "views": 525000
+          "views": 527000,
+          "thumb": "https://i.ytimg.com/vi/GCehmwCXurI/hq720.jpg"
         },
         {
           "title": "The Elder Scrolls VI: Official Name Reveal",
           "url": "https://www.youtube.com/watch?v=mFu8t9735IY",
-          "thumb": "https://i.ytimg.com/vi/mFu8t9735IY/hqdefault.jpg",
-          "views": 2300000
+          "views": 2300000,
+          "thumb": "https://i.ytimg.com/vi/mFu8t9735IY/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-bethesda.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-bethesda.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "NASA",
@@ -2600,7 +2601,7 @@
           "handle": "@AnimalPlanet"
         }
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "name": "Food Network",
@@ -2667,7 +2668,13 @@
         }
       ],
       "avatar": "assets/avatars/x-bravotv.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Bravo"
+        }
+      ]
     },
     {
       "name": "VH1",
@@ -6064,7 +6071,13 @@
       "status": "unverified",
       "bio": "KYLE LARSON IS A THREE-TIME CUP SERIES CHAMPION!",
       "avatar": "assets/avatars/tiktok-nascar.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NASCAR"
+        }
+      ]
     },
     {
       "name": "ICC",
@@ -6103,12 +6116,13 @@
       "handle": "@ubisoft",
       "link": "https://www.tiktok.com/@ubisoft",
       "platform": "TikTok",
-      "followers": 2100000,
-      "likes": 31300000,
+      "followers": 2061026,
+      "likes": 31315662,
       "niche": "Tech",
       "status": "unverified",
       "bio": "The official Ubisoft TikTok account.",
-      "avatar": "assets/avatars/tiktok-ubisoft.jpg"
+      "avatar": "assets/avatars/tiktok-ubisoft.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Amazon",
@@ -8247,7 +8261,13 @@
         }
       ],
       "avatar": "assets/avatars/x-vevo.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Vevo"
+        }
+      ]
     },
     {
       "name": "BET",
@@ -8438,7 +8458,9 @@
           "views": 5136,
           "thumb": "assets/reelthumbs/x-soundcloud-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-soundcloud.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "bandcamp",
@@ -9178,7 +9200,8 @@
       "followers": 2107442,
       "status": "unverified",
       "niche": "Basketball",
-      "avatar": "assets/avatars/threads-kyrieirving.jpg"
+      "avatar": "assets/avatars/threads-kyrieirving.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Marc Márquez",
@@ -10082,23 +10105,35 @@
         {
           "title": "Do NASCAR Drivers REALLY Know Their Competition?",
           "url": "https://www.youtube.com/watch?v=F5PBNNSkXVY",
-          "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/hqdefault.jpg",
-          "views": 80000
+          "views": 82000,
+          "thumb": "https://i.ytimg.com/vi/F5PBNNSkXVY/hq720.jpg"
         },
         {
           "title": "What it Took to Become a NASCAR Driver",
           "url": "https://www.youtube.com/watch?v=r1YCZffxasA",
-          "thumb": "https://i.ytimg.com/vi/r1YCZffxasA/hqdefault.jpg",
-          "views": 57000
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/r1YCZffxasA/hq720.jpg"
         },
         {
           "title": "NASCAR Champion Puts 5 Iconic Fords to the Test",
           "url": "https://www.youtube.com/watch?v=h4xwiCPufq4",
-          "thumb": "https://i.ytimg.com/vi/h4xwiCPufq4/hqdefault.jpg"
+          "views": 197000,
+          "thumb": "https://i.ytimg.com/vi/h4xwiCPufq4/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-nascar.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-nascar.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@nascar"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@nascar"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "NTT INDYCAR SERIES",
@@ -10257,22 +10292,27 @@
       "views": 1264474431,
       "reels": [
         {
-          "title": "HSBC SVNS Cape Town 2026 | Day One | Men's Daily Highlights",
-          "url": "https://www.youtube.com/watch?v=2CPavYvhXq8",
-          "thumb": "https://i.ytimg.com/vi/2CPavYvhXq8/hqdefault.jpg"
+          "title": "A THRILLING FINALE 🤩 | HSBC SVNS Cape Town Day Two | Daily Highlights",
+          "url": "https://www.youtube.com/watch?v=AeVooWeY9Xg",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/AeVooWeY9Xg/hq720_custom_2.jpg"
         },
         {
-          "title": "Winner Takes ALL 🔥 | Fiji v USA | HSBC SVNS Cape Town | Men's Highlights",
-          "url": "https://www.youtube.com/watch?v=_CScCEXt6L4",
-          "thumb": "https://i.ytimg.com/vi/_CScCEXt6L4/hqdefault.jpg"
+          "title": "GREATNESS Awaits 🔮 | Argentina v South Africa | HSBC SVNS Cape Town Final | Match Highlights",
+          "url": "https://www.youtube.com/watch?v=ZhFUEh32RFY",
+          "views": 7300,
+          "thumb": "https://i.ytimg.com/vi/ZhFUEh32RFY/hq720.jpg"
         },
         {
-          "title": "EPIC Defence 💪 | France v New Zealand | HSBC SVNS Cape Town | Men's Highlights",
-          "url": "https://www.youtube.com/watch?v=HWpoLpFay_o",
-          "thumb": "https://i.ytimg.com/vi/HWpoLpFay_o/hqdefault.jpg"
+          "title": "BATTLE for Third 💪 | France vs Fiji | HSBC SVNS Cape Town | Third-Place Play-Off | Match Highlights",
+          "url": "https://www.youtube.com/watch?v=SJ2ceTbvwqY",
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/SJ2ceTbvwqY/hq720.jpg"
         }
       ],
-      "avatar": "assets/avatars/youtube-worldrugby.jpg"
+      "avatar": "assets/avatars/youtube-worldrugby.jpg",
+      "last_post": "2026-12-06",
+      "updated": "2026-12-07"
     },
     {
       "name": "All Blacks",
@@ -10809,24 +10849,25 @@
         {
           "title": "Finding Treasure in Ancient Egypt 🐪 | Lost Treasures of Egypt Full Episode | Nat Geo Kids",
           "url": "https://www.youtube.com/watch?v=0QZpUKDAWYM",
-          "thumb": "https://i.ytimg.com/vi/0QZpUKDAWYM/hqdefault.jpg",
-          "views": 92
+          "views": 1000,
+          "thumb": "https://i.ytimg.com/vi/0QZpUKDAWYM/hq720.jpg"
         },
         {
           "title": "Nature's Ultimate Hide & Seek Masters! 🦎 Can You Spot Them All? | Nat Geo Kids",
           "url": "https://www.youtube.com/watch?v=oOLDIXq5n7k",
-          "thumb": "https://i.ytimg.com/vi/oOLDIXq5n7k/hqdefault.jpg",
-          "views": 1700
+          "views": 2200,
+          "thumb": "https://i.ytimg.com/vi/oOLDIXq5n7k/hq720.jpg"
         },
         {
           "title": "Every Whoa Factor Episode 🦁🐘🦓 | Fun Animal Facts Compilation | Nat Geo Kids",
           "url": "https://www.youtube.com/watch?v=WY-Ozrq29VY",
-          "thumb": "https://i.ytimg.com/vi/WY-Ozrq29VY/hqdefault.jpg",
-          "views": 4800
+          "views": 6100,
+          "thumb": "https://i.ytimg.com/vi/WY-Ozrq29VY/hq720.jpg"
         }
       ],
-      "last_post": "49 min ago",
-      "avatar": "assets/avatars/youtube-natgeokids.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-natgeokids.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Animal Planet",
@@ -11677,7 +11718,7 @@
           "handle": "@VICE"
         }
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "name": "NTT INDYCAR SERIES",
@@ -12703,7 +12744,8 @@
       "followers": 2043123,
       "status": "unverified",
       "niche": "Tennis",
-      "avatar": "assets/avatars/threads-rogerfederer.jpg"
+      "avatar": "assets/avatars/threads-rogerfederer.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Aryna Sabalenka",
@@ -13135,11 +13177,12 @@
       "handle": "@burberry",
       "link": "https://www.tiktok.com/@burberry",
       "platform": "TikTok",
-      "followers": 5200000,
-      "likes": 57000000,
+      "followers": 5224822,
+      "likes": 56971085,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/tiktok-burberry.jpg"
+      "avatar": "assets/avatars/tiktok-burberry.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Ralph Lauren",
@@ -13170,11 +13213,13 @@
       "handle": "@calvinklein",
       "link": "https://www.tiktok.com/@calvinklein",
       "platform": "TikTok",
-      "followers": 6100000,
-      "likes": 235100000,
+      "followers": 6117993,
+      "likes": 235148625,
       "status": "unverified",
       "niche": "Fashion",
-      "bio": "Do you have your Calvins on?"
+      "bio": "Do you have your Calvins on?",
+      "avatar": "assets/avatars/tiktok-calvinklein.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Gap",
@@ -13192,23 +13237,26 @@
       "handle": "@anitta",
       "link": "https://www.tiktok.com/@anitta",
       "platform": "TikTok",
-      "followers": 24800000,
-      "likes": 293800000,
+      "followers": 24837173,
+      "likes": 293830108,
       "status": "unverified",
       "niche": "Music",
       "bio": "Brazilian singer",
-      "avatar": "assets/avatars/tiktok-anitta.jpg"
+      "avatar": "assets/avatars/tiktok-anitta.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "YouTube",
       "handle": "@youtube",
       "link": "https://www.tiktok.com/@youtube",
       "platform": "TikTok",
-      "followers": 4900000,
-      "likes": 19000000,
+      "followers": 4883519,
+      "likes": 19043738,
       "status": "unverified",
       "niche": "Entertainment",
-      "bio": "YouTube Recap 2026 is here ✨"
+      "bio": "YouTube Recap 2026 is here ✨",
+      "avatar": "assets/avatars/tiktok-youtube.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "GQ",
@@ -13238,22 +13286,25 @@
       "handle": "@balenciaga",
       "link": "https://www.tiktok.com/@balenciaga",
       "platform": "TikTok",
-      "followers": 4900000,
-      "likes": 32800000,
+      "followers": 4940635,
+      "likes": 32754703,
       "status": "unverified",
-      "niche": "Fashion"
+      "niche": "Fashion",
+      "avatar": "assets/avatars/tiktok-balenciaga.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Fashion Nova",
       "handle": "@fashionnova",
       "link": "https://www.tiktok.com/@fashionnova",
       "platform": "TikTok",
-      "followers": 5000000,
-      "likes": 40900000,
+      "followers": 5011874,
+      "likes": 40900903,
       "status": "unverified",
       "niche": "Fashion",
       "bio": "✈️1-Day Shipping\n📸Get featured by tagging @FashionNova\nShop our sale ⤵️",
-      "avatar": "assets/avatars/tiktok-fashionnova.jpg"
+      "avatar": "assets/avatars/tiktok-fashionnova.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "lululemon",
@@ -13307,11 +13358,13 @@
       "handle": "@asos",
       "link": "https://www.tiktok.com/@asos",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 25600000,
+      "followers": 2299797,
+      "likes": 25569817,
       "status": "unverified",
       "niche": "Fashion",
-      "bio": "STYLE YOUR MOMENT"
+      "bio": "STYLE YOUR MOMENT",
+      "avatar": "assets/avatars/tiktok-asos.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "footlocker",
@@ -13330,35 +13383,38 @@
       "handle": "@porsche",
       "link": "https://www.tiktok.com/@porsche",
       "platform": "TikTok",
-      "followers": 5500000,
-      "likes": 64300000,
+      "followers": 5487034,
+      "likes": 64290111,
       "status": "unverified",
       "bio": "Jump in. We're going scrolling.",
-      "avatar": "assets/avatars/tiktok-porsche.jpg"
+      "avatar": "assets/avatars/tiktok-porsche.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Roland-Garros",
       "handle": "@rolandgarros",
       "link": "https://www.tiktok.com/@rolandgarros",
       "platform": "TikTok",
-      "followers": 5100000,
-      "likes": 149300000,
+      "followers": 5094233,
+      "likes": 149295324,
       "status": "unverified",
       "niche": "Sports",
       "bio": "Official account of Roland-Garros 🎾\n#RolandGarros",
-      "avatar": "assets/avatars/tiktok-rolandgarros.jpg"
+      "avatar": "assets/avatars/tiktok-rolandgarros.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "The New York Times",
       "handle": "@nytimes",
       "link": "https://www.tiktok.com/@nytimes",
       "platform": "TikTok",
-      "followers": 4000000,
-      "likes": 146300000,
+      "followers": 4022735,
+      "likes": 146208903,
       "status": "unverified",
       "niche": "Business",
       "bio": "We seek the truth and help people understand the world. Not a subscriber? Your first month is now free in our app.",
-      "avatar": "assets/avatars/tiktok-nytimes.jpg"
+      "avatar": "assets/avatars/tiktok-nytimes.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Cosmopolitan",
@@ -13376,12 +13432,13 @@
       "handle": "@vanityfair",
       "link": "https://www.tiktok.com/@vanityfair",
       "platform": "TikTok",
-      "followers": 2700000,
-      "likes": 307800000,
+      "followers": 2715470,
+      "likes": 307785014,
       "status": "unverified",
       "niche": "Entertainment",
       "bio": "The official TikTok of Vanity Fair",
-      "avatar": "assets/avatars/tiktok-vanityfair.jpg"
+      "avatar": "assets/avatars/tiktok-vanityfair.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Givenchy",
@@ -13411,48 +13468,52 @@
       "handle": "@liverpoolfc",
       "link": "https://www.tiktok.com/@liverpoolfc",
       "platform": "TikTok",
-      "followers": 30800000,
-      "likes": 1100000000,
+      "followers": 30776488,
+      "likes": 1077623693,
       "status": "unverified",
       "niche": "Sports",
       "bio": "Our 26/27 adidas home kit is now available. 😮‍💨",
-      "avatar": "assets/avatars/tiktok-liverpoolfc.jpg"
+      "avatar": "assets/avatars/tiktok-liverpoolfc.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Chelsea FC",
       "handle": "@chelseafc",
       "link": "https://www.tiktok.com/@chelseafc",
       "platform": "TikTok",
-      "followers": 23600000,
-      "likes": 686100000,
+      "followers": 23638155,
+      "likes": 686294341,
       "status": "unverified",
       "niche": "Sports",
       "bio": "World Champions. 🏆",
-      "avatar": "assets/avatars/tiktok-chelseafc.jpg"
+      "avatar": "assets/avatars/tiktok-chelseafc.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "arsenal",
       "handle": "@arsenal",
       "link": "https://www.tiktok.com/@arsenal",
       "platform": "TikTok",
-      "followers": 14300000,
-      "likes": 349800000,
+      "followers": 14312613,
+      "likes": 349798617,
       "status": "unverified",
       "niche": "Sports",
       "bio": "Official Arsenal TikTok account 🔴⚪️\n@Arsenal Women",
-      "avatar": "assets/avatars/tiktok-arsenal.jpg"
+      "avatar": "assets/avatars/tiktok-arsenal.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Manchester City",
       "handle": "@mancity",
       "link": "https://www.tiktok.com/@mancity",
       "platform": "TikTok",
-      "followers": 38400000,
-      "likes": 1300000000,
+      "followers": 38433890,
+      "likes": 1295140593,
       "status": "unverified",
       "niche": "Sports",
       "bio": "🩵",
-      "avatar": "assets/avatars/tiktok-mancity.jpg"
+      "avatar": "assets/avatars/tiktok-mancity.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "PlayOverwatch",
@@ -13467,26 +13528,33 @@
       "views": 971865266,
       "reels": [
         {
-          "title": "Hudson | Hero Gameplay Trailer | Overwatch",
+          "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
           "url": "https://www.youtube.com/watch?v=XfKANGcZTtw",
-          "thumb": "https://i.ytimg.com/vi/XfKANGcZTtw/hqdefault.jpg",
-          "views": 1300000
+          "views": 1400000,
+          "thumb": "https://i.ytimg.com/vi/XfKANGcZTtw/hq720_custom_1.jpg"
         },
         {
           "title": "No Easy Answers Story Time with Liam O'Brien | Overwatch",
           "url": "https://www.youtube.com/watch?v=QxnFN6i5Icw",
-          "thumb": "https://i.ytimg.com/vi/QxnFN6i5Icw/hqdefault.jpg",
-          "views": 359000
+          "views": 362000,
+          "thumb": "https://i.ytimg.com/vi/QxnFN6i5Icw/hq720.jpg"
         },
         {
           "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
           "url": "https://www.youtube.com/watch?v=hFZrXAc_dJA",
-          "thumb": "https://i.ytimg.com/vi/hFZrXAc_dJA/hqdefault.jpg",
-          "views": 2200000
+          "views": 2200000,
+          "thumb": "https://i.ytimg.com/vi/hFZrXAc_dJA/hq720_custom_2.jpg"
         }
       ],
-      "last_post": "15h ago",
-      "avatar": "assets/avatars/youtube-playoverwatch.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-playoverwatch.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@PlayOverwatch"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "Apex Legends",
@@ -13503,23 +13571,25 @@
         {
           "title": "Apex Legends: Winter Express Event Trailer",
           "url": "https://www.youtube.com/watch?v=FwENwfWcjFc",
-          "thumb": "https://i.ytimg.com/vi/FwENwfWcjFc/hqdefault.jpg",
-          "views": 163000
+          "views": 166000,
+          "thumb": "https://i.ytimg.com/vi/FwENwfWcjFc/hq720.jpg"
         },
         {
           "title": "Apex Legends | Godzilla Event",
           "url": "https://www.youtube.com/watch?v=Wb3rurFvECU",
-          "thumb": "https://i.ytimg.com/vi/Wb3rurFvECU/hqdefault.jpg"
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/Wb3rurFvECU/hq720.jpg"
         },
         {
           "title": "Apex Legends: Cipher Gameplay Trailer",
           "url": "https://www.youtube.com/watch?v=yQ9LVy4DR9U",
-          "thumb": "https://i.ytimg.com/vi/yQ9LVy4DR9U/hqdefault.jpg",
-          "views": 1000000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/yQ9LVy4DR9U/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-playapex.jpg"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-playapex.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Bravo",
@@ -13536,24 +13606,31 @@
         {
           "title": "Whitner Blames Salley Carson For His Canceled Date With Allie | Southern Charm (S12 E4) | Bravo",
           "url": "https://www.youtube.com/watch?v=ivUbnQ_VK7A",
-          "thumb": "https://i.ytimg.com/vi/ivUbnQ_VK7A/hqdefault.jpg",
-          "views": 12000
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/ivUbnQ_VK7A/hq720.jpg"
         },
         {
           "title": "SNEAK PEEK: Molly O'Connell & Allie Newman Talk Bad Taste In Men | Southern Charm (S12 E5) | Bravo",
           "url": "https://www.youtube.com/watch?v=zGGCP2sQxoA",
-          "thumb": "https://i.ytimg.com/vi/zGGCP2sQxoA/hqdefault.jpg",
-          "views": 43000
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/zGGCP2sQxoA/hq720.jpg"
         },
         {
           "title": "Josh Marsalis Wants Gabby Hernandez Huffman To Leave | Small Town Trouble: Texas (S1 E3) | Bravo",
           "url": "https://www.youtube.com/watch?v=9y8jIILrvKE",
-          "thumb": "https://i.ytimg.com/vi/9y8jIILrvKE/hqdefault.jpg",
-          "views": 5000
+          "views": 5100,
+          "thumb": "https://i.ytimg.com/vi/9y8jIILrvKE/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-bravo.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-bravo.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@BravoTV"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "E! News",
@@ -13568,26 +13645,27 @@
       "views": 2148054890,
       "reels": [
         {
-          "title": "Meghan McCain Apologizes to Savannah Guthrie for “Cruel” Thanksgiving Day Parade Comments",
-          "url": "https://www.youtube.com/watch?v=BaDmI6kGjb8",
-          "thumb": "https://i.ytimg.com/vi/BaDmI6kGjb8/hqdefault.jpg",
-          "views": 577
+          "title": "Tom Brady Has Cheeky Response After Getting Roasted Live on Air for Viral Moaning Clip",
+          "url": "https://www.youtube.com/watch?v=Tk04awdMA1o",
+          "views": 29,
+          "thumb": "https://i.ytimg.com/vi/Tk04awdMA1o/hq720.jpg"
         },
         {
-          "title": "Tom Brady Celebrates His and Gisele Bündchen’s Daughter Vivian’s 14th Birthday With Rare Photos",
-          "url": "https://www.youtube.com/watch?v=HmCwTmjVwXk",
-          "thumb": "https://i.ytimg.com/vi/HmCwTmjVwXk/hqdefault.jpg",
-          "views": 9500
+          "title": "McKenna Grace, 20, Was Told She Was “Too Old” to Play Daphne in Netflix’s ‘Scooby-Doo’ Live Action",
+          "url": "https://www.youtube.com/watch?v=Q1cPritrdvM",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/Q1cPritrdvM/hq720.jpg"
         },
         {
-          "title": "‘Chicago Med’ Star Marlyne Barrett Dead at 48",
-          "url": "https://www.youtube.com/watch?v=WtJF0Z4WRcA",
-          "thumb": "https://i.ytimg.com/vi/WtJF0Z4WRcA/hqdefault.jpg",
-          "views": 184000
+          "title": "Lewis Hamilton Proves His Bond With Kim Kardashian’s Kids Is Off to the Races at F1 Grand Prix",
+          "url": "https://www.youtube.com/watch?v=AXljM9bTRQA",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/AXljM9bTRQA/hq720.jpg"
         }
       ],
-      "last_post": "30 min ago",
-      "avatar": "assets/avatars/youtube-enews.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-enews.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "TheEllenShow",
@@ -13604,24 +13682,25 @@
         {
           "title": "Reese Witherspoon Reveals What Kind of Mom She Is",
           "url": "https://www.youtube.com/watch?v=otqfDWXjCNg",
-          "thumb": "https://i.ytimg.com/vi/otqfDWXjCNg/hqdefault.jpg",
-          "views": 10000
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/otqfDWXjCNg/hq720.jpg"
         },
         {
           "title": "Amy Poehler and Tina Fey Making Best Friendship Look Effortless",
           "url": "https://www.youtube.com/watch?v=s-qIFjmEUzk",
-          "thumb": "https://i.ytimg.com/vi/s-qIFjmEUzk/hqdefault.jpg",
-          "views": 8700
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/s-qIFjmEUzk/hq720.jpg"
         },
         {
           "title": "Martin Lawrence on Going from Raunchy Stand-Up to G-Rated Movies",
           "url": "https://www.youtube.com/watch?v=-XOgyonJwtQ",
-          "thumb": "https://i.ytimg.com/vi/-XOgyonJwtQ/hqdefault.jpg",
-          "views": 30000
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/-XOgyonJwtQ/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-theellenshow.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-theellenshow.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Jimmy Fallon",
@@ -13768,23 +13847,31 @@
         {
           "title": "BOYNEXTDOOR Plays What Would you Queue? | Billboard",
           "url": "https://www.youtube.com/watch?v=GlDtKgOiy2I",
-          "thumb": "https://i.ytimg.com/vi/GlDtKgOiy2I/hqdefault.jpg",
-          "views": 10000
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/GlDtKgOiy2I/hq720.jpg"
         },
         {
-          "title": "Jennifer Lopez Breaks Down Her Biggest Hits | Billboard Chart History",
+          "title": "Jennifer Lopez Reflects on Her Chart Legacy & Collaborations | Billboard Chart History",
           "url": "https://www.youtube.com/watch?v=X6Y7nQZf4eo",
-          "thumb": "https://i.ytimg.com/vi/X6Y7nQZf4eo/hqdefault.jpg"
+          "views": 94000,
+          "thumb": "https://i.ytimg.com/vi/X6Y7nQZf4eo/hq720_custom_2.jpg"
         },
         {
           "title": "Hans Zimmer Explains Why Generative AI Music “Isn’t Very Good” | On The Record",
           "url": "https://www.youtube.com/watch?v=TP3eT7_Y1CA",
-          "thumb": "https://i.ytimg.com/vi/TP3eT7_Y1CA/hqdefault.jpg",
-          "views": 41000
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/TP3eT7_Y1CA/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-billboard.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-billboard.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@billboard"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "Rolling Stone",
@@ -13898,24 +13985,25 @@
         {
           "title": "Will Trent | Premieres Jan 5 on ABC. Stream on Hulu",
           "url": "https://www.youtube.com/watch?v=Zs9Eh8jJMZM",
-          "thumb": "https://i.ytimg.com/vi/Zs9Eh8jJMZM/hqdefault.jpg",
-          "views": 31000
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/Zs9Eh8jJMZM/hq720.jpg"
         },
         {
           "title": "Holidays Special Team American Idol: Women Takes on Fast Money | Celebrity Family Feud",
           "url": "https://www.youtube.com/watch?v=nxoXuBgVLLo",
-          "thumb": "https://i.ytimg.com/vi/nxoXuBgVLLo/hqdefault.jpg",
-          "views": 10000
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/nxoXuBgVLLo/hq720.jpg"
         },
         {
           "title": "CMA Country Christmas | Tuesday, December 1 on ABC",
           "url": "https://www.youtube.com/watch?v=TePsKqU5PHg",
-          "thumb": "https://i.ytimg.com/vi/TePsKqU5PHg/hqdefault.jpg",
-          "views": 9700
+          "views": 9700,
+          "thumb": "https://i.ytimg.com/vi/TePsKqU5PHg/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-abc.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-abc.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "CBS",
@@ -13932,23 +14020,25 @@
         {
           "title": "Emily Osment & Montana Jordan Reveal Set Secrets | Georgie & Mandy’s First Marriage | CBS",
           "url": "https://www.youtube.com/watch?v=pk66k0ru-xg",
-          "thumb": "https://i.ytimg.com/vi/pk66k0ru-xg/hqdefault.jpg",
-          "views": 20000
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/pk66k0ru-xg/hqdefault.jpg"
         },
         {
           "title": "Is NCIS Worth Watching? Sainty Nelsen’s Best Clips & Moments | Hear Me Out | CBS",
           "url": "https://www.youtube.com/watch?v=6OJpDAoaZOY",
-          "thumb": "https://i.ytimg.com/vi/6OJpDAoaZOY/hqdefault.jpg"
+          "views": 4700,
+          "thumb": "https://i.ytimg.com/vi/6OJpDAoaZOY/hq720.jpg"
         },
         {
           "title": "Mike Colter & Rachel Keller Play Balloon Pop Quiz | Cupertino | CBS",
           "url": "https://www.youtube.com/watch?v=IW4_D_Pi6L8",
-          "thumb": "https://i.ytimg.com/vi/IW4_D_Pi6L8/hqdefault.jpg",
-          "views": 8100
+          "views": 8100,
+          "thumb": "https://i.ytimg.com/vi/IW4_D_Pi6L8/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-cbs.jpg"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-cbs.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "NBC",
@@ -14166,24 +14256,25 @@
         {
           "title": "In Paris, we are brought together by photography.",
           "url": "https://www.youtube.com/watch?v=VSd4eayfBmc",
-          "thumb": "https://i.ytimg.com/vi/VSd4eayfBmc/hqdefault.jpg",
-          "views": 4000
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/VSd4eayfBmc/hq720.jpg"
         },
         {
           "title": "Fur, crumbs, everything in between.",
           "url": "https://www.youtube.com/watch?v=KtsunW5fTqM",
-          "thumb": "https://i.ytimg.com/vi/KtsunW5fTqM/hqdefault.jpg",
-          "views": 78000
+          "views": 78000,
+          "thumb": "https://i.ytimg.com/vi/KtsunW5fTqM/hq720.jpg"
         },
         {
           "title": "Corners, thresholds, cables. Nothing slows it down.",
           "url": "https://www.youtube.com/watch?v=5QDh5fns2L8",
-          "thumb": "https://i.ytimg.com/vi/5QDh5fns2L8/hqdefault.jpg",
-          "views": 85000
+          "views": 85000,
+          "thumb": "https://i.ytimg.com/vi/5QDh5fns2L8/hq720.jpg"
         }
       ],
-      "last_post": "6d ago",
-      "avatar": "assets/avatars/youtube-xiaomi.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-xiaomi.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Nokia",
@@ -14232,24 +14323,31 @@
         {
           "title": "DSCVR Artists To Watch 2026",
           "url": "https://www.youtube.com/watch?v=zDCV1W6kuDU",
-          "thumb": "https://i.ytimg.com/vi/zDCV1W6kuDU/hqdefault.jpg",
-          "views": 51000
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/zDCV1W6kuDU/hq720.jpg"
         },
         {
           "title": "Chet (😈) and Drew (🕺) aka @SomethingOutWest's go-to emojis. Watch \"Leaving Hollywood\" now.",
           "url": "https://www.youtube.com/watch?v=2wT8QojoQmU",
-          "thumb": "https://i.ytimg.com/vi/2wT8QojoQmU/hqdefault.jpg",
-          "views": 20000
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/2wT8QojoQmU/hq720.jpg"
         },
         {
           "title": "@TheWeeknd - Cry For Me",
           "url": "https://www.youtube.com/watch?v=W-_jEY09uLk",
-          "thumb": "https://i.ytimg.com/vi/W-_jEY09uLk/hqdefault.jpg",
-          "views": 64000
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/W-_jEY09uLk/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-vevo.jpg"
+      "avatar": "assets/avatars/youtube-vevo.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@vevo"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "Sony Music Entertainment",
@@ -14298,24 +14396,25 @@
         {
           "title": "Introducing, Sound Therapy, designed to help you focus, relax and sleep.",
           "url": "https://www.youtube.com/watch?v=HK5vgjxhOUE",
-          "thumb": "https://i.ytimg.com/vi/HK5vgjxhOUE/hqdefault.jpg",
-          "views": 3200
+          "views": 3200,
+          "thumb": "https://i.ytimg.com/vi/HK5vgjxhOUE/hq720.jpg"
         },
         {
           "title": "Introducing Badshah",
           "url": "https://www.youtube.com/watch?v=kWNeLbQOZlc",
-          "thumb": "https://i.ytimg.com/vi/kWNeLbQOZlc/hqdefault.jpg",
-          "views": 35000
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/kWNeLbQOZlc/hq720.jpg"
         },
         {
           "title": "Pronouns Matter with GLAAD and Universal Music Group",
           "url": "https://www.youtube.com/watch?v=Wj1y_tdz8_Q",
-          "thumb": "https://i.ytimg.com/vi/Wj1y_tdz8_Q/hqdefault.jpg",
-          "views": 8900
+          "views": 8900,
+          "thumb": "https://i.ytimg.com/vi/Wj1y_tdz8_Q/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-universalmusicgroup.jpg"
+      "avatar": "assets/avatars/youtube-universalmusicgroup.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Warner Music Group",
@@ -14366,24 +14465,25 @@
         {
           "title": "100 Gecs - Sensimilla (from Grand Theft Auto VI: The Album) [Visualizer]",
           "url": "https://www.youtube.com/watch?v=tVZ81eL_pQI",
-          "thumb": "https://i.ytimg.com/vi/tVZ81eL_pQI/hqdefault.jpg",
-          "views": 26000
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/tVZ81eL_pQI/hq720.jpg"
         },
         {
           "title": "Favored Nations - There Is Only Us (from Grand Theft Auto VI: The Album) [Visualizer]",
           "url": "https://www.youtube.com/watch?v=HglP76-o7N8",
-          "thumb": "https://i.ytimg.com/vi/HglP76-o7N8/hqdefault.jpg",
-          "views": 20000
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/HglP76-o7N8/hq720.jpg"
         },
         {
           "title": "Alex Frankel - Playa Rosa (from Grand Theft Auto VI: The Album) [Visualizer]",
           "url": "https://www.youtube.com/watch?v=lBsBxOSvMT4",
-          "thumb": "https://i.ytimg.com/vi/lBsBxOSvMT4/hqdefault.jpg",
-          "views": 37000
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/lBsBxOSvMT4/hq720.jpg"
         }
       ],
-      "last_post": "6d ago",
-      "avatar": "assets/avatars/youtube-atlanticrecords.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-atlanticrecords.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Republic Records",
@@ -14433,23 +14533,39 @@
         {
           "title": "Join the Fun with D23: The Official Disney Fan Club",
           "url": "https://www.youtube.com/watch?v=9Cxddxzuvk8",
-          "thumb": "https://i.ytimg.com/vi/9Cxddxzuvk8/hqdefault.jpg",
-          "views": 10000
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/9Cxddxzuvk8/hq720.jpg"
         },
         {
           "title": "Dancing with the Stars Pros & Troupe Dancers | The Wonderful World of Disney: Holiday Spectacular",
           "url": "https://www.youtube.com/watch?v=6k_PrJFGs8A",
-          "thumb": "https://i.ytimg.com/vi/6k_PrJFGs8A/hqdefault.jpg"
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/6k_PrJFGs8A/hq720_custom_2.jpg"
         },
         {
-          "title": "Sleeping Beauty Side by Side | Maleficent | Storyboard vs Film",
+          "title": "Maleficent's Design REVEALED | Sleeping Beauty Storyboard vs Film",
           "url": "https://www.youtube.com/watch?v=ZP7CSUl7u7w",
-          "thumb": "https://i.ytimg.com/vi/ZP7CSUl7u7w/hqdefault.jpg",
-          "views": 18000
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/ZP7CSUl7u7w/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-disney.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-disney.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@disney"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@disney"
+        },
+        {
+          "platform": "X",
+          "handle": "@disney"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "Blumhouse",
@@ -14578,7 +14694,8 @@
           "thumb": "assets/reelthumbs/x-pinkfloyd-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-pinkfloyd.jpg"
+      "avatar": "assets/avatars/x-pinkfloyd.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Michael Jackson",
@@ -14611,7 +14728,8 @@
           "thumb": "assets/reelthumbs/x-michaeljackson-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-michaeljackson.jpg"
+      "avatar": "assets/avatars/x-michaeljackson.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Khan Academy",
@@ -14709,7 +14827,8 @@
           "thumb": "assets/reelthumbs/x-richardbranson-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-richardbranson.jpg"
+      "avatar": "assets/avatars/x-richardbranson.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Alicia Keys",
@@ -14742,7 +14861,8 @@
           "thumb": "assets/reelthumbs/x-aliciakeys-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-aliciakeys.jpg"
+      "avatar": "assets/avatars/x-aliciakeys.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "John Legend",
@@ -14774,7 +14894,8 @@
           "thumb": "assets/reelthumbs/x-johnlegend-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-johnlegend.jpg"
+      "avatar": "assets/avatars/x-johnlegend.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Cher",
@@ -14803,7 +14924,9 @@
           "url": "https://x.com/Cher/status/2098472658828468500",
           "views": 329621
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-cher.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "COMMON",
@@ -14836,7 +14959,8 @@
           "thumb": "assets/reelthumbs/x-common-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-common.jpg"
+      "avatar": "assets/avatars/x-common.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Seth Rogen",
@@ -14869,7 +14993,8 @@
           "thumb": "assets/reelthumbs/x-sethrogen-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-sethrogen.jpg"
+      "avatar": "assets/avatars/x-sethrogen.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "bert kreischer",
@@ -14966,7 +15091,8 @@
           "thumb": "assets/reelthumbs/x-starwars-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-starwars.jpg"
+      "avatar": "assets/avatars/x-starwars.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "XBOX",
@@ -14999,7 +15125,8 @@
           "thumb": "assets/reelthumbs/x-xbox-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-xbox.jpg"
+      "avatar": "assets/avatars/x-xbox.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "halsey",
@@ -15027,7 +15154,8 @@
           "url": "https://x.com/Halsey/status/2101694158289137927"
         }
       ],
-      "avatar": "assets/avatars/x-halsey.jpg"
+      "avatar": "assets/avatars/x-halsey.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Imagine Dragons",
@@ -15060,7 +15188,8 @@
           "thumb": "assets/reelthumbs/x-imaginedragons-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-imaginedragons.jpg"
+      "avatar": "assets/avatars/x-imaginedragons.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Maroon 5",
@@ -15093,7 +15222,8 @@
           "thumb": "assets/reelthumbs/x-maroon5-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-maroon5.jpg"
+      "avatar": "assets/avatars/x-maroon5.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "David Guetta",
@@ -15126,7 +15256,8 @@
           "thumb": "assets/reelthumbs/x-davidguetta-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-davidguetta.jpg"
+      "avatar": "assets/avatars/x-davidguetta.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Tiësto",
@@ -15157,7 +15288,8 @@
           "thumb": "assets/reelthumbs/x-tiesto-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-tiesto.jpg"
+      "avatar": "assets/avatars/x-tiesto.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "diplo",
@@ -15189,7 +15321,8 @@
           "thumb": "assets/reelthumbs/x-diplo-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-diplo.jpg"
+      "avatar": "assets/avatars/x-diplo.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Muse",
@@ -15276,7 +15409,8 @@
           "thumb": "assets/reelthumbs/x-pgatour-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-pgatour.jpg"
+      "avatar": "assets/avatars/x-pgatour.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Cartoon Network",
@@ -15403,7 +15537,14 @@
           "thumb": "assets/reelthumbs/x-playoverwatch-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-playoverwatch.jpg"
+      "avatar": "assets/avatars/x-playoverwatch.jpg",
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PlayOverwatch"
+        }
+      ]
     },
     {
       "name": "Dyrus",
@@ -16074,7 +16215,8 @@
       "followers": 2094233,
       "status": "unverified",
       "niche": "Cricket",
-      "avatar": "assets/avatars/threads-shubmangill.jpg"
+      "avatar": "assets/avatars/threads-shubmangill.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "David Warner",
@@ -16114,7 +16256,8 @@
       "followers": 6796206,
       "status": "unverified",
       "niche": "Cricket",
-      "avatar": "assets/avatars/threads-mumbaiindians.jpg"
+      "avatar": "assets/avatars/threads-mumbaiindians.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Rajasthan Royals",
@@ -16133,7 +16276,9 @@
       "platform": "Threads",
       "followers": 2608383,
       "status": "unverified",
-      "niche": "Fashion"
+      "niche": "Fashion",
+      "avatar": "assets/avatars/threads-balenciaga.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Burberry",
@@ -16143,7 +16288,8 @@
       "followers": 2564403,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/threads-burberry.jpg"
+      "avatar": "assets/avatars/threads-burberry.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Fendi",
@@ -16152,7 +16298,9 @@
       "platform": "Threads",
       "followers": 3119459,
       "status": "unverified",
-      "niche": "Fashion"
+      "niche": "Fashion",
+      "avatar": "assets/avatars/threads-fendi.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Moncler",
@@ -16192,7 +16340,8 @@
       "followers": 3159225,
       "status": "unverified",
       "niche": "Beauty",
-      "avatar": "assets/avatars/threads-maccosmetics.jpg"
+      "avatar": "assets/avatars/threads-maccosmetics.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "patmcgrathreal",
@@ -16257,7 +16406,9 @@
       "platform": "Threads",
       "followers": 5261357,
       "status": "unverified",
-      "niche": "Retail"
+      "niche": "Retail",
+      "avatar": "assets/avatars/threads-victoriassecret.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Bath & Body Works",
