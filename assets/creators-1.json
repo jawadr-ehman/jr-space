@@ -6973,7 +6973,7 @@
       "email": "chucky@mrbeastbusiness.com",
       "followers": 525000000,
       "handle": "@mrbeast",
-      "last_post": "2026-11-29",
+      "last_post": "2026-11-28",
       "link": "https://www.youtube.com/@mrbeast",
       "location": "Greenville, North Carolina, United States",
       "name": "MrBeast",
@@ -28944,7 +28944,14 @@
       "link": "https://www.instagram.com/b.palmer_",
       "name": "Brandon",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@b.palmer_"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "email": "hello@elisesbodyshop.com",

@@ -11361,7 +11361,8 @@
       "name": "QTCinderella",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-ironmouse.jpg",
@@ -13196,7 +13197,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 2100000
+      "views": 2100000,
+      "reels": [
+        {
+          "title": "Target vs. Walmart - $500 Winter Survival Challenge (-9° Degrees C)",
+          "url": "https://www.youtube.com/watch?v=4F9QQ7w-Ze0",
+          "views": 771000,
+          "thumb": "https://i.ytimg.com/vi/4F9QQ7w-Ze0/hq720.jpg"
+        },
+        {
+          "title": "Surviving a Winter Storm in Igloos from Temu, Amazon, & TikTok Shop",
+          "url": "https://www.youtube.com/watch?v=3oKuLzLsPC8",
+          "views": 2500000,
+          "thumb": "https://i.ytimg.com/vi/3oKuLzLsPC8/hq720.jpg"
+        },
+        {
+          "title": "We Bought Amazon's Most EXPENSIVE Inflatable Tents!",
+          "url": "https://www.youtube.com/watch?v=YjxZNEhyg6c",
+          "views": 1800000,
+          "thumb": "https://i.ytimg.com/vi/YjxZNEhyg6c/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-ryan.jpg",
@@ -13645,7 +13668,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 40700
+      "views": 40700,
+      "reels": [
+        {
+          "title": "Portugal Dive Expedition! | BLUE WORLD DOCUMENTARY",
+          "url": "https://www.youtube.com/watch?v=pnyaD9ZUkOU",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/pnyaD9ZUkOU/hq720.jpg"
+        },
+        {
+          "title": "Searching for BABY Sand Tiger SHARKS!",
+          "url": "https://www.youtube.com/watch?v=2slC7bPf0Tc",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/2slC7bPf0Tc/hq720.jpg"
+        },
+        {
+          "title": "Diving the CAULIFLOWER CAVE of Mexico!",
+          "url": "https://www.youtube.com/watch?v=13QmHYfWf5g",
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/13QmHYfWf5g/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-fresh_tracks.jpg",
@@ -15023,7 +15068,9 @@
       "name": "GothamChess",
       "niche": "chess",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "The Internet’s Chess Teacher",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-missmikkaa.jpg",
@@ -17535,14 +17582,15 @@
     {
       "avatar": "assets/avatars/tiktok-momscraft.jpg",
       "bio": "🧸share my interesting stuff to you🤠",
-      "followers": 1300000,
+      "followers": 1312466,
       "handle": "@momscraft",
-      "likes": 25200000,
+      "likes": 25151967,
       "link": "https://www.tiktok.com/@momscraft",
       "name": "Mom'scraft",
       "niche": "DIY/crafts",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-drooandaya.jpg",
@@ -22632,7 +22680,8 @@
       "name": "Mixwell",
       "niche": "fps",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-gofns.jpg",
@@ -30287,15 +30336,17 @@
       "avatar": "assets/avatars/tiktok-iramsfoodstory.jpg",
       "bio": "FOOD, RECIPES",
       "email": "imsfoodstory@gmail.com",
-      "followers": 1300000,
+      "followers": 1267595,
       "handle": "@iramsfoodstory",
-      "likes": 88700000,
+      "likes": 89638346,
       "link": "https://www.tiktok.com/@iramsfoodstory",
       "location": "Florida",
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 46100000
+      "views": 46100000,
+      "name": "iramsfoodstory",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-aflavorfulbite.jpg",
@@ -35011,7 +35062,8 @@
       "name": "Brian Armstrong",
       "niche": "crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-satoshilite.jpg",
@@ -35426,7 +35478,8 @@
       "name": "Filian",
       "niche": "VTuber",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "bio": "Chair, Gates Foundation and Founder, Breakthrough Energy",
@@ -36857,15 +36910,16 @@
       "avatar": "assets/avatars/tiktok-stylingwithkenzie.jpg",
       "bio": "Atlanta and NYC fashion stylist, mom, and things I love. stylingwithkenzie@smithsaint.com",
       "email": "stylingwithkenzie@smithsaint.com",
-      "followers": 1300000,
+      "followers": 1326020,
       "handle": "@stylingwithkenzie",
-      "likes": 29800000,
+      "likes": 29829485,
       "link": "https://www.tiktok.com/@stylingwithkenzie",
       "location": "Atlanta / New York",
       "name": "Kenzie Welch",
       "niche": "Fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-katherine_bondd.jpg",
@@ -38074,7 +38128,8 @@
       "name": "Cobie",
       "niche": "Crypto trading, market commentary",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-pentosh1.jpg",
@@ -38450,7 +38505,9 @@
       "name": "Dantes",
       "niche": "IRL",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Conquer.",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-nadia.jpg",
@@ -38551,7 +38608,8 @@
       "name": "hannahxxrose",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-quarterjade.jpg",
@@ -43588,15 +43646,16 @@
       "avatar": "assets/avatars/tiktok-adam_mirek.jpg",
       "bio": "Science educator simplifying complex concepts into short, engaging videos",
       "email": "wspolpraca@clickinstory.pl",
-      "followers": 1300000,
+      "followers": 1334287,
       "handle": "@adam_mirek",
-      "likes": 49200000,
+      "likes": 49185784,
       "link": "https://www.tiktok.com/@adam_mirek",
       "location": "Warsaw, Poland",
       "name": "Adam Mirek",
       "niche": "Education",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-aslanpahari.jpg",
@@ -43855,15 +43914,16 @@
     {
       "avatar": "assets/avatars/tiktok-the_mrskelly.jpg",
       "bio": "Math Teacher - Practice Makes Progress",
-      "followers": 1300000,
+      "followers": 1327493,
       "handle": "@the_mrskelly",
-      "likes": 37500000,
+      "likes": 37530775,
       "link": "https://www.tiktok.com/@the_mrskelly",
       "location": "Texas, USA",
       "name": "Mrs. Kelly",
       "niche": "Education",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-particleclara.jpg",
@@ -46915,14 +46975,15 @@
     {
       "avatar": "assets/avatars/tiktok-travelwithjaro.jpg",
       "bio": "Helping people build freedom with content. 4M+ reached | $2M+ earned. 700+ students building creator income. Join my creator training for free!",
-      "followers": 1300000,
+      "followers": 1286925,
       "handle": "@travelwithjaro",
-      "likes": 27200000,
+      "likes": 27232005,
       "link": "https://www.tiktok.com/@travelwithjaro",
       "name": "JARO",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-bodiek.jpg",
@@ -50151,14 +50212,15 @@
     {
       "avatar": "assets/avatars/tiktok-katiejanehughes.jpg",
       "bio": "👇🏻check link in my bio",
-      "followers": 1300000,
+      "followers": 1344736,
       "handle": "@katiejanehughes",
-      "likes": 12800000,
+      "likes": 12775547,
       "link": "https://www.tiktok.com/@katiejanehughes",
       "name": "Katiejanehughes",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-charinecheungg.jpg",
@@ -56865,15 +56927,16 @@
     {
       "avatar": "assets/avatars/tiktok-cyprientube.jpg",
       "bio": "Je fais des vidéos et tu les reproduis.",
-      "followers": 1300000,
+      "followers": 1252402,
       "handle": "@cyprientube",
-      "likes": 7600000,
+      "likes": 7647567,
       "link": "https://www.tiktok.com/@cyprientube",
       "location": "France",
       "name": "Cyprien",
       "niche": "Entertainment",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-mastulipe.jpg",
@@ -58609,7 +58672,8 @@
       "name": "BotezLive",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-nmplol.jpg",
@@ -67074,7 +67138,30 @@
       "name": "AI News Vortex",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ainews-vortex.jpg",
+      "reels": [
+        {
+          "title": "Photo to 3D in Artlist: Always Check the Back",
+          "url": "https://www.youtube.com/watch?v=EoJx-_W2-UE",
+          "views": 129000,
+          "thumb": "https://i.ytimg.com/vi/EoJx-_W2-UE/hq720.jpg"
+        },
+        {
+          "title": "ChatGPT Video Editing Turns 6 Desk Clips Into One Story",
+          "url": "https://www.youtube.com/watch?v=11-N94HyZ6w",
+          "views": 84000,
+          "thumb": "https://i.ytimg.com/vi/11-N94HyZ6w/hq720.jpg"
+        },
+        {
+          "title": "Opus 5.6 LEAKED? People Say They Are Already Using It",
+          "url": "https://www.youtube.com/watch?v=7bSruicLpMk",
+          "views": 121000,
+          "thumb": "https://i.ytimg.com/vi/7bSruicLpMk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-07"
     },
     {
       "followers": 1300000,
@@ -67083,7 +67170,31 @@
       "name": "Crypto Millionaire",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "leonardomanciniofficial@gmail.com",
+      "avatar": "assets/avatars/youtube-aitools-e5t.jpg",
+      "reels": [
+        {
+          "title": "One AI Tool That Can Create Almost Anything ! Getimg Ai",
+          "url": "https://www.youtube.com/watch?v=cRVBsYsScXQ",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/cRVBsYsScXQ/hq720.jpg"
+        },
+        {
+          "title": "How to Create a Website FREE with AI",
+          "url": "https://www.youtube.com/watch?v=hFzjJcagZ8k",
+          "views": 34000,
+          "thumb": "https://i.ytimg.com/vi/hFzjJcagZ8k/hq720.jpg"
+        },
+        {
+          "title": "From Image to Animated 3D Robot with AI | Tripo Black Friday Deals",
+          "url": "https://www.youtube.com/watch?v=TptqTKbXTkY",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/TptqTKbXTkY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-07"
     },
     {
       "email": "davepl@davepl.com",
@@ -78593,7 +78704,7 @@
       "bio": "Impulse is all about taking Survival Minecraft to the next level through automation.  You will find showcases, tutorials, and a Let's Play series on the Hermitcraft server on this channel.  I also stream on Twitch at https://twitch.tv/impulseSV\n\nSystem Specs:\nCustom PC made by Seattle Built\nProcessor:  AMD Ryzen 9 9950X\nCPU Cooler:  NZXT Kraken Elite 360mm AIO Black LCD\nMemory:  G.Skill Trident Z5 64GB (2x32) 6400 CL32 *RGB\nMotherboard: Asus ROG Crosshair X870E Hero\nVideo Card:  Nvidia RTX 4090 24GB\nMain Storage: WD SN850X 2TB NVMe SSD\nSecondary Storage: 2x WD SN850X 4TB NVMe SSD\nPower Supply: be quiet! 1000W 80+ Gold\nCase: be quiet! Light Base 900 DX *RGB\nKeyboard:  GMMK Pro, Polycarb plate, Box Ink V2's filmed and lubed with Krytox 205 and 105, Double Shot ABS keycaps, Durock V2 Stabilizers lubed with Dielectric and krytox 205g0\nMouse:  Glorious Model I 2 Wireless\nMicrophone:  Shure SM7B\nXLR Interface: Rode Caster Pro II",
       "followers": 1310000,
       "handle": "@impulsesv",
-      "last_post": "6d ago",
+      "last_post": "2026-12-07",
       "link": "https://www.youtube.com/@impulsesv",
       "location": "United States",
       "name": "impulseSV",
@@ -78601,26 +78712,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/DwOuLLIPb4o/hqdefault.jpg",
+          "title": "It Was Worth It. - Hermitcraft 11 | Ep 41",
+          "url": "https://www.youtube.com/watch?v=7KwFpsMzaaY",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/7KwFpsMzaaY/hq720.jpg"
+        },
+        {
+          "title": "Hunting the Boogeyman on a Happy Ghast!? | Final Life Episode 6",
+          "url": "https://www.youtube.com/watch?v=EFH3q4sZ1DI",
+          "views": 92000,
+          "thumb": "https://i.ytimg.com/vi/EFH3q4sZ1DI/hq720.jpg"
+        },
+        {
           "title": "Wreaking Havoc on the Server! | Final Life Episode 5",
           "url": "https://www.youtube.com/watch?v=DwOuLLIPb4o",
-          "views": 169000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/NaGaPbD0TWg/hqdefault.jpg",
-          "title": "The Silo Cafeteria! - Hermitcraft 11 | Ep 40",
-          "url": "https://www.youtube.com/watch?v=NaGaPbD0TWg",
-          "views": 202000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/NmBh7SXyeaQ/hqdefault.jpg",
-          "title": "I Should Have Seen That Coming! | Final Life Episode 4",
-          "url": "https://www.youtube.com/watch?v=NmBh7SXyeaQ",
-          "views": 184000
+          "views": 181000,
+          "thumb": "https://i.ytimg.com/vi/DwOuLLIPb4o/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 263509408
+      "views": 263509408,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-pearlescentmoon.jpg",
@@ -79764,7 +79876,9 @@
       "name": "MckyTV",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Businessanfragen an mcky@ins.gg",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-graycen.jpg",
@@ -85073,7 +85187,7 @@
       "bio": "MERCH STORE: https://adamsomething.dashery.com/\n\nPATREON:\nhttps://www.patreon.com/adamsomething\n\nIn order to contact me, please refer to the following form: https://tinyurl.com/AdamSomething",
       "followers": 1310000,
       "handle": "@AdamSomething",
-      "last_post": "5d ago",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@AdamSomething",
       "location": "Czechia",
       "name": "Adam Something",
@@ -85081,25 +85195,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/t1Vg8nUv9OM/hqdefault.jpg",
           "title": "The Tesla Roadster Gave Me Depression",
           "url": "https://www.youtube.com/watch?v=t1Vg8nUv9OM",
-          "views": 691000
+          "views": 725000,
+          "thumb": "https://i.ytimg.com/vi/t1Vg8nUv9OM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Z0FZ8j0YxL4/hqdefault.jpg",
           "title": "MEMBERS - The Tesla Roadster Gave Me Depression",
-          "url": "https://www.youtube.com/watch?v=Z0FZ8j0YxL4"
+          "url": "https://www.youtube.com/watch?v=Z0FZ8j0YxL4",
+          "thumb": "https://i.ytimg.com/vi/Z0FZ8j0YxL4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/_2r_JnfaOSg/hqdefault.jpg",
           "title": "The Disaster of the Last Ditch Lesbian Bar",
           "url": "https://www.youtube.com/watch?v=_2r_JnfaOSg",
-          "views": 254000
+          "views": 255000,
+          "thumb": "https://i.ytimg.com/vi/_2r_JnfaOSg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 183123061
+      "views": 183123061,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-sovietwomble.jpg",
@@ -88038,33 +88153,34 @@
       "email": "thomasflight@nebula.tv",
       "followers": 1310000,
       "handle": "@ThomasFlight",
-      "last_post": "5d ago",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@ThomasFlight",
       "name": "Thomas Flight",
       "niche": "Video Essay",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/DsiIjXHq010/hqdefault.jpg",
           "title": "Does The Odyssey Have Bad Editing?",
           "url": "https://www.youtube.com/watch?v=DsiIjXHq010",
-          "views": 605000
+          "views": 659000,
+          "thumb": "https://i.ytimg.com/vi/DsiIjXHq010/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/NhCpisjcYuY/hqdefault.jpg",
           "title": "Out of a Flood - Official Trailer | A Film From Thomas Flight",
           "url": "https://www.youtube.com/watch?v=NhCpisjcYuY",
-          "views": 83000
+          "views": 86000,
+          "thumb": "https://i.ytimg.com/vi/NhCpisjcYuY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/-H0iFbaZdAs/hqdefault.jpg",
           "title": "Why The Elizabeth Holmes Doc is so Wild",
           "url": "https://www.youtube.com/watch?v=-H0iFbaZdAs",
-          "views": 995000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/-H0iFbaZdAs/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 168268017
+      "views": 168268017,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-patrickhwillems.jpg",
@@ -97379,7 +97495,8 @@
       "name": "Nix",
       "niche": "Dota 2",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-ilrossopiubelloditwitch.jpg",
@@ -97457,7 +97574,9 @@
       "name": "chocoTaco",
       "niche": "Enshrouded",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "PUBG guy. Rust. DayZ. BRs. Some variety. Contact: chocotaco@viralnationtalent.com",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-zeplahq.jpg",
@@ -110076,7 +110195,9 @@
       "name": "mokrivskyi",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Сотрудничество: mokrivskiybusiness@gmail.com",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-kato_junichi0817.jpg",
