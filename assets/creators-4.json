@@ -12628,7 +12628,14 @@
       "link": "https://www.instagram.com/cinnabrit",
       "name": "Cinna",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@cinna"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "followers": 0,

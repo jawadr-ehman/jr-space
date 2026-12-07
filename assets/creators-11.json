@@ -20100,7 +20100,14 @@
       "name": "The Bucket List Family",
       "niche": "Travel, family",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheBucketListFamily"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-dermdoctor.jpg",
@@ -42825,7 +42832,29 @@
       "name": "Google Cloud Tech",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Generative UI with A2UI",
+          "url": "https://www.youtube.com/watch?v=gHULwPDLQrI",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/gHULwPDLQrI/hq720.jpg"
+        },
+        {
+          "title": "Designing your Apache Iceberg lakehouse on Google Cloud",
+          "url": "https://www.youtube.com/watch?v=f_lDkeNOxIQ",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/f_lDkeNOxIQ/hq720.jpg"
+        },
+        {
+          "title": "Configure pre-push security hooks for coding agents with CodeMender",
+          "url": "https://www.youtube.com/watch?v=__wCl1C8ZYs",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/__wCl1C8ZYs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-nvidia.jpg",
@@ -43425,14 +43454,15 @@
       "avatar": "assets/avatars/tiktok-chef__pier.jpg",
       "bio": "Italian chef - funny kitchen sketches and Italian classics",
       "email": "pierluigi.saffioti@hotmail.it",
-      "followers": 1500000,
+      "followers": 1482144,
       "handle": "@chef__pier",
-      "likes": 32200000,
+      "likes": 32256240,
       "link": "https://www.tiktok.com/@chef__pier",
       "name": "Chef Pierluigi Saffioti",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-myhealthydish.jpg",
@@ -44257,30 +44287,31 @@
       "avatar": "assets/avatars/youtube-langfocus.jpg",
       "followers": 1530000,
       "handle": "@Langfocus",
-      "last_post": "2w ago",
+      "last_post": "2026-11-16",
       "link": "https://www.youtube.com/@Langfocus",
       "name": "Langfocus",
       "niche": "Language",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/_tYB3ob946Q/hqdefault.jpg",
           "title": "How Ancient Egyptian Influenced the World's Languages",
           "url": "https://www.youtube.com/watch?v=_tYB3ob946Q",
-          "views": 137000
+          "views": 140000,
+          "thumb": "https://i.ytimg.com/vi/_tYB3ob946Q/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/gSGivy-dHpU/hqdefault.jpg",
           "title": "10 Words in the King James Bible That Don’t Mean What You Think",
-          "url": "https://www.youtube.com/watch?v=gSGivy-dHpU"
+          "url": "https://www.youtube.com/watch?v=gSGivy-dHpU",
+          "thumb": "https://i.ytimg.com/vi/gSGivy-dHpU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ed3AxMx_ZOQ/hqdefault.jpg",
           "title": "Russian in Central Asia",
-          "url": "https://www.youtube.com/watch?v=ed3AxMx_ZOQ"
+          "url": "https://www.youtube.com/watch?v=ed3AxMx_ZOQ",
+          "thumb": "https://i.ytimg.com/vi/ed3AxMx_ZOQ/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-casuallyexplained.jpg",
@@ -44318,32 +44349,33 @@
       "avatar": "assets/avatars/youtube-ufdtech.jpg",
       "followers": 1530000,
       "handle": "@UFDTech",
-      "last_post": "17h ago",
+      "last_post": "2026-12-05",
       "link": "https://www.youtube.com/@UFDTech",
       "name": "UFD Tech",
       "niche": "Tech",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/ZH3CpobFuUU/hqdefault.jpg",
-          "title": "Check Your RGB Software",
-          "url": "https://www.youtube.com/watch?v=ZH3CpobFuUU",
-          "views": 44000
+          "title": "Intel’s Going For The Jugular",
+          "url": "https://www.youtube.com/watch?v=HUQWts2CGJc",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/HUQWts2CGJc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/hYGbatN1lho/hqdefault.jpg",
-          "title": "The 3D Printer for Everyone - Snapmaker U1",
-          "url": "https://www.youtube.com/watch?v=hYGbatN1lho",
-          "views": 19000
+          "title": "They Don’t Care You Can’t Afford It",
+          "url": "https://www.youtube.com/watch?v=_4v6bXKWp6k",
+          "views": 66000,
+          "thumb": "https://i.ytimg.com/vi/_4v6bXKWp6k/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/8rPr7u64Mcw/hqdefault.jpg",
-          "title": "The Ultimate Keyboard Sound Test",
-          "url": "https://www.youtube.com/watch?v=8rPr7u64Mcw",
-          "views": 10000
+          "title": "You Can Unlock Them",
+          "url": "https://www.youtube.com/watch?v=8WcJJ_VWTpE",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/8WcJJ_VWTpE/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-coldfusion.jpg",
@@ -44918,7 +44950,8 @@
       "name": "Hank Green",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-adamrutherford.jpg",
@@ -47618,24 +47651,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/C3vRA0CYYhQ/hqdefault.jpg",
           "title": "A Brief History of Data Centers",
-          "url": "https://www.youtube.com/watch?v=C3vRA0CYYhQ"
+          "url": "https://www.youtube.com/watch?v=C3vRA0CYYhQ",
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/C3vRA0CYYhQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/OkGA4Ei7hS8/hqdefault.jpg",
           "title": "Centrism Doesn't Exist",
           "url": "https://www.youtube.com/watch?v=OkGA4Ei7hS8",
-          "views": 545000
+          "views": 592000,
+          "thumb": "https://i.ytimg.com/vi/OkGA4Ei7hS8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/IvhomLFBPn8/hqdefault.jpg",
           "title": "The Underground Railroad Is Literally Underground",
-          "url": "https://www.youtube.com/watch?v=IvhomLFBPn8"
+          "url": "https://www.youtube.com/watch?v=IvhomLFBPn8",
+          "views": 498000,
+          "thumb": "https://i.ytimg.com/vi/IvhomLFBPn8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 409414643
+      "views": 409414643,
+      "last_post": "2026-11-28",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-joyeeyang.jpg",
@@ -48335,7 +48372,8 @@
       "name": "JLTomy",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-fps_shaka.jpg",
@@ -48406,7 +48444,14 @@
       "name": "Cinna",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@cinnabrit"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-cohhcarnage.jpg",
@@ -48547,7 +48592,8 @@
       "name": "BruceDropEmOff",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-lvndmark.jpg",
@@ -48559,7 +48605,8 @@
       "name": "LVNDMARK",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-savix.jpg",
@@ -51442,7 +51489,8 @@
       "name": "WSJ Markets",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-markets.jpg",
@@ -52326,7 +52374,8 @@
       "name": "Simu Liu",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-katiecouric.jpg",
@@ -54124,25 +54173,33 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/jG3hCM89nxQ/hqdefault.jpg",
-          "title": "This Ain’t No Basic B*tch Tiramisu",
-          "url": "https://www.youtube.com/watch?v=jG3hCM89nxQ",
-          "views": 64000
+          "title": "The Most Elite Potato Dish Ever Invented",
+          "url": "https://www.youtube.com/watch?v=iDlxObGDOzw",
+          "views": 206000,
+          "thumb": "https://i.ytimg.com/vi/iDlxObGDOzw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/CMTkhyTKQ6E/hqdefault.jpg",
+          "title": "No One Makes Tiramisu Like This",
+          "url": "https://www.youtube.com/watch?v=jG3hCM89nxQ",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/jG3hCM89nxQ/hq720.jpg"
+        },
+        {
           "title": "You're Making Turkey Sandwiches Wrong",
           "url": "https://www.youtube.com/watch?v=CMTkhyTKQ6E",
-          "views": 99000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/Ex9k8L3lH3w/hqdefault.jpg",
-          "title": "The Secret To Impossibly Juicy Turkey Is From Texas",
-          "url": "https://www.youtube.com/watch?v=Ex9k8L3lH3w",
-          "views": 191000
+          "views": 101000,
+          "thumb": "https://i.ytimg.com/vi/CMTkhyTKQ6E/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-03",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@notanothercookingshow"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-soupeduprecipes.jpg",
@@ -54507,25 +54564,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/mHsko9F9msk/hqdefault.jpg",
           "title": "German Paratroopers Land Gliders on a Mountain to Rescue Mussolini - Animated Documentary",
           "url": "https://www.youtube.com/watch?v=mHsko9F9msk",
-          "views": 293000
+          "views": 398000,
+          "thumb": "https://i.ytimg.com/vi/mHsko9F9msk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/EU-nV5FxKf0/hqdefault.jpg",
           "title": "Pearl Harbor (3/3) - US Fighters Strike Back - Animated",
           "url": "https://www.youtube.com/watch?v=EU-nV5FxKf0",
-          "views": 463000
+          "views": 468000,
+          "thumb": "https://i.ytimg.com/vi/EU-nV5FxKf0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/25v3B2TUXFo/hqdefault.jpg",
           "title": "Pearl Harbor (2/3) - Battleship Row - Animated",
           "url": "https://www.youtube.com/watch?v=25v3B2TUXFo",
-          "views": 939000
+          "views": 948000,
+          "thumb": "https://i.ytimg.com/vi/25v3B2TUXFo/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-11-30",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-reallifelore.jpg",
@@ -55564,7 +55623,8 @@
       "name": "Tabitha Brown",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-the_pastaqueen.jpg",
@@ -56789,15 +56849,16 @@
     {
       "avatar": "assets/avatars/tiktok-mastulipe.jpg",
       "bio": "Check ici👇",
-      "followers": 1500000,
+      "followers": 1545760,
       "handle": "@mastulipe",
-      "likes": 17100000,
+      "likes": 17083413,
       "link": "https://www.tiktok.com/@mastulipe",
       "location": "France",
       "name": "Mastu",
       "niche": "Gaming",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-natoo.jpg",
@@ -57070,7 +57131,13 @@
       "niche": "Music",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ZaraLarssonOfficial"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-tatemcrae.jpg",
@@ -59737,7 +59804,13 @@
       "name": "David Guetta",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@davidguetta"
+        }
+      ]
     },
     {
       "followers": 12863001,
@@ -61711,7 +61784,9 @@
       "name": "zarbex",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "GEIL GEMACHT 🗣️",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-xrohat.jpg",
@@ -63264,14 +63339,15 @@
     {
       "avatar": "assets/avatars/tiktok-nicolemsunderland.jpg",
       "bio": "Travel deals, itineraries and more",
-      "followers": 1500000,
+      "followers": 1546941,
       "handle": "@nicolemsunderland",
-      "likes": 43100000,
+      "likes": 43153223,
       "link": "https://www.tiktok.com/@nicolemsunderland",
       "name": "Nicole Sunderland",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-nataliireynoldss.jpg",
@@ -63609,15 +63685,16 @@
       "avatar": "assets/avatars/tiktok-xoxoemira.jpg",
       "bio": "your hot friend who knows things",
       "email": "hello@xoxoemira.com",
-      "followers": 1500000,
+      "followers": 1507542,
       "handle": "@xoxoemira",
-      "likes": 52400000,
+      "likes": 52468156,
       "link": "https://www.tiktok.com/@xoxoemira",
       "location": "NYC",
       "name": "Emira D'Spain",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-monetmcmichael.jpg",
@@ -63858,32 +63935,43 @@
       "avatar": "assets/avatars/youtube-thebucketlistfamily.jpg",
       "followers": 1530000,
       "handle": "@TheBucketListFamily",
-      "last_post": "2d ago",
+      "last_post": "2026-11-30",
       "link": "https://www.youtube.com/@TheBucketListFamily",
       "name": "The Bucket List Family",
       "niche": "Travel",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/mLb40X00jSM/hqdefault.jpg",
           "title": "We said Yes to our kids' Florida Bucket List",
           "url": "https://www.youtube.com/watch?v=mLb40X00jSM",
-          "views": 63000
+          "views": 85000,
+          "thumb": "https://i.ytimg.com/vi/mLb40X00jSM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/f1h136BPKyg/hqdefault.jpg",
           "title": "EXPLORING THE MIDDLE EAST WITH KIDS - COUNTRY 102 - JORDAN",
           "url": "https://www.youtube.com/watch?v=f1h136BPKyg",
-          "views": 98000
+          "views": 101000,
+          "thumb": "https://i.ytimg.com/vi/f1h136BPKyg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/QrXZSTBKVEk/hqdefault.jpg",
           "title": "Taking Our Kids To the GREAT PYRAMIDS!! - Country 101 - Egypt",
           "url": "https://www.youtube.com/watch?v=QrXZSTBKVEk",
-          "views": 157000
+          "views": 161000,
+          "thumb": "https://i.ytimg.com/vi/QrXZSTBKVEk/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@thebucketlistfamily"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "@thebucketlistfamily"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-thisoldhouse.jpg",
@@ -66871,7 +66959,30 @@
       "name": "Matty McTech",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-setupspawn.jpg",
+      "reels": [
+        {
+          "title": "I Found a Website That Brings Back Your Childhood",
+          "url": "https://www.youtube.com/watch?v=N8jUXdtpm-w",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/N8jUXdtpm-w/hq720.jpg"
+        },
+        {
+          "title": "Stop Paying for Streaming Sites",
+          "url": "https://www.youtube.com/watch?v=YY2TNBDTADc",
+          "views": 217000,
+          "thumb": "https://i.ytimg.com/vi/YY2TNBDTADc/hq720.jpg"
+        },
+        {
+          "title": "Websites That Feel Illegal To Know",
+          "url": "https://www.youtube.com/watch?v=dEt8OaWZ8V4",
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/dEt8OaWZ8V4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-24",
+      "updated": "2026-12-07"
     },
     {
       "followers": 1400000,
@@ -67953,7 +68064,13 @@
       "niche": "Gaming",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PrestonYT"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-sophiat24.jpg",
@@ -69331,7 +69448,8 @@
       "name": "Ian Bremmer",
       "niche": "Politics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-fareedzakaria.jpg",
@@ -71500,7 +71618,14 @@
       "name": "Stephen Cusato",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NotAnotherCookingShow"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-elevenesthetician.jpg",
@@ -73671,7 +73796,8 @@
       "name": "Nissan",
       "niche": "Automotive",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-hyundai.jpg",
@@ -75992,7 +76118,8 @@
       "name": "Ev Williams",
       "niche": "Technology",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-mariogabriele.jpg",
@@ -76802,7 +76929,8 @@
       "name": "Boston Celtics",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-lakers.jpg",
@@ -82078,26 +82206,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/-LDXBGgs1QI/hqdefault.jpg",
-          "title": "The Anatomy of Genres — A Conversation with John Truby | @Beyond the Screenplay",
+          "title": "The Anatomy of Genres — A Conversation with John Truby | @Beyond the Screenplay",
           "url": "https://www.youtube.com/watch?v=-LDXBGgs1QI",
-          "views": 71000
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/-LDXBGgs1QI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/IuaaTJxhSEc/hqdefault.jpg",
           "title": "What’s new on my other channels",
           "url": "https://www.youtube.com/watch?v=IuaaTJxhSEc",
-          "views": 129000
+          "views": 129000,
+          "thumb": "https://i.ytimg.com/vi/IuaaTJxhSEc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/-elPKyfpJrM/hqdefault.jpg",
           "title": "Why Mass Effect Should Be the Next Game of Thrones",
           "url": "https://www.youtube.com/watch?v=-elPKyfpJrM",
-          "views": 320000
+          "views": 320000,
+          "thumb": "https://i.ytimg.com/vi/-elPKyfpJrM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 67304558
+      "views": 67304558,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-jayexci.jpg",
@@ -82319,26 +82448,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/FeqxNqiltAs/hqdefault.jpg",
           "title": "The 2019 Minecraft Experience",
           "url": "https://www.youtube.com/watch?v=FeqxNqiltAs",
-          "views": 3000000
+          "views": 3000000,
+          "thumb": "https://i.ytimg.com/vi/FeqxNqiltAs/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/R84ctScmGrs/hqdefault.jpg",
           "title": "RollerCoaster Tycoon: The Worst Park Ever",
           "url": "https://www.youtube.com/watch?v=R84ctScmGrs",
-          "views": 759000
+          "views": 759000,
+          "thumb": "https://i.ytimg.com/vi/R84ctScmGrs/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/1Ik_rFefpVk/hqdefault.jpg",
           "title": "elon r u ok 2",
           "url": "https://www.youtube.com/watch?v=1Ik_rFefpVk",
-          "views": 7500000
+          "views": 7500000,
+          "thumb": "https://i.ytimg.com/vi/1Ik_rFefpVk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 64142015
+      "views": 64142015,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-wendoverproductions.jpg",
@@ -82778,7 +82908,8 @@
       "name": "Katie Couric",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-johnkingcnn.jpg",
@@ -83592,7 +83723,8 @@
       "name": "Steve Aoki",
       "niche": "Music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-lorde.jpg",
@@ -85106,26 +85238,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/KotQ48nrteg/hqdefault.jpg",
           "title": "The Greatest Creature Design Ever",
           "url": "https://www.youtube.com/watch?v=KotQ48nrteg",
-          "views": 2200000
+          "views": 2200000,
+          "thumb": "https://i.ytimg.com/vi/KotQ48nrteg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/aNZQmA0SSGQ/hqdefault.jpg",
           "title": "The Scariest Type of Cosmic Horror",
           "url": "https://www.youtube.com/watch?v=aNZQmA0SSGQ",
-          "views": 2500000
+          "views": 2500000,
+          "thumb": "https://i.ytimg.com/vi/aNZQmA0SSGQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ZbHsePyKm8c/hqdefault.jpg",
           "title": "Sympathy for the Gods",
           "url": "https://www.youtube.com/watch?v=ZbHsePyKm8c",
-          "views": 446000
+          "views": 446000,
+          "thumb": "https://i.ytimg.com/vi/ZbHsePyKm8c/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 196110856
+      "views": 196110856,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-willne.jpg",
@@ -87535,14 +87668,15 @@
       "avatar": "assets/avatars/tiktok-chefboylee.jpg",
       "bio": "Ex-Michelin Cook\nchefboylee@rangemp.com",
       "email": "chefboylee@rangemp.com",
-      "followers": 1500000,
+      "followers": 1454821,
       "handle": "@chefboylee",
-      "likes": 24600000,
+      "likes": 24583638,
       "link": "https://www.tiktok.com/@chefboylee",
       "name": "Kevin",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-jameswrightchanel.jpg",
@@ -94653,7 +94787,14 @@
       "name": "Bucket List Family",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheBucketListFamily"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-theblondeabroad.jpg",
@@ -94845,14 +94986,15 @@
     {
       "avatar": "assets/avatars/tiktok-kaigreene.jpg",
       "bio": "Thoughts Become Things",
-      "followers": 1500000,
+      "followers": 1511425,
       "handle": "@kaigreene",
-      "likes": 14200000,
+      "likes": 14247397,
       "link": "https://www.tiktok.com/@kaigreene",
       "name": "Kai Greene",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-gymshark.jpg",
@@ -95821,7 +95963,7 @@
       "email": "business@digitalfoundry.net",
       "followers": 1540000,
       "handle": "@DigitalFoundry",
-      "last_post": "1d ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@DigitalFoundry",
       "location": "United States",
       "name": "Digital Foundry",
@@ -95829,26 +95971,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/8xRp5TQXbH4/hqdefault.jpg",
+          "title": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online",
+          "url": "https://www.youtube.com/watch?v=AksworosRdM",
+          "views": 252000,
+          "thumb": "https://i.ytimg.com/vi/AksworosRdM/hq720.jpg"
+        },
+        {
           "title": "Rayman Legends Retold - DF Tech Review - PS5/Pro/Xbox Series X|S/Switch 2",
           "url": "https://www.youtube.com/watch?v=8xRp5TQXbH4",
-          "views": 175000
+          "views": 218000,
+          "thumb": "https://i.ytimg.com/vi/8xRp5TQXbH4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/2QsHC1p_hHE/hqdefault.jpg",
           "title": "Grand Theft Auto 6 Veyra NR - 60FPS/120FPS Frame Gen - So What's The Catch?",
           "url": "https://www.youtube.com/watch?v=2QsHC1p_hHE",
-          "views": 318000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/RrVtdHvKaZE/hqdefault.jpg",
-          "title": "DF Direct Q+A: The GTA 6 \"Downgrade\" Theory Holds No Merit - And Here's The Evidence",
-          "url": "https://www.youtube.com/watch?v=RrVtdHvKaZE",
-          "views": 245000
+          "views": 345000,
+          "thumb": "https://i.ytimg.com/vi/2QsHC1p_hHE/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 847219008
+      "views": 847219008,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-projared.jpg",
@@ -97194,7 +97337,8 @@
       "name": "Pestily",
       "niche": "Escape from Tarkov",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-swifty.jpg",
@@ -97734,7 +97878,8 @@
       "name": "Emirates",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-qatarairways.jpg",
@@ -98593,7 +98738,29 @@
       "name": "Trading with DaviddTech",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Claude AI Trading Bot INSANE Results (Full Guide)",
+          "url": "https://www.youtube.com/watch?v=O195bdOFtsI",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/O195bdOFtsI/hq720.jpg"
+        },
+        {
+          "title": "I Built INSANE Uncensored AI Trading Bots... It Should Be Illegal",
+          "url": "https://www.youtube.com/watch?v=Bytpmxe8OLY",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/Bytpmxe8OLY/hq720.jpg"
+        },
+        {
+          "title": "I Built an INSANE AI Trading Bot With Grok Bot + TradingView (Full Guide)",
+          "url": "https://www.youtube.com/watch?v=2WRl3_yFlEs",
+          "views": 140000,
+          "thumb": "https://i.ytimg.com/vi/2WRl3_yFlEs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-07"
     },
     {
       "followers": 60819485,
@@ -101022,7 +101189,13 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@FooFighters"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/x-pearljam.jpg",
@@ -101277,7 +101450,13 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Skrillex"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/x-iamalanwalker.jpg",
@@ -103212,14 +103391,15 @@
     {
       "avatar": "assets/avatars/tiktok-sza.jpg",
       "bio": "Big Rigatoni + @NotBeauty Founder",
-      "followers": 1500000,
+      "followers": 1517795,
       "handle": "@sza",
-      "likes": 5000000,
+      "likes": 5033625,
       "link": "https://www.tiktok.com/@sza",
       "name": "SZA",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-camilacoelho.jpg",
@@ -104528,7 +104708,13 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@deadmau5"
+        }
+      ]
     },
     {
       "also_on": [
@@ -104608,7 +104794,7 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
@@ -105702,7 +105888,8 @@
       "name": "Conterstine",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-marinaifx.jpg",
@@ -105779,7 +105966,8 @@
       "name": "ElRichMC",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-clout.jpg",
@@ -107135,7 +107323,13 @@
       "niche": "Music",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@davidguetta"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-hbomax.jpg",
@@ -107327,9 +107521,9 @@
     {
       "avatar": "assets/avatars/tiktok-tastemade.jpg",
       "bio": "Where taste is made. 😘🤌",
-      "followers": 1500000,
+      "followers": 1478855,
       "handle": "@tastemade",
-      "likes": 33300000,
+      "likes": 33318804,
       "link": "https://www.tiktok.com/@tastemade",
       "name": "Tastemade",
       "niche": "Food",
@@ -107352,7 +107546,14 @@
       "name": "Tiësto",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@tiesto"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-skrillex.jpg",
@@ -107364,7 +107565,14 @@
       "name": "skrillex",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Skrillex"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-buzzfeed.jpg",
