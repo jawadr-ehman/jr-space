@@ -587,7 +587,13 @@
       "status": "unverified",
       "bio": "TikTok’n on Tour ⛳️",
       "avatar": "assets/avatars/tiktok-pgatour.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PGATOUR"
+        }
+      ]
     },
     {
       "name": "League of Legends",
@@ -841,25 +847,37 @@
       "views": 2379833884,
       "reels": [
         {
+          "title": "PGA Tour Highlights | Round 4 | Hero World Challenge | 2026",
+          "url": "https://www.youtube.com/watch?v=BA7qumLMEm4",
+          "views": 406000,
+          "thumb": "https://i.ytimg.com/vi/BA7qumLMEm4/hq720.jpg"
+        },
+        {
+          "title": "Scottie Scheffler DOMINATES to win Tiger's event | Round 4 | Hero World Challenge | 2026",
+          "url": "https://www.youtube.com/watch?v=m8AMCj2E6u8",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/m8AMCj2E6u8/hq720.jpg"
+        },
+        {
           "title": "PGA Tour Highlights | Round 3 | Hero World Challenge | 2026",
           "url": "https://www.youtube.com/watch?v=Nmp0ySiW6AQ",
-          "thumb": "https://i.ytimg.com/vi/Nmp0ySiW6AQ/hqdefault.jpg",
-          "views": 106000
-        },
-        {
-          "title": "Scottie Scheffler takes 36-hole lead in the Bahamas | Round 2 | Hero World Challenge | 2026",
-          "url": "https://www.youtube.com/watch?v=p9VRpS5EKrM",
-          "thumb": "https://i.ytimg.com/vi/p9VRpS5EKrM/hqdefault.jpg",
-          "views": 43000
-        },
-        {
-          "title": "PGA Tour Highlights | Round 2 | Hero World Challenge | 2026",
-          "url": "https://www.youtube.com/watch?v=rXG3Qy6-Hv8",
-          "thumb": "https://i.ytimg.com/vi/rXG3Qy6-Hv8/hqdefault.jpg",
-          "views": 588000
+          "views": 512000,
+          "thumb": "https://i.ytimg.com/vi/Nmp0ySiW6AQ/hq720.jpg"
         }
       ],
-      "last_post": "3h ago"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-pgatour.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@pgatour"
+        },
+        {
+          "platform": "X",
+          "handle": "@pgatour"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "name": "LPGA",
@@ -2983,7 +3001,8 @@
       "status": "unverified",
       "views": 37538409,
       "avatar": "assets/avatars/twitch-sovietwomble.jpg",
-      "last_post": "2026-12-05"
+      "last_post": "2026-12-05",
+      "updated": "2026-12-07"
     },
     {
       "name": "velhovamp",
@@ -6177,24 +6196,26 @@
       "handle": "@appletv",
       "link": "https://www.tiktok.com/@appletv",
       "platform": "TikTok",
-      "followers": 1800000,
-      "likes": 48100000,
+      "followers": 1790126,
+      "likes": 48140507,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "TV, Film, Sports, Vince Vaughn, John Malkovich, and an unhinged turf war.",
-      "avatar": "assets/avatars/tiktok-appletv.jpg"
+      "avatar": "assets/avatars/tiktok-appletv.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Animal Planet",
       "handle": "@animalplanet",
       "link": "https://www.tiktok.com/@animalplanet",
       "platform": "TikTok",
-      "followers": 1700000,
-      "likes": 29500000,
+      "followers": 1685066,
+      "likes": 29484890,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Keeping the childhood joy and wonder of animals alive.",
-      "avatar": "assets/avatars/tiktok-animalplanet.jpg"
+      "avatar": "assets/avatars/tiktok-animalplanet.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Reddit",
@@ -8763,7 +8784,8 @@
       "status": "unverified",
       "views": 10171335,
       "last_post": "2026-12-04",
-      "avatar": "assets/avatars/twitch-youngmulti.jpg"
+      "avatar": "assets/avatars/twitch-youngmulti.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "RavshanN",
@@ -9765,12 +9787,13 @@
       "handle": "@hm",
       "link": "https://www.tiktok.com/@hm",
       "platform": "TikTok",
-      "followers": 1700000,
-      "likes": 23500000,
+      "followers": 1696178,
+      "likes": 23659878,
       "niche": "Fashion",
       "status": "unverified",
       "bio": "Serving since 1947",
-      "avatar": "assets/avatars/tiktok-hm.jpg"
+      "avatar": "assets/avatars/tiktok-hm.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "VERSACE",
@@ -9782,7 +9805,8 @@
       "niche": "Fashion",
       "status": "unverified",
       "bio": "The official Versace TikTok account.",
-      "avatar": "assets/avatars/tiktok-versace.jpg"
+      "avatar": "assets/avatars/tiktok-versace.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "vans",
@@ -11098,7 +11122,8 @@
           "thumb": "assets/reelthumbs/x-genius-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-genius.jpg"
+      "avatar": "assets/avatars/x-genius.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Shazam",
@@ -11538,7 +11563,7 @@
           "handle": "@PUBG"
         }
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "name": "Genshin Impact",
@@ -11610,7 +11635,13 @@
         }
       ],
       "avatar": "assets/avatars/x-pbs.jpg",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PBS"
+        }
+      ]
     },
     {
       "name": "BBC Earth",
@@ -12111,7 +12142,8 @@
       "niche": "Dota 2",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 121540734
+      "views": 121540734,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-brino.jpg",
@@ -12123,7 +12155,9 @@
       "niche": "Just Chatting",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 421322
+      "views": 421322,
+      "bio": "Stream de segunda a sexta 16h . instagram @BRUNOZZOR",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-natehill.jpg",
@@ -12135,7 +12169,8 @@
       "niche": "Fortnite",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 39867444
+      "views": 39867444,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-joshog.jpg",
@@ -12147,7 +12182,8 @@
       "niche": "PUBG: BATTLEGROUNDS",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 126784456
+      "views": 126784456,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-bakzera.jpg",
@@ -12159,7 +12195,8 @@
       "niche": "Garena Free Fire",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 9716961
+      "views": 9716961,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-funnymike.jpg",
@@ -12171,7 +12208,9 @@
       "niche": "IRL",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 570910
+      "views": 570910,
+      "bio": "FunnyMike Official Twitch",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-drakeoffc.jpg",
@@ -12183,7 +12222,8 @@
       "niche": "Just Chatting",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 3249319
+      "views": 3249319,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-replays.jpg",
@@ -12195,7 +12235,8 @@
       "niche": "Fortnite",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 17094695
+      "views": 17094695,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-scarra.jpg",
@@ -12207,7 +12248,8 @@
       "niche": "Teamfight Tactics",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 114008980
+      "views": 114008980,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-michaelreeves.jpg",
@@ -12219,7 +12261,8 @@
       "niche": "Minecraft",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 6886517
+      "views": 6886517,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-gafallen.jpg",
@@ -12852,7 +12895,8 @@
       "followers": 1672828,
       "status": "unverified",
       "niche": "Motorsport",
-      "avatar": "assets/avatars/threads-carlossainz55.jpg"
+      "avatar": "assets/avatars/threads-carlossainz55.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Oscar Piastri",
@@ -12872,7 +12916,8 @@
       "followers": 1674127,
       "status": "unverified",
       "niche": "Motorsport",
-      "avatar": "assets/avatars/threads-georgerussell63.jpg"
+      "avatar": "assets/avatars/threads-georgerussell63.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "PIERRE GASLY 🇫🇷",
@@ -13441,12 +13486,13 @@
       "handle": "@footlocker",
       "link": "https://www.tiktok.com/@footlocker",
       "platform": "TikTok",
-      "followers": 1600000,
-      "likes": 3200000,
+      "followers": 1615369,
+      "likes": 3243325,
       "status": "unverified",
       "niche": "Sports",
       "bio": "Shop the hottest sneakers. 👟⬇️",
-      "avatar": "assets/avatars/tiktok-footlocker.jpg"
+      "avatar": "assets/avatars/tiktok-footlocker.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Porsche",
@@ -15486,7 +15532,13 @@
         }
       ],
       "avatar": "assets/avatars/x-pgatour.jpg",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PGATOUR"
+        }
+      ]
     },
     {
       "name": "Cartoon Network",
@@ -16302,7 +16354,8 @@
       "followers": 1579343,
       "status": "unverified",
       "niche": "Cricket",
-      "avatar": "assets/avatars/threads-davidwarner31.jpg"
+      "avatar": "assets/avatars/threads-davidwarner31.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Pat Cummins",
@@ -16343,7 +16396,8 @@
       "followers": 1547962,
       "status": "unverified",
       "niche": "Cricket",
-      "avatar": "assets/avatars/threads-rajasthanroyals.jpg"
+      "avatar": "assets/avatars/threads-rajasthanroyals.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Balenciaga",
@@ -19044,7 +19098,8 @@
           "thumb": "assets/reelthumbs/x-australianopen-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-australianopen.jpg"
+      "avatar": "assets/avatars/x-australianopen.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "Electronic Arts",
@@ -19110,7 +19165,8 @@
           "thumb": null
         }
       ],
-      "avatar": "assets/avatars/x-redbull.jpg"
+      "avatar": "assets/avatars/x-redbull.jpg",
+      "updated": "2026-12-07"
     },
     {
       "name": "GoPro",

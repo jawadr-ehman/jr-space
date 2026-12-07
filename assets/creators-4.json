@@ -35077,7 +35077,14 @@
       "link": "https://www.instagram.com/angryginge13/",
       "name": "Morgan Burtwistle",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@angryginge13"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "followers": 0,

@@ -40727,33 +40727,34 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/xygSRcidauY/hqdefault.jpg",
-          "title": "Suddenly, Alien Technosignatures Are Everywhere",
-          "url": "https://www.youtube.com/watch?v=xygSRcidauY",
-          "views": 325000
+          "title": "Earth Is Changing Shape!",
+          "url": "https://www.youtube.com/watch?v=93X001VzIV4",
+          "views": 180000,
+          "thumb": "https://i.ytimg.com/vi/93X001VzIV4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/YrnFimwe84I/hqdefault.jpg",
-          "title": "Did AI Just Solve Quantum Gravity?",
-          "url": "https://www.youtube.com/watch?v=YrnFimwe84I",
-          "views": 825000
+          "title": "Dark Matter Can Form Atoms, Stars, and Planets, Physicists Say",
+          "url": "https://www.youtube.com/watch?v=RUxZuvRmfnI",
+          "views": 188000,
+          "thumb": "https://i.ytimg.com/vi/RUxZuvRmfnI/hq720_custom_2.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eYiwmVJigbM/hqdefault.jpg",
-          "title": "The Diamond Market is Collapsing. Here's Why",
-          "url": "https://www.youtube.com/watch?v=eYiwmVJigbM",
-          "views": 872000
+          "title": "Weekly Digest: A New Plan to Save Physics and more!",
+          "url": "https://www.youtube.com/watch?v=GO2CmeL7Uqw",
+          "thumb": "https://i.ytimg.com/vi/GO2CmeL7Uqw/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 405704078
+      "views": 405704078,
+      "last_post": "2026-12-06",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-domainofscience.jpg",
       "bio": "Mapping all human knowledge bit by bit",
       "followers": 1670000,
       "handle": "@DomainOfScience",
-      "last_post": "2026-11-21",
+      "last_post": "2026-11-23",
       "link": "https://www.youtube.com/@DomainOfScience",
       "location": "United Kingdom",
       "name": "Domain of Science",
@@ -40761,26 +40762,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/I0rkpF49Deo/hqdefault.jpg",
           "title": "The Map of Ancient Philosophy",
           "url": "https://www.youtube.com/watch?v=I0rkpF49Deo",
-          "views": 53000
+          "views": 59000,
+          "thumb": "https://i.ytimg.com/vi/I0rkpF49Deo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/TcUByhu5K4I/hqdefault.jpg",
           "title": "Will We EVER Complete Physics?",
           "url": "https://www.youtube.com/watch?v=TcUByhu5K4I",
-          "views": 40000
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/TcUByhu5K4I/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/6CSM_UCyBNA/hqdefault.jpg",
           "title": "The 8 Most Important Discoveries in Space",
           "url": "https://www.youtube.com/watch?v=6CSM_UCyBNA",
-          "views": 21000
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/6CSM_UCyBNA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 74301670
+      "views": 74301670,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-upandatom.jpg",
@@ -41137,7 +41139,14 @@
       "name": "Dr. Rhonda Patrick",
       "niche": "Health",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@foundmyfitness"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-peterattiamd.jpg",
@@ -41177,6 +41186,10 @@
         {
           "handle": "@Shroud",
           "platform": "YouTube"
+        },
+        {
+          "platform": "Twitch",
+          "handle": "@shroud"
         }
       ],
       "avatar": "assets/avatars/x-shroud.jpg",
@@ -41188,7 +41201,7 @@
       "niche": "Gaming",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-xqc.jpg",
@@ -41198,7 +41211,8 @@
       "name": "Félix Lengyel",
       "niche": "Gaming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
@@ -41489,7 +41503,8 @@
       "name": "Hasan Piker",
       "niche": "Politics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-deadlinedaylive.jpg",
@@ -41500,7 +41515,8 @@
       "name": "Transfer News Live",
       "niche": "Sports",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-zerator.jpg",
@@ -41511,7 +41527,9 @@
       "name": "ZeratoR",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Entrepreneur - Twitch partner - CEO @Unexpected_std & @MandatoryGG & Founder ZEVENT & ZLAN - Casu à mon grand dam mais je fais parfois des trucs. - contact : @alexdach on Twitter or dach@zerator.tv (we read emails)",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-sardoche.jpg",
@@ -41545,7 +41563,8 @@
       "name": "GRONKH",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-handofblood.jpg",
@@ -41556,7 +41575,9 @@
       "name": "HandOfBlood",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Hallo ich bin Max. Ich liebe Computerspiele und quatsche gern.",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-piratesoftware.jpg",
@@ -41697,7 +41718,15 @@
       "name": "Angry Ginge",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "I'm ginger. I have a joke and a laugh don't be offended!. My real name is Morgan. I play games and stuff. Come watch!! (Main Aim is to Entertain)",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@angryginge13"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-jesusavgn.jpg",
@@ -41707,7 +41736,9 @@
       "name": "JesusAVGN",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "По вопросам рекламы сюда: jesusavgnpartner@gmail.com.",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-ilmasseo.jpg",
@@ -41717,7 +41748,8 @@
       "name": "ilMasseo",
       "niche": "EA Sports FC 27",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-doigby.jpg",
@@ -42839,7 +42871,29 @@
       "name": "IBM Technology",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+          "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/TmtNq5pELvk/hq720.jpg"
+        },
+        {
+          "title": "The year AI broke math: 2026 in review",
+          "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/nPVx2GXAG4Y/hq720.jpg"
+        },
+        {
+          "title": "7 AI Skills You Actually Need",
+          "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+          "views": 307000,
+          "thumb": "https://i.ytimg.com/vi/q90cWKfItQU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-devinthedetails.jpg",
@@ -44190,7 +44244,14 @@
           "views": 184000
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@foundmyfitness"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-langfocus.jpg",
@@ -45865,7 +45926,8 @@
       "name": "Ballislife",
       "niche": "sports",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-petitevagabond.jpg",
@@ -46712,14 +46774,15 @@
     {
       "avatar": "assets/avatars/tiktok-calltoleap.jpg",
       "bio": "I help beginners learn investing. Most of my students are 40+ starting late. $1.5M+ portfolio, 5,000+ joined. Get My FREE $1M Investing Roadmap",
-      "followers": 1800000,
+      "followers": 1758244,
       "handle": "@calltoleap",
-      "likes": 19300000,
+      "likes": 19358872,
       "link": "https://www.tiktok.com/@calltoleap",
       "name": "Steve Chen",
       "niche": "Finance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-breakyourbudget.jpg",
@@ -46943,26 +47006,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/-Rmt4VgLpt0/hqdefault.jpg",
           "title": "Steel You Bolt Together? Cold-Formed Steel Explained",
           "url": "https://www.youtube.com/watch?v=-Rmt4VgLpt0",
-          "views": 54000
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/-Rmt4VgLpt0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/_Nkgnbed_wA/hqdefault.jpg",
           "title": "Shop Built from a Kit - Finishing Up with Trim, Gutters & Roll-Up Doors",
           "url": "https://www.youtube.com/watch?v=_Nkgnbed_wA",
-          "views": 74000
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/_Nkgnbed_wA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Q-hOMKZHL1A/hqdefault.jpg",
           "title": "Shop Built from a Kit - Siding Done in a Day",
           "url": "https://www.youtube.com/watch?v=Q-hOMKZHL1A",
-          "views": 101000
+          "views": 101000,
+          "thumb": "https://i.ytimg.com/vi/Q-hOMKZHL1A/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 264192589
+      "views": 264192589,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-houseimprovements.jpg",
@@ -48283,7 +48347,8 @@
       "name": "fps_shaka",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-penta.jpg",
@@ -48352,7 +48417,14 @@
       "name": "CohhCarnage",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@cohhcarnage"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-metashi12.jpg",
@@ -53928,25 +54000,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/YxvFnlZul0E/hqdefault.jpg",
+          "title": "Medieval 2 Sieges are back! (Total War: Medieval 3)",
+          "url": "https://www.youtube.com/watch?v=jAOfADk140c",
+          "views": 96000,
+          "thumb": "https://i.ytimg.com/vi/jAOfADk140c/hq720_custom_3.jpg"
+        },
+        {
+          "title": "NEW! Merc Companies and Support Units (Total War: Medieval 3)",
+          "url": "https://www.youtube.com/watch?v=SoDgSZHY62E",
+          "views": 60000,
+          "thumb": "https://i.ytimg.com/vi/SoDgSZHY62E/hq720.jpg"
+        },
+        {
           "title": "Fate of Carthage? - Aftermath of Destruction (146 BC) DOCUMENTARY",
           "url": "https://www.youtube.com/watch?v=YxvFnlZul0E",
-          "views": 151000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/7miz8wuEjh4/hqdefault.jpg",
-          "title": "Galloglasses - Ireland's Elite Shock Infantry (c 1300-1600)  DOCUMENTARY",
-          "url": "https://www.youtube.com/watch?v=7miz8wuEjh4",
-          "views": 331000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/t_OqTQbIUrs/hqdefault.jpg",
-          "title": "Drugs in Ancient Rome - DOCUMENTARY",
-          "url": "https://www.youtube.com/watch?v=t_OqTQbIUrs",
-          "views": 150000
+          "views": 174000,
+          "thumb": "https://i.ytimg.com/vi/YxvFnlZul0E/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-03",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-extrahistory.jpg",
@@ -54273,24 +54347,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/rxDd4G-fXVQ/hqdefault.jpg",
+          "title": "Inside Steve Vai's Incredible Guitar Collection",
+          "url": "https://www.youtube.com/watch?v=SiEJ6nmC22I",
+          "views": 89000,
+          "thumb": "https://i.ytimg.com/vi/SiEJ6nmC22I/hq720.jpg"
+        },
+        {
           "title": "What Was BOSS Thinking?!",
           "url": "https://www.youtube.com/watch?v=rxDd4G-fXVQ",
-          "views": 88000
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/rxDd4G-fXVQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/RaO7E0_3QZM/hqdefault.jpg",
           "title": "These Guitars Change EVERYTHING",
-          "url": "https://www.youtube.com/watch?v=RaO7E0_3QZM"
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/AOi1a-aU9t8/hqdefault.jpg",
-          "title": "The Random Riffs That Taught Me Guitar",
-          "url": "https://www.youtube.com/watch?v=AOi1a-aU9t8",
-          "views": 19000
+          "url": "https://www.youtube.com/watch?v=RaO7E0_3QZM",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/RaO7E0_3QZM/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-03",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-thedooo.jpg",
@@ -54793,7 +54870,10 @@
       "link": "https://www.twitch.tv/forsen",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Business email: forsen@ggtalentgroup.com",
+      "name": "forsen",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-sweet_anita.jpg",
@@ -54802,7 +54882,9 @@
       "link": "https://www.twitch.tv/sweet_anita",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Sweet_Anita",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-taylor_jevaux.jpg",
@@ -54888,7 +54970,9 @@
       "link": "https://www.twitch.tv/xxxthefocusxxx",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "xXxTheFocuSxXx",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-letshe.jpg",
@@ -54897,7 +54981,10 @@
       "link": "https://www.twitch.tv/letshe",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Content creator/Ex Professional Fortnite Player22 Years OldContact for work: letshe@prodigy-seg.gg",
+      "name": "Letshe",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-frametamer666.jpg",
@@ -54906,7 +54993,10 @@
       "link": "https://www.twitch.tv/frametamer666",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "FRAME TAMER По вопросам сотрудничества писать tiktoktamer@yandex.ru https://www.gosuslugi.ru/snet/677fd86e4de6c368456d4e54",
+      "name": "frametamer666",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-folagorlives.jpg",
@@ -54915,7 +55005,10 @@
       "link": "https://www.twitch.tv/folagorlives",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Youtuber y a veces, Streamer.Canal de Youtube: http://www.youtube.com/user/Folagor03",
+      "name": "FolagorLives",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-dangerlyoha.jpg",
@@ -54924,7 +55017,9 @@
       "link": "https://www.twitch.tv/dangerlyoha",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "dangerlyoha",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-asianjeff.jpg",
@@ -54933,7 +55028,9 @@
       "link": "https://www.twitch.tv/asianjeff",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "AsianJeff",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-rakanoolive.jpg",
@@ -54942,7 +55039,9 @@
       "link": "https://www.twitch.tv/rakanoolive",
       "niche": "ROB RUN",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "RakanooLive",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-sneakylol.jpg",
@@ -54951,7 +55050,10 @@
       "link": "https://www.twitch.tv/sneakylol",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "dungeon man",
+      "name": "sneakylol",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-stintik.jpg",
@@ -54960,7 +55062,9 @@
       "link": "https://www.twitch.tv/stintik",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Stintik",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-mayichi.jpg",
@@ -54969,7 +55073,9 @@
       "link": "https://www.twitch.tv/mayichi",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Mayichi",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-rakin.jpg",
@@ -54978,7 +55084,10 @@
       "link": "https://www.twitch.tv/rakin",
       "niche": "Path of Exile 2",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Live todo dia das 09:00 as 14:00",
+      "name": "Rakin",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-derzko69.jpg",
@@ -54987,7 +55096,10 @@
       "link": "https://www.twitch.tv/derzko69",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Ломающий границы возможного. Сотрудничество - derzko@gca.holdings РКН - https://clck.ru/3Fk7u5",
+      "name": "derzko69",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-elotrix.jpg",
@@ -54996,7 +55108,8 @@
       "link": "https://www.twitch.tv/elotrix",
       "niche": "Phantom Blade Zero",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-broxh_.jpg",
@@ -55005,7 +55118,9 @@
       "link": "https://www.twitch.tv/broxh_",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "broxh_",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-byilhann.jpg",
@@ -55014,7 +55129,8 @@
       "link": "https://www.twitch.tv/byilhann",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-aussieantics.jpg",
@@ -55023,7 +55139,10 @@
       "link": "https://www.twitch.tv/aussieantics",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "For Business Enquiries - AussieAntics@clickmgmt.com.au",
+      "name": "AussieAntics",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-amablitz.jpg",
@@ -55032,7 +55151,9 @@
       "link": "https://www.twitch.tv/amablitz",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "amablitz",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-hiko.jpg",
@@ -55041,7 +55162,8 @@
       "link": "https://www.twitch.tv/hiko",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-egorkreed.jpg",
@@ -55050,7 +55172,8 @@
       "link": "https://www.twitch.tv/egorkreed",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-loeya.jpg",
@@ -55059,7 +55182,10 @@
       "link": "https://www.twitch.tv/loeya",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Me 178cm tall pure muscle Swedish degen Viking monster. Live daily around 9AM CET.",
+      "name": "Loeya",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-adapt.jpg",
@@ -55068,7 +55194,10 @@
       "link": "https://www.twitch.tv/adapt",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "BEST TRICKSHOTTER EVER. CORE.",
+      "name": "Adapt",
+      "updated": "2026-12-07"
     },
     {
       "followers": 6000000,
@@ -55424,7 +55553,8 @@
       "name": "Jamie Oliver",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-iamtabithabrown.jpg",
@@ -56262,7 +56392,28 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-07",
+      "reels": [
+        {
+          "title": "Forget Motivation. If You’re Serious About 2027, Learn This Goal Setting System",
+          "url": "https://www.youtube.com/watch?v=pHnTFbcfPTg",
+          "views": 254000,
+          "thumb": "https://i.ytimg.com/vi/pHnTFbcfPTg/hq720.jpg"
+        },
+        {
+          "title": "How to Speak So Strategically People Think You're a Genius",
+          "url": "https://www.youtube.com/watch?v=x-kQiHnY5Ks",
+          "views": 399000,
+          "thumb": "https://i.ytimg.com/vi/x-kQiHnY5Ks/hq720.jpg"
+        },
+        {
+          "title": "3 Things To Do Instead of Wasting Your Free Time",
+          "url": "https://www.youtube.com/watch?v=p5FC-z_Qlh4",
+          "views": 574000,
+          "thumb": "https://i.ytimg.com/vi/p5FC-z_Qlh4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04"
     },
     {
       "avatar": "assets/avatars/youtube-dylansigleydropservicing.jpg",
@@ -56340,7 +56491,13 @@
       "niche": "Entertainment",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@mecontrote"
+        }
+      ]
     },
     {
       "followers": 1920965,
@@ -56683,7 +56840,13 @@
       "niche": "Entertainment",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@mecontrote"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-lenasituations.jpg",
@@ -58310,7 +58473,8 @@
       "name": "MMCrypto",
       "niche": "Crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-bitcoin.jpg",
@@ -58376,7 +58540,8 @@
       "name": "AustinShow",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-rekkles.jpg",
@@ -58398,7 +58563,9 @@
       "name": "ShahZaM",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Professional CS:GO & Valorant player",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-subroza.jpg",
@@ -60231,25 +60398,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/MrwQNtx1pbk/hqdefault.jpg",
           "title": "Why Even Upgrade 🙃",
           "url": "https://www.youtube.com/watch?v=MrwQNtx1pbk",
-          "views": 27000
+          "views": 90000,
+          "thumb": "https://i.ytimg.com/vi/MrwQNtx1pbk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/O35Y6d-eSS8/hqdefault.jpg",
           "title": "The Nexus One Deserved Better..",
           "url": "https://www.youtube.com/watch?v=O35Y6d-eSS8",
-          "views": 26000
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/O35Y6d-eSS8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/kd7gFCYW7OI/hqdefault.jpg",
           "title": "iPhone Duo: It’s flawed. So why do I love it?",
           "url": "https://www.youtube.com/watch?v=kd7gFCYW7OI",
-          "views": 24000
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/kd7gFCYW7OI/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-01",
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
@@ -61142,7 +61311,8 @@
       "name": "David Sacks",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-anthropicai.jpg",
@@ -61163,7 +61333,8 @@
       "name": "Google DeepMind",
       "niche": "Technology",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-neiltyson.jpg",
@@ -61549,7 +61720,8 @@
       "link": "https://www.twitch.tv/xrohat",
       "name": "xRohat",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-stylishnoob4.jpg",
@@ -61657,7 +61829,8 @@
       "link": "https://www.twitch.tv/scream",
       "name": "ScreaM",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-punz.jpg",
@@ -61679,7 +61852,9 @@
       "name": "Mastu",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Mec heureux 😎📩​ : contact@mastucorp.com",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-castcrafter.jpg",
@@ -62409,7 +62584,8 @@
       "name": "LEGO",
       "niche": "Toys",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-xbox.jpg",
@@ -63141,26 +63317,28 @@
     {
       "avatar": "assets/avatars/tiktok-leoniehanne.jpg",
       "bio": "More famous in real life",
-      "followers": 1700000,
+      "followers": 1662819,
       "handle": "@leoniehanne",
-      "likes": 55800000,
+      "likes": 55879634,
       "link": "https://www.tiktok.com/@leoniehanne",
       "name": "Leonie Hanne",
       "niche": "Fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-noahaltink.jpg",
       "bio": "Scaling Recognizable Concepts. Building @Bo Brown 12M+",
-      "followers": 1800000,
+      "followers": 1834016,
       "handle": "@noahaltink",
-      "likes": 53100000,
+      "likes": 53250551,
       "link": "https://www.tiktok.com/@noahaltink",
       "name": "Noah Altink",
       "niche": "Fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-fitsbyconnor.jpg",
@@ -63178,14 +63356,15 @@
     {
       "avatar": "assets/avatars/tiktok-ijustine.jpg",
       "bio": "Tech creator",
-      "followers": 1700000,
+      "followers": 1657088,
       "handle": "@ijustine",
-      "likes": 69000000,
+      "likes": 69004658,
       "link": "https://www.tiktok.com/@ijustine",
       "name": "iJustine",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-mewtru.jpg",
@@ -65712,7 +65891,8 @@
       "name": "Dude Perfect",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-sidemen.jpg",
@@ -65753,7 +65933,8 @@
       "name": "Al Jazeera English",
       "niche": "News",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-playstation.jpg",
@@ -66656,7 +66837,30 @@
       "name": "Mohammad Khalid Crypto",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mohammadkhalidcrypto.jpg",
+      "reels": [
+        {
+          "title": "Cheaper AI Videos: Seedance 2.5 Flash + AI Edit on CapCut Web",
+          "url": "https://www.youtube.com/watch?v=bhjb_eMZpAY",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/bhjb_eMZpAY/hq720.jpg"
+        },
+        {
+          "title": "The End of Prompting: Dreamina Canvas-First AI Video Workflow (Unlimited Seedance 2.5!)",
+          "url": "https://www.youtube.com/watch?v=noRIu598vdE",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/noRIu598vdE/hq720.jpg"
+        },
+        {
+          "title": "I Made a Cinematic AI Short Film with Pollo Cinema",
+          "url": "https://www.youtube.com/watch?v=j_7a1KysqBM",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/j_7a1KysqBM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-02",
+      "updated": "2026-12-07"
     },
     {
       "email": "Setupspawn@gmail.com",
@@ -67886,26 +68090,33 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/57DO4AV68Eo/hqdefault.jpg",
           "title": "Life with two kids",
           "url": "https://www.youtube.com/watch?v=57DO4AV68Eo",
-          "views": 203000
+          "views": 204000,
+          "thumb": "https://i.ytimg.com/vi/57DO4AV68Eo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/51BXTzLTU3I/hqdefault.jpg",
           "title": "The Emily Mariko Thanksgiving Special!",
           "url": "https://www.youtube.com/watch?v=51BXTzLTU3I",
-          "views": 152000
+          "views": 153000,
+          "thumb": "https://i.ytimg.com/vi/51BXTzLTU3I/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/oGqDrZiSqec/hqdefault.jpg",
           "title": "What we eat in a week!",
           "url": "https://www.youtube.com/watch?v=oGqDrZiSqec",
-          "views": 180000
+          "views": 181000,
+          "thumb": "https://i.ytimg.com/vi/oGqDrZiSqec/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 811137363
+      "views": 811137363,
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@emilymariko"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-mrnigelng.jpg",
@@ -69131,7 +69342,8 @@
       "name": "Fareed Zakaria",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-neilhimself.jpg",
@@ -70077,7 +70289,8 @@
       "link": "https://www.threads.net/@monsterenergy",
       "name": "Monster Energy",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-dominos.jpg",
@@ -71090,28 +71303,30 @@
     {
       "avatar": "assets/avatars/tiktok-munyachawawa.jpg",
       "bio": "Satirist",
-      "followers": 1800000,
+      "followers": 1787603,
       "handle": "@munyachawawa",
-      "likes": 57000000,
+      "likes": 57027321,
       "link": "https://www.tiktok.com/@munyachawawa",
       "location": "United Kingdom",
       "name": "Munya Chawawa",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-biancascaglione.jpg",
       "bio": "💌 biancascaglionebiz@gmail.com",
       "email": "biancascaglionebiz@gmail.com",
-      "followers": 1600000,
+      "followers": 1617402,
       "handle": "@biancascaglione",
-      "likes": 187500000,
+      "likes": 187495339,
       "link": "https://www.tiktok.com/@biancascaglione",
       "name": "Bianca Scaglione",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-farahhnofal.jpg",
@@ -72136,7 +72351,7 @@
       "email": "DuB.Business.Mgmt@Gmail.com",
       "followers": 1840000,
       "handle": "@DuBFamily___",
-      "last_post": "3d ago",
+      "last_post": "2026-12-07",
       "link": "https://www.youtube.com/@DuBFamily___",
       "location": "United States",
       "name": "DuB Family",
@@ -72144,26 +72359,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/cPQu8p8XjlQ/hqdefault.jpg",
+          "title": "Which Inmate Can Make The Best Prison Food . . .",
+          "url": "https://www.youtube.com/watch?v=cfWk0SIAfnI",
+          "views": 164000,
+          "thumb": "https://i.ytimg.com/vi/cfWk0SIAfnI/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Investigating L.A.’s CHEAPEST Restaurant",
+          "url": "https://www.youtube.com/watch?v=3HX0XqwK9IM",
+          "views": 706000,
+          "thumb": "https://i.ytimg.com/vi/3HX0XqwK9IM/hq720_custom_2.jpg"
+        },
+        {
           "title": "Investigating Why Chuck.E.Cheese Is Still In Business . . .",
           "url": "https://www.youtube.com/watch?v=cPQu8p8XjlQ",
-          "views": 717000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/pKJf7Y8rbU0/hqdefault.jpg",
-          "title": "INTENSELY Investigating My Families Thanksgiving Dinner Food . . .",
-          "url": "https://www.youtube.com/watch?v=pKJf7Y8rbU0",
-          "views": 706000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/1YEC-5xWcAY/hqdefault.jpg",
-          "title": "Carefully Investigating Mike “10/10” Burger To See If It’s REALLY A 10/10",
-          "url": "https://www.youtube.com/watch?v=1YEC-5xWcAY",
-          "views": 1200000
+          "views": 853000,
+          "thumb": "https://i.ytimg.com/vi/cPQu8p8XjlQ/hq720_custom_2.jpg"
         }
       ],
       "status": "unverified",
-      "views": 525052681
+      "views": 525052681,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-andrewhuang.jpg",
@@ -72592,7 +72808,8 @@
       "name": "Margaret Atwood",
       "niche": "Author",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-salmanrushdie.jpg",
@@ -73593,7 +73810,8 @@
       "name": "ESPN FC",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-sportscenter.jpg",
@@ -76532,7 +76750,8 @@
       "name": "UEFA",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-manutd.jpg",
@@ -76757,7 +76976,8 @@
       "name": "Aston Martin Aramco Formula One™ Team",
       "niche": "Motorsport",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-tiktok.jpg",
@@ -78235,7 +78455,7 @@
       "email": "fwhip@pbnj.gg",
       "followers": 1810000,
       "handle": "@fwhip",
-      "last_post": "1h ago",
+      "last_post": "2026-12-04",
       "link": "https://www.youtube.com/@fwhip",
       "location": "United States",
       "name": "fWhip",
@@ -78243,26 +78463,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/fVvPSPFHGRo/hqdefault.jpg",
-          "title": "Connecting my 5 Year Hardcore World with Roads",
+          "title": "This Road Brings my Minecraft World to Life.",
           "url": "https://www.youtube.com/watch?v=fVvPSPFHGRo",
-          "views": 7400
+          "views": 378000,
+          "thumb": "https://i.ytimg.com/vi/fVvPSPFHGRo/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/SEu29-pPx5g/hqdefault.jpg",
           "title": "I Transformed the Dappled Forest in Hardcore Minecraft",
           "url": "https://www.youtube.com/watch?v=SEu29-pPx5g",
-          "views": 392000
+          "views": 400000,
+          "thumb": "https://i.ytimg.com/vi/SEu29-pPx5g/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Gjw6CJ-Q2nA/hqdefault.jpg",
           "title": "This Wall adds 300% more Immersion to my Minecraft Village",
           "url": "https://www.youtube.com/watch?v=Gjw6CJ-Q2nA",
-          "views": 540000
+          "views": 549000,
+          "thumb": "https://i.ytimg.com/vi/Gjw6CJ-Q2nA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 410509916
+      "views": 410509916,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-docm77.jpg",
@@ -78303,7 +78524,7 @@
       "bio": "I play Minecraft! Subscribe for tons of Minecraft videos! I do stuff like Modded Minecraft, Minecraft maps, Hermitcraft, Mindcrack, Minecraft Pixelmon, and so much more!",
       "followers": 1540000,
       "handle": "@vintagebeef",
-      "last_post": "1d ago",
+      "last_post": "2026-12-03",
       "link": "https://www.youtube.com/@vintagebeef",
       "location": "Portugal",
       "name": "VintageBeef",
@@ -78311,26 +78532,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/mvPEsQhM-rc/hqdefault.jpg",
           "title": "The BEST Hermitcraft Episode EVER?!",
           "url": "https://www.youtube.com/watch?v=mvPEsQhM-rc",
-          "views": 21000
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/mvPEsQhM-rc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/EDybzZT3Fa0/hqdefault.jpg",
           "title": "Chit Chatting With Hermits!",
           "url": "https://www.youtube.com/watch?v=EDybzZT3Fa0",
-          "views": 25000
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/EDybzZT3Fa0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Rk8lrF9bTG8/hqdefault.jpg",
           "title": "Did We Go TOO FAR?!",
           "url": "https://www.youtube.com/watch?v=Rk8lrF9bTG8",
-          "views": 26000
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/Rk8lrF9bTG8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 591396975
+      "views": 591396975,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-rendog.jpg",
@@ -80173,7 +80395,8 @@
       "name": "NYX Professional Makeup",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-maybelline.jpg",
@@ -80183,7 +80406,8 @@
       "name": "Maybelline New York",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-lorealparis.jpg",
@@ -81430,26 +81654,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/km6oo9djTDQ/hqdefault.jpg",
           "title": "The Disastrous Decline of the Spy Kids Franchise",
           "url": "https://www.youtube.com/watch?v=km6oo9djTDQ",
-          "views": 916000
+          "views": 916000,
+          "thumb": "https://i.ytimg.com/vi/km6oo9djTDQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/zY_fY5qk6-0/hqdefault.jpg",
           "title": "An uncomfortable conversation about Cody Ko.",
           "url": "https://www.youtube.com/watch?v=zY_fY5qk6-0",
-          "views": 3200000
+          "views": 3200000,
+          "thumb": "https://i.ytimg.com/vi/zY_fY5qk6-0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/c9dQJJfLZmo/hqdefault.jpg",
           "title": "Burn Book: I Fell for Caroline Calloway’s Never-Ending Scam",
           "url": "https://www.youtube.com/watch?v=c9dQJJfLZmo",
-          "views": 3400000
+          "views": 3400000,
+          "thumb": "https://i.ytimg.com/vi/c9dQJJfLZmo/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 137549678
+      "views": 137549678,
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
@@ -87845,26 +88070,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/TGKjBMNHOXc/hqdefault.jpg",
           "title": "Quasimorph 1.0 | رَمَضَان كَرِيم Edition™",
           "url": "https://www.youtube.com/watch?v=TGKjBMNHOXc",
-          "views": 2500000
+          "views": 2600000,
+          "thumb": "https://i.ytimg.com/vi/TGKjBMNHOXc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Sgi5uTqgtJM/hqdefault.jpg",
           "title": "HOMM Olden Era Review",
           "url": "https://www.youtube.com/watch?v=Sgi5uTqgtJM",
-          "views": 1900000
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/Sgi5uTqgtJM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/T4fv4_zqYLU/hqdefault.jpg",
           "title": "SYNTHETIK 2 REVIEW | ▁ ▂ ▄ ▅ ▆ ▇ █ ｔｅ𝐫яᗝг ⓁєѶ𝔼ˡ Ｉή𝓒я𝐄ᗩ丂𝔼Đ █ ▇ ▆ ▅ ▄ ▂ ▁",
           "url": "https://www.youtube.com/watch?v=T4fv4_zqYLU",
-          "views": 1700000
+          "views": 1700000,
+          "thumb": "https://i.ytimg.com/vi/T4fv4_zqYLU/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 400564943
+      "views": 400564943,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-mandaloregaming.jpg",
@@ -88042,32 +88268,33 @@
       "avatar": "assets/avatars/youtube-redlettermedia.jpg",
       "followers": 1620000,
       "handle": "@RedLetterMedia",
-      "last_post": "2d ago",
+      "last_post": "2026-12-02",
       "link": "https://www.youtube.com/@RedLetterMedia",
       "name": "RedLetterMedia",
       "niche": "Video Essay",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/2M3bCr1mf6w/hqdefault.jpg",
           "title": "Half in the Bag: Doomsday Preppers!",
           "url": "https://www.youtube.com/watch?v=2M3bCr1mf6w",
-          "views": 1400000
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/2M3bCr1mf6w/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/tFtro6GbN4Y/hqdefault.jpg",
           "title": "Best of the Worst: Pupil Of My Eye",
           "url": "https://www.youtube.com/watch?v=tFtro6GbN4Y",
-          "views": 978000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/tFtro6GbN4Y/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/-dkiUZdlBR0/hqdefault.jpg",
           "title": "Miracle Mile (1988) - re:View",
           "url": "https://www.youtube.com/watch?v=-dkiUZdlBR0",
-          "views": 795000
+          "views": 801000,
+          "thumb": "https://i.ytimg.com/vi/-dkiUZdlBR0/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-chrisstuckmann.jpg",
@@ -88613,7 +88840,8 @@
       "name": "Viola Davis",
       "niche": "Acting",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-realgdt.jpg",
@@ -88649,7 +88877,9 @@
       "name": "Jordan Peele",
       "niche": "Filmmaking",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/x-jordanpeele.jpg",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-jamesgunn.jpg",
@@ -90853,14 +91083,15 @@
     {
       "avatar": "assets/avatars/tiktok-fitgreenmind.jpg",
       "bio": "Maya \n🌱plant based recipes \nImpressum👇",
-      "followers": 1800000,
+      "followers": 1770715,
       "handle": "@fitgreenmind",
-      "likes": 40500000,
+      "likes": 40506189,
       "link": "https://www.tiktok.com/@fitgreenmind",
       "name": "Maya Leinenbach",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-healthygirlkitchen.jpg",
@@ -91142,7 +91373,7 @@
       "email": "ryan@28thave.com",
       "followers": 1850000,
       "handle": "@RyanGeorge",
-      "last_post": "7d ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@RyanGeorge",
       "location": "Canada",
       "name": "Ryan George",
@@ -91150,26 +91381,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/oP-QfB0cdoQ/hqdefault.jpg",
+          "title": "The First Guy To Ever Call Dibs",
+          "url": "https://www.youtube.com/watch?v=C65B7cIbLXo",
+          "views": 222000,
+          "thumb": "https://i.ytimg.com/vi/C65B7cIbLXo/hq720_custom_3.jpg"
+        },
+        {
           "title": "The Future Mark Zuckerberg Thinks We Want",
           "url": "https://www.youtube.com/watch?v=oP-QfB0cdoQ",
-          "views": 945000
+          "views": 995000,
+          "thumb": "https://i.ytimg.com/vi/oP-QfB0cdoQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wlPjEZorv-0/hqdefault.jpg",
           "title": "The Kinds Of People You Meet At The Pharmacy",
           "url": "https://www.youtube.com/watch?v=wlPjEZorv-0",
-          "views": 313000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/_bzxjH0lX3A/hqdefault.jpg",
-          "title": "When a Baby Laughs at Everyone Except You",
-          "url": "https://www.youtube.com/watch?v=_bzxjH0lX3A",
-          "views": 315000
+          "views": 318000,
+          "thumb": "https://i.ytimg.com/vi/wlPjEZorv-0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 740891791
+      "views": 740891791,
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
@@ -92662,7 +92894,8 @@
           "views": 93654
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-aaronrodgers12.jpg",
@@ -100414,7 +100647,8 @@
       "name": "Michael Phelps",
       "niche": "Sports",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-niallofficial.jpg",
@@ -100645,7 +100879,8 @@
           "views": 321593
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-metallica.jpg",
@@ -100842,7 +101077,8 @@
           "views": 348924
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "bio": "'Opening Night’ out now. All proceeds support @ WarChildUK warchildrecs.ffm.to/openingnight",
@@ -100881,7 +101117,8 @@
           "handle": "@ArcticMonkeys"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "avatar": "assets/avatars/x-arcticmonkeys.jpg"
     },
     {
       "avatar": "assets/avatars/x-thekillers.jpg",
@@ -103425,25 +103662,34 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/bevHhmmGxa8/hqdefault.jpg",
           "title": "The Fight to Save American History From the Rising Sea | Full Episode | Secrets of the Dead",
-          "url": "https://www.youtube.com/watch?v=bevHhmmGxa8"
+          "url": "https://www.youtube.com/watch?v=bevHhmmGxa8",
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/bevHhmmGxa8/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Ck8ed16-fm0/hqdefault.jpg",
-          "title": "Why Doesn’t Congress Have Term Limits? | Civics Made Easy",
+          "title": "The President Has Term Limits. Why Not Congress? | Civics Made Easy",
           "url": "https://www.youtube.com/watch?v=Ck8ed16-fm0",
-          "views": 191000
+          "views": 238000,
+          "thumb": "https://i.ytimg.com/vi/Ck8ed16-fm0/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Z79YHIZ8KwY/hqdefault.jpg",
-          "title": "False Flag and Covert Operations in WW2 | Full Episode 1 | Deception World War Two",
+          "title": "The Inception of Deception | Full Episode 1 | Deception World War Two",
           "url": "https://www.youtube.com/watch?v=Z79YHIZ8KwY",
-          "views": 74000
+          "views": 88000,
+          "thumb": "https://i.ytimg.com/vi/Z79YHIZ8KwY/hq720_custom_2.jpg"
         }
       ],
       "status": "unverified",
-      "views": 175028239
+      "views": 175028239,
+      "last_post": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@PBS"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-bbcearth.jpg",
@@ -103561,7 +103807,7 @@
       "bio": "Explosive short films, full length talks from the world’s leading scientists and writers, and videos to challenge the way you look at the world. \n\nThe Royal Institution is a 200 year old independent charity creating opportunities for the public and scientists to explore science together, through events, education, and the CHRISTMAS LECTURES.\n\nBecome a YouTube Member to view exclusive Q&As and early release content: https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw/join\n\nOr support us by donating: https://www.rigb.org/join-and-support/donate-ri\n\nWe're part of the Amazon Associates programme, if you click on geni.us links in our video descriptions we may earn a commission on purchases. This doesn't cost you anything and the proceeds go towards our charitable work.\n\nThe Royal Institution of Great Britain is a registered charity, number: 227938.",
       "followers": 1830000,
       "handle": "@TheRoyalInstitution",
-      "last_post": "20h ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@TheRoyalInstitution",
       "location": "United Kingdom",
       "name": "The Royal Institution",
@@ -103569,24 +103815,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/l2xhfM7xvnU/hqdefault.jpg",
-          "title": "From hydrogen bangs to the dye that changed fashion (Part 1) | with Andrew Szydlo",
-          "url": "https://www.youtube.com/watch?v=l2xhfM7xvnU",
-          "views": 16000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/XwN7sMTxU7E/hqdefault.jpg",
           "title": "The experiments that built modern chemistry (Part 2) | with Andrew Szydlo",
-          "url": "https://www.youtube.com/watch?v=XwN7sMTxU7E"
+          "url": "https://www.youtube.com/watch?v=XwN7sMTxU7E",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/XwN7sMTxU7E/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/awcKc_AL8SI/hqdefault.jpg",
+          "title": "Recreating the experiments that changed chemistry (Part 1) | with Andrew Szydlo",
+          "url": "https://www.youtube.com/watch?v=l2xhfM7xvnU",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/l2xhfM7xvnU/hq720.jpg"
+        },
+        {
           "title": "Q&A| What is James Webb finding in the early universe now? | with Maggie Aderin",
-          "url": "https://www.youtube.com/watch?v=awcKc_AL8SI"
+          "url": "https://www.youtube.com/watch?v=awcKc_AL8SI",
+          "thumb": "https://i.ytimg.com/vi/awcKc_AL8SI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 320875189
+      "views": 320875189,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-smoshgames.jpg",
@@ -105519,7 +105767,8 @@
       "name": "FarfadoxVEVO",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-elrichmc.jpg",
@@ -107065,14 +107314,15 @@
     {
       "avatar": "assets/avatars/tiktok-veritasium.jpg",
       "bio": "An element of truth - videos about science, education, and interesting things. \n\nWatch our videos in full on YouTube!",
-      "followers": 1800000,
+      "followers": 1846198,
       "handle": "@veritasium",
-      "likes": 34900000,
+      "likes": 34934466,
       "link": "https://www.tiktok.com/@veritasium",
       "name": "Veritasium",
       "niche": "Science",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-tastemade.jpg",
@@ -108470,7 +108720,8 @@
           "views": 13297
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-reddit.jpg",
@@ -109247,7 +109498,7 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-skysportsnews.jpg",
@@ -109476,7 +109727,9 @@
       "name": "anarabdullaev",
       "niche": "IRL",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Сотрудничество — TG: http://t.me/Kishenin_Alexandr | email: alexandr.kishenin@mail.ru № 5753678050",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-ramzes.jpg",

@@ -70644,7 +70644,14 @@
       "email": "Business@Cohh.tv",
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7345553701936824363~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ec827cb3&x-expires=1794366000&x-signature=8pPdNfnl%2B4NZ9TUmOVupaYNCTdc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
       "bio": "Hello! I'm Cohh. I stream every day at 8am ET on Tiktok, Twitch & YT!\n\nI also do game dev. Check out Cohh.tv/Emberville! 😁\n\nE-mail: Business@Cohh.tv",
-      "likes": 18900000
+      "likes": 18900000,
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@cohhcarnage"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "followers": 203300,
