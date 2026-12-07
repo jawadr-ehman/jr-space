@@ -6981,22 +6981,22 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg",
           "title": "Drive Around Earth In Lamborghini, Keep It!",
           "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
-          "views": 123000000
+          "views": 124000000,
+          "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720.jpg",
           "title": "$250,000 Hunger Games In Real Life",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
-          "views": 116000000
+          "views": 116000000,
+          "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg",
           "title": "Beat Professional Athlete, Win $100,000",
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
-          "views": 109000000
+          "views": 109000000,
+          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg"
         }
       ],
       "sponsored": true,
@@ -34845,7 +34845,14 @@
       "link": "https://www.instagram.com/ryanhumiston/",
       "name": "Ryan",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@RyanHumiston"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/instagram-anacheri.jpg",

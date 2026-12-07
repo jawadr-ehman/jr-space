@@ -41431,7 +41431,8 @@
       "name": "Ludwig Ahgren",
       "niche": "Gaming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-jynxzi.jpg",
@@ -41727,7 +41728,9 @@
       "name": "Doigby",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Ma vie est un jeu, donc je joue ma vie ! 🐺",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-pow3r.jpg",
@@ -41737,7 +41740,8 @@
       "name": "POW3R",
       "niche": "Escape from Tarkov",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-tumblurr.jpg",
@@ -44600,32 +44604,33 @@
       "avatar": "assets/avatars/youtube-theactman.jpg",
       "followers": 1970000,
       "handle": "@TheActMan",
-      "last_post": "8d ago",
+      "last_post": "2026-11-23",
       "link": "https://www.youtube.com/@TheActMan",
       "name": "The Act Man",
       "niche": "Gaming",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/AsMKX-jTS50/hqdefault.jpg",
           "title": "The Most CRIMINAL GTA 6 Hot Takes",
           "url": "https://www.youtube.com/watch?v=AsMKX-jTS50",
-          "views": 898000
+          "views": 945000,
+          "thumb": "https://i.ytimg.com/vi/AsMKX-jTS50/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/6qQ6xz1eNKA/hqdefault.jpg",
           "title": "Concord Was Unappreciated",
           "url": "https://www.youtube.com/watch?v=6qQ6xz1eNKA",
-          "views": 502000
+          "views": 518000,
+          "thumb": "https://i.ytimg.com/vi/6qQ6xz1eNKA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/GizP6xEesuo/hqdefault.jpg",
           "title": "This is Why You Can't Afford a PC",
           "url": "https://www.youtube.com/watch?v=GizP6xEesuo",
-          "views": 701000
+          "views": 707000,
+          "thumb": "https://i.ytimg.com/vi/GizP6xEesuo/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-extracredits.jpg",
@@ -45839,7 +45844,8 @@
       "name": "Overtime",
       "niche": "sports",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-thescore.jpg",
@@ -50123,14 +50129,15 @@
       "avatar": "assets/avatars/tiktok-haileecatalano.jpg",
       "bio": "hailee@portraitmgmt.com recipes: haileecatalano.com ORDER MY COOKBOOK!💗👇 Recipes linked below",
       "email": "hailee@portraitmgmt.com",
-      "followers": 1900000,
+      "followers": 1897042,
       "handle": "@haileecatalano",
-      "likes": 101400000,
+      "likes": 101492238,
       "link": "https://www.tiktok.com/@haileecatalano",
       "name": "Hailee Catalano",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-seemagetsbaked.jpg",
@@ -51828,7 +51835,8 @@
       "location": "Spain",
       "niche": "GTA VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-beniju03.jpg",
@@ -51838,7 +51846,11 @@
       "location": "Spain",
       "niche": "Clash Royale",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "soy bastante malo, pero te puedes reír de mi :3business@beniju03.com",
+      "name": "BENIJU03",
+      "email": "business@beniju03.com",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-blackoutz.jpg",
@@ -51848,7 +51860,8 @@
       "location": "Brazil",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-rewinside.jpg",
@@ -51858,7 +51871,8 @@
       "location": "Germany",
       "niche": "GTA VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "followers": 397493,
@@ -54546,7 +54560,8 @@
       "name": "*Walter Bloomberg",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-dividendgrowth.jpg",
@@ -54806,7 +54821,10 @@
       "link": "https://www.twitch.tv/dmitry_lixxx",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Почта для сотрудничества - lixxx@streamers-alliance.com / Личный менеджер - Роман Семочкин tg: @maxideartw",
+      "name": "Dmitry_Lixxx",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-zanoxvii.jpg",
@@ -54815,7 +54833,8 @@
       "link": "https://www.twitch.tv/zanoxvii",
       "niche": "EA Sports FC 27",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-carola.jpg",
@@ -54824,7 +54843,10 @@
       "link": "https://www.twitch.tv/carola",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "FUEGO",
+      "name": "Carola",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-therealmarzaa.jpg",
@@ -54833,7 +54855,8 @@
       "link": "https://www.twitch.tv/therealmarzaa",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-sasavot.jpg",
@@ -54842,7 +54865,9 @@
       "link": "https://www.twitch.tv/sasavot",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "sasavot",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-amar.jpg",
@@ -54851,7 +54876,10 @@
       "link": "https://www.twitch.tv/amar",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Streamer, Influencer, Moderator, Event Guy, Caster & Entertainer",
+      "name": "Amar",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/twitch-xxxthefocusxxx.jpg",
@@ -62422,7 +62450,8 @@
       "name": "Meta",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-pinterest.jpg",
@@ -63360,14 +63389,15 @@
       "avatar": "assets/avatars/tiktok-kayceerice.jpg",
       "bio": "unapologetically me :)",
       "email": "info@kayceerice.com",
-      "followers": 1900000,
+      "followers": 1862845,
       "handle": "@kayceerice",
-      "likes": 40200000,
+      "likes": 40207956,
       "link": "https://www.tiktok.com/@kayceerice",
       "name": "Kaycee Rice",
       "niche": "Dance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-glennballcreative.jpg",
@@ -65616,7 +65646,8 @@
       "name": "PUMA",
       "niche": "Sportswear",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-louisvuitton.jpg",
@@ -66591,7 +66622,30 @@
       "name": "AI with Ryan",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-aiwithryan1.jpg",
+      "reels": [
+        {
+          "title": "Kling AI 4.0: Create Hollywood-Style AI Videos with Just Prompts!",
+          "url": "https://www.youtube.com/watch?v=hdQmEQ8xQ7Y",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/hdQmEQ8xQ7Y/hq720.jpg"
+        },
+        {
+          "title": "Turn Any Image Into a 3D World with Hyper3D WorldGen",
+          "url": "https://www.youtube.com/watch?v=0zWP86NYM7Q",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/0zWP86NYM7Q/hq720.jpg"
+        },
+        {
+          "title": "I Created an AI Music Video From Scratch with MVLAND 2.0 Studio Mode",
+          "url": "https://www.youtube.com/watch?v=KmDFkAy08-E",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/KmDFkAy08-E/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-24",
+      "updated": "2026-12-07"
     },
     {
       "email": "mohammadkhalidads@gmail.com",
@@ -68482,26 +68536,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/r_aZo0U-3Wk/hqdefault.jpg",
           "title": "DIY No-Grind Faux Terrazzo Coffee Table",
           "url": "https://www.youtube.com/watch?v=r_aZo0U-3Wk",
-          "views": 46000
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/r_aZo0U-3Wk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/4dfqxdlcISw/hqdefault.jpg",
           "title": "3 LEVELS of Terrazzo Planters | DIY to PRO Forms",
           "url": "https://www.youtube.com/watch?v=4dfqxdlcISw",
-          "views": 43000
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/4dfqxdlcISw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/BAnjKdr9hdw/hqdefault.jpg",
           "title": "I Used RARE STONES To Make a Desk",
           "url": "https://www.youtube.com/watch?v=BAnjKdr9hdw",
-          "views": 42000
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/BAnjKdr9hdw/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 157703420
+      "views": 157703420,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-nsbuilders.jpg",
@@ -69910,7 +69965,8 @@
       "name": "TIME",
       "niche": "News",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-miley.jpg",
@@ -77575,15 +77631,16 @@
       "avatar": "assets/avatars/tiktok-djagonline.jpg",
       "bio": "OPEN FORMAT DJ | London \nAG FEST 2027 -  SIGN UP TO THE MAILING LIST. WWW.DJAGONLINE.COM \nBookings - info@djagonline.com\nKICK.COM/DJAGONLINE",
       "email": "info@djagonline.com",
-      "followers": 1900000,
+      "followers": 1946558,
       "handle": "@djagonline",
-      "likes": 55600000,
+      "likes": 55687748,
       "link": "https://www.tiktok.com/@djagonline",
       "location": "United Kingdom",
       "name": "DJ AG ONLINE🎧✌🏾🇬🇧",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-igobylu.jpg",
@@ -78074,7 +78131,7 @@
       "bio": "Minecraft Snapshots & Hermitcraft",
       "followers": 1880000,
       "handle": "@xisumavoid",
-      "last_post": "2d ago",
+      "last_post": "2026-12-05",
       "link": "https://www.youtube.com/@xisumavoid",
       "location": "United Kingdom",
       "name": "xisumavoid",
@@ -78082,26 +78139,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/jOqlBz4TdVE/hqdefault.jpg",
+          "title": "Release Date Drops | 26.4 Release Candidate 1",
+          "url": "https://www.youtube.com/watch?v=MT327YXvTLk",
+          "views": 77000,
+          "thumb": "https://i.ytimg.com/vi/MT327YXvTLk/hq720.jpg"
+        },
+        {
           "title": "New Snow Golem Cape | 26.4 Pre-Release 2 & 3",
           "url": "https://www.youtube.com/watch?v=jOqlBz4TdVE",
-          "views": 170000
+          "views": 182000,
+          "thumb": "https://i.ytimg.com/vi/jOqlBz4TdVE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Gcq5gC320F0/hqdefault.jpg",
           "title": "Everybody Gets One! [36] Hermitcraft 11",
           "url": "https://www.youtube.com/watch?v=Gcq5gC320F0",
-          "views": 70000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/c4RoHXr12eM/hqdefault.jpg",
-          "title": "Panorama Seed & Friends Only | 26.4 Pre-Release 1",
-          "url": "https://www.youtube.com/watch?v=c4RoHXr12eM",
-          "views": 174000
+          "views": 77000,
+          "thumb": "https://i.ytimg.com/vi/Gcq5gC320F0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 658777320
+      "views": 658777320,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-impulsesv.jpg",
@@ -80135,7 +80193,8 @@
       "name": "L'Oréal Paris Official",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/threads-revlon.jpg",
@@ -81236,26 +81295,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/yDp3cB5fHXQ/hqdefault.jpg",
           "title": "Plagiarism and You(Tube)",
           "url": "https://www.youtube.com/watch?v=yDp3cB5fHXQ",
-          "views": 44000000
+          "views": 44000000,
+          "thumb": "https://i.ytimg.com/vi/yDp3cB5fHXQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0twDETh6QaI/hqdefault.jpg",
           "title": "ROBLOX_OOF.mp3",
           "url": "https://www.youtube.com/watch?v=0twDETh6QaI",
-          "views": 21000000
+          "views": 21000000,
+          "thumb": "https://i.ytimg.com/vi/0twDETh6QaI/hqdefault.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/bgJazjz9ZsA/hqdefault.jpg",
           "title": "Deus Ex: Human Revolution is FINE, And Here's Why",
           "url": "https://www.youtube.com/watch?v=bgJazjz9ZsA",
-          "views": 19000000
+          "views": 19000000,
+          "thumb": "https://i.ytimg.com/vi/bgJazjz9ZsA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 295663733
+      "views": 295663733,
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-foldingideas.jpg",
@@ -82103,26 +82163,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/QEVTeJtzJFo/hqdefault.jpg",
           "title": "Why the Average New Car Costs $50,000",
           "url": "https://www.youtube.com/watch?v=QEVTeJtzJFo",
-          "views": 192000
+          "views": 193000,
+          "thumb": "https://i.ytimg.com/vi/QEVTeJtzJFo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Jz5L3X453Jw/hqdefault.jpg",
           "title": "How America’s 4,488 Banks Work",
           "url": "https://www.youtube.com/watch?v=Jz5L3X453Jw",
-          "views": 213000
+          "views": 213000,
+          "thumb": "https://i.ytimg.com/vi/Jz5L3X453Jw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/j2QEieIiiXg/hqdefault.jpg",
           "title": "The Entry-Level Job Crisis",
           "url": "https://www.youtube.com/watch?v=j2QEieIiiXg",
-          "views": 210000
+          "views": 211000,
+          "thumb": "https://i.ytimg.com/vi/j2QEieIiiXg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 240434447
+      "views": 240434447,
+      "email": "polymatter@standard.tv",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-tomska.jpg",
@@ -82229,7 +82291,8 @@
       "name": "Maggie Haberman",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-jaketapper.jpg",
@@ -82514,7 +82577,8 @@
       "name": "Chris Cuomo",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-brikeilarcnn.jpg",
@@ -87392,7 +87456,13 @@
       "niche": "Music",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-07",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Halsey"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-whitneyysimmons.jpg",
@@ -100804,7 +100874,14 @@
           "views": 721339
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ArcticMonkeys"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/x-thekillers.jpg",
@@ -104976,7 +105053,9 @@
           "views": 18003
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/x-atptour.jpg",
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
@@ -106973,14 +107052,15 @@
     {
       "avatar": "assets/avatars/tiktok-blippi.jpg",
       "bio": "The official safe space for grown-ups who secretly love The Excavator Song. 💙🧡",
-      "followers": 1900000,
+      "followers": 1932693,
       "handle": "@blippi",
-      "likes": 10700000,
+      "likes": 10748427,
       "link": "https://www.tiktok.com/@blippi",
       "name": "Blippi",
       "niche": "Entertainment",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/tiktok-veritasium.jpg",
@@ -107004,7 +107084,14 @@
       "name": "Tastemade",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Tastemade"
+        }
+      ],
+      "updated": "2026-12-07"
     },
     {
       "bio": "Hard To Be Around OUT NOW",
@@ -108550,7 +108637,8 @@
           "views": 79744
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-07"
     },
     {
       "also_on": [
