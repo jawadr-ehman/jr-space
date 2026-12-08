@@ -33060,7 +33060,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "avatar": "assets/avatars/youtube-coffeezilla.jpg",
-      "updated": "2026-11-26"
+      "updated": "2026-12-08",
+      "niche": "AI & Cybersecurity"
     },
     {
       "email": "justin@dailypriceaction.com",
@@ -35707,7 +35708,9 @@
       "name": "Sonny",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United Kingdom",
+      "updated": "2026-12-08"
     },
     {
       "email": "info@filmmakingmentor.com",
@@ -53137,7 +53140,9 @@
       "location": "United States",
       "name": "Josh",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-08"
     },
     {
       "email": "zwebusiness@gmail.com",
@@ -53384,7 +53389,8 @@
           "platform": "Twitch",
           "handle": "@Kitboga"
         }
-      ]
+      ],
+      "niche": "AI & Cybersecurity"
     },
     {
       "email": "partnerships@brettconti.nyc",

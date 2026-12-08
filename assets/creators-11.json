@@ -30781,7 +30781,9 @@
           "views": 758000
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-britec09.jpg",
@@ -67636,7 +67638,9 @@
       "name": "Marcus Hutchins",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "updated": "2026-12-08"
     },
     {
       "email": "arjaythedev@pearpop.co",
