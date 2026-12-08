@@ -90168,7 +90168,7 @@
       "bio": "Join me for weekly Pilates workouts and lifestyle vlogs xx",
       "email": "",
       "location": "United States",
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-baileybrown.jpg",
       "niche": "pilates",
       "status": "unverified",
       "er": "",
@@ -90176,10 +90176,29 @@
       "hashtags": [],
       "likes": "",
       "sponsored": false,
-      "reels": [],
-      "updated": "2026-11-14",
+      "reels": [
+        {
+          "title": "QUICK INNER THIGHS + LOWER ABS TONING | Slim and Tone your Thighs + Lower Abs",
+          "url": "https://www.youtube.com/watch?v=1AJsISy-EWU",
+          "views": 3600,
+          "thumb": "https://i.ytimg.com/vi/1AJsISy-EWU/hq720.jpg"
+        },
+        {
+          "title": "24 Hours in Australia 🇦🇺 Life Update, My Workout Routine + Healthy Travel Habits",
+          "url": "https://www.youtube.com/watch?v=8IOTdIqzw2E",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/8IOTdIqzw2E/hq720.jpg"
+        },
+        {
+          "title": "10 MIN BUTT SHAPING MATT PILATES | Shape and tone you butt in 10 mins",
+          "url": "https://www.youtube.com/watch?v=wye1CxkP1o8",
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/wye1CxkP1o8/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08",
       "fail_reason": "",
-      "last_post": "",
+      "last_post": "2026-12-07",
       "muslim_evidence": ""
     },
     {

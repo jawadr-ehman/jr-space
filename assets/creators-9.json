@@ -23300,7 +23300,30 @@
       "name": "Ferdy",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ferdycom.jpg",
+      "reels": [
+        {
+          "title": "Move All Your Claude Design Projects to Artifacts Before It's Too Late",
+          "url": "https://www.youtube.com/watch?v=0DFMUTqQNF8",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/0DFMUTqQNF8/hq720.jpg"
+        },
+        {
+          "title": "This Free Claude Skill Built My WordPress Website",
+          "url": "https://www.youtube.com/watch?v=CYoFeehcyn4",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/CYoFeehcyn4/hq720.jpg"
+        },
+        {
+          "title": "Bought Hostinger on Black Friday? Here's What to Do Next",
+          "url": "https://www.youtube.com/watch?v=gaxIM3laLNg",
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/gaxIM3laLNg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-08"
     },
     {
       "email": "mostafa@nouman.com",
@@ -23377,7 +23400,9 @@
       "name": "Christian",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-biggerpockets.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "socialmedia@biggerpockets.com",

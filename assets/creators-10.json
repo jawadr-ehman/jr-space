@@ -1731,7 +1731,9 @@
       "location": "United States",
       "name": "TJR",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tjrtrades.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "eyitemisjournal@gmail.com",

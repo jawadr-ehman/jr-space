@@ -6093,7 +6093,14 @@
       "link": "https://www.instagram.com/calimove/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@calimove"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "followers": 0,

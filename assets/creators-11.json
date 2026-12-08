@@ -1786,7 +1786,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 200100
+      "views": 200100,
+      "avatar": "assets/avatars/youtube-nickjohnson.jpg",
+      "reels": [
+        {
+          "title": "The Last Survivors Of America's Northeast Kingdom",
+          "url": "https://www.youtube.com/watch?v=u53To2nXhWE",
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/u53To2nXhWE/hq720_custom_1.jpg"
+        },
+        {
+          "title": "The Rugged Americans Living On The Canadian Border",
+          "url": "https://www.youtube.com/watch?v=Gwg9eqooPn0",
+          "views": 259000,
+          "thumb": "https://i.ytimg.com/vi/Gwg9eqooPn0/hq720.jpg"
+        },
+        {
+          "title": "Inside Life In The Most Remote County In America",
+          "url": "https://www.youtube.com/watch?v=O8ZS3gVfIrQ",
+          "views": 193000,
+          "thumb": "https://i.ytimg.com/vi/O8ZS3gVfIrQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-08"
     },
     {
       "email": "truckhouselife@gmail.com",
@@ -11008,14 +11031,41 @@
       "bio": "Family travel vlogs from Stephen, Jess, Hunter and Koa",
       "followers": 1250000,
       "handle": "@flyingthenest",
-      "last_post": "2026-11-24",
+      "last_post": "2026-12-02",
       "link": "https://www.youtube.com/@flyingthenest",
       "location": "Australia",
       "name": "Flying The Nest",
       "niche": "family travel",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 207259183
+      "views": 207259183,
+      "reels": [
+        {
+          "title": "We went to EGYPT! (everything to see in Cairo)",
+          "url": "https://www.youtube.com/watch?v=MRsqVwvBMI8",
+          "views": 82000,
+          "thumb": "https://i.ytimg.com/vi/MRsqVwvBMI8/hq720.jpg"
+        },
+        {
+          "title": "We Went to Turkey's Knock-off Disneyland (Land of Legends)",
+          "url": "https://www.youtube.com/watch?v=Wx1YB8lorKE",
+          "views": 86000,
+          "thumb": "https://i.ytimg.com/vi/Wx1YB8lorKE/hq720.jpg"
+        },
+        {
+          "title": "We Didn't Expect Turkey to Look Like This! (Turkish Riviera)",
+          "url": "https://www.youtube.com/watch?v=qBz1TJI2IWE",
+          "views": 152000,
+          "thumb": "https://i.ytimg.com/vi/qBz1TJI2IWE/hq720.jpg"
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@flyingthenest"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-evazubeck.jpg",
@@ -12964,7 +13014,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 147000
+      "views": 147000,
+      "reels": [
+        {
+          "title": "The Best Ergonomic Chair Of 2026 - Hbada E3 Ultra Review",
+          "url": "https://www.youtube.com/watch?v=ZuDzjQdUylo",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/ZuDzjQdUylo/hq720.jpg"
+        },
+        {
+          "title": "3 Affordable Keyboards From XVX",
+          "url": "https://www.youtube.com/watch?v=U843ksA3EqM",
+          "views": 169000,
+          "thumb": "https://i.ytimg.com/vi/U843ksA3EqM/hq720.jpg"
+        },
+        {
+          "title": "The Most Affordable Workstation-Grade Mini PC - VZMORE iX9 Max Review",
+          "url": "https://www.youtube.com/watch?v=Re8O0W-P8zY",
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/Re8O0W-P8zY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-mryeester.jpg",
@@ -13465,7 +13537,28 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 184700
+      "views": 184700,
+      "reels": [
+        {
+          "title": "Taking Our Catch and Cooking in a Clay Pot",
+          "url": "https://www.youtube.com/watch?v=VHOdAH8vDsw",
+          "views": 138000,
+          "thumb": "https://i.ytimg.com/vi/VHOdAH8vDsw/hq720.jpg"
+        },
+        {
+          "title": "I bought an off-road motorcycle for camping and fishing",
+          "url": "https://www.youtube.com/watch?v=_Eg8zLlVkf4",
+          "views": 196000,
+          "thumb": "https://i.ytimg.com/vi/_Eg8zLlVkf4/hq720.jpg"
+        },
+        {
+          "title": "Authentic Green Thai Curry on the Rocks - Mangosteen & Durian Dessert",
+          "url": "https://www.youtube.com/watch?v=aZCAeL3iA4A",
+          "views": 275000,
+          "thumb": "https://i.ytimg.com/vi/aZCAeL3iA4A/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-simonablokeinthewoods.jpg",
@@ -28662,7 +28755,8 @@
       "name": "DougDoug",
       "niche": "Variety gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-noway4u_sir.jpg",
@@ -32191,7 +32285,9 @@
       "name": "39daph",
       "niche": "Art",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "email inquiries at 39daph@loaded.gg",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-tpain.jpg",
@@ -40446,7 +40542,7 @@
       "bio": "My name is James Delmage and I provide step-by-step instructions so you can easily prepare and enjoy New York-style, restaurant-worthy, Italian-American food right in your own kitchen. My recipes were handed down from my Grandmother to me, and I am so excited to keep her legacy alive by sharing them with you. Follow me at www.sipandfeast.com for more Italian-inspired recipes. Subscribe for more! New Videos every week. Most weeks on Thursdays. Disclosure: As an Amazon Associate, I earn from quali",
       "followers": 1210000,
       "handle": "@SipandFeast",
-      "last_post": "2026-11-20",
+      "last_post": "2026-12-04",
       "link": "https://www.youtube.com/@SipandFeast",
       "location": "United States",
       "name": "Sip and Feast",
@@ -40454,26 +40550,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/ldBz90NKZBA/hqdefault.jpg",
+          "title": "The Whole Chicken for People Who Love Rotisserie Chicken",
+          "url": "https://www.youtube.com/watch?v=vpiTrsUOXfM",
+          "views": 79000,
+          "thumb": "https://i.ytimg.com/vi/vpiTrsUOXfM/hq720.jpg"
+        },
+        {
+          "title": "I Didn't Think My Alfredo Could Get Better",
+          "url": "https://www.youtube.com/watch?v=h1YNXuucDC8",
+          "views": 81000,
+          "thumb": "https://i.ytimg.com/vi/h1YNXuucDC8/hq720.jpg"
+        },
+        {
           "title": "Brussels Sprouts for People Who Think They Hate Them",
           "url": "https://www.youtube.com/watch?v=ldBz90NKZBA",
-          "views": 81000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/kzjrcouLVjI/hqdefault.jpg",
-          "title": "How I Make the Flakiest Apple Pie for Thanksgiving",
-          "url": "https://www.youtube.com/watch?v=kzjrcouLVjI",
-          "views": 54000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/5vt-X3lbBgc/hqdefault.jpg",
-          "title": "1 Can of Pumpkin Makes My Cheapest and Best Pasta",
-          "url": "https://www.youtube.com/watch?v=5vt-X3lbBgc",
-          "views": 471000
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/ldBz90NKZBA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 134823543
+      "views": 134823543,
+      "email": "podcast@sipandfeast.com",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-thegoldenbalance.jpg",
@@ -47491,7 +47589,7 @@
       "bio": "Easy French is a project to help you learn French in an authentic and fun way. We interview people in the streets of Paris and other places of the French speaking world. We also create \"Super Easy\" videos where members of the team speak in slower French, in order to help beginners and intermediate learners. All our videos have subtitles in French and English.\n\nEasy French is part of the global project Easy Languages, though it has its own YouTube channel where 4 videos are published every month: 2 street interviews and 2 Super Easy French.\n\nTo improve your French with Easy French, become a member of our learning community through: easy-french.org/membership. You will join our members-exclusive Discord platform, as well as receive exercises, transcripts and further extras that we create for our members each time we publish a video or a podcast episode.",
       "followers": 1230000,
       "handle": "@EasyFrench",
-      "last_post": "2026-11-29",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@EasyFrench",
       "location": "France",
       "name": "Easy French",
@@ -47499,26 +47597,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/kSOeK-1fppY/hqdefault.jpg",
+          "title": "French -ER Verb Conjugation: 20 Essential Verbs in Slow Dialogues",
+          "url": "https://www.youtube.com/watch?v=6jyg0wxFpFw",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/6jyg0wxFpFw/hq720.jpg"
+        },
+        {
           "title": "Why Are the French Protesting? Asking People at a Demonstration",
           "url": "https://www.youtube.com/watch?v=kSOeK-1fppY",
-          "views": 41000
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/kSOeK-1fppY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/T_vJquJ-2LM/hqdefault.jpg",
           "title": "Jobs in French: Childhood Dreams vs. Reality | Listening Comprehension",
           "url": "https://www.youtube.com/watch?v=T_vJquJ-2LM",
-          "views": 60000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/GP7NNcgK8H4/hqdefault.jpg",
-          "title": "How to Talk About What You Like in French (Slow French Conversation)",
-          "url": "https://www.youtube.com/watch?v=GP7NNcgK8H4",
-          "views": 128000
+          "views": 67000,
+          "thumb": "https://i.ytimg.com/vi/T_vJquJ-2LM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 51714235
+      "views": 51714235,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-easyspanish.jpg",
@@ -55036,7 +55135,8 @@
       "name": "Andrew Ross Sorkin",
       "niche": "Business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-carlquintanilla.jpg",
@@ -56334,7 +56434,35 @@
       "name": "NVIDIA GeForce",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "HUNGER | Early Access Launch Trailer",
+          "url": "https://www.youtube.com/watch?v=azueUQVUbc8",
+          "views": 73000,
+          "thumb": "https://i.ytimg.com/vi/azueUQVUbc8/hq720.jpg"
+        },
+        {
+          "title": "Gears of War: E-Day | Season 2 Trailer",
+          "url": "https://www.youtube.com/watch?v=0u7DpwDz-Kk",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/0u7DpwDz-Kk/hq720.jpg"
+        },
+        {
+          "title": "Where Winds Meet | DLSS 5 Launch Trailer",
+          "url": "https://www.youtube.com/watch?v=HDXx6PXliXQ",
+          "views": 208000,
+          "thumb": "https://i.ytimg.com/vi/HDXx6PXliXQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@nvidiageforce"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-myaiexplore.jpg",
@@ -58403,7 +58531,8 @@
       "name": "Brian Greene",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-lkrauss1.jpg",
@@ -58750,7 +58879,9 @@
       "name": "Nmplol",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Nmplol@mythictalent.com",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-kitboga.jpg",
@@ -58792,7 +58923,9 @@
       "name": "Rekkles",
       "niche": "God of War Ragnarok",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "King in the North since 2012 • INQUIRIES → REKKLES@YUMETALENT.GG",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-shahzam.jpg",
@@ -66243,7 +66376,8 @@
       "name": "Under Armour",
       "niche": "Sportswear",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "followers": 104367257,
@@ -78470,7 +78604,7 @@
       "bio": "\"Hey, everybody! It's Chuggaaconroy!\"\n\nI've been making Let's Plays here for over 15 years now and somehow am not sick of it yet!",
       "followers": 1250000,
       "handle": "@chugga",
-      "last_post": "21h ago",
+      "last_post": "2026-12-08",
       "link": "https://www.youtube.com/@chugga",
       "location": "United States",
       "name": "chuggaaconroy",
@@ -78478,26 +78612,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/zd999YZC32I/hqdefault.jpg",
-          "title": "A Rune With a View – Breath of the Wild [10]",
-          "url": "https://www.youtube.com/watch?v=zd999YZC32I",
-          "views": 54000
+          "title": "Long-Lost Friends – Breath of the Wild [15]",
+          "url": "https://www.youtube.com/watch?v=_U9woUA6KSI",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/_U9woUA6KSI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/qMO3GEcTxEM/hqdefault.jpg",
-          "title": "Piercing Gaze – Breath of the Wild [9]",
-          "url": "https://www.youtube.com/watch?v=qMO3GEcTxEM",
-          "views": 65000
+          "title": "Inner Doubt – Breath of the Wild [14]",
+          "url": "https://www.youtube.com/watch?v=TJS8DjofnLI",
+          "views": 59000,
+          "thumb": "https://i.ytimg.com/vi/TJS8DjofnLI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0oU3uOpdfI4/hqdefault.jpg",
-          "title": "Cotera Firma – Breath of the Wild [8]",
-          "url": "https://www.youtube.com/watch?v=0oU3uOpdfI4",
-          "views": 77000
+          "title": "The Unwanted Ceremony – Breath of the Wild [13]",
+          "url": "https://www.youtube.com/watch?v=O7_fnV8FuJc",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/O7_fnV8FuJc/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 1318793360
+      "views": 1318793360,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-seandaniel23.jpg",
@@ -84104,7 +84239,8 @@
       "name": "Tyler “Ninja” Blevins",
       "niche": "Gaming",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-shroud.jpg",
@@ -90452,7 +90588,9 @@
       "name": "Tarte Cosmetics",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/threads-tartecosmetics.jpg",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-toofaced.jpg",
@@ -91275,7 +91413,14 @@
       "name": "flyingthenest",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@flyingthenest"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-emmachamberlain.jpg",
@@ -102657,7 +102802,8 @@
       "name": "Cleveland Cavaliers",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-pacers.jpg",
@@ -106171,7 +106317,8 @@
       "name": "Forever",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-flowtives.jpg",
