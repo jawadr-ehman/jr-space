@@ -2223,7 +2223,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 535600
+      "views": 535600,
+      "avatar": "assets/avatars/youtube-markwiensabroad.jpg",
+      "reels": [
+        {
+          "title": "Catch and Cook in Greenland!! (Even the WRONG Fish) 🇬🇱",
+          "url": "https://www.youtube.com/watch?v=4wLXZV2W2P4",
+          "views": 94000,
+          "thumb": "https://i.ytimg.com/vi/4wLXZV2W2P4/hq720.jpg"
+        },
+        {
+          "title": "The $9 Meal That Made This Man a Toronto LEGEND!",
+          "url": "https://www.youtube.com/watch?v=0nPS4WwxNKg",
+          "views": 447000,
+          "thumb": "https://i.ytimg.com/vi/0nPS4WwxNKg/hq720.jpg"
+        },
+        {
+          "title": "My Favorite Filipino Food — All in ONE Meal!! (Manila 🇵🇭)",
+          "url": "https://www.youtube.com/watch?v=zhwBqayNwP8",
+          "views": 1300000,
+          "thumb": "https://i.ytimg.com/vi/zhwBqayNwP8/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "jeb@thebrooksgroup.com",
@@ -10269,7 +10291,29 @@
       "niche": "Technology",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 107482236
+      "views": 107482236,
+      "reels": [
+        {
+          "title": "NVIDIA Tracking Software Mandatory on AI Hardware - USA Tech is Spyware",
+          "url": "https://www.youtube.com/watch?v=odRA_JNEcrY",
+          "views": 7300,
+          "thumb": "https://i.ytimg.com/vi/odRA_JNEcrY/hq720.jpg"
+        },
+        {
+          "title": "NSA Wants to Restrict AI Cryptography - USA Thinks They Own Math",
+          "url": "https://www.youtube.com/watch?v=7wOEOn2UBAw",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/7wOEOn2UBAw/hq720.jpg"
+        },
+        {
+          "title": "Bitcoin CRASHING Due to AI Crypto Threat - Cryptocurrency is DUMB",
+          "url": "https://www.youtube.com/watch?v=IOFwkN__QZI",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/IOFwkN__QZI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-nonstopdan.jpg",
@@ -10397,7 +10441,8 @@
       "name": "Lyn Alden",
       "niche": "economist",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-jankos.jpg",
@@ -10911,7 +10956,14 @@
       "name": "alexandrosthenics",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Alexandrosthenics"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-tiffycooks.jpg",
@@ -17010,7 +17062,29 @@
       "name": "Nate Herk | AI Automation",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "The 10 AI Skills That Will Make You Irreplaceable in 2027",
+          "url": "https://www.youtube.com/watch?v=BNBex2O6hG4",
+          "views": 725,
+          "thumb": "https://i.ytimg.com/vi/BNBex2O6hG4/hq720_custom_3.jpg"
+        },
+        {
+          "title": "AI Filmmaker Explains: The Biggest Opportunity of 2027 Isn't AI Agents",
+          "url": "https://www.youtube.com/watch?v=cSZlKTpLZWw",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/cSZlKTpLZWw/hq720_custom_3.jpg"
+        },
+        {
+          "title": "SpaceX Engineer Explains: The New Rules of Building With AI",
+          "url": "https://www.youtube.com/watch?v=M7DZS0WnrGA",
+          "views": 490000,
+          "thumb": "https://i.ytimg.com/vi/M7DZS0WnrGA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-theoreticallymedia.jpg",
@@ -22853,7 +22927,8 @@
       "name": "Yoo Yoon-jin",
       "niche": "irl",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "also_on": [
@@ -24573,7 +24648,7 @@
       "bio": "Complex Questions - Explained Simply, in about 15 minutes.  I like to ask and answer BIG questions. We use animations, live videos, simple analogies and narration to explain complex subjects in science, technology, consciousness, and other weighty matters.  If you want to understand the true nature of reality, or just have your mind blown once in a while - check us out.",
       "followers": 1130000,
       "handle": "@ArvinAsh",
-      "last_post": "2026-11-24",
+      "last_post": "2026-11-30",
       "link": "https://www.youtube.com/@ArvinAsh",
       "location": "United States",
       "name": "Arvin Ash",
@@ -24581,26 +24656,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/WbRCMVztU88/hqdefault.jpg",
+          "title": "Why is Light the Universe's Speed Limit? The REAL Reason",
+          "url": "https://www.youtube.com/watch?v=DNGX5E3Uj-Y",
+          "views": 254000,
+          "thumb": "https://i.ytimg.com/vi/DNGX5E3Uj-Y/hq720.jpg"
+        },
+        {
           "title": "Does a Particle Really Take Every Possible Path?",
           "url": "https://www.youtube.com/watch?v=WbRCMVztU88",
-          "views": 255000
+          "views": 308000,
+          "thumb": "https://i.ytimg.com/vi/WbRCMVztU88/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/pc4hnMzwTDw/hqdefault.jpg",
           "title": "Why You Exist Comes Down to 2 Strange Quantum Rules",
           "url": "https://www.youtube.com/watch?v=pc4hnMzwTDw",
-          "views": 172000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/mcVMJz8CtPA/hqdefault.jpg",
-          "title": "What If We Are Not Seeing All the Dimensions?",
-          "url": "https://www.youtube.com/watch?v=mcVMJz8CtPA",
-          "views": 269000
+          "views": 176000,
+          "thumb": "https://i.ytimg.com/vi/pc4hnMzwTDw/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 129020073
+      "views": 129020073,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-whatdamath.jpg",
@@ -32402,7 +32478,8 @@
       "name": "TPAIN",
       "niche": "Music",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "er": 6.72,
@@ -38142,13 +38219,25 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/hBU1s1QWW50/hqdefault.jpg",
           "title": "My 2 Year Calisthenics Transformation (How it changed my life)",
           "url": "https://www.youtube.com/watch?v=hBU1s1QWW50",
-          "views": 473000
+          "views": 476000,
+          "thumb": "https://i.ytimg.com/vi/hBU1s1QWW50/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "alexandrosthenics@gmail.com",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@alexandrosthenics"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@alexandrosthenics"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-calisthenics.bypaulina.jpg",
@@ -42042,7 +42131,8 @@
       "name": "RevedTV",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-maghla.jpg",
@@ -44528,25 +44618,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/a0ZV_SHJuvQ/hqdefault.jpg",
           "title": "Could We Really Stop A Big Asteroid Hitting The Earth?",
           "url": "https://www.youtube.com/watch?v=a0ZV_SHJuvQ",
-          "views": 143000
+          "views": 144000,
+          "thumb": "https://i.ytimg.com/vi/a0ZV_SHJuvQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Q77sBy-RmbI/hqdefault.jpg",
           "title": "What Happens to You 6ft from an Exploding Atomic Bomb?",
           "url": "https://www.youtube.com/watch?v=Q77sBy-RmbI",
-          "views": 2800000
+          "views": 2800000,
+          "thumb": "https://i.ytimg.com/vi/Q77sBy-RmbI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/1BCE3LE6HTo/hqdefault.jpg",
           "title": "How Pershing II Changed Nukes Forever",
           "url": "https://www.youtube.com/watch?v=1BCE3LE6HTo",
-          "views": 213000
+          "views": 213000,
+          "thumb": "https://i.ytimg.com/vi/1BCE3LE6HTo/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-hardwareunboxed.jpg",
@@ -45483,7 +45574,8 @@
       "name": "Wario64",
       "niche": "Gaming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-majornelson.jpg",
@@ -48742,6 +48834,10 @@
         {
           "handle": "@quackitytoo",
           "platform": "Twitch"
+        },
+        {
+          "platform": "YouTube",
+          "handle": "@Quackity"
         }
       ],
       "avatar": "assets/avatars/twitch-quackity.jpg",
@@ -48754,7 +48850,7 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-cyrilmp4.jpg",
@@ -54751,25 +54847,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/uNLDk4CdMc4/hqdefault.jpg",
+          "title": "The History of the Guitar Solo (Full Documentary)",
+          "url": "https://www.youtube.com/watch?v=5BZ6iylW5Ok",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/5BZ6iylW5Ok/hq720.jpg"
+        },
+        {
           "title": "The Brutal Winter Storm that Inspired a Classic Canadian Album",
           "url": "https://www.youtube.com/watch?v=uNLDk4CdMc4",
-          "views": 35000
+          "views": 39000,
+          "thumb": "https://i.ytimg.com/vi/uNLDk4CdMc4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/EOPvNaG_ID4/hqdefault.jpg",
           "title": "The Satanic Backmasking Conspiracy",
           "url": "https://www.youtube.com/watch?v=EOPvNaG_ID4",
-          "views": 131000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/gbY9K5Y1Lt4/hqdefault.jpg",
-          "title": "The Strange World of William Shatner's \"Has Been\"",
-          "url": "https://www.youtube.com/watch?v=gbY9K5Y1Lt4",
-          "views": 58000
+          "views": 132000,
+          "thumb": "https://i.ytimg.com/vi/EOPvNaG_ID4/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-03",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-sunghajung.jpg",
@@ -59104,7 +59202,9 @@
       "name": "Subroza",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Pro VALORANT Player | Streamer | Business Inquires: subroza@iso-ent.com |",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-aydan.jpg",
@@ -63093,7 +63193,8 @@
       "name": "Wimbledon",
       "niche": "Sports",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-redbull.jpg",
@@ -63125,7 +63226,8 @@
       "name": "Airbnb",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-cocacola.jpg",
@@ -73600,7 +73702,8 @@
       "name": "Beeple",
       "niche": "Art",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-billquach04.jpg",
@@ -74380,7 +74483,8 @@
       "name": "Honda",
       "niche": "Automotive",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-nissan.jpg",
@@ -83349,7 +83453,8 @@
       "name": "José Andrés",
       "niche": "Food",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-padmalakshmi.jpg",
@@ -84225,7 +84330,8 @@
       "name": "Target",
       "niche": "Retail",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-walmart.jpg",
@@ -86647,7 +86753,8 @@
       "name": "Ruth Reichl",
       "niche": "Food",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-johngrisham.jpg",
@@ -92389,7 +92496,7 @@
       "email": "bigclive1@gmail.com",
       "followers": 1130000,
       "handle": "@BigCliveDotCom",
-      "last_post": "1h ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@BigCliveDotCom",
       "location": "United Kingdom",
       "name": "bigclivedotcom",
@@ -92397,26 +92504,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/wkGge61MUXI/hqdefault.jpg",
+          "title": "Aliexpress unbagging joy - RFID hotel power switch, toilet theatre, goth LED string and more",
+          "url": "https://www.youtube.com/watch?v=JCb2dg040K4",
+          "views": 84000,
+          "thumb": "https://i.ytimg.com/vi/JCb2dg040K4/hq720.jpg"
+        },
+        {
           "title": "Ultra-optimised panel voltage meter (with schematic)",
           "url": "https://www.youtube.com/watch?v=wkGge61MUXI",
-          "views": 305
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/wkGge61MUXI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Kwce5DybKhk/hqdefault.jpg",
           "title": "Cheap disco light with an exciting and dangerous secret menu",
           "url": "https://www.youtube.com/watch?v=Kwce5DybKhk",
-          "views": 105000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/6_Uops3QNLA/hqdefault.jpg",
-          "title": "Inside a real CO2 air-monitor and how to calibrate it",
-          "url": "https://www.youtube.com/watch?v=6_Uops3QNLA",
-          "views": 52000
+          "views": 152000,
+          "thumb": "https://i.ytimg.com/vi/Kwce5DybKhk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "views": 416339401
     },
     {
@@ -96722,26 +96829,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/bDGhKdDWlCk/hqdefault.jpg",
           "title": "The Concerning World of Crash Bandicoot Mods and Hacks - Caddicarus",
           "url": "https://www.youtube.com/watch?v=bDGhKdDWlCk",
-          "views": 1500000
+          "views": 1500000,
+          "thumb": "https://i.ytimg.com/vi/bDGhKdDWlCk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/I1SXzVI13Ws/hqdefault.jpg",
           "title": "The Demented World of Rugrats PS1 Games - Caddicarus",
           "url": "https://www.youtube.com/watch?v=I1SXzVI13Ws",
-          "views": 1300000
+          "views": 1300000,
+          "thumb": "https://i.ytimg.com/vi/I1SXzVI13Ws/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/_RFjHvTQ_CA/hqdefault.jpg",
           "title": "The Incredible World of Completing the Best Game of All Time - Caddicarus",
           "url": "https://www.youtube.com/watch?v=_RFjHvTQ_CA",
-          "views": 1200000
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/_RFjHvTQ_CA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 387027181
+      "views": 387027181,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-hankschannel.jpg",
@@ -98540,7 +98648,8 @@
       "name": "Qatar Airways",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-etihad.jpg",
@@ -102514,7 +102623,8 @@
       "name": "CrystalMolly",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-paulanobre.jpg",

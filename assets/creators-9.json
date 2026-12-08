@@ -19183,7 +19183,9 @@
       "location": "United States",
       "name": "Vusi",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-vthembekwayo.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "digitalvid@bloomberg.net",
@@ -21924,7 +21926,9 @@
       "location": "United States",
       "name": "theproactivethinker Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-proactivethinker.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "proshaka56@gmail.com",
@@ -24141,7 +24145,9 @@
       "name": "Sprouht Team",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-sprouht.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "ole@strandmedia.info",

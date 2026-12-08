@@ -6998,7 +6998,7 @@
           "title": "Beat Professional Athlete, Win $100,000",
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
           "views": 109000000,
-          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg"
+          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_1.jpg"
         }
       ],
       "sponsored": true,
@@ -28497,7 +28497,14 @@
       "link": "https://www.instagram.com/alexandrosthenics/",
       "name": "Alex",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Alexandrosthenics"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "bio": "🏋🏼‍♀️ Fitness \n💜 @myprotein GEORGIEROSE\n🦈 @gymshark GEORGIEROSE10 10% off! Link👇",
