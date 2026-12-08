@@ -1204,7 +1204,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 549400
+      "views": 549400,
+      "avatar": "assets/avatars/youtube-snazzy.jpg",
+      "reels": [
+        {
+          "title": "Stop Gifting Junk. Buy These.",
+          "url": "https://www.youtube.com/watch?v=l2ybqVG2BzM",
+          "views": 331000,
+          "thumb": "https://i.ytimg.com/vi/l2ybqVG2BzM/hq720.jpg"
+        },
+        {
+          "title": "Everybody Else Is Wrong About Touchscreen Macs",
+          "url": "https://www.youtube.com/watch?v=JHyHBPPnemQ",
+          "views": 309000,
+          "thumb": "https://i.ytimg.com/vi/JHyHBPPnemQ/hq720.jpg"
+        },
+        {
+          "title": "My Samsung Frame Pro TV Still Sucks!",
+          "url": "https://www.youtube.com/watch?v=8bsRSl_28gA",
+          "views": 322000,
+          "thumb": "https://i.ytimg.com/vi/8bsRSl_28gA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-28",
+      "updated": "2026-12-08"
     },
     {
       "email": "nikmoevids@gmail.com",
@@ -11336,7 +11359,8 @@
       "name": "Leslie Ann Fu",
       "niche": "Gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-lilypichu.jpg",
@@ -12046,8 +12070,14 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-11-26",
-      "views": 5272761731
+      "updated": "2026-12-08",
+      "views": 5272761731,
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@UnboxTherapy"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-joshuaweissman.jpg",
@@ -16899,7 +16929,29 @@
       "name": "Mike Tholfsen",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Top 10 BEST Microsoft Copilot Features of 2026",
+          "url": "https://www.youtube.com/watch?v=5T248SS7HXI",
+          "views": 6600,
+          "thumb": "https://i.ytimg.com/vi/5T248SS7HXI/hq720.jpg"
+        },
+        {
+          "title": "Introducing Microsoft Classroom – Everything You Need to Know",
+          "url": "https://www.youtube.com/watch?v=5cjdI7hC4M4",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/5cjdI7hC4M4/hq720.jpg"
+        },
+        {
+          "title": "9 New Features in Microsoft Copilot You Need to Try (December 2026)",
+          "url": "https://www.youtube.com/watch?v=oMZZcdxmY_s",
+          "views": 75000,
+          "thumb": "https://i.ytimg.com/vi/oMZZcdxmY_s/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-peterdiamandis.jpg",
@@ -29279,7 +29331,8 @@
       "name": "Jimmy Kimmel",
       "niche": "entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-ludwigahgren.jpg",
@@ -36564,7 +36617,14 @@
       "name": "Michael Fisher",
       "niche": "Technology",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@themrmobile"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "bio": "Coding and software development creator",
@@ -41782,7 +41842,9 @@
       "name": "Etoiles",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Etoiles : Nuit de la culture, minecraft, smash et multigaming entre amis !",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-knekro.jpg",
@@ -41793,7 +41855,9 @@
       "name": "knekro",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Contact knekro@l3tcraft-agency.com",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-angryginge13.jpg",
@@ -52475,7 +52539,8 @@
       "name": "Katie Couric",
       "niche": "News",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-tsa.jpg",
@@ -55725,7 +55790,8 @@
       "name": "The Pasta Queen",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-halfbakedharvest.jpg",
@@ -58695,7 +58761,15 @@
       "name": "Kitboga",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Improv artist who calls scammers and likes to explore the internet. Laughter is the best medicine.",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@kitbogashow"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-austinshow.jpg",
@@ -62027,7 +62101,9 @@
       "name": "Punz",
       "niche": "Valorant",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "above average punz@prodigy-seg.gg",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-mastu.jpg",
@@ -71637,14 +71713,15 @@
     {
       "avatar": "assets/avatars/tiktok-farahhnofal.jpg",
       "bio": "For the girls💝 @fehebeauty",
-      "followers": 1300000,
+      "followers": 1256117,
       "handle": "@farahhnofal",
-      "likes": 42700000,
+      "likes": 42864507,
       "link": "https://www.tiktok.com/@farahhnofal",
       "name": "Farah Nofal",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-mattymatheson.jpg",
@@ -78013,14 +78090,15 @@
     {
       "avatar": "assets/avatars/tiktok-lu_madeline.jpg",
       "bio": "Travel around the world! ✌️\nSubscribe to see videos on travel gems. 👇",
-      "followers": 1300000,
+      "followers": 1310690,
       "handle": "@lu_madeline",
-      "likes": 96200000,
+      "likes": 96188515,
       "link": "https://www.tiktok.com/@lu_madeline",
       "name": "Madeline Lu",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-hudsonandemily.jpg",
@@ -78294,15 +78372,16 @@
       "avatar": "assets/avatars/tiktok-cinema.joe.jpg",
       "bio": "Los Angeles, CA\nTeamCinemaJoe@gersh.com 📧\nHouse of Cinema podcast🎥",
       "email": "TeamCinemaJoe@gersh.com",
-      "followers": 1300000,
+      "followers": 1297224,
       "handle": "@cinema.joe",
-      "likes": 85500000,
+      "likes": 85559663,
       "link": "https://www.tiktok.com/@cinema.joe",
       "location": "United States",
       "name": "Cinema.Joe",
       "niche": "Entertainment",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-deadnosuke.jpg",
@@ -84741,14 +84820,15 @@
       "avatar": "assets/avatars/tiktok-irenemutwirifitness.jpg",
       "bio": "Certified Personal Trainer \nFull workouts on my YouTube IRENE MUTWIRI \nDubai Licensed Content Creator\nmutwiriirene017@gmail.com (business & collabs)",
       "email": "mutwiriirene017@gmail.com",
-      "followers": 1300000,
+      "followers": 1331747,
       "handle": "@irenemutwirifitness",
-      "likes": 8200000,
+      "likes": 8239022,
       "link": "https://www.tiktok.com/@irenemutwirifitness",
       "name": "Irene Mutwiri Fitness",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-_kikifit_.jpg",
@@ -102034,7 +102114,8 @@
       "name": "fugu_fps",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-chowh1.jpg",
@@ -106012,7 +106093,8 @@
       "name": "LetsHugoTV",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-alexelcapo.jpg",
@@ -107762,9 +107844,9 @@
     },
     {
       "bio": "Hard To Be Around OUT NOW",
-      "followers": 1300000,
+      "followers": 1340926,
       "handle": "@tiesto",
-      "likes": 8300000,
+      "likes": 8294130,
       "link": "https://www.tiktok.com/@tiesto",
       "name": "Tiësto",
       "niche": "Music",
@@ -107776,7 +107858,8 @@
           "handle": "@tiesto"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-08",
+      "avatar": "assets/avatars/tiktok-tiesto.jpg"
     },
     {
       "avatar": "assets/avatars/tiktok-skrillex.jpg",
@@ -110208,7 +110291,9 @@
       "name": "kato_junichi0817",
       "niche": "ROB RUN",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "本当に好きなことで生きていく",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-aircool.jpg",

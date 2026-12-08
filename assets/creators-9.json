@@ -32551,7 +32551,9 @@
       "location": "United States",
       "name": "Nate",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-nateobrien.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "info@americanoptimist.com",
@@ -53351,7 +53353,13 @@
           "thumb": null
         }
       ],
-      "updated": "2026-11-26"
+      "updated": "2026-12-08",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@Kitboga"
+        }
+      ]
     },
     {
       "email": "partnerships@brettconti.nyc",
@@ -54676,7 +54684,15 @@
       "location": "United States",
       "name": "Michael",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-themrmobile.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@themrmobile"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "denzbrade@gmail.com",

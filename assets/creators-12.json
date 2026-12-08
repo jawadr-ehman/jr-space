@@ -497,7 +497,13 @@
       "status": "unverified",
       "bio": "A century of magic ✨\n#NBC100: The Live Celebration December 10 at 8/7c",
       "avatar": "assets/avatars/tiktok-nbc.jpg",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NBC"
+        }
+      ]
     },
     {
       "name": "A24",
@@ -1942,7 +1948,8 @@
           "thumb": "assets/reelthumbs/x-bobmarley-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-bobmarley.jpg"
+      "avatar": "assets/avatars/x-bobmarley.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "GameSpot",
@@ -2050,7 +2057,7 @@
           "handle": "@Polygon"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-08"
     },
     {
       "name": "Rockstar Games",
@@ -4469,7 +4476,29 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "info.ttpbd@gmail.com",
-      "avatar": "assets/avatars/youtube-techtothepointttp.jpg"
+      "avatar": "assets/avatars/youtube-techtothepointttp.jpg",
+      "reels": [
+        {
+          "title": "Top 5 Smartwatches Under 2500TK (December 26)",
+          "url": "https://www.youtube.com/watch?v=FNblbo9l8lY",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/FNblbo9l8lY/hq720.jpg"
+        },
+        {
+          "title": "Top 5 Phones Under 30k-35k (December 26)",
+          "url": "https://www.youtube.com/watch?v=GakJkCVI_7E",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/GakJkCVI_7E/hq720.jpg"
+        },
+        {
+          "title": "This Speaker Is About to Shake Up the Market: DigitalX Pulse Pro Review",
+          "url": "https://www.youtube.com/watch?v=ZtYc2u8jIv4",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/ZtYc2u8jIv4/hq720_custom_2.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-08"
     },
     {
       "name": "SDG Electronics",
@@ -5546,7 +5575,30 @@
       "location": "United Kingdom",
       "niche": "Tech",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-realtechmaster.jpg"
+      "avatar": "assets/avatars/youtube-realtechmaster.jpg",
+      "email": "mahafuj.alam1@gmail.com",
+      "reels": [
+        {
+          "title": "bKash, Nagad, Rocket নাকি upay? ক্যাশ আউটে খরচ কম কোনটায় | upay অ্যাকাউন্ট খোলার নিয়ম + ৳৫০ বোনাস",
+          "url": "https://www.youtube.com/watch?v=K5FATyDLVbw",
+          "views": 5800,
+          "thumb": "https://i.ytimg.com/vi/K5FATyDLVbw/hq720.jpg"
+        },
+        {
+          "title": "বিদেশ থেকে বাংলাদেশে টাকা পাঠানোর আগে TapTap Send-এর এই ৫টি বিষয় জেনে নিন! চার্জ, রেট পাঠানোর নিয়ম",
+          "url": "https://www.youtube.com/watch?v=BUdJdWuiN10",
+          "views": 1400,
+          "thumb": "https://i.ytimg.com/vi/BUdJdWuiN10/hq720.jpg"
+        },
+        {
+          "title": "How to Activate Windows 10/11 Pro & Office 2024 Cheap | Working Discount Codes",
+          "url": "https://www.youtube.com/watch?v=NuUmVxaUbsM",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/NuUmVxaUbsM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-08"
     },
     {
       "name": "Lover Of Tech",
@@ -8481,7 +8533,8 @@
           "thumb": "assets/reelthumbs/x-cmt-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-cmt.jpg"
+      "avatar": "assets/avatars/x-cmt.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "iHeartRadio",
@@ -8847,7 +8900,8 @@
       "status": "unverified",
       "views": 11934072,
       "last_post": "2026-10-21",
-      "avatar": "assets/avatars/twitch-m0nesyof.jpg"
+      "avatar": "assets/avatars/twitch-m0nesyof.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "YoungMulti",
@@ -9904,12 +9958,13 @@
       "handle": "@cartier",
       "link": "https://www.tiktok.com/@cartier",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 7500000,
+      "followers": 1264289,
+      "likes": 7510682,
       "niche": "Fashion",
       "status": "unverified",
       "bio": "Enter the world of Cartier: free-spirited, legendary and forever enchanting.",
-      "avatar": "assets/avatars/tiktok-cartier.jpg"
+      "avatar": "assets/avatars/tiktok-cartier.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Hot Wheels",
@@ -10204,26 +10259,33 @@
       "views": 1515099176,
       "reels": [
         {
-          "title": "College Football Playoff Rankings PREVIEW: Did Wake Forest earn a bye? | Bracket Predictions 👀",
-          "url": "https://www.youtube.com/watch?v=QjL14xX_Ubo",
-          "thumb": "https://i.ytimg.com/vi/QjL14xX_Ubo/hqdefault.jpg",
-          "views": 69000
+          "title": "He Was Told to Never Play Football Again, Now He's Rebuilding His Hometown Team ✅",
+          "url": "https://www.youtube.com/watch?v=QKH30L7tkAo",
+          "views": 64,
+          "thumb": "https://i.ytimg.com/vi/QKH30L7tkAo/hq720.jpg"
         },
         {
-          "title": "No. 11 Indiana holds off No. 14 UCLA to win Big Ten Championship",
-          "url": "https://www.youtube.com/watch?v=bLA3dV_1i2A",
-          "thumb": "https://i.ytimg.com/vi/bLA3dV_1i2A/hqdefault.jpg",
-          "views": 12000
+          "title": "Ranking every Super Bowl contender BY TIERS ✅",
+          "url": "https://www.youtube.com/watch?v=3wvJ0lJlID4",
+          "views": 3600,
+          "thumb": "https://i.ytimg.com/vi/3wvJ0lJlID4/hq720.jpg"
         },
         {
-          "title": "No. 1 Georgia dominates No. 3 Texas for 3rd-straight SEC title",
-          "url": "https://www.youtube.com/watch?v=l-OUD3QQihU",
-          "thumb": "https://i.ytimg.com/vi/l-OUD3QQihU/hqdefault.jpg",
-          "views": 35000
+          "title": "Breaking down every first round CFP matchup and why they can win",
+          "url": "https://www.youtube.com/watch?v=pjyCVsPdmIs",
+          "views": 3300,
+          "thumb": "https://i.ytimg.com/vi/pjyCVsPdmIs/hq720.jpg"
         }
       ],
-      "last_post": "7h ago",
-      "avatar": "assets/avatars/youtube-cbssports.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-cbssports.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@CBSSports"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "FOX Sports",
@@ -14278,25 +14340,33 @@
       "views": 504725178,
       "reels": [
         {
+          "title": "A Star Studded Performance of “Pop A Top” Live at Nissan Stadium | Alan Jackson: The Last Show | NBC",
+          "url": "https://www.youtube.com/watch?v=TINFhLQUYdI",
+          "views": 281,
+          "thumb": "https://i.ytimg.com/vi/TINFhLQUYdI/hq720.jpg"
+        },
+        {
           "title": "The Crew’s Chaotic Secret Santa Exchange | Happy’s Place",
           "url": "https://www.youtube.com/watch?v=CGdPqmarXDs",
-          "thumb": "https://i.ytimg.com/vi/CGdPqmarXDs/hqdefault.jpg",
-          "views": 10000
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/CGdPqmarXDs/hq720.jpg"
         },
         {
           "title": "Alan Jackson Performs “Chattahoochee” Live at Nissan Stadium | Alan Jackson: The Last Show | NBC",
           "url": "https://www.youtube.com/watch?v=rHw1l_QezSc",
-          "thumb": "https://i.ytimg.com/vi/rHw1l_QezSc/hqdefault.jpg"
-        },
-        {
-          "title": "James Hides a Gold Wedding Ring in One of 50 Pies | Newlyweds",
-          "url": "https://www.youtube.com/watch?v=Effau2qjjj4",
-          "thumb": "https://i.ytimg.com/vi/Effau2qjjj4/hqdefault.jpg",
-          "views": 11000
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/rHw1l_QezSc/hq720.jpg"
         }
       ],
-      "last_post": "20h ago",
-      "avatar": "assets/avatars/youtube-nbc.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-nbc.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@nbc"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "Sony",
@@ -15027,7 +15097,8 @@
           "thumb": "assets/reelthumbs/x-hgtv-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-hgtv.jpg"
+      "avatar": "assets/avatars/x-hgtv.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Richard Branson",
@@ -15991,7 +16062,8 @@
       "status": "unverified",
       "views": 16711683,
       "last_post": "2026-12-05",
-      "avatar": "assets/avatars/twitch-rumathra.jpg"
+      "avatar": "assets/avatars/twitch-rumathra.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Faide",
@@ -16003,7 +16075,8 @@
       "status": "unverified",
       "views": 6933420,
       "last_post": "2026-12-06",
-      "avatar": "assets/avatars/twitch-faide.jpg"
+      "avatar": "assets/avatars/twitch-faide.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "HusKerrs",
@@ -16015,7 +16088,8 @@
       "status": "unverified",
       "views": 40611529,
       "last_post": "2026-12-06",
-      "avatar": "assets/avatars/twitch-huskerrs.jpg"
+      "avatar": "assets/avatars/twitch-huskerrs.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "polispol1",
@@ -16027,7 +16101,9 @@
       "status": "unverified",
       "views": 7678323,
       "last_post": "2026-12-06",
-      "avatar": "assets/avatars/twitch-polispol1.jpg"
+      "avatar": "assets/avatars/twitch-polispol1.jpg",
+      "bio": "Un directo para los que vienen a ver mi escote",
+      "updated": "2026-12-08"
     },
     {
       "name": "mount",
@@ -16039,7 +16115,9 @@
       "status": "unverified",
       "views": 30981965,
       "last_post": "2026-12-05",
-      "avatar": "assets/avatars/twitch-mount.jpg"
+      "avatar": "assets/avatars/twitch-mount.jpg",
+      "bio": "lives de segunda a sexta a tarde // contato: contato@moount.com",
+      "updated": "2026-12-08"
     },
     {
       "name": "MenosTrece",
@@ -16051,7 +16129,8 @@
       "status": "unverified",
       "views": 33569299,
       "last_post": "2026-12-05",
-      "avatar": "assets/avatars/twitch-menostrece.jpg"
+      "avatar": "assets/avatars/twitch-menostrece.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Peterbot",
@@ -16063,7 +16142,9 @@
       "status": "unverified",
       "views": 236821,
       "last_post": "2026-12-04",
-      "avatar": "assets/avatars/twitch-peterbot.jpg"
+      "avatar": "assets/avatars/twitch-peterbot.jpg",
+      "bio": "6x FNCS WINNER",
+      "updated": "2026-12-08"
     },
     {
       "name": "Danila_Gorilla",
@@ -16075,7 +16156,8 @@
       "status": "unverified",
       "views": 394742,
       "last_post": "2026-11-27",
-      "avatar": "assets/avatars/twitch-danila_gorilla.jpg"
+      "avatar": "assets/avatars/twitch-danila_gorilla.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "lollolacustre",
@@ -16087,7 +16169,9 @@
       "status": "unverified",
       "views": 542747,
       "last_post": "2026-12-05",
-      "avatar": "assets/avatars/twitch-lollolacustre.jpg"
+      "avatar": "assets/avatars/twitch-lollolacustre.jpg",
+      "bio": "NUOVO SFONDO LIVE🔴TIKTOKS e REACTION ALBERI🔴PROVO il GIOCO di ITSNICO17🔴MINECRAFT HORROR MOD DIO🔴REACT FINALI🔴!sub !prime",
+      "updated": "2026-12-08"
     },
     {
       "name": "wendolynortizz",
@@ -17207,7 +17291,13 @@
       "status": "unverified",
       "bio": "Hello, friends 👋\n🏈🏀⛳️⚽️",
       "avatar": "assets/avatars/tiktok-cbssports.jpg",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CBSSports"
+        }
+      ]
     },
     {
       "name": "juventus",
@@ -17290,12 +17380,13 @@
       "handle": "@maybelline",
       "link": "https://www.tiktok.com/@maybelline",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 7800000,
+      "followers": 1276435,
+      "likes": 7858038,
       "niche": "Fashion",
       "status": "unverified",
       "bio": "💄Maybe It’s Maybelline💋\n📍Born in New York🚕🗽",
-      "avatar": "assets/avatars/tiktok-maybelline.jpg"
+      "avatar": "assets/avatars/tiktok-maybelline.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Fenty Beauty",
@@ -25263,12 +25354,13 @@
       "handle": "@zedd",
       "link": "https://www.tiktok.com/@zedd",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 20100000,
+      "followers": 1273252,
+      "likes": 20141394,
       "niche": "Music",
       "status": "unverified",
       "bio": "My new album TELOS is out now!",
-      "avatar": "assets/avatars/tiktok-zedd.jpg"
+      "avatar": "assets/avatars/tiktok-zedd.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "alok",
@@ -28860,62 +28952,67 @@
       "handle": "@charlyjordan",
       "link": "https://www.tiktok.com/@charlyjordan",
       "platform": "TikTok",
-      "followers": 7400000,
-      "likes": 380500000,
+      "followers": 7423888,
+      "likes": 380472083,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "DJ 🎧 \nFor all inquiries email info@charlyjordan.me",
       "email": "info@charlyjordan.me",
-      "avatar": "assets/avatars/tiktok-charlyjordan.jpg"
+      "avatar": "assets/avatars/tiktok-charlyjordan.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Dylan Lemay",
       "handle": "@dylanlemay",
       "link": "https://www.tiktok.com/@dylanlemay",
       "platform": "TikTok",
-      "followers": 10500000,
-      "likes": 616800000,
+      "followers": 10536568,
+      "likes": 616830018,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Livin’ The Dream\nScoopin’ The Cream\n📧 dylan@juggernautmp.com",
       "email": "dylan@juggernautmp.com",
-      "avatar": "assets/avatars/tiktok-dylanlemay.jpg"
+      "avatar": "assets/avatars/tiktok-dylanlemay.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "growingannanas",
       "handle": "@growingannanas",
       "link": "https://www.tiktok.com/@growingannanas",
       "platform": "TikTok",
-      "followers": 1400000,
-      "likes": 51900000,
+      "followers": 1411297,
+      "likes": 51882769,
       "niche": "Fitness",
       "status": "unverified",
       "bio": "I MAKE PEOPLE MOVE\nYouTube: growingannanas",
-      "avatar": "assets/avatars/tiktok-growingannanas.jpg"
+      "avatar": "assets/avatars/tiktok-growingannanas.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Makeup By Mario",
       "handle": "@makeupbymario",
       "link": "https://www.tiktok.com/@makeupbymario",
       "platform": "TikTok",
-      "followers": 2100000,
-      "likes": 28100000,
+      "followers": 2079214,
+      "likes": 28112038,
       "niche": "Beauty",
       "status": "unverified",
       "bio": "Makeup Artist, Founder & CEO: MAKEUP BY MARIO.\nShop: 👇 🤍",
-      "avatar": "assets/avatars/tiktok-makeupbymario.jpg"
+      "avatar": "assets/avatars/tiktok-makeupbymario.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Ninja",
       "handle": "@ninja",
       "link": "https://www.tiktok.com/@ninja",
       "platform": "TikTok",
-      "followers": 10900000,
-      "likes": 141500000,
+      "followers": 10901548,
+      "likes": 141541379,
       "niche": "Gaming",
       "status": "unverified",
       "bio": "Just want to make people happy. CoFounder @NUTCASE MILK",
-      "avatar": "assets/avatars/tiktok-ninja.jpg"
+      "avatar": "assets/avatars/tiktok-ninja.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Nomadic Matt",
@@ -28957,25 +29054,27 @@
       "handle": "@tommyinnit",
       "link": "https://www.tiktok.com/@tommyinnit",
       "platform": "TikTok",
-      "followers": 11700000,
-      "likes": 324100000,
+      "followers": 11684249,
+      "likes": 324131952,
       "niche": "Gaming",
       "status": "unverified",
       "bio": "Tom Simons - @Shut Up I’m Talking - @100 Questions with Tom Simons \n\n✉️ hello@monraemanagement.com",
       "email": "hello@monraemanagement.com",
-      "avatar": "assets/avatars/tiktok-tommyinnit.jpg"
+      "avatar": "assets/avatars/tiktok-tommyinnit.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Valkyrae",
       "handle": "@valkyrae",
       "link": "https://www.tiktok.com/@valkyrae",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 24500000,
+      "followers": 2329917,
+      "likes": 24508467,
       "niche": "Gaming",
       "status": "unverified",
       "bio": "hey it's rae :)\nPod @Wine About It \nCeo @HiHi Studios \nCo-own @100 Thieves",
-      "avatar": "assets/avatars/tiktok-valkyrae.jpg"
+      "avatar": "assets/avatars/tiktok-valkyrae.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "WeWoreWhat",
@@ -29006,48 +29105,52 @@
       "handle": "@fcbayern",
       "link": "https://www.tiktok.com/@fcbayern",
       "platform": "TikTok",
-      "followers": 33400000,
-      "likes": 679600000,
+      "followers": 33368834,
+      "likes": 679639992,
       "niche": "Sports",
       "status": "unverified",
       "bio": "🔴 𝗢𝗿𝗶𝗴𝗶𝗻𝗮𝗹𝘀 𝘀𝗶𝗻𝗰𝗲 𝟭𝟵𝟬𝟬 ⚪",
-      "avatar": "assets/avatars/tiktok-fcbayern.jpg"
+      "avatar": "assets/avatars/tiktok-fcbayern.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "madonna",
       "handle": "@madonna",
       "link": "https://www.tiktok.com/@madonna",
       "platform": "TikTok",
-      "followers": 5400000,
-      "likes": 53300000,
+      "followers": 5421649,
+      "likes": 53275126,
       "niche": "Music",
       "status": "unverified",
       "bio": "CONFESSIONS II",
-      "avatar": "assets/avatars/tiktok-madonna.jpg"
+      "avatar": "assets/avatars/tiktok-madonna.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Justin Timberlake",
       "handle": "@justintimberlake",
       "link": "https://www.tiktok.com/@justintimberlake",
       "platform": "TikTok",
-      "followers": 3800000,
-      "likes": 24700000,
+      "followers": 3806032,
+      "likes": 24663059,
       "niche": "Music",
       "status": "unverified",
       "bio": "Jessica Biel’s boyfriend",
-      "avatar": "assets/avatars/tiktok-justintimberlake.jpg"
+      "avatar": "assets/avatars/tiktok-justintimberlake.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Elton John",
       "handle": "@eltonjohn",
       "link": "https://www.tiktok.com/@eltonjohn",
       "platform": "TikTok",
-      "followers": 3400000,
-      "likes": 23800000,
+      "followers": 3416793,
+      "likes": 23810452,
       "niche": "Music",
       "status": "unverified",
       "bio": "Step Into Christmas with @cmat  is Out Now, exclusively on @Amazon Music 🎄",
-      "avatar": "assets/avatars/tiktok-eltonjohn.jpg"
+      "avatar": "assets/avatars/tiktok-eltonjohn.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "AFROJACK",
@@ -29090,84 +29193,92 @@
       "handle": "@eitan",
       "link": "https://www.tiktok.com/@eitan",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 70800000,
+      "followers": 2327969,
+      "likes": 70812517,
       "niche": "Food",
       "status": "unverified",
       "bio": "Chef, Author, Entertainer, Entrepreneur, Activist\nbusiness@eitanbernath.com",
       "email": "business@eitanbernath.com",
-      "avatar": "assets/avatars/tiktok-eitan.jpg"
+      "avatar": "assets/avatars/tiktok-eitan.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Feel Good Foodie",
       "handle": "@feelgoodfoodie",
       "link": "https://www.tiktok.com/@feelgoodfoodie",
       "platform": "TikTok",
-      "followers": 2100000,
-      "likes": 66600000,
+      "followers": 2128768,
+      "likes": 66628406,
       "niche": "Food",
       "status": "unverified",
       "bio": "🫐 Recipe developer  \n🥣 Founder @Oath \n📘 Author of bestselling cookbook",
-      "avatar": "assets/avatars/tiktok-feelgoodfoodie.jpg"
+      "avatar": "assets/avatars/tiktok-feelgoodfoodie.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Rod",
       "handle": "@rod",
       "link": "https://www.tiktok.com/@rod",
       "platform": "TikTok",
-      "followers": 1600000,
-      "likes": 105200000,
+      "followers": 1609327,
+      "likes": 105101290,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Tall\nChicago\nAnxious",
-      "avatar": "assets/avatars/tiktok-rod.jpg"
+      "avatar": "assets/avatars/tiktok-rod.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Ulta Beauty",
       "handle": "@ultabeauty",
       "link": "https://www.tiktok.com/@ultabeauty",
       "platform": "TikTok",
-      "followers": 2000000,
-      "likes": 12800000,
+      "followers": 2007150,
+      "likes": 12840046,
       "niche": "Beauty",
       "status": "unverified",
       "bio": "The possibilities are beautiful 💫\nAll things TikTok all in one place 😉\nShop 👇",
-      "avatar": "assets/avatars/tiktok-ultabeauty.jpg"
+      "avatar": "assets/avatars/tiktok-ultabeauty.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "NYX Professional Makeup",
       "handle": "@nyxcosmetics",
       "link": "https://www.tiktok.com/@nyxcosmetics",
       "platform": "TikTok",
-      "followers": 1500000,
-      "likes": 12000000,
+      "followers": 1478355,
+      "likes": 12029070,
       "niche": "Beauty",
       "status": "unverified",
-      "bio": "Proud artistry for all 🫶\nAlways cruelty-free 🐰\nWith ❤️ from LA 🌴"
+      "bio": "Proud artistry for all 🫶\nAlways cruelty-free 🐰\nWith ❤️ from LA 🌴",
+      "avatar": "assets/avatars/tiktok-nyxcosmetics.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Kylie Cosmetics",
       "handle": "@kyliecosmetics",
       "link": "https://www.tiktok.com/@kyliecosmetics",
       "platform": "TikTok",
-      "followers": 3700000,
-      "likes": 46400000,
+      "followers": 3718559,
+      "likes": 46442054,
       "niche": "Beauty",
       "status": "unverified",
       "bio": "available at @ultabeauty and our global retailers 🤍",
-      "avatar": "assets/avatars/tiktok-kyliecosmetics.jpg"
+      "avatar": "assets/avatars/tiktok-kyliecosmetics.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Anastasia Beverly Hills",
       "handle": "@anastasiabeverlyhills",
       "link": "https://www.tiktok.com/@anastasiabeverlyhills",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 12600000,
+      "followers": 1252342,
+      "likes": 12556766,
       "niche": "Beauty",
       "status": "unverified",
       "bio": "Where Brow Legacy Becomes Beauty Standard 🤍",
-      "avatar": "assets/avatars/tiktok-anastasiabeverlyhills.jpg"
+      "avatar": "assets/avatars/tiktok-anastasiabeverlyhills.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Mike Corey",
@@ -29186,36 +29297,39 @@
       "handle": "@timthetatman",
       "link": "https://www.tiktok.com/@timthetatman",
       "platform": "TikTok",
-      "followers": 4100000,
-      "likes": 94100000,
+      "followers": 4132254,
+      "likes": 94135210,
       "niche": "Gaming",
       "status": "unverified",
       "bio": "🚨@timthetatman on all socials🚨\n\nit’s lit",
-      "avatar": "assets/avatars/tiktok-timthetatman.jpg"
+      "avatar": "assets/avatars/tiktok-timthetatman.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Tfue",
       "handle": "@tfue",
       "link": "https://www.tiktok.com/@tfue",
       "platform": "TikTok",
-      "followers": 5300000,
-      "likes": 164100000,
+      "followers": 5265301,
+      "likes": 164070439,
       "niche": "Gaming",
       "status": "unverified",
       "bio": "Professional Athlete",
-      "avatar": "assets/avatars/tiktok-tfue.jpg"
+      "avatar": "assets/avatars/tiktok-tfue.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Jack CouRage Dunlop",
       "handle": "@couragejd",
       "link": "https://www.tiktok.com/@couragejd",
       "platform": "TikTok",
-      "followers": 3600000,
-      "likes": 90100000,
+      "followers": 3589610,
+      "likes": 90072090,
       "niche": "Gaming",
       "status": "unverified",
       "bio": "I play video games. \n@CouRageJD",
-      "avatar": "assets/avatars/tiktok-couragejd.jpg"
+      "avatar": "assets/avatars/tiktok-couragejd.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Welsknight Gaming",
@@ -29300,23 +29414,25 @@
         {
           "title": "I Am a Natural-Born Leader (Feat. Ethoslab) :: Final Life",
           "url": "https://www.youtube.com/watch?v=ct5rRdanXkA",
-          "views": 269000,
-          "thumb": "https://i.ytimg.com/vi/ct5rRdanXkA/hqdefault.jpg"
+          "views": 275000,
+          "thumb": "https://i.ytimg.com/vi/ct5rRdanXkA/hq720.jpg"
         },
         {
           "title": "My Minion Etho :: Final Life",
           "url": "https://www.youtube.com/watch?v=qKxiq_HH3U4",
-          "views": 588000,
-          "thumb": "https://i.ytimg.com/vi/qKxiq_HH3U4/hqdefault.jpg"
+          "views": 589000,
+          "thumb": "https://i.ytimg.com/vi/qKxiq_HH3U4/hq720.jpg"
         },
         {
           "title": "Last One Standing :: Final Life",
           "url": "https://www.youtube.com/watch?v=PzDkQp362dI",
-          "views": 326000,
-          "thumb": "https://i.ytimg.com/vi/PzDkQp362dI/hqdefault.jpg"
+          "views": 327000,
+          "thumb": "https://i.ytimg.com/vi/PzDkQp362dI/hq720.jpg"
         }
       ],
-      "last_post": "3d ago"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-bdoubleo.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "ItsFunneh",
@@ -29333,24 +29449,25 @@
         {
           "title": "We Found the SECRET in Roblox Dandy's World!",
           "url": "https://www.youtube.com/watch?v=LRQvD-Z8pKM",
-          "views": 557000,
-          "thumb": "https://i.ytimg.com/vi/LRQvD-Z8pKM/hqdefault.jpg"
+          "views": 563000,
+          "thumb": "https://i.ytimg.com/vi/LRQvD-Z8pKM/hq720_custom_1.jpg"
         },
         {
-          "title": "STOP CHASING ME in Goofy Gorillas!",
+          "title": "Can You Find Us? Goofy Gorillas Prop Hunt!",
           "url": "https://www.youtube.com/watch?v=imQmbbcIrRg",
-          "views": 655000,
-          "thumb": "https://i.ytimg.com/vi/imQmbbcIrRg/hqdefault.jpg"
+          "views": 659000,
+          "thumb": "https://i.ytimg.com/vi/imQmbbcIrRg/hq720.jpg"
         },
         {
           "title": "PANCAKE ART CHALLENGE IN ROBLOX!",
           "url": "https://www.youtube.com/watch?v=jiAMXdqVwgc",
-          "views": 654000,
-          "thumb": "https://i.ytimg.com/vi/jiAMXdqVwgc/hqdefault.jpg"
+          "views": 656000,
+          "thumb": "https://i.ytimg.com/vi/jiAMXdqVwgc/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-itsfunneh.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-itsfunneh.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "BriannaPlayz",
@@ -29367,24 +29484,26 @@
         {
           "title": "I Got Caught Cheating at School",
           "url": "https://www.youtube.com/watch?v=B6YMJ83-zfY",
-          "views": 102000,
-          "thumb": "https://i.ytimg.com/vi/B6YMJ83-zfY/hqdefault.jpg"
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/B6YMJ83-zfY/hq720_custom_2.jpg"
         },
         {
           "title": "I Gave Minecraft Animals My Voice",
           "url": "https://www.youtube.com/watch?v=3qeLl2uFasw",
-          "views": 120000,
-          "thumb": "https://i.ytimg.com/vi/3qeLl2uFasw/hqdefault.jpg"
+          "views": 123000,
+          "thumb": "https://i.ytimg.com/vi/3qeLl2uFasw/hq720.jpg"
         },
         {
           "title": "Goodbye Roblox...",
           "url": "https://www.youtube.com/watch?v=o0_lxGgHIjQ",
-          "views": 200000,
-          "thumb": "https://i.ytimg.com/vi/o0_lxGgHIjQ/hqdefault.jpg"
+          "views": 201000,
+          "thumb": "https://i.ytimg.com/vi/o0_lxGgHIjQ/hq720_custom_2.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-briannaplayz.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-briannaplayz.jpg",
+      "email": "partnerships@tbnr.work",
+      "updated": "2026-12-08"
     },
     {
       "name": "GmanLives",
@@ -29467,24 +29586,25 @@
         {
           "title": "How Is Your Donation Money Actually Spent? | Inside Palestine Children's Relief Fund",
           "url": "https://www.youtube.com/watch?v=1UJoWP7E-Co",
-          "views": 720000,
-          "thumb": "https://i.ytimg.com/vi/1UJoWP7E-Co/hqdefault.jpg"
+          "views": 721000,
+          "thumb": "https://i.ytimg.com/vi/1UJoWP7E-Co/hq720.jpg"
         },
         {
           "title": "I Tested Every Cruise Line to Find the Least Evil",
           "url": "https://www.youtube.com/watch?v=zjPRAM0WDgw",
           "views": 5700000,
-          "thumb": "https://i.ytimg.com/vi/zjPRAM0WDgw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/zjPRAM0WDgw/hq720.jpg"
         },
         {
           "title": "Did Disney Really Steal Aladdin?",
           "url": "https://www.youtube.com/watch?v=44chgavSaKA",
           "views": 1500000,
-          "thumb": "https://i.ytimg.com/vi/44chgavSaKA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/44chgavSaKA/hq720.jpg"
         }
       ],
-      "last_post": "2w ago",
-      "avatar": "assets/avatars/youtube-lindsayellisvids.jpg"
+      "last_post": "2026-11-24",
+      "avatar": "assets/avatars/youtube-lindsayellisvids.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Cool Worlds",
@@ -29603,24 +29723,25 @@
         {
           "title": "MacBook Pro M6 = Endgame for Windows Laptops?",
           "url": "https://www.youtube.com/watch?v=8v93oW2jjmM",
-          "views": 84000,
-          "thumb": "https://i.ytimg.com/vi/8v93oW2jjmM/hqdefault.jpg"
+          "views": 98000,
+          "thumb": "https://i.ytimg.com/vi/8v93oW2jjmM/hq720_custom_2.jpg"
         },
         {
           "title": "PC Gamer tries GTA 6 on Console…",
           "url": "https://www.youtube.com/watch?v=Gf2wnPa-_JY",
           "views": 48000,
-          "thumb": "https://i.ytimg.com/vi/Gf2wnPa-_JY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Gf2wnPa-_JY/hq720.jpg"
         },
         {
           "title": "The Best Laptops for $800",
           "url": "https://www.youtube.com/watch?v=JQSr2yBfxjg",
           "views": 60000,
-          "thumb": "https://i.ytimg.com/vi/JQSr2yBfxjg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/JQSr2yBfxjg/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-hardwarecanucks.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-hardwarecanucks.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Bitwit",
@@ -29635,25 +29756,26 @@
       "views": 483745778,
       "reels": [
         {
-          "title": "Building A PC In The WORST Conditions Possible!",
+          "title": "It Will Be A MIRACLE If This PC Boots.....",
           "url": "https://www.youtube.com/watch?v=gcSfeBhtCOI",
           "views": 35000,
-          "thumb": "https://i.ytimg.com/vi/gcSfeBhtCOI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/gcSfeBhtCOI/hq720.jpg"
         },
         {
           "title": "Building A PC On An EXTREME Desert Trail!",
           "url": "https://www.youtube.com/watch?v=hiDf0lA7IMI",
-          "thumb": "https://i.ytimg.com/vi/hiDf0lA7IMI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/hiDf0lA7IMI/hq720.jpg"
         },
         {
           "title": "I Can See The Finish Line.",
           "url": "https://www.youtube.com/watch?v=zwWrC5WhQiY",
-          "views": 204000,
-          "thumb": "https://i.ytimg.com/vi/zwWrC5WhQiY/hqdefault.jpg"
+          "views": 205000,
+          "thumb": "https://i.ytimg.com/vi/zwWrC5WhQiY/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-bitwit.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-bitwit.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Tech YES City",
@@ -29706,23 +29828,24 @@
           "title": "Every mouse company will copy this.",
           "url": "https://www.youtube.com/watch?v=Hxo4ya19N3o",
           "views": 1300000,
-          "thumb": "https://i.ytimg.com/vi/Hxo4ya19N3o/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Hxo4ya19N3o/hq720.jpg"
         },
         {
           "title": "We have 1000Hz monitors now.",
           "url": "https://www.youtube.com/watch?v=i9G2SpPLWNs",
           "views": 2500000,
-          "thumb": "https://i.ytimg.com/vi/i9G2SpPLWNs/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/i9G2SpPLWNs/hq720.jpg"
         },
         {
           "title": "I finally upgraded my OLED.",
           "url": "https://www.youtube.com/watch?v=_NkL7R3-ebA",
           "views": 1500000,
-          "thumb": "https://i.ytimg.com/vi/_NkL7R3-ebA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/_NkL7R3-ebA/hq720.jpg"
         }
       ],
-      "last_post": "13d ago",
-      "avatar": "assets/avatars/youtube-optimumtech.jpg"
+      "last_post": "2026-11-25",
+      "avatar": "assets/avatars/youtube-optimumtech.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Learn Linux TV",
@@ -29842,24 +29965,25 @@
         {
           "title": "Cranberry Orange Coffee Cake You'll Make All Holiday Season",
           "url": "https://www.youtube.com/watch?v=deTm8K59qZw",
-          "views": 80000,
-          "thumb": "https://i.ytimg.com/vi/deTm8K59qZw/hqdefault.jpg"
+          "views": 82000,
+          "thumb": "https://i.ytimg.com/vi/deTm8K59qZw/hq720.jpg"
         },
         {
           "title": "Apple Pie Meets Cheesecake - No Water Bath Needed!",
           "url": "https://www.youtube.com/watch?v=AAHvP0lt8CM",
           "views": 174000,
-          "thumb": "https://i.ytimg.com/vi/AAHvP0lt8CM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/AAHvP0lt8CM/hq720.jpg"
         },
         {
           "title": "Apple Bread That's Never Gummy (and the Apples Don't Sink!)",
           "url": "https://www.youtube.com/watch?v=_dG8h9f2jyY",
           "views": 47000,
-          "thumb": "https://i.ytimg.com/vi/_dG8h9f2jyY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/_dG8h9f2jyY/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-natashaskitchen.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-natashaskitchen.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Honeysuckle",
@@ -29876,24 +30000,26 @@
         {
           "title": "I Tested AI SLOP Recipes In Real Life (part 2)! 🤖",
           "url": "https://www.youtube.com/watch?v=2htmoAd45mM",
-          "views": 296000,
-          "thumb": "https://i.ytimg.com/vi/2htmoAd45mM/hqdefault.jpg"
+          "views": 312000,
+          "thumb": "https://i.ytimg.com/vi/2htmoAd45mM/hq720.jpg"
         },
         {
           "title": "I Tested New York's MOST OVERRATED Foods!",
           "url": "https://www.youtube.com/watch?v=HLaXpzLeBhg",
-          "views": 221000,
-          "thumb": "https://i.ytimg.com/vi/HLaXpzLeBhg/hqdefault.jpg"
+          "views": 222000,
+          "thumb": "https://i.ytimg.com/vi/HLaXpzLeBhg/hq720.jpg"
         },
         {
           "title": "I Tested The LAZIEST \"High-Tech\" Kitchen Gadgets!",
           "url": "https://www.youtube.com/watch?v=k4pr3B5tJ74",
           "views": 409000,
-          "thumb": "https://i.ytimg.com/vi/k4pr3B5tJ74/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/k4pr3B5tJ74/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-honeysuckle.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-honeysuckle.jpg",
+      "email": "honeysuckle@night.co",
+      "updated": "2026-12-08"
     },
     {
       "name": "Fit Men Cook",
@@ -29975,26 +30101,28 @@
       "views": 860946279,
       "reels": [
         {
-          "title": "BAKE CHRISTMAS COOKIES WITH ME 🎄a cozy holiday cooking vlog | VLOGMAS EP 5",
+          "title": "Baking 200+ Christmas cookies 🎄🍪 a cozy cooking day | VLOGMAS EP 5",
           "url": "https://www.youtube.com/watch?v=vXm0YsnzS-Y",
-          "views": 6700,
-          "thumb": "https://i.ytimg.com/vi/vXm0YsnzS-Y/hqdefault.jpg"
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/vXm0YsnzS-Y/hq720_custom_1.jpg"
         },
         {
-          "title": "a workday in my life as a food creator 🎥  filming, cooking & date night | vlogmas day 4 🎄",
+          "title": "how i film my food videos 🎥 a workday in my life + date night | vlogmas day 4 🎄",
           "url": "https://www.youtube.com/watch?v=mFy8ptzuXBU",
-          "views": 33000,
-          "thumb": "https://i.ytimg.com/vi/mFy8ptzuXBU/hqdefault.jpg"
+          "views": 34000,
+          "thumb": "https://i.ytimg.com/vi/mFy8ptzuXBU/hq720_custom_1.jpg"
         },
         {
           "title": "rainy but productive day 🌧️ grocery shopping & the BEST leftover dinner | vlogmas day 3",
           "url": "https://www.youtube.com/watch?v=UQs4hKqggU8",
-          "views": 62000,
-          "thumb": "https://i.ytimg.com/vi/UQs4hKqggU8/hqdefault.jpg"
+          "views": 63000,
+          "thumb": "https://i.ytimg.com/vi/UQs4hKqggU8/hq720.jpg"
         }
       ],
-      "last_post": "4h ago",
-      "avatar": "assets/avatars/youtube-tiffyycooks.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-tiffyycooks.jpg",
+      "email": "tiffy@tiffycooks.com",
+      "updated": "2026-12-08"
     },
     {
       "name": "Made With Lau",
@@ -30013,23 +30141,24 @@
           "title": "Why Chinese Restaurant Broccoli is Better",
           "url": "https://www.youtube.com/watch?v=JWPl3xOsOJ8",
           "views": 476000,
-          "thumb": "https://i.ytimg.com/vi/JWPl3xOsOJ8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/JWPl3xOsOJ8/hq720.jpg"
         },
         {
           "title": "Why Chinese Seared Salmon is Better",
           "url": "https://www.youtube.com/watch?v=OQWFa00FTK0",
           "views": 2100000,
-          "thumb": "https://i.ytimg.com/vi/OQWFa00FTK0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/OQWFa00FTK0/hq720.jpg"
         },
         {
           "title": "Why Chinese Scrambled Eggs Are Better",
           "url": "https://www.youtube.com/watch?v=rd4dL9a7cI0",
           "views": 1800000,
-          "thumb": "https://i.ytimg.com/vi/rd4dL9a7cI0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/rd4dL9a7cI0/hq720.jpg"
         }
       ],
       "last_post": "2mo ago",
-      "avatar": "assets/avatars/youtube-madewithlau.jpg"
+      "avatar": "assets/avatars/youtube-madewithlau.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Aaron and Claire",
@@ -30046,24 +30175,25 @@
         {
           "title": "Easiest Chinese Stir-Fries That Will Ruin Takeout for You",
           "url": "https://www.youtube.com/watch?v=3nQ36juOD7U",
-          "views": 34000,
-          "thumb": "https://i.ytimg.com/vi/3nQ36juOD7U/hqdefault.jpg"
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/3nQ36juOD7U/hq720_custom_3.jpg"
         },
         {
           "title": "20-Minute Creamy MISO Mushroom Pasta That Will Change Your Life!",
           "url": "https://www.youtube.com/watch?v=cCfDXX8Usyo",
           "views": 195000,
-          "thumb": "https://i.ytimg.com/vi/cCfDXX8Usyo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/cCfDXX8Usyo/hq720.jpg"
         },
         {
           "title": "One-Pot Gochujang Tomato Chicken Rice That Feeds the Whole Family 🔥",
           "url": "https://www.youtube.com/watch?v=-Hay0V7JaqE",
           "views": 54000,
-          "thumb": "https://i.ytimg.com/vi/-Hay0V7JaqE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/-Hay0V7JaqE/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-aaronandclaire.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-aaronandclaire.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Harald Baldr",
@@ -30081,23 +30211,24 @@
           "title": "This Inca Town is Criminally Underrated 🇵🇪",
           "url": "https://www.youtube.com/watch?v=jhTywgFRZNc",
           "views": 538000,
-          "thumb": "https://i.ytimg.com/vi/jhTywgFRZNc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/jhTywgFRZNc/hq720.jpg"
         },
         {
           "title": "I spent $300 in Guatemala's funniest market 🇬🇹",
           "url": "https://www.youtube.com/watch?v=UR2FavjijiA",
           "views": 309000,
-          "thumb": "https://i.ytimg.com/vi/UR2FavjijiA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/UR2FavjijiA/hq720.jpg"
         },
         {
           "title": "$400 Mexico Market Mission: Noodles Gongo Overdoso 🇲🇽",
           "url": "https://www.youtube.com/watch?v=V12CZXyxv54",
           "views": 315000,
-          "thumb": "https://i.ytimg.com/vi/V12CZXyxv54/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/V12CZXyxv54/hq720.jpg"
         }
       ],
       "last_post": "3mo ago",
-      "avatar": "assets/avatars/youtube-haraldbaldr.jpg"
+      "avatar": "assets/avatars/youtube-haraldbaldr.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Dale Philip",
@@ -30114,24 +30245,25 @@
         {
           "title": "Private Suite on Indonesia's Luxury Train 🇮🇩 (to Purwokerto)",
           "url": "https://www.youtube.com/watch?v=F4GAdCv3QwI",
-          "views": 138000,
-          "thumb": "https://i.ytimg.com/vi/F4GAdCv3QwI/hqdefault.jpg"
+          "views": 142000,
+          "thumb": "https://i.ytimg.com/vi/F4GAdCv3QwI/hq720.jpg"
         },
         {
           "title": "Leaving Jakarta 🇮🇩",
           "url": "https://www.youtube.com/watch?v=4PXtfnDvsI8",
           "views": 130000,
-          "thumb": "https://i.ytimg.com/vi/4PXtfnDvsI8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/4PXtfnDvsI8/hq720.jpg"
         },
         {
           "title": "Legendary Betawi Food in Jakarta, Indonesia 🇮🇩",
           "url": "https://www.youtube.com/watch?v=gy102P30TOA",
           "views": 220000,
-          "thumb": "https://i.ytimg.com/vi/gy102P30TOA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/gy102P30TOA/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-dale_philip.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-dale_philip.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Gone with the Wynns",
@@ -30328,7 +30460,8 @@
           "thumb": "assets/reelthumbs/x-activision-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-activision.jpg"
+      "avatar": "assets/avatars/x-activision.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Blizzard Entertainment",
@@ -30361,7 +30494,8 @@
           "thumb": "assets/reelthumbs/x-blizzard_ent-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-blizzard_ent.jpg"
+      "avatar": "assets/avatars/x-blizzard_ent.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Bungie",
@@ -30393,7 +30527,8 @@
           "thumb": "assets/reelthumbs/x-bungie-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-bungie.jpg"
+      "avatar": "assets/avatars/x-bungie.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Naughty Dog",
@@ -30426,7 +30561,8 @@
           "thumb": "assets/reelthumbs/x-naughty_dog-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-naughty_dog.jpg"
+      "avatar": "assets/avatars/x-naughty_dog.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Insomniac Games",
@@ -30458,7 +30594,8 @@
           "thumb": "assets/reelthumbs/x-insomniacgames-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-insomniacgames.jpg"
+      "avatar": "assets/avatars/x-insomniacgames.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Sucker Punch Productions",
@@ -30552,7 +30689,8 @@
           "thumb": "assets/reelthumbs/x-halo-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-halo.jpg"
+      "avatar": "assets/avatars/x-halo.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Forza Horizon",
@@ -30713,7 +30851,8 @@
           "thumb": "assets/reelthumbs/x-sega-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-sega.jpg"
+      "avatar": "assets/avatars/x-sega.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Konami",
@@ -30746,7 +30885,8 @@
           "thumb": "assets/reelthumbs/x-konami-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-konami.jpg"
+      "avatar": "assets/avatars/x-konami.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Bandai Namco US",
@@ -30844,7 +30984,8 @@
           "thumb": "assets/reelthumbs/x-cointelegraph-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-cointelegraph.jpg"
+      "avatar": "assets/avatars/x-cointelegraph.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "CoinDesk",
@@ -30876,7 +31017,8 @@
           "views": 14277
         }
       ],
-      "avatar": "assets/avatars/x-coindesk.jpg"
+      "avatar": "assets/avatars/x-coindesk.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Kraken",
@@ -30906,7 +31048,9 @@
           "url": "https://x.com/krakenfx/status/2128961916181590479",
           "thumb": "assets/reelthumbs/x-krakenfx-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-krakenfx.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Uniswap",
@@ -30938,7 +31082,8 @@
           "thumb": "assets/reelthumbs/x-uniswap-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-uniswap.jpg"
+      "avatar": "assets/avatars/x-uniswap.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Solana",
@@ -30968,7 +31113,8 @@
           "thumb": "assets/reelthumbs/x-solana-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-solana.jpg"
+      "avatar": "assets/avatars/x-solana.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Dogecoin",
@@ -30998,7 +31144,8 @@
           "thumb": "assets/reelthumbs/x-dogecoin-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-dogecoin.jpg"
+      "avatar": "assets/avatars/x-dogecoin.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Chainlink",
@@ -31028,7 +31175,8 @@
           "thumb": "assets/reelthumbs/x-chainlink-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-chainlink.jpg"
+      "avatar": "assets/avatars/x-chainlink.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Ledger",
@@ -31090,7 +31238,8 @@
           "thumb": "assets/reelthumbs/x-linustech-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-linustech.jpg"
+      "avatar": "assets/avatars/x-linustech.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Unbox Therapy",
@@ -31122,7 +31271,14 @@
           "thumb": "assets/reelthumbs/x-unboxtherapy-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-unboxtherapy.jpg"
+      "avatar": "assets/avatars/x-unboxtherapy.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@unboxtherapy"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "nature",
@@ -31154,7 +31310,8 @@
           "thumb": "assets/reelthumbs/x-nature-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-nature.jpg"
+      "avatar": "assets/avatars/x-nature.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "New Scientist",
@@ -31186,7 +31343,8 @@
           "thumb": "assets/reelthumbs/x-newscientist-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-newscientist.jpg"
+      "avatar": "assets/avatars/x-newscientist.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "KanelJoseph",
@@ -31876,7 +32034,8 @@
       "followers": 1956373,
       "status": "unverified",
       "niche": "Entertainment",
-      "avatar": "assets/avatars/threads-trevornoah.jpg"
+      "avatar": "assets/avatars/threads-trevornoah.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Britney Spears",
@@ -31886,7 +32045,8 @@
       "followers": 5254150,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-britneyspears.jpg"
+      "avatar": "assets/avatars/threads-britneyspears.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "P!NK",
@@ -31896,7 +32056,8 @@
       "followers": 2069660,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-pink.jpg"
+      "avatar": "assets/avatars/threads-pink.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "John Legend",
@@ -31906,7 +32067,8 @@
       "followers": 2653222,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-johnlegend.jpg"
+      "avatar": "assets/avatars/threads-johnlegend.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Usher",
@@ -31916,7 +32078,8 @@
       "followers": 2361791,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-usher.jpg"
+      "avatar": "assets/avatars/threads-usher.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Céline Dion",
@@ -31926,7 +32089,8 @@
       "followers": 2054835,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-celinedion.jpg"
+      "avatar": "assets/avatars/threads-celinedion.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Mariah Carey",
@@ -31936,7 +32100,8 @@
       "followers": 2517949,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-mariahcarey.jpg"
+      "avatar": "assets/avatars/threads-mariahcarey.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Paul McCartney",
@@ -31975,7 +32140,9 @@
       "platform": "Threads",
       "followers": 2697999,
       "status": "unverified",
-      "niche": "Music"
+      "niche": "Music",
+      "avatar": "assets/avatars/threads-metallica.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "LINKIN PARK",
@@ -31985,7 +32152,8 @@
       "followers": 1899883,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-linkinpark.jpg"
+      "avatar": "assets/avatars/threads-linkinpark.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "twenty one pilots",
@@ -32075,7 +32243,8 @@
       "followers": 1384729,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-gunsnroses.jpg"
+      "avatar": "assets/avatars/threads-gunsnroses.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Aerosmith",
