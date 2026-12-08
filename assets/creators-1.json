@@ -6975,7 +6975,7 @@
       "email": "chucky@mrbeastbusiness.com",
       "followers": 525000000,
       "handle": "@mrbeast",
-      "last_post": "2026-11-29",
+      "last_post": "2026-11-28",
       "link": "https://www.youtube.com/@mrbeast",
       "location": "Greenville, North Carolina, United States",
       "name": "MrBeast",
@@ -6985,7 +6985,7 @@
         {
           "title": "Drive Around Earth In Lamborghini, Keep It!",
           "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
-          "views": 127000000,
+          "views": 128000000,
           "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg"
         },
         {
@@ -6998,7 +6998,7 @@
           "title": "Beat Professional Athlete, Win $100,000",
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
           "views": 109000000,
-          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_1.jpg"
+          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg"
         }
       ],
       "sponsored": true,
@@ -57099,7 +57099,14 @@
       "link": "https://www.instagram.com/jeffloagz/",
       "name": "JEFF",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@jeffloagz"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-19/836380069_18633478354063803_4945673783705660842_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GKUl2jG7UTnCDDNCAKrtvFwakKJEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Vs1wO9qIgQEQ7kNvwGTfBCu&_nc_oc=AdpIPcIoVtFu9tTKtJq3RrcGTp7LNT4DonRcWhnNwi0YjPj2OuIVIFffeio_e9li216MoxipXw-e5KZTj43bDY-I&_nc_zt=24&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=JOvaA141cNxlIkv2YwACaA&_nc_ss=7260f&oh=00_AQTT_c8AerQJoNlBeHsv3a3-vLY9hEaGRChUtZVplFPLSA&oe=6AF6FF7B",

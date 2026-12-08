@@ -896,7 +896,15 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 197000
+      "views": 197000,
+      "avatar": "assets/avatars/youtube-asbyt.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@asbytofficial"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "get.DesFit@gmail.com",
@@ -7679,7 +7687,14 @@
       "name": "ASBYT (Adam Butcher)",
       "niche": "tech",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@asbyt"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "talia@intertalentgroup.com",
@@ -15236,7 +15251,8 @@
       "name": "Bari Weiss",
       "niche": "Media",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-david_ornstein.jpg",
@@ -19702,7 +19718,29 @@
       "name": "NeetCode",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "what happened to coding?",
+          "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8",
+          "views": 181000,
+          "thumb": "https://i.ytimg.com/vi/J19Ye-l1oJ8/hq720.jpg"
+        },
+        {
+          "title": "software engineering in 2026",
+          "url": "https://www.youtube.com/watch?v=-AUgb2HLYcU",
+          "views": 815000,
+          "thumb": "https://i.ytimg.com/vi/-AUgb2HLYcU/hq720.jpg"
+        },
+        {
+          "title": "Is AI safety a hoax?",
+          "url": "https://www.youtube.com/watch?v=8nLuIJdesHg",
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/8nLuIJdesHg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-futuretechpilot.jpg",
@@ -21504,7 +21542,7 @@
       "avatar": "assets/avatars/youtube-skillup.jpg",
       "followers": 1110000,
       "handle": "@SkillUp",
-      "last_post": "2026-11-27",
+      "last_post": "2026-12-07",
       "link": "https://www.youtube.com/@SkillUp",
       "location": "Australia",
       "name": "Skill Up",
@@ -21512,26 +21550,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/wGcXVVgeK4w/hqdefault.jpg",
-          "title": "CDPR says Witcher 4 will be a GTA6 level jump in quality over Witcher 3 | This Week in Videogames",
-          "url": "https://www.youtube.com/watch?v=wGcXVVgeK4w",
-          "views": 298967
+          "title": "AI is breaking Steam, and Valve don't know how to fix it | Friends Per Second Podcast #110",
+          "url": "https://www.youtube.com/watch?v=dKqazidCDtI",
+          "views": 146000,
+          "thumb": "https://i.ytimg.com/vi/dKqazidCDtI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/taM7vuiCJ10/hqdefault.jpg",
-          "title": "Austin strongly recommends: Queen's Domain (Review)",
-          "url": "https://www.youtube.com/watch?v=taM7vuiCJ10",
-          "views": 259513
+          "title": "Austin strongly recommends: Rayman Legends Retold (Review)",
+          "url": "https://www.youtube.com/watch?v=NRC_OUuEJ8A",
+          "views": 156000,
+          "thumb": "https://i.ytimg.com/vi/NRC_OUuEJ8A/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wDSCTzVpbrQ/hqdefault.jpg",
-          "title": "The big GTA 6 review discussion ft Jason Schreier and Blessing (minor spoilers) | FPS #109",
-          "url": "https://www.youtube.com/watch?v=wDSCTzVpbrQ",
-          "views": 296341
+          "title": "EA's Iron Man game revealed + Steam cancels Next Fest due AI Slopageddon | This Week in Videogames",
+          "url": "https://www.youtube.com/watch?v=Q06nn3brhT8",
+          "views": 350000,
+          "thumb": "https://i.ytimg.com/vi/Q06nn3brhT8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 365425776
+      "views": 365425776,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-gmtk.jpg",
@@ -21916,26 +21955,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/L4Ddfo2zatg/hqdefault.jpg",
           "title": "What Happens Next? | Life & Travel In An Uncertain World",
           "url": "https://www.youtube.com/watch?v=L4Ddfo2zatg",
-          "views": 149618
+          "views": 149000,
+          "thumb": "https://i.ytimg.com/vi/L4Ddfo2zatg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/cCD4DBT7B1w/hqdefault.jpg",
-          "title": "Sundance Film Festival Travel Guide |  Park City & Salt Lake City",
+          "title": "Sundance Film Festival Travel Guide | Park City & Salt Lake City",
           "url": "https://www.youtube.com/watch?v=cCD4DBT7B1w",
-          "views": 60236
+          "views": 60000,
+          "thumb": "https://i.ytimg.com/vi/cCD4DBT7B1w/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/hxwTxxVc1YM/hqdefault.jpg",
           "title": "How Our Lives & Channel are Changing in 2020",
           "url": "https://www.youtube.com/watch?v=hxwTxxVc1YM",
-          "views": 163531
+          "views": 163000,
+          "thumb": "https://i.ytimg.com/vi/hxwTxxVc1YM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 100858748
+      "views": 100858748,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-bemytravelmuse.jpg",
@@ -28445,7 +28485,8 @@
       "name": "ZachXBT",
       "niche": "crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-chiphuyen.jpg",
@@ -39477,7 +39518,8 @@
       "name": "Hank Green",
       "niche": "science",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-johngreen.jpg",
@@ -45507,7 +45549,8 @@
       "name": "James Breakwell",
       "niche": "Comedy",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-jonnysun.jpg",
@@ -51579,25 +51622,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Wp8cvXLdKyw/hqdefault.jpg",
           "title": "Have Scientists Finally Found The Rest Of The Universe?",
           "url": "https://www.youtube.com/watch?v=Wp8cvXLdKyw",
-          "views": 359000
+          "views": 485000,
+          "thumb": "https://i.ytimg.com/vi/Wp8cvXLdKyw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/cqGhCCDC_Sw/hqdefault.jpg",
           "title": "Is The Entire Universe Quantumly Entangled?",
           "url": "https://www.youtube.com/watch?v=cqGhCCDC_Sw",
-          "views": 629000
+          "views": 642000,
+          "thumb": "https://i.ytimg.com/vi/cqGhCCDC_Sw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/nPLKfvr_y4E/hqdefault.jpg",
           "title": "The Final Verdict On The Theory Of Everything",
           "url": "https://www.youtube.com/watch?v=nPLKfvr_y4E",
-          "views": 1200000
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/nPLKfvr_y4E/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "historyoftheuniverse@lighthouseagents.com",
+      "last_post": "2026-11-29",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-buzzfeedtasty.jpg",
@@ -51981,7 +52027,8 @@
       "name": "Mohamed A. El-Erian",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-wsjmarkets.jpg",
@@ -53007,7 +53054,8 @@
       "name": "Gabby Sidibe",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-jillianturecki.jpg",
@@ -73383,7 +73431,8 @@
       "name": "Garry Kasparov",
       "niche": "Chess",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-tedgioia.jpg",
@@ -74473,7 +74522,8 @@
       "name": "Ford Motor Company",
       "niche": "Automotive",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-honda.jpg",
@@ -76842,7 +76892,8 @@
       "name": "a16z",
       "niche": "Venture Capital, Technology",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-brad_setser.jpg",
@@ -81075,7 +81126,8 @@
       "name": "CONMEBOL Copa América™️",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-arsenalwfc.jpg",
@@ -102612,7 +102664,9 @@
       "name": "aspaszin",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Campeão Mundial de VALORANT e Bicampeão do VCT AMERICAS. - aspas@prodigy-agency.gg",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-crystalmolly.jpg",

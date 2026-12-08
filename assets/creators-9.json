@@ -21452,7 +21452,30 @@
       "location": "United States",
       "name": "Kris",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-kriskrohn.jpg",
+      "reels": [
+        {
+          "title": "Stop Waiting for a Housing Crash, a Raise, or the Government",
+          "url": "https://www.youtube.com/watch?v=oAwkQID-Y84",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/oAwkQID-Y84/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Make Chase, Amex & Wells Fargo Your Business Partners",
+          "url": "https://www.youtube.com/watch?v=SjtmmShc2f4",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/SjtmmShc2f4/hq720.jpg"
+        },
+        {
+          "title": "The 3 Things You Can NEVER Delegate (And the 1 You Can)",
+          "url": "https://www.youtube.com/watch?v=Q5PlhXNF7lY",
+          "views": 2000,
+          "thumb": "https://i.ytimg.com/vi/Q5PlhXNF7lY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-08"
     },
     {
       "email": "support@buildyourstore.ai",
@@ -25567,7 +25590,9 @@
       "name": "Richard",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-theplainbagel.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "contact.forexkei@gmail.com",
@@ -33118,7 +33143,9 @@
       "location": "United States",
       "name": "Artur",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-themovingaverage.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "vidollarug@gmail.com",
@@ -59254,7 +59281,14 @@
       "location": "United States",
       "name": "Jeff",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@jeffloagz"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "acphotos116@gmail.com",
