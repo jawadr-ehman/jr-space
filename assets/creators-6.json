@@ -35700,7 +35700,14 @@
       "platform": "Instagram",
       "status": "verified_pass",
       "avatar": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/629756779_18562797142027401_5685568023975241706_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GGtTiSWJLLABxPJBAOonXY-_MedObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=A6Rc4SXeZ5gQ7kNvwEZPNE_&_nc_oc=AdomciJm1kdgIApfHB8C27fgeQx7_VVMKz67BDDatP12Tgovf5L-5xH56aQUpHKH52NfowuuLCVdOnGy6x5nNjIK&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=W2hD6zjLDg0SXly1hHDuEQ&_nc_ss=7260f&oh=00_AQSFBfV87IB6HGg8Rfq94tHS9jWYej1aXfaATDlFtDn60Q&oe=6AF75CA8",
-      "bio": "Physical therapist, movement, women’s health.\nFounder of @unlimitedfitapp, Meet Your Body podcast, 1M YouTube.\nEducating, encouraging, empowering."
+      "bio": "Physical therapist, movement, women’s health.\nFounder of @unlimitedfitapp, Meet Your Body podcast, 1M YouTube.\nEducating, encouraging, empowering.",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@jessicasvalant"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "followers": 14200,

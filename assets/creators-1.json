@@ -50089,7 +50089,14 @@
       "link": "https://www.instagram.com/heatherrobertsoncom/",
       "name": "Heather",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Heatherrobertsoncom"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "followers": 14900,

@@ -27398,7 +27398,29 @@
       "name": "Noah",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-noahkagan.jpg",
+      "reels": [
+        {
+          "title": "POV: You’re Running a $96M / year Business",
+          "url": "https://www.youtube.com/watch?v=iQ7oJRgj1-4",
+          "views": 50000,
+          "thumb": "https://i.ytimg.com/vi/iQ7oJRgj1-4/hq720.jpg"
+        },
+        {
+          "title": "I make $100M/year … I’m going to die with $0",
+          "url": "https://www.youtube.com/watch?v=mzXJDP9Hoic",
+          "views": 373000,
+          "thumb": "https://i.ytimg.com/vi/mzXJDP9Hoic/hq720.jpg"
+        },
+        {
+          "title": "I made $3.3M last year... here’s how",
+          "url": "https://www.youtube.com/watch?v=9Rcbt6Ydk0U",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/9Rcbt6Ydk0U/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "satnam197@gmail.com",

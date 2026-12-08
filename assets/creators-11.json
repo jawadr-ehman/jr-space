@@ -2763,7 +2763,30 @@
       "name": "CoolVision",
       "niche": "Traveling",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-realcoolvision.jpg",
+      "reels": [
+        {
+          "title": "The World's Emptiest Country Has a City Like THIS?!",
+          "url": "https://www.youtube.com/watch?v=0v__UvmA5Wc",
+          "views": 329000,
+          "thumb": "https://i.ytimg.com/vi/0v__UvmA5Wc/hq720_custom_1.jpg"
+        },
+        {
+          "title": "MONGOLIA: The Wildest Country I've Ever Explored",
+          "url": "https://www.youtube.com/watch?v=jYsxjk7dYd0",
+          "views": 469000,
+          "thumb": "https://i.ytimg.com/vi/jYsxjk7dYd0/hq720_custom_2.jpg"
+        },
+        {
+          "title": "The Zimbabwe Nobody Talks About",
+          "url": "https://www.youtube.com/watch?v=EVRlIBsD4mg",
+          "views": 898000,
+          "thumb": "https://i.ytimg.com/vi/EVRlIBsD4mg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-luxurytravelexpert.jpg",
@@ -23809,7 +23832,13 @@
       "niche": "Fitness",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-12-08",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheFitnessMarshall"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-drewafualo.jpg",
@@ -35018,7 +35047,8 @@
       "name": "Aravind Srinivas",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-clementdelangue.jpg",
@@ -36075,7 +36105,8 @@
       "name": "BBC",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-mcdonalds.jpg",
@@ -36335,7 +36366,8 @@
       "name": "Microsoft",
       "niche": "tech",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "followers": 73294940,
@@ -41539,7 +41571,13 @@
       "niche": "Gaming",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-08",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@xQcOW"
+        }
+      ]
     },
     {
       "also_on": [
@@ -41868,7 +41906,8 @@
       "name": "Sardoche",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-domingo.jpg",
@@ -42013,7 +42052,8 @@
       "name": "Maghla",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-etoiles.jpg",
@@ -43145,7 +43185,29 @@
       "name": "Picsart",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Everyone Hates AI Christmas Ads. I Made One People Actually Like",
+          "url": "https://www.youtube.com/watch?v=v5YeY-NNN64",
+          "views": 4,
+          "thumb": "https://i.ytimg.com/vi/v5YeY-NNN64/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Picsart Flow Just Got 6 New AI Tools. I Tested All of Them",
+          "url": "https://www.youtube.com/watch?v=zOiCfY1YBOM",
+          "views": 543,
+          "thumb": "https://i.ytimg.com/vi/zOiCfY1YBOM/hq720_custom_2.jpg"
+        },
+        {
+          "title": "The Warning They Refused to Hear | UNHEEDED",
+          "url": "https://www.youtube.com/watch?v=5QdJQvdVels",
+          "views": 440,
+          "thumb": "https://i.ytimg.com/vi/5QdJQvdVels/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-googlecloudtech.jpg",
@@ -44490,32 +44552,33 @@
       "avatar": "assets/avatars/youtube-hardwareunboxed.jpg",
       "followers": 1180000,
       "handle": "@HardwareUnboxed",
-      "last_post": "1d ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@HardwareUnboxed",
       "name": "Hardware Unboxed",
       "niche": "Tech",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Uo0c4sH6CvI/hqdefault.jpg",
+          "title": "How Much More Expensive Can GPUs Get?",
+          "url": "https://www.youtube.com/watch?v=k6T_Af-3C_0",
+          "views": 195000,
+          "thumb": "https://i.ytimg.com/vi/k6T_Af-3C_0/hq720.jpg"
+        },
+        {
+          "title": "AM4 vs. AM5, Is The Upgrade Worth It Yet? Gaming Benchmarks",
+          "url": "https://www.youtube.com/watch?v=mFbO8RIJNWQ",
+          "views": 325000,
+          "thumb": "https://i.ytimg.com/vi/mFbO8RIJNWQ/hq720.jpg"
+        },
+        {
           "title": "The RTX 5090 is Back... And Cheaper?",
           "url": "https://www.youtube.com/watch?v=Uo0c4sH6CvI",
-          "views": 417000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/82bO2SCuvdk/hqdefault.jpg",
-          "title": "Top 5 Best GPUs, November 2026",
-          "url": "https://www.youtube.com/watch?v=82bO2SCuvdk",
-          "views": 405000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/0VhEYE40AMY/hqdefault.jpg",
-          "title": "I Played GTA 6 at \"60 FPS\"",
-          "url": "https://www.youtube.com/watch?v=0VhEYE40AMY",
-          "views": 400000
+          "views": 460000,
+          "thumb": "https://i.ytimg.com/vi/Uo0c4sH6CvI/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-techaltar.jpg",
@@ -44850,25 +44913,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/dJLjQ146v2A/hqdefault.jpg",
           "title": "I'm Sick Of 3D Printing! But You Know I Had To Try This...",
           "url": "https://www.youtube.com/watch?v=dJLjQ146v2A",
-          "views": 50000
+          "views": 50000,
+          "thumb": "https://i.ytimg.com/vi/dJLjQ146v2A/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/B-h_dn87_qE/hqdefault.jpg",
           "title": "My Square Isn't Square! Let's Fix That | Low Tech High Precision",
           "url": "https://www.youtube.com/watch?v=B-h_dn87_qE",
-          "views": 36000
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/B-h_dn87_qE/hqdefault.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wFpyW5FwmGk/hqdefault.jpg",
           "title": "It's Alive! CNC Mill Build Part 6",
           "url": "https://www.youtube.com/watch?v=wFpyW5FwmGk",
-          "views": 37000
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/wFpyW5FwmGk/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-jomboymedia.jpg",
@@ -55144,7 +55208,8 @@
       "name": "Evan",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-nntaleb.jpg",
@@ -55154,7 +55219,8 @@
       "name": "Nassim Nicholas Taleb",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-ilyasut.jpg",
@@ -59637,7 +59703,8 @@
       "name": "Martha Stewart",
       "niche": "Lifestyle",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-menshealthmag.jpg",
@@ -62203,7 +62270,8 @@
       "name": "stylishnoob4",
       "niche": "AION 2",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-hutchmf.jpg",
@@ -62303,7 +62371,15 @@
       "name": "sapnaplive",
       "niche": "Valorant",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "hi i like to play games | Business: sapnap@night.co",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Sapnap"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-scream.jpg",
@@ -70873,7 +70949,8 @@
       "link": "https://www.threads.net/@warnerbros",
       "name": "Warner Bros.",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-universalpictures.jpg",
@@ -79487,8 +79564,14 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04",
-      "views": 310913710
+      "updated": "2026-12-08",
+      "views": 310913710,
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@sapnaplive"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-skeppy.jpg",
@@ -80286,7 +80369,10 @@
       "name": "MOONMOON",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "BUSINESS INQUIRIES ONLY: MOONMOON@loaded.gg",
+      "avatar": "assets/avatars/twitch-moonmoon.jpg",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-silvername.jpg",
@@ -81028,7 +81114,9 @@
       "name": "Rare Beauty by Selena Gomez",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/threads-rarebeauty.jpg",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-fentybeauty.jpg",
@@ -88801,7 +88889,7 @@
       "bio": "Game News & Reviews",
       "followers": 1180000,
       "handle": "@YongYea",
-      "last_post": "19h ago",
+      "last_post": "2026-12-04",
       "link": "https://www.youtube.com/@YongYea",
       "location": "United States",
       "name": "YongYea",
@@ -88809,26 +88897,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/xdUZGeIFvMA/hqdefault.jpg",
           "title": "Please Be Good",
           "url": "https://www.youtube.com/watch?v=xdUZGeIFvMA",
-          "views": 172000
+          "views": 212000,
+          "thumb": "https://i.ytimg.com/vi/xdUZGeIFvMA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/U_XVki_Wtqs/hqdefault.jpg",
           "title": "There Is No Excuse",
           "url": "https://www.youtube.com/watch?v=U_XVki_Wtqs",
-          "views": 513000
+          "views": 571000,
+          "thumb": "https://i.ytimg.com/vi/U_XVki_Wtqs/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/5WjwYwViK30/hqdefault.jpg",
           "title": "They've Lost Their Minds",
           "url": "https://www.youtube.com/watch?v=5WjwYwViK30",
-          "views": 520000
+          "views": 531000,
+          "thumb": "https://i.ytimg.com/vi/5WjwYwViK30/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 727511151
+      "views": 727511151,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-manyatruenerd.jpg",
@@ -90731,7 +90820,8 @@
       "name": "Benefit Cosmetics US",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-canva.jpg",
@@ -102467,7 +102557,8 @@
       "name": "Mickalow",
       "niche": "ROB RUN",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-babi.jpg",
@@ -102812,7 +102903,8 @@
       "name": "West Ham United",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-astonvilla.jpg",
@@ -102822,7 +102914,8 @@
       "name": "Aston Villa",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/threads-brentfordfc.jpg",

@@ -98297,7 +98297,7 @@
       "bio": "I’m Jessica, a licensed physical therapist, Pilates teacher and women's health expert with over 25 years of experience. I believe movement should be empowering, encouraging and fun! On my channel you’ll find workouts for everyone, regardless of skill level or experience. I also talk through various injuries and conditions, including my own experience with women’s health issues such as prolapse and hysterectomy. I want you to remember you are strong, you are powerful and you deserve to move your body and feel good while you do it.\n\nFree three day trial to my UNLIMITED app for daily home workouts and women’s health: https://app.jessicavalant.com/sign-up\n\nYou can find more of my tips and full length workout programs at http://www.jessicavalant.com.\n\nYou can also find me and behind the scenes action on Instagram @jessicasvalant.",
       "email": "",
       "location": "United States",
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-jessicasvalant.jpg",
       "niche": "pilates",
       "status": "unverified",
       "er": "",
@@ -98305,11 +98305,36 @@
       "hashtags": [],
       "likes": "",
       "sponsored": false,
-      "reels": [],
-      "updated": "2026-11-23",
+      "reels": [
+        {
+          "title": "45 Min Gentle Pilates Workout - Pilates Workout At Home",
+          "url": "https://www.youtube.com/watch?v=6C2ETTxcVS4",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/6C2ETTxcVS4/hq720.jpg"
+        },
+        {
+          "title": "VITALITY WORKOUT - 30 Min Full Body Workout at Home",
+          "url": "https://www.youtube.com/watch?v=whm1BHd4t9o",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/whm1BHd4t9o/hq720.jpg"
+        },
+        {
+          "title": "Full Body Stretch - 20 Minute Gentle Stretch Exercises",
+          "url": "https://www.youtube.com/watch?v=VOyX0m95vB8",
+          "views": 82000,
+          "thumb": "https://i.ytimg.com/vi/VOyX0m95vB8/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08",
       "fail_reason": "",
-      "last_post": "",
-      "muslim_evidence": ""
+      "last_post": "2026-11-24",
+      "muslim_evidence": "",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@jessicasvalant"
+        }
+      ]
     },
     {
       "handle": "@dansiquefitness",
