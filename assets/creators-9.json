@@ -130,7 +130,30 @@
       "location": "United States",
       "name": "Ricky",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-rickygutierrezz.jpg",
+      "reels": [
+        {
+          "title": "Is NVDA A Buy Or A Trap Right Now?",
+          "url": "https://www.youtube.com/watch?v=pu_l75GV7ew",
+          "views": 8800,
+          "thumb": "https://i.ytimg.com/vi/pu_l75GV7ew/hq720.jpg"
+        },
+        {
+          "title": "Elon Musk Crashes SpaceX & Tesla Merger?!",
+          "url": "https://www.youtube.com/watch?v=kWAsvRjFZ00",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/kWAsvRjFZ00/hq720.jpg"
+        },
+        {
+          "title": "The Bitcoin Crash: What You Need To Know Now",
+          "url": "https://www.youtube.com/watch?v=nrqWcIvZ9u0",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/nrqWcIvZ9u0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "email": "askben@benmallah.com",
@@ -2674,7 +2697,30 @@
       "location": "United States",
       "name": "Myron Golden",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-myrongolden.jpg",
+      "reels": [
+        {
+          "title": "How To Make Money With Webinars Even If You Don’t Like Doing Them",
+          "url": "https://www.youtube.com/watch?v=AG1rcdkXe_0",
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/AG1rcdkXe_0/hq720.jpg"
+        },
+        {
+          "title": "Stop Looking For Your Purpose And Trust It",
+          "url": "https://www.youtube.com/watch?v=DCtPk8t_0lY",
+          "views": 39000,
+          "thumb": "https://i.ytimg.com/vi/DCtPk8t_0lY/hq720.jpg"
+        },
+        {
+          "title": "Stop Believing Money Is The Resource",
+          "url": "https://www.youtube.com/watch?v=5p8fIWhwQmk",
+          "views": 82000,
+          "thumb": "https://i.ytimg.com/vi/5p8fIWhwQmk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-08"
     },
     {
       "email": "craig@highperformers.io",
@@ -5487,7 +5533,30 @@
       "location": "United States",
       "name": "That Practical Mom",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thatpracticalmom.jpg",
+      "reels": [
+        {
+          "title": "Things I Don't Buy as a Mom (that make my life easier)",
+          "url": "https://www.youtube.com/watch?v=lBYH_00CnCo",
+          "views": 136000,
+          "thumb": "https://i.ytimg.com/vi/lBYH_00CnCo/hq720.jpg"
+        },
+        {
+          "title": "Things Everyone Says Are Worth the Money (but I disagree)",
+          "url": "https://www.youtube.com/watch?v=abF05Fwn6H8",
+          "views": 682000,
+          "thumb": "https://i.ytimg.com/vi/abF05Fwn6H8/hq720.jpg"
+        },
+        {
+          "title": "16 Minutes of Christmas Trying Too Hard",
+          "url": "https://www.youtube.com/watch?v=F6ZgCpr9dxc",
+          "views": 519000,
+          "thumb": "https://i.ytimg.com/vi/F6ZgCpr9dxc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-08"
     },
     {
       "email": "business@plainmedia.co",
@@ -7592,7 +7661,30 @@
       "name": "Harnoor",
       "niche": "B2B Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-singhinusa.jpg",
+      "reels": [
+        {
+          "title": "WTF is Software Factory?! Explained",
+          "url": "https://www.youtube.com/watch?v=xU9r2Q_Eqd0",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/xU9r2Q_Eqd0/hq720.jpg"
+        },
+        {
+          "title": "Claude can now Build Mac & Windows Apps.. THE TRUTH!!",
+          "url": "https://www.youtube.com/watch?v=HAjNebSpqE0",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/HAjNebSpqE0/hq720.jpg"
+        },
+        {
+          "title": "Claude actually became FREE today on MacBook.. (for real!!)",
+          "url": "https://www.youtube.com/watch?v=s-IzqEQnth0",
+          "views": 67000,
+          "thumb": "https://i.ytimg.com/vi/s-IzqEQnth0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-08"
     },
     {
       "email": "walker@getalby.com",
@@ -33407,7 +33499,9 @@
       "location": "United States",
       "name": "Narek",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ngslot.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "marsh@urbanunity.io",
@@ -47798,7 +47892,30 @@
       "location": "Australia",
       "name": "Biz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-wayvbeatsbiz.jpg",
+      "reels": [
+        {
+          "title": "update: we made $113,400 in 30 days yay",
+          "url": "https://www.youtube.com/watch?v=8anYvH4FEIs",
+          "views": 692,
+          "thumb": "https://i.ytimg.com/vi/8anYvH4FEIs/hq720.jpg"
+        },
+        {
+          "title": "I Produced a #1 Album & Didn't Even Know It...",
+          "url": "https://www.youtube.com/watch?v=1xNGCLZK02U",
+          "views": 511,
+          "thumb": "https://i.ytimg.com/vi/1xNGCLZK02U/hq720.jpg"
+        },
+        {
+          "title": "Building a 100k / Month Producing Business: Ep. 4",
+          "url": "https://www.youtube.com/watch?v=p2U2koXYiTk",
+          "views": 520,
+          "thumb": "https://i.ytimg.com/vi/p2U2koXYiTk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-10",
+      "updated": "2026-12-08"
     },
     {
       "email": "inquire@meteoric.money",
@@ -70501,7 +70618,30 @@
       "name": "Jason",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-bourbonmoth.jpg",
+      "reels": [
+        {
+          "title": "Will I Ever Finish || Building My dream Shop",
+          "url": "https://www.youtube.com/watch?v=J3QuKVP6VgY",
+          "views": 347000,
+          "thumb": "https://i.ytimg.com/vi/J3QuKVP6VgY/hq720.jpg"
+        },
+        {
+          "title": "Tools for every Woodworker || 2026 Holiday Gift Guide",
+          "url": "https://www.youtube.com/watch?v=J2fPu9FAYVo",
+          "views": 227000,
+          "thumb": "https://i.ytimg.com/vi/J2fPu9FAYVo/hqdefault.jpg"
+        },
+        {
+          "title": "DIY Secret Passageway || Dream Cabinet Build",
+          "url": "https://www.youtube.com/watch?v=1aWE8tBcyg8",
+          "views": 341000,
+          "thumb": "https://i.ytimg.com/vi/1aWE8tBcyg8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29",
+      "updated": "2026-12-08"
     },
     {
       "email": "benjaminwaltonbusiness@gmail.com",
@@ -75777,7 +75917,31 @@
       "handle": "@nonstop",
       "link": "https://youtube.com/@nonstop",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Nonstop",
+      "avatar": "assets/avatars/youtube-nonstop.jpg",
+      "reels": [
+        {
+          "title": "Why The 2008 Celtics Almost Never Happened",
+          "url": "https://www.youtube.com/watch?v=tT-cYvdLTKY",
+          "views": 311000,
+          "thumb": "https://i.ytimg.com/vi/tT-cYvdLTKY/hq720.jpg"
+        },
+        {
+          "title": "The Most FORGOTTEN #1 Pick in NBA History",
+          "url": "https://www.youtube.com/watch?v=Dn3aL56-yFc",
+          "views": 171000,
+          "thumb": "https://i.ytimg.com/vi/Dn3aL56-yFc/hq720.jpg"
+        },
+        {
+          "title": "The Most Expensive Disaster In NBA History",
+          "url": "https://www.youtube.com/watch?v=I5MAsQMeTqU",
+          "views": 341000,
+          "thumb": "https://i.ytimg.com/vi/I5MAsQMeTqU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-08"
     },
     {
       "followers": 49000,
@@ -80042,7 +80206,30 @@
       "name": "Digital Social Hour Podcast by Sean Kelly",
       "niche": "B2B Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-digitalsocialhour.jpg",
+      "reels": [
+        {
+          "title": "Black Conservative DEBATES White Conservative on Reparations, Racism, Capitalism...",
+          "url": "https://www.youtube.com/watch?v=U78_g9i0ojU",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/U78_g9i0ojU/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Theologian CONFRONTS Orthodox Christian Nationalist Over Who Gets to Define Christianity...",
+          "url": "https://www.youtube.com/watch?v=0-37Vj4BQeU",
+          "views": 597,
+          "thumb": "https://i.ytimg.com/vi/0-37Vj4BQeU/hq720.jpg"
+        },
+        {
+          "title": "Adam Green Tells Christian the Bible Is NOT the Word of God...",
+          "url": "https://www.youtube.com/watch?v=ZEbFwrQ8mms",
+          "views": 711,
+          "thumb": "https://i.ytimg.com/vi/ZEbFwrQ8mms/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "email": "therichardwalls@gmail.com",
@@ -80845,7 +81032,29 @@
       "name": "Craig Campbell SEO",
       "niche": "B2B Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-craigcampbellseouk.jpg",
+      "reels": [
+        {
+          "title": "Powering up Your Guest Posts, Tiered Link Building Explained",
+          "url": "https://www.youtube.com/watch?v=3oAMlaPJSW4",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/3oAMlaPJSW4/hq720.jpg"
+        },
+        {
+          "title": "Backrefs: Automated Link Building for SEO Launched today 6th of October",
+          "url": "https://www.youtube.com/watch?v=iv_LKaqdHZc",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/iv_LKaqdHZc/hq720.jpg"
+        },
+        {
+          "title": "Scottish Legend James McFadden on Scottish Football, Premier League Life, and his Career Highs",
+          "url": "https://www.youtube.com/watch?v=Nkp2X2PBT7s",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/Nkp2X2PBT7s/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "email": "nicky@johnleegroup.com",

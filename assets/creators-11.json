@@ -11106,14 +11106,41 @@
       "bio": "Honest first-hand travel advice",
       "followers": 1190000,
       "handle": "@woltersworld",
-      "last_post": "2026-11-22",
+      "last_post": "2026-12-07",
       "link": "https://www.youtube.com/@woltersworld",
       "location": "United States",
       "name": "Wolters World",
       "niche": "travel advice",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 307789331
+      "views": 307789331,
+      "reels": [
+        {
+          "title": "The DON'Ts of Visiting North Macedonia: What Tourists Should Know",
+          "url": "https://www.youtube.com/watch?v=-nhLVP2lZR8",
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/-nhLVP2lZR8/hq720.jpg"
+        },
+        {
+          "title": "Hallmark's Merriest Christmas Town! Carlinville, Illinois",
+          "url": "https://www.youtube.com/watch?v=7O3p1zfcQG8",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/7O3p1zfcQG8/hq720.jpg"
+        },
+        {
+          "title": "Epic Universe is EXPENSIVE! Here's What I Spent in One Day",
+          "url": "https://www.youtube.com/watch?v=1NS-vq6lunE",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/1NS-vq6lunE/hq720.jpg"
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@woltersworld"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-jaredowen.jpg",
@@ -12255,7 +12282,8 @@
       "name": "Sahil Bloom",
       "niche": "personal growth",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-codie_sanchez.jpg",
@@ -13739,7 +13767,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 643200
+      "views": 643200,
+      "reels": [
+        {
+          "title": "A World Within Itself",
+          "url": "https://www.youtube.com/watch?v=0nV6V0h1W7E",
+          "views": 274000,
+          "thumb": "https://i.ytimg.com/vi/0nV6V0h1W7E/hq720.jpg"
+        },
+        {
+          "title": "A Million Years of Rain",
+          "url": "https://www.youtube.com/watch?v=RIlhoS-tGWA",
+          "views": 720000,
+          "thumb": "https://i.ytimg.com/vi/RIlhoS-tGWA/hq720.jpg"
+        },
+        {
+          "title": "Crystal Express",
+          "url": "https://www.youtube.com/watch?v=ZDZvGfXKZt4",
+          "views": 387000,
+          "thumb": "https://i.ytimg.com/vi/ZDZvGfXKZt4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-royalcaribbeanblog.jpg",
@@ -14113,7 +14163,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 385400
+      "views": 385400,
+      "reels": [
+        {
+          "title": "DIY Sliding Barn Style Doors .....Start to Finish",
+          "url": "https://www.youtube.com/watch?v=E93C-X_puhk",
+          "views": 201000,
+          "thumb": "https://i.ytimg.com/vi/E93C-X_puhk/hq720.jpg"
+        },
+        {
+          "title": "the DARK Truth about Owning LAND",
+          "url": "https://www.youtube.com/watch?v=hKMSP6t1Xtw",
+          "views": 269000,
+          "thumb": "https://i.ytimg.com/vi/hKMSP6t1Xtw/hq720.jpg"
+        },
+        {
+          "title": "How to Keep Mice out of Your Cabin",
+          "url": "https://www.youtube.com/watch?v=wgs03NxqjZE",
+          "views": 372000,
+          "thumb": "https://i.ytimg.com/vi/wgs03NxqjZE/hqdefault.jpg"
+        }
+      ],
+      "last_post": "2026-11-24",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-corporalscorner03.jpg",
@@ -15755,14 +15827,15 @@
       "avatar": "assets/avatars/tiktok-scubeskitchen.jpg",
       "bio": "Kitchen and restaurant comedy skits, Longer videos on YouTube: Scubeskitchen",
       "email": "collabs@scubes.tv",
-      "followers": 1200000,
+      "followers": 1214691,
       "handle": "@scubeskitchen",
-      "likes": 53900000,
+      "likes": 54002457,
       "link": "https://www.tiktok.com/@scubeskitchen",
       "name": "Scubes",
       "niche": "Restaurant kitchen comedy / Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-rootedinspice.jpg",
@@ -27086,15 +27159,16 @@
       "avatar": "assets/avatars/tiktok-serenalakkiss.jpg",
       "bio": "beauty | skincare | makeup.",
       "email": "serena_lak@hotmail.co.uk",
-      "followers": 1200000,
+      "followers": 1192980,
       "handle": "@serenalakkiss",
-      "likes": 47200000,
+      "likes": 47241758,
       "link": "https://www.tiktok.com/@serenalakkiss",
       "location": "United Kingdom",
       "name": "Serena Lakkiss",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-whor3chata_.jpg",
@@ -33590,13 +33664,15 @@
       "updated": "2026-11-30"
     },
     {
-      "followers": 1200000,
+      "followers": 1193227,
       "handle": "@clavicular",
-      "likes": 44400000,
+      "likes": 44400236,
       "link": "https://www.tiktok.com/@clavicular",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Clavicular",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-anatoly_pranks.jpg",
@@ -38467,7 +38543,8 @@
       "name": "Squawka",
       "niche": "Football, sports statistics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-f1.jpg",
@@ -38675,7 +38752,10 @@
       "name": "Nadia",
       "niche": "IRL",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Hi, my name is Nadia :) I like to yap about meaningless things Business email- nadiaaminebusiness@gmail.com",
+      "email": "nadiaaminebusiness@gmail.com",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-xchocobars.jpg",
@@ -38777,7 +38857,9 @@
       "name": "QuarterJade",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "hi im jodi let’s enjoy the silliness and whims of life together yippee",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/twitch-aimsey.jpg",
@@ -43906,14 +43988,15 @@
     {
       "avatar": "assets/avatars/tiktok-handluggageonly.jpg",
       "bio": "The best places to visit in the world! By Yaya + Lloyd",
-      "followers": 1200000,
+      "followers": 1198104,
       "handle": "@handluggageonly",
-      "likes": 54900000,
+      "likes": 54923413,
       "link": "https://www.tiktok.com/@handluggageonly",
       "name": "Hand Luggage Only",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-mgtenazas.jpg",
@@ -44065,15 +44148,16 @@
     {
       "avatar": "assets/avatars/tiktok-divedivelive.jpg",
       "bio": "THE OG UNDER WATER LIVE STREAMERS - Bringing the ocean to you in real time",
-      "followers": 1200000,
+      "followers": 1195879,
       "handle": "@divedivelive",
-      "likes": 17400000,
+      "likes": 17443799,
       "link": "https://www.tiktok.com/@divedivelive",
       "location": "Hawaii, USA",
       "name": "DiveDiveLIVE",
       "niche": "Education",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-the_mrskelly.jpg",
@@ -45346,7 +45430,8 @@
       "name": "Larry Hryb",
       "niche": "Gaming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/x-esfandtv.jpg",
@@ -47047,14 +47132,15 @@
     {
       "avatar": "assets/avatars/tiktok-johnefinance.jpg",
       "bio": "30 year old DINK (no kids yet). On track to Retire Early. Check out Vanguard Investor Choice",
-      "followers": 1200000,
+      "followers": 1192494,
       "handle": "@johnefinance",
-      "likes": 25100000,
+      "likes": 25106111,
       "link": "https://www.tiktok.com/@johnefinance",
       "name": "Johnefinance | John Eringman",
       "niche": "Finance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-calltoleap.jpg",
@@ -50516,14 +50602,15 @@
     {
       "avatar": "assets/avatars/tiktok-seemagetsbaked.jpg",
       "bio": "Just lots of nice food from anywhere and everywhere Buy my cookbook CRAVEABLE!",
-      "followers": 1200000,
+      "followers": 1241524,
       "handle": "@seemagetsbaked",
-      "likes": 35400000,
+      "likes": 35364901,
       "link": "https://www.tiktok.com/@seemagetsbaked",
       "name": "Seema Pankhania",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-thequeenrosychin.jpg",
@@ -60673,12 +60760,13 @@
     },
     {
       "avatar": "assets/avatars/tiktok-gigihadid.jpg",
-      "followers": 1200000,
+      "followers": 1209005,
       "handle": "@gigihadid",
       "link": "https://www.tiktok.com/@gigihadid",
       "name": "Gigi Hadid",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-camilacabello.jpg",
@@ -67416,7 +67504,30 @@
       "name": "Dave's Garage",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-davesgarage.jpg",
+      "reels": [
+        {
+          "title": "The Mind Blowing Fix for 90 Percent Packet Loss on my PDP-11s",
+          "url": "https://www.youtube.com/watch?v=o1rMPRp7HpM",
+          "views": 103000,
+          "thumb": "https://i.ytimg.com/vi/o1rMPRp7HpM/hq720.jpg"
+        },
+        {
+          "title": "I Taught 262,144 Cars to Drive on One Computer - Here's How I Did It.",
+          "url": "https://www.youtube.com/watch?v=h6D0mHbPpHs",
+          "views": 185000,
+          "thumb": "https://i.ytimg.com/vi/h6D0mHbPpHs/hq720.jpg"
+        },
+        {
+          "title": "Outlook is DOWN: What Microsoft Broke (Retired Microsoft Engineer Explains)",
+          "url": "https://www.youtube.com/watch?v=wwVxCRYaYfs",
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/wwVxCRYaYfs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-24",
+      "updated": "2026-12-08"
     },
     {
       "email": "partnerships@hobbyexplorer.com",
@@ -71864,28 +71975,30 @@
     {
       "avatar": "assets/avatars/tiktok-mattymatheson.jpg",
       "bio": "CANADIAN LEGEND",
-      "followers": 1200000,
+      "followers": 1222215,
       "handle": "@mattymatheson",
-      "likes": 11700000,
+      "likes": 11687021,
       "link": "https://www.tiktok.com/@mattymatheson",
       "location": "Canada",
       "name": "Matty Matheson",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-shereeneidriss.jpg",
       "bio": "Dermatologist🤓PillowtalkDerm Founder & Chief Nerd @Dr. Idriss",
-      "followers": 1200000,
+      "followers": 1221080,
       "handle": "@shereeneidriss",
-      "likes": 25600000,
+      "likes": 25567678,
       "link": "https://www.tiktok.com/@shereeneidriss",
       "location": "United States",
       "name": "Shereene Idriss",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-lkgainss.jpg",
@@ -72852,26 +72965,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/JETFPP04jBI/hqdefault.jpg",
           "title": "I Entered Britain’s Weirdest World Championship",
           "url": "https://www.youtube.com/watch?v=JETFPP04jBI",
-          "views": 157000
+          "views": 160000,
+          "thumb": "https://i.ytimg.com/vi/JETFPP04jBI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/GAbvKmIVnTU/hqdefault.jpg",
           "title": "I Made Pizza Using 4 Religions’ Food Rules",
           "url": "https://www.youtube.com/watch?v=GAbvKmIVnTU",
-          "views": 220000
+          "views": 222000,
+          "thumb": "https://i.ytimg.com/vi/GAbvKmIVnTU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/5MipWxxSkXM/hqdefault.jpg",
           "title": "I followed Mormon food rules for 24 hours",
           "url": "https://www.youtube.com/watch?v=5MipWxxSkXM",
-          "views": 63000
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/5MipWxxSkXM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 1177457082
+      "views": 1177457082,
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/youtube-dubfamily___.jpg",
@@ -87957,14 +88071,15 @@
       "avatar": "assets/avatars/tiktok-briannaxrenee.jpg",
       "bio": "welcome! stay a while\n˚｡⋆ ꒰ა♡໒꒱ ˚｡⋆\nBrianna@select.co",
       "email": "Brianna@select.co",
-      "followers": 1200000,
+      "followers": 1166214,
       "handle": "@briannaxrenee",
-      "likes": 87600000,
+      "likes": 87609336,
       "link": "https://www.tiktok.com/@briannaxrenee",
       "name": "Brianna Renee",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-arshiamoorjani.jpg",
@@ -88259,14 +88374,15 @@
     {
       "avatar": "assets/avatars/tiktok-krissycela.jpg",
       "bio": "Krissy Cela \"\n\"Do This For You\" \n🤍\nOwner @evolveyou @oneractive",
-      "followers": 1200000,
+      "followers": 1192971,
       "handle": "@krissycela",
-      "likes": 28300000,
+      "likes": 28323333,
       "link": "https://www.tiktok.com/@krissycela",
       "name": "KrissyCela",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-08"
     },
     {
       "avatar": "assets/avatars/tiktok-nikkiblackketter.jpg",

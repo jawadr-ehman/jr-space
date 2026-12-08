@@ -1591,7 +1591,9 @@
       "location": "United States",
       "name": "Auto Focus",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-autofocus.jpg",
+      "updated": "2026-12-08"
     },
     {
       "email": "support@surferseo.com",
@@ -18085,12 +18087,16 @@
       "updated": "2026-12-07"
     },
     {
-      "followers": 1200000,
+      "followers": 1512259,
       "handle": "@thegavincoyle",
       "link": "https://tiktok.com/@thegavincoyle",
       "name": "The Gavin Coyle",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "goofin off in my basement🤠 i stay shmoovin n groovin🕺🏻 this is my only account‼️ support me here!⬇️",
+      "avatar": "assets/avatars/tiktok-thegavincoyle.jpg",
+      "likes": 62038370,
+      "updated": "2026-12-08"
     },
     {
       "followers": 978800,

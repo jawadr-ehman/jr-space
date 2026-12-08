@@ -3648,7 +3648,29 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "christopher.barnatt1@nottingham.ac.uk",
-      "avatar": "assets/avatars/youtube-explainingcomputers.jpg"
+      "avatar": "assets/avatars/youtube-explainingcomputers.jpg",
+      "reels": [
+        {
+          "title": "Channel Update December 2026: RAM Prices, AI, Retro & More!",
+          "url": "https://www.youtube.com/watch?v=G_4SQ9lW5Sk",
+          "views": 118000,
+          "thumb": "https://i.ytimg.com/vi/G_4SQ9lW5Sk/hq720.jpg"
+        },
+        {
+          "title": "Setting Up a 30 Year Old PC",
+          "url": "https://www.youtube.com/watch?v=_7xHBUi0fBQ",
+          "views": 115000,
+          "thumb": "https://i.ytimg.com/vi/_7xHBUi0fBQ/hq720.jpg"
+        },
+        {
+          "title": "Jan Local AI in Linux & Windows",
+          "url": "https://www.youtube.com/watch?v=mzrrVhgWTq4",
+          "views": 123000,
+          "thumb": "https://i.ytimg.com/vi/mzrrVhgWTq4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-08"
     },
     {
       "name": "The Retro Future",
@@ -3826,7 +3848,28 @@
       "niche": "Tech",
       "status": "unverified",
       "email": "support@michaelwynneaudio.com",
-      "avatar": "assets/avatars/youtube-inthemix.jpg"
+      "avatar": "assets/avatars/youtube-inthemix.jpg",
+      "reels": [
+        {
+          "title": "Ranking Every Music Studio Upgrade - Best To Worst Tier List",
+          "url": "https://www.youtube.com/watch?v=y13iJrMQBuI",
+          "views": 345000,
+          "thumb": "https://i.ytimg.com/vi/y13iJrMQBuI/hq720.jpg"
+        },
+        {
+          "title": "Everything You Need To Know About The Latest FREE Updates",
+          "url": "https://www.youtube.com/watch?v=j3MwMurk1do",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/j3MwMurk1do/hq720.jpg"
+        },
+        {
+          "title": "6 Things I Regret Buying for My Studio",
+          "url": "https://www.youtube.com/watch?v=LOfmMmq4m2U",
+          "views": 118000,
+          "thumb": "https://i.ytimg.com/vi/LOfmMmq4m2U/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "AP Tech",
@@ -6347,12 +6390,13 @@
       "handle": "@reddit",
       "link": "https://www.tiktok.com/@reddit",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 28000000,
+      "followers": 1158622,
+      "likes": 28086227,
       "niche": "Tech",
       "status": "unverified",
       "bio": "The heart of the internet, where millions gather for conversation and community.",
-      "avatar": "assets/avatars/tiktok-reddit.jpg"
+      "avatar": "assets/avatars/tiktok-reddit.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "snapchat",
@@ -9064,7 +9108,8 @@
       "status": "unverified",
       "views": 43237076,
       "last_post": "2026-12-06",
-      "avatar": "assets/avatars/twitch-emongg.jpg"
+      "avatar": "assets/avatars/twitch-emongg.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Testyment",
@@ -9974,23 +10019,26 @@
       "handle": "@hotwheels",
       "link": "https://www.tiktok.com/@hotwheels",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 12800000,
+      "followers": 1186026,
+      "likes": 12823691,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Challenge Accepted.",
-      "avatar": "assets/avatars/tiktok-hotwheels.jpg"
+      "avatar": "assets/avatars/tiktok-hotwheels.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "thenorthface",
       "handle": "@thenorthface",
       "link": "https://www.tiktok.com/@thenorthface",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 11200000,
+      "followers": 1246152,
+      "likes": 11272088,
       "niche": "Sports",
       "status": "unverified",
-      "bio": "Never Stop Exploring"
+      "bio": "Never Stop Exploring",
+      "avatar": "assets/avatars/tiktok-thenorthface.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Under Armour",
@@ -10417,24 +10465,31 @@
         {
           "title": "Usain Bolt is ABB's new Chief Outrun Officer",
           "url": "https://www.youtube.com/watch?v=oHE6-1rFgJ4",
-          "thumb": "https://i.ytimg.com/vi/oHE6-1rFgJ4/hqdefault.jpg",
-          "views": 7100
+          "views": 7600,
+          "thumb": "https://i.ytimg.com/vi/oHE6-1rFgJ4/hqdefault.jpg"
         },
         {
           "title": "The Best Rookie Moments in Formula E History",
           "url": "https://www.youtube.com/watch?v=vluJkHjDtss",
-          "thumb": "https://i.ytimg.com/vi/vluJkHjDtss/hqdefault.jpg",
-          "views": 14000
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/vluJkHjDtss/hq720.jpg"
         },
         {
           "title": "Drive the GEN4 in Assetto Corsa | Official Trailer",
           "url": "https://www.youtube.com/watch?v=NuB-NtNnOTQ",
-          "thumb": "https://i.ytimg.com/vi/NuB-NtNnOTQ/hqdefault.jpg",
-          "views": 64000
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/NuB-NtNnOTQ/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-fiaformulae.jpg"
+      "last_post": "2026-12-02",
+      "avatar": "assets/avatars/youtube-fiaformulae.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@FIAformulaE"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "IPL",
@@ -12026,7 +12081,14 @@
           "thumb": "assets/reelthumbs/x-fiaformulae-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-fiaformulae.jpg"
+      "avatar": "assets/avatars/x-fiaformulae.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@FIAFormulaE"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "IndianPremierLeague",
@@ -13435,12 +13497,13 @@
       "handle": "@converse",
       "link": "https://www.tiktok.com/@converse",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 16000000,
+      "followers": 1240534,
+      "likes": 16039725,
       "status": "unverified",
       "niche": "Fashion",
       "bio": "here to collab.",
-      "avatar": "assets/avatars/tiktok-converse.jpg"
+      "avatar": "assets/avatars/tiktok-converse.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "New Balance",
@@ -13510,11 +13573,13 @@
       "handle": "@gap",
       "link": "https://www.tiktok.com/@gap",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 39900000,
+      "followers": 1153981,
+      "likes": 39908310,
       "status": "unverified",
       "niche": "Fashion",
-      "bio": "Individual style. For every generation. #howyouweargap"
+      "bio": "Individual style. For every generation. #howyouweargap",
+      "avatar": "assets/avatars/tiktok-gap.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Anitta",
@@ -21857,12 +21922,13 @@
       "handle": "@ebay",
       "link": "https://www.tiktok.com/@ebay",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 18400000,
+      "followers": 1249344,
+      "likes": 18351512,
       "niche": "Shopping",
       "status": "unverified",
       "bio": "Just here to inspire 😌",
-      "avatar": "assets/avatars/tiktok-ebay.jpg"
+      "avatar": "assets/avatars/tiktok-ebay.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Subway",
@@ -26522,24 +26588,25 @@
         {
           "title": "The Everything Episode! - Hermitcraft #26",
           "url": "https://www.youtube.com/watch?v=rjRy7hmnPho",
-          "views": 443000,
-          "thumb": "https://i.ytimg.com/vi/rjRy7hmnPho/hqdefault.jpg"
+          "views": 444000,
+          "thumb": "https://i.ytimg.com/vi/rjRy7hmnPho/hq720.jpg"
         },
         {
-          "title": "Inside the FEAR System - Shades Revealed!  - Hermitcraft #25",
+          "title": "Inside the FEAR System - Shades Revealed! - Hermitcraft #25",
           "url": "https://www.youtube.com/watch?v=5ZcFhBDbkEI",
           "views": 466000,
-          "thumb": "https://i.ytimg.com/vi/5ZcFhBDbkEI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/5ZcFhBDbkEI/hq720.jpg"
         },
         {
           "title": "How the Hermits Kill a Tango! - Hermitcraft #24",
           "url": "https://www.youtube.com/watch?v=i1BsPvtMoGE",
           "views": 1200000,
-          "thumb": "https://i.ytimg.com/vi/i1BsPvtMoGE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/i1BsPvtMoGE/hq720.jpg"
         }
       ],
-      "last_post": "3w ago",
-      "avatar": "assets/avatars/youtube-tangoteklp.jpg"
+      "last_post": "2026-11-17",
+      "avatar": "assets/avatars/youtube-tangoteklp.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "cubfan135",
@@ -29123,7 +29190,14 @@
       "niche": "Travel",
       "status": "unverified",
       "bio": "Honest Travel Advice You Can Trust. We've made the mistakes so you don't have to",
-      "avatar": "assets/avatars/tiktok-woltersworld.jpg"
+      "avatar": "assets/avatars/tiktok-woltersworld.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@woltersworld"
+        }
+      ],
+      "updated": "2026-12-08"
     },
     {
       "name": "FC Bayern",
@@ -32860,12 +32934,13 @@
       "handle": "@acffiorentina",
       "link": "https://www.tiktok.com/@acffiorentina",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 14200000,
+      "followers": 1224653,
+      "likes": 14208632,
       "niche": "Sports",
       "status": "unverified",
       "bio": "Official ACF Fiorentina Tik Tok account ⚜️📲",
-      "avatar": "assets/avatars/tiktok-acffiorentina.jpg"
+      "avatar": "assets/avatars/tiktok-acffiorentina.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "Atalanta B.C.",
@@ -33989,24 +34064,25 @@
         {
           "title": "The most DISTURBING guitar performances",
           "url": "https://www.youtube.com/watch?v=56LalZmg7l0",
-          "views": 15000,
-          "thumb": "https://i.ytimg.com/vi/56LalZmg7l0/hqdefault.jpg"
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/56LalZmg7l0/hq720.jpg"
         },
         {
           "title": "it's over.",
           "url": "https://www.youtube.com/watch?v=bD2BeX7jooY",
           "views": 92000,
-          "thumb": "https://i.ytimg.com/vi/bD2BeX7jooY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/bD2BeX7jooY/hq720.jpg"
         },
         {
           "title": "What if Jimi Hendrix Never Existed?",
           "url": "https://www.youtube.com/watch?v=YfQkm2hcuWM",
           "views": 33000,
-          "thumb": "https://i.ytimg.com/vi/YfQkm2hcuWM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/YfQkm2hcuWM/hq720.jpg"
         }
       ],
-      "last_post": "7h ago",
-      "avatar": "assets/avatars/youtube-samuraiguitarist.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-samuraiguitarist.jpg",
+      "updated": "2026-12-08"
     },
     {
       "name": "任天堂株式会社",
