@@ -1043,6 +1043,8 @@ body.discover-on #discoverView{padding-bottom:0}
 .gate-brand-in>*:not(.gate-fall){position:relative;z-index:1}
 .fall-chip{position:absolute;left:0;top:0;width:54px;height:54px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;pointer-events:auto;cursor:grab;will-change:transform;box-shadow:0 10px 22px rgba(5,5,30,.28)}
 .fall-chip svg{width:34px;height:34px;display:block;pointer-events:none}
+.gate-brand-in>*:not(.gate-fall){pointer-events:none}
+.gate-brand-in a,.gate-brand-in button{pointer-events:auto}
 @media (min-width:861px){
   body.discover-on #discoverView{flex:1;min-height:0;display:flex;flex-direction:column}
 }
@@ -3419,6 +3421,16 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
       drag.vx=(p.x-drag.px)*3.2; drag.vy=(p.y-drag.py)*3.2;
       drag.px=p.x; drag.py=p.y; drag.x=p.x+drag.dx; drag.y=p.y+drag.dy;
     }
+  });
+  panel.addEventListener("pointerdown", function(ev){
+    if(drag) return;
+    if(ev.target && ev.target.closest && (ev.target.closest("a") || ev.target.closest("button"))) return;
+    var p=rel(ev), best=null, bd=46*46;
+    for(var i=0;i<chips.length;i++){
+      var c=chips[i], ddx=c.x+27-p.x, ddy=c.y+27-p.y, dd=ddx*ddx+ddy*ddy;
+      if(dd<bd){ bd=dd; best=c; }
+    }
+    if(best){ drag=best; best.held=true; best.dx=best.x-p.x; best.dy=best.y-p.y; best.px=p.x; best.py=p.y; best.vx=0; best.vy=0; best.el.style.cursor="grabbing"; }
   });
   function release(){ if(drag){ drag.held=false; drag.el.style.cursor="grab"; drag=null; } }
   panel.addEventListener("pointerup", release);
