@@ -2773,7 +2773,29 @@
       "location": "United States",
       "name": "Brendon Burchard",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-brendonburchard.jpg",
+      "reels": [
+        {
+          "title": "The Real Reason You Have No Drive",
+          "url": "https://www.youtube.com/watch?v=5dyCNoTjipg",
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/5dyCNoTjipg/hq720.jpg"
+        },
+        {
+          "title": "Your past isn't why you're failing",
+          "url": "https://www.youtube.com/watch?v=0DoX1HHBSi0",
+          "views": 194000,
+          "thumb": "https://i.ytimg.com/vi/0DoX1HHBSi0/hq720.jpg"
+        },
+        {
+          "title": "If You Feel Like You've Never Done Enough, I Made This For You.",
+          "url": "https://www.youtube.com/watch?v=BQqa179h2hI",
+          "views": 526000,
+          "thumb": "https://i.ytimg.com/vi/BQqa179h2hI/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "email": "mehulmpt@gmail.com",
@@ -18811,12 +18833,16 @@
       "updated": "2026-12-09"
     },
     {
-      "followers": 1000000,
+      "followers": 1015151,
       "handle": "@rileykristine",
       "link": "https://tiktok.com/@rileykristine",
       "name": "riley kristine",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "life and bodybuilding @YOUNGLA + @Axe & Sledge Supplements code riley 1:1 coaching+programs⤵️ IG: rileykrist1ne",
+      "avatar": "assets/avatars/tiktok-rileykristine.jpg",
+      "likes": 43334351,
+      "updated": "2026-12-09"
     },
     {
       "followers": 768400,

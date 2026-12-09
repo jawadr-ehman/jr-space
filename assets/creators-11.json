@@ -16289,7 +16289,7 @@
       "bio": "Helping you learn how to make the web, and make it look good while you're at it.",
       "followers": 1000000,
       "handle": "@kevinpowell",
-      "last_post": "2026-11-26",
+      "last_post": "2026-12-08",
       "link": "https://www.youtube.com/@kevinpowell",
       "location": "Canada",
       "name": "Kevin Powell",
@@ -16297,26 +16297,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/HvJV6b8Cr0w/hqdefault.jpg",
-          "title": "A responsive card with no media queries",
-          "url": "https://www.youtube.com/watch?v=HvJV6b8Cr0w",
-          "views": 12050
+          "title": "The best new CSS of 2026",
+          "url": "https://www.youtube.com/watch?v=4tChe14slMs",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/4tChe14slMs/hq720_custom_2.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/zXAXpMYnJV8/hqdefault.jpg",
-          "title": "Add error messages to your CSS",
-          "url": "https://www.youtube.com/watch?v=zXAXpMYnJV8",
-          "views": 24721
+          "title": "Changing when custom props are computed",
+          "url": "https://www.youtube.com/watch?v=53jGXmbQIzw",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/53jGXmbQIzw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/UYgFF47blb0/hqdefault.jpg",
-          "title": "Let CSS figure out the layout",
-          "url": "https://www.youtube.com/watch?v=UYgFF47blb0",
-          "views": 24214
+          "title": "Long-overdue member-only update",
+          "url": "https://www.youtube.com/watch?v=PMoU1oxMcXk",
+          "thumb": "https://i.ytimg.com/vi/PMoU1oxMcXk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 107427250
+      "views": 107427250,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-brocodez.jpg",
@@ -22832,7 +22832,8 @@
       "name": "Patrick Collison",
       "niche": "Technology, startups, AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-rauchg.jpg",
@@ -22866,7 +22867,8 @@
       "niche": "Stoicism, writing, self-improvement",
       "platform": "X",
       "status": "unverified",
-      "views": 22300
+      "views": 22300,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-tferriss.jpg",
@@ -22924,7 +22926,8 @@
       "name": "Noah Smith",
       "niche": "Economics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-justinwolfers.jpg",
@@ -28838,7 +28841,8 @@
       "name": "Dave Ramsey",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-sjosephburns.jpg",
@@ -35708,7 +35712,8 @@
       "name": "Charlie Lee",
       "niche": "crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-rogerkver.jpg",
@@ -39189,7 +39194,9 @@
       "name": "xChocoBars",
       "niche": "IRL",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "When you're happy I'm happy ♥ xchocobars@iso-ent.com",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-codemiko.jpg",
@@ -39293,7 +39300,8 @@
       "name": "aimsey",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-emilyhenrymusic.jpg",
@@ -40747,14 +40755,15 @@
     {
       "avatar": "assets/avatars/tiktok-erekasfood.jpg",
       "bio": "Sometimes sweet, sometimes savory. Damn good mom, wife & cook. MORE ON IG @erekav",
-      "followers": 1000000,
+      "followers": 1031710,
       "handle": "@erekasfood",
-      "likes": 23800000,
+      "likes": 23848951,
       "link": "https://www.tiktok.com/@erekasfood",
       "name": "Ereka Vetrini",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-bethanyydobson.jpg",
@@ -57733,15 +57742,17 @@
     },
     {
       "avatar": "assets/avatars/tiktok-mcflyetcarlito.jpg",
-      "followers": 1000000,
+      "followers": 1007559,
       "handle": "@mcflyetcarlito",
-      "likes": 46000000,
+      "likes": 46237296,
       "link": "https://www.tiktok.com/@mcflyetcarlito",
       "location": "France",
       "name": "McFly et Carlito",
       "niche": "Entertainment",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-cyprientube.jpg",
@@ -79320,14 +79331,15 @@
       "avatar": "assets/avatars/tiktok-devdoesreviews.jpg",
       "bio": "Products Reviews 🔥📦\nDevdoesreviews@outlook.com 📧\nAll Products Below ⬇️🔗",
       "email": "Devdoesreviews@outlook.com",
-      "followers": 1000000,
+      "followers": 1033682,
       "handle": "@devdoesreviews",
-      "likes": 29700000,
+      "likes": 29669579,
       "link": "https://www.tiktok.com/@devdoesreviews",
       "name": "DevDoesReviews",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-chugga.jpg",
@@ -88698,15 +88710,16 @@
       "avatar": "assets/avatars/tiktok-monica.raviii.jpg",
       "bio": "📍 LA 🇺🇸🇮🇳\n🤎 brown & olive skin, decoded\n🧚🏽‍♀️ beauty · fashion · the in-between \n(minus the B.S.)\n📧 info@glowbymonica.com",
       "email": "info@glowbymonica.com",
-      "followers": 1000000,
+      "followers": 1036293,
       "handle": "@monica.raviii",
-      "likes": 87800000,
+      "likes": 88027513,
       "link": "https://www.tiktok.com/@monica.raviii",
       "location": "LA 🇺🇸🇮🇳",
       "name": "Monica Ravi-Conway",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-briannaxrenee.jpg",
@@ -89416,26 +89429,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/nioUU1ghk1g/hqdefault.jpg",
           "title": "FEED MY MECH Review",
           "url": "https://www.youtube.com/watch?v=nioUU1ghk1g",
-          "views": 1100000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/nioUU1ghk1g/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/fP_yv0yZ1wc/hqdefault.jpg",
           "title": "BioShock 2 Review",
           "url": "https://www.youtube.com/watch?v=fP_yv0yZ1wc",
-          "views": 1600000
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/fP_yv0yZ1wc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/xKWZ1UFHYlc/hqdefault.jpg",
           "title": "BioShock Review",
           "url": "https://www.youtube.com/watch?v=xKWZ1UFHYlc",
-          "views": 1800000
+          "views": 1800000,
+          "thumb": "https://i.ytimg.com/vi/xKWZ1UFHYlc/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 308324581
+      "views": 308324581,
+      "email": "mandaloremovies@gmail.com",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-yongyea.jpg",

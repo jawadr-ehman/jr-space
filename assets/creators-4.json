@@ -22470,7 +22470,14 @@
       "link": "https://www.instagram.com/mrballen/",
       "name": "MrBallen",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@MrBallen"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,
