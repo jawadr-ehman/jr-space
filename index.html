@@ -922,15 +922,15 @@
 
 </style>
 <style>
-/* JR Space v3 theme, added 2026-12-09. One block: remove this whole block to revert. */
+/* JR Space v4 theme, added 2026-12-09. One block: remove this whole block to revert. */
 :root{
-  --bg:#f7f7fa; --surface:#ffffff; --surface2:#f1f1f7; --ink:#14142b; --muted:#5d5d78;
-  --line:#e6e6f0; --navy:#14142b; --accent:#6c63ff; --accent2:#a06bff; --accent-dark:#4f46c8; --accent-soft:#efedff;
-  --chip:#efeff6; --shadow:0 1px 2px rgba(20,20,43,.05),0 10px 30px rgba(20,20,43,.06); --shadow-lg:0 24px 60px rgba(20,20,43,.16); --radius:16px;
+  --bg:#edf2f8; --surface:#ffffff; --surface2:#eef3fa; --ink:#0a1e33; --muted:#51677e;
+  --line:#d9e3ef; --navy:#0a1e33; --accent:#2563eb; --accent2:#0ea5e9; --accent-dark:#1d4ed8; --accent-soft:#e2ebfd;
+  --chip:#e8eff9; --shadow:0 1px 2px rgba(10,30,51,.05),0 10px 30px rgba(10,30,51,.06); --shadow-lg:0 24px 60px rgba(10,30,51,.16); --radius:16px;
 }
-html{scrollbar-color:#c9c9dd transparent}
+html{scrollbar-color:#b9c9de transparent}
 ::-webkit-scrollbar{width:10px;height:10px}
-::-webkit-scrollbar-thumb{background:#c9c9dd;border-radius:99px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb{background:#b9c9de;border-radius:99px;border:2px solid var(--bg)}
 ::-webkit-scrollbar-track{background:transparent}
 body{font-family:"Inter","DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px}
 h1,h2,h3,h4{font-family:"Inter","Sora","DM Sans",system-ui,sans-serif;letter-spacing:-.015em}
@@ -951,11 +951,11 @@ button{font-family:"Inter","DM Sans",system-ui,sans-serif}
 .panel-wrap{margin:16px 20px 0;padding:26px 30px 30px;border-radius:18px}
 .mode-panel{padding:20px 26px 22px}
 @media (min-width:1081px){ .dash{grid-template-columns:308px minmax(0,1fr)} }
-.leftcol{padding:20px 18px 24px;background:#fbfbfe}
+.leftcol{padding:20px 18px 24px;background:#fbfcfe}
 .rows{gap:11px}
 .res-toolbar{gap:12px;margin-bottom:14px}
 /* one button system for the whole site */
-.btn{min-height:50px;padding:0 26px;font-size:15px;font-weight:700;border-radius:12px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 10px 22px rgba(108,99,255,.30)}
+.btn{min-height:50px;padding:0 26px;font-size:15px;font-weight:700;border-radius:12px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 10px 22px rgba(37,99,235,.30)}
 .btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
 .btn:active{transform:translateY(0)}
 .btn2,.mini,.seq-btn,.auth-btn,.social-btn,.vt-btn{border:1px solid var(--line);background:#ffffff;color:var(--ink);border-radius:10px;font-weight:600}
@@ -988,7 +988,7 @@ button{font-family:"Inter","DM Sans",system-ui,sans-serif}
 .ai-box{border-radius:14px}
 .ai-box:focus-within{box-shadow:0 0 0 4px var(--accent-soft)}
 .trow{padding:16px 18px;border-radius:16px;transition:all .16s ease}
-.trow:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);border-color:#d9d4ff}
+.trow:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);border-color:#bcd3f7}
 .ccard{transition:all .16s ease}
 .ccard:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
 .rtile img{transition:transform .25s ease}
@@ -999,12 +999,12 @@ button{font-family:"Inter","DM Sans",system-ui,sans-serif}
 .mode-tabs{display:none!important}
 #searchPanel{display:none!important}
 /* landing */
-.land-hero{background:radial-gradient(720px 340px at 18% 0%,#e4dfff 0%,rgba(228,223,255,0) 60%),linear-gradient(135deg,#f4f1ff 0%,#ffffff 62%);border-bottom:1px solid var(--line)}
+.land-hero{background:radial-gradient(720px 340px at 18% 0%,#d7e7ff 0%,rgba(215,231,255,0) 60%),linear-gradient(135deg,#eaf2fe 0%,#ffffff 62%);border-bottom:1px solid var(--line)}
 .land-hero h1{font-family:"Inter","Sora",sans-serif;color:var(--ink)}
-.land-sub{color:#3d3d5c}
-.land-hero .land-try{background:#14142b;color:#fff}
+.land-sub{color:#33506e}
+.land-hero .land-try{background:#0a1e33;color:#fff}
 .land-hero .land-try:hover{background:var(--accent-dark)}
-.land-hero .land-demo{border-color:#14142b;color:#14142b}
+.land-hero .land-demo{border-color:#0a1e33;color:#0a1e33}
 .land-micro{color:var(--muted)}</style>
 </head>
 <body>
@@ -2243,6 +2243,45 @@ function topicWordHit(deep, nd, w){
   }
   return false;
 }
+/* Related keyword groups (JR Space v4, 2026-12-09): a search word also
+   hunts its related words, so "salon" finds beauty, hair, barber and
+   makeup creators even when the exact word is not in their profile text,
+   and "web developer" finds coding and programming creators too. */
+var RELATED_GROUPS=[
+["salon","beauty","hair","hairstylist","barber","makeup","nails","skincare","grooming","cosmetics","lashes","facial"],
+["web developer","web development","developer","coding","programming","programmer","software","frontend","backend","web design","coder","javascript","python"],
+["app development","app developer","android developer","ios developer","flutter","mobile developer"],
+["fitness","gym","workout","training","bodybuilding","yoga","pilates","weight loss","crossfit","calisthenics"],
+["health","wellness","doctor","medical","dentist","dental","nutrition","therapy","physiotherapy"],
+["real estate","realtor","property","properties","mortgage","housing"],
+["food","restaurant","chef","cooking","recipes","baking","bakery","cuisine","foodie"],
+["travel","tourism","traveler","travelling","vacation","hotels","flights","backpacking"],
+["photography","photographer","photoshoot","portraits","camera"],
+["videography","videographer","video editing","filmmaker","cinematography"],
+["fashion","style","styling","outfit","clothing","streetwear"],
+["music","singer","musician","rapper","producer","singing","songs"],
+["club dj","disc jockey","edm","nightclub","djing"],
+["gaming","gamer","esports","streamer","streaming","gameplay","fortnite","minecraft"],
+["finance","crypto","trading","trader","investing","investment","stocks","bitcoin","forex"],
+["business","entrepreneur","marketing","digital marketing","ecommerce","dropshipping","startup","agency","sales"],
+["education","teacher","teaching","tutor","coaching","coach","course","learning"],
+["automotive","cars","mechanic","detailing","racing","motorsport","car reviews"],
+["construction","contractor","plumbing","electrician","carpentry","renovation","handyman"],
+["pets","dogs","cats","veterinary","pet care","animals"],
+["sports","football","soccer","basketball","cricket","tennis","boxing","mma"],
+["comedy","funny","humor","entertainment","memes","standup"],
+["tech","technology","gadgets","cybersecurity","hacking","artificial intelligence","robotics"],
+["islamic","muslim","quran","islam","nasheed","dawah"]
+];
+function relatedTerms(raw){
+  var out=[];
+  for(var gi=0; gi<RELATED_GROUPS.length; gi++){
+    var g=RELATED_GROUPS[gi];
+    if(g.indexOf(raw)===-1) continue;
+    for(var gj=0; gj<g.length; gj++){ if(g[gj]!==raw && out.indexOf(g[gj])===-1) out.push(g[gj]); }
+  }
+  return out;
+}
 function topicMatch(c, term){
   var raw=String(term||"").toLowerCase().replace(/^#+/,"").trim();
   if(!raw) return true;
@@ -2251,11 +2290,18 @@ function topicMatch(c, term){
   if(topicWordHit(deep, nd, raw)) return true;
   var words=raw.split(/\s+/).filter(function(w){ return w.length>=2; });
   if(words.length>1){
+    var rp=relatedTerms(raw), pi;
+    for(pi=0; pi<rp.length; pi++){ if(topicWordHit(deep, nd, rp[pi])) return true; }
     for(var wi=0; wi<words.length; wi++){
-      if(!topicWordHit(deep, nd, words[wi])) return false;
+      if(topicWordHit(deep, nd, words[wi])) continue;
+      var rw=relatedTerms(words[wi]), wok=false, rj;
+      for(rj=0; rj<rw.length; rj++){ if(topicWordHit(deep, nd, rw[rj])){ wok=true; break; } }
+      if(!wok) return false;
     }
     return true;
   }
+  var rel=relatedTerms(raw);
+  for(var ri2=0; ri2<rel.length; ri2++){ if(topicWordHit(deep, nd, rel[ri2])) return true; }
   return false;
 }
 /* Scoped topic matching for the Strict precision mode: the term must hit
