@@ -1017,6 +1017,11 @@ body.discover-on .workspace{margin:0}
   body.discover-on .results-col{display:flex;flex-direction:column;min-height:0}
   body.discover-on .results-scroll{flex:1;overflow-y:auto;min-height:0}
 }
+body.discover-on .workspace{margin:0;border-radius:0}
+body.discover-on .panel-wrap{margin:0;border-radius:0}
+@media (min-width:861px){
+  body.discover-on #discoverView{flex:1;min-height:0;display:flex;flex-direction:column}
+}
 /* landing */
 .land-hero{background:linear-gradient(135deg,#071426 0%,#0a2a5e 55%,#1d4ed8 100%);border-bottom:1px solid #0a2a5e}
 .land-hero h1{font-family:"Inter","Sora",sans-serif;color:#ffffff}
@@ -2257,7 +2262,7 @@ function topicWordHit(deep, nd, w){
     var ns=normTopicText(sg);
     if(ns && ns.length>=5 && nd.indexOf(ns)!==-1) return true;
   }
-  if(w.length>4 && w.slice(-2)==="es"){
+  if(w.length>5 && /(sses|xes|zes|ches|shes)$/.test(w)){
     var es2=w.slice(0,-2);
     if(deep.indexOf(es2)!==-1) return true;
     var ne2=normTopicText(es2);
@@ -5504,7 +5509,13 @@ function helpTryData(text){
   }
   var scope=(topic? " for <b>"+esc(topic)+"</b>" : "")+(plat? " on <b>"+esc(plat)+"</b>" : "")+(country? " in <b>"+esc(country)+"</b>" : "")+(wantEmail? " with a public email" : "");
   if(isTop){
-    var top=set.slice().sort(function(a,b){ return (b.followers||0)-(a.followers||0); }).slice(0,5);
+    var top=set.slice().sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
+    if(topic && typeof topicMatch==="function" && typeof relatedTerms==="function"){
+      var rl=relatedTerms(topic);
+      var hTier=function(c){ var n=(c.niche||"").toLowerCase(); if(!n) return 2; if(n.indexOf(topic)!==-1) return 0; for(var ri=0; ri<rl.length; ri++){ if(n.indexOf(rl[ri])!==-1) return 1; } return 2; };
+      top.sort(function(a,b){ return hTier(a)-hTier(b); });
+    }
+    top=top.slice(0,5);
     if(!top.length){ helpAdd("bot","No creators"+scope.replace(/<[^>]+>/g,"")+" are in JR Space yet. The database grows every day."); return true; }
     var trows=top.map(function(c, i){
       return (i+1)+". <b>"+esc(c.name||c.handle||"")+"</b> "+esc(c.handle||"")+" · "+esc(c.platform||"")+"<br>"+(c.followers? fmtInt(c.followers)+" followers" : "followers not recorded")+(c.niche? " · "+esc(c.niche) : "")+(c.location? " · "+esc(c.location) : "")+"<br>"+(c.email? esc(c.email) : "no public email recorded");
