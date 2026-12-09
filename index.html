@@ -922,7 +922,7 @@
 
 </style>
 <style>
-/* JR Space v4 theme, added 2026-12-09. One block: remove this whole block to revert. */
+/* JR Space v4 theme, added 2026-12-09. Full screen layout added the same evening. One block: remove this whole block to revert. */
 :root{
   --bg:#edf2f8; --surface:#ffffff; --surface2:#eef3fa; --ink:#0a1e33; --muted:#51677e;
   --line:#d9e3ef; --navy:#0a1e33; --accent:#2563eb; --accent2:#0ea5e9; --accent-dark:#1d4ed8; --accent-soft:#e2ebfd;
@@ -942,13 +942,14 @@ button{font-family:"Inter","DM Sans",system-ui,sans-serif}
 .side-btn{width:78px;font-size:11px;border-radius:14px}
 .side-btn.active{background:var(--accent-soft);color:var(--accent-dark);box-shadow:inset 3px 0 0 var(--accent)}
 .side-btn:hover{transform:translateY(-1px)}
-.topbar{position:sticky;top:10px;z-index:55;margin:16px 20px 0;padding:16px 22px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px}
+.topbar{position:sticky;top:0;z-index:55;margin:0;padding:16px 22px;border-left:0;border-right:0;border-top:0;border-radius:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px}
 .topbar .tb-main{color:var(--ink);font-size:17px}
 .topbar .tb-main b{color:var(--accent)}
 .topbar .tb-sub{color:var(--muted)}
 .top-logo{border-color:var(--line)}
-.workspace{margin:16px 20px 0;border-radius:18px}
-.panel-wrap{margin:16px 20px 0;padding:26px 30px 30px;border-radius:18px}
+.workspace{margin:0;border-radius:0;border:0}
+body.discover-on .workspace{margin:0}
+.panel-wrap{margin:0;padding:26px 30px 30px;border-radius:0;border:0;box-shadow:none}
 .mode-panel{padding:20px 26px 22px}
 @media (min-width:1081px){ .dash{grid-template-columns:308px minmax(0,1fr)} }
 .leftcol{padding:20px 18px 24px;background:#fbfcfe}
