@@ -1011,14 +1011,14 @@ body.discover-on .workspace{margin:0}
   body.discover-on{height:100vh;display:flex;flex-direction:column;overflow:hidden}
   body.discover-on .main{flex:1;display:flex;flex-direction:column;min-height:0}
   body.discover-on .workspace{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:0}
-  body.discover-on .panel-wrap{flex:1;min-height:0;display:flex;flex-direction:column}
   body.discover-on .dash{flex:1;min-height:0}
   body.discover-on .leftcol{overflow-y:auto;min-height:0}
   body.discover-on .results-col{display:flex;flex-direction:column;min-height:0}
   body.discover-on .results-scroll{flex:1;overflow-y:auto;min-height:0}
 }
 body.discover-on .workspace{margin:0;border-radius:0}
-body.discover-on .panel-wrap{margin:0;border-radius:0}
+/* a hidden view must always stay hidden, no layout rule may override it */
+[hidden]{display:none!important}
 @media (min-width:861px){
   body.discover-on #discoverView{flex:1;min-height:0;display:flex;flex-direction:column}
 }
