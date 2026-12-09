@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JR Space","url":"https://jawadr-ehman.github.io/jr-space/","description":"Free influencer finder: search creators by niche, followers, location and engagement.","applicationCategory":"BusinessApplication","operatingSystem":"Web","author":{"@type":"Person","name":"Jawad Rehman"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <!-- Start the small data files downloading in parallel with the page itself,
      so the first creator results render sooner. The page's data loader
      fetches these same URLs, so the browser reuses the preloaded copies. -->
@@ -920,6 +920,34 @@
 .land-hero-card .hrow b{font-size:19px}
 @media (max-width:760px){.land-hero{flex-direction:column;align-items:stretch}.land-hero-card{width:auto}}
 
+</style>
+<style>
+/* JR Space Modash theme, added 2026-12-09. One block: remove this whole block to revert to the old style. */
+:root{
+  --bg:#f8f8fb; --surface:#ffffff; --surface2:#f2f2f8; --ink:#131327; --muted:#60607a;
+  --line:#e8e8f1; --navy:#131327; --accent:#6c63ff; --accent2:#9d8cff; --accent-dark:#4f46c8; --accent-soft:#efedff;
+  --chip:#efeff6; --shadow:0 1px 2px rgba(19,19,39,.05),0 10px 30px rgba(19,19,39,.06); --shadow-lg:0 24px 60px rgba(19,19,39,.16); --radius:14px;
+}
+body{font-family:"Inter","DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,h4{font-family:"Inter","Sora","DM Sans",system-ui,sans-serif;letter-spacing:-.01em}
+.sidebar{background:#ffffff}
+.topbar{background:#ffffff;border:1px solid var(--line)}
+.topbar .tb-main{color:var(--ink)}
+.topbar .tb-main b{color:var(--accent)}
+.topbar .tb-sub{color:var(--muted)}
+.top-logo{border-color:var(--line)}
+.stat{background:#ffffff;border-top:1px solid var(--line);border-radius:14px}
+.btn{background:var(--accent);border-radius:999px;box-shadow:0 8px 20px rgba(108,99,255,.30)}
+.btn:hover{background:var(--accent-dark)}
+.searchbox{border-radius:14px}
+.panel-wrap{border-radius:var(--radius)}
+.mode-panel{background:#fbfbfe}
+.land-hero{background:linear-gradient(135deg,#f2efff 0%,#ffffff 62%);border-bottom:1px solid var(--line)}
+.land-hero h1{font-family:"Inter","Sora",sans-serif;color:var(--ink)}
+.land-sub{color:#3d3d5c}
+.land-hero .land-try{background:#131327;color:#fff}
+.land-hero .land-demo{border-color:#131327;color:#131327}
+.land-micro{color:var(--muted)}
 </style>
 </head>
 <body>
