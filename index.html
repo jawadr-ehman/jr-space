@@ -1032,9 +1032,9 @@ body.discover-on footer{display:none}
 /* platform box stays closed until tapped open (Jawad order 2026-12-09) */
 .plat-head{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:0;background:#ffffff;color:var(--ink);font-family:"Sora",sans-serif;font-size:13.5px;font-weight:700;border-radius:10px;padding:9px 12px;cursor:pointer;box-shadow:0 2px 6px rgba(10,30,51,.10)}
 #platTabs .ptab{display:none}
-#platTabs.open .ptab{display:inline-flex}
+#platTabs.popen .ptab{display:inline-flex}
 #platTabs .fsec-chev{transition:transform .15s}
-#platTabs.open .fsec-chev{transform:rotate(180deg)}
+#platTabs.popen .fsec-chev{transform:rotate(180deg)}
 /* bottom band fix: the views carry padding-bottom:84px, which showed as an empty strip under the full-height Discover workspace */
 body.discover-on #discoverView{padding-bottom:0}
 /* falling platform logos game on the landing panel */
@@ -3377,13 +3377,13 @@ function resetAll(keepChip){
 document.querySelectorAll("[data-ptab]").forEach(function(b){
   b.addEventListener("click", function(){
     setPlatform(b.getAttribute("data-ptab")); render();
-    var pt=document.getElementById("platTabs"); if(pt) pt.classList.remove("open");
+    var pt=document.getElementById("platTabs"); if(pt) pt.classList.remove("popen");
     var phb=document.getElementById("platHead"); if(phb) phb.setAttribute("aria-expanded","false");
   });
 });
 var platHeadBtn=document.getElementById("platHead");
 if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
-  var pt2=document.getElementById("platTabs"); var opn=pt2.classList.toggle("open");
+  var pt2=document.getElementById("platTabs"); var opn=pt2.classList.toggle("popen");
   platHeadBtn.setAttribute("aria-expanded", opn?"true":"false");
 });
 /* Falling platform logos on the landing panel: they rain down in the background, the mouse pushes them away, and any logo can be grabbed and thrown. */
@@ -3432,7 +3432,7 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
     }
     if(best){ drag=best; best.held=true; best.dx=best.x-p.x; best.dy=best.y-p.y; best.px=p.x; best.py=p.y; best.vx=0; best.vy=0; best.el.style.cursor="grabbing"; }
   });
-  function release(){ if(drag){ drag.held=false; drag.el.style.cursor="grab"; drag=null; } }
+  function release(){ if(drag){ drag.held=false; drag.vx=Math.max(-14,Math.min(14,drag.vx)); drag.vy=Math.max(-10,Math.min(14,drag.vy)); drag.el.style.cursor="grab"; drag=null; } }
   panel.addEventListener("pointerup", release);
   panel.addEventListener("pointercancel", release);
   panel.addEventListener("pointerleave", function(){ mouse.x=-9999; mouse.y=-9999; release(); });
