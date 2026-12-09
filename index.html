@@ -1001,6 +1001,11 @@ body.discover-on .workspace{margin:0}
 #searchPanel{display:none!important}
 /* platform pill counts removed on Jawad order 2026-12-09 */
 .ptab .pc{display:none!important}
+/* fill the screen to the bottom, no empty space under the panels (Jawad order 2026-12-09) */
+.main{min-height:100vh}
+.workspace{min-height:calc(100vh - 70px)}
+.panel-wrap{min-height:calc(100vh - 70px)}
+.dash{align-items:stretch}
 /* landing */
 .land-hero{background:linear-gradient(135deg,#071426 0%,#0a2a5e 55%,#1d4ed8 100%);border-bottom:1px solid #0a2a5e}
 .land-hero h1{font-family:"Inter","Sora",sans-serif;color:#ffffff}
