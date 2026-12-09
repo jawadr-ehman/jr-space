@@ -36675,7 +36675,8 @@
         }
       ],
       "last_post": "2026-12-05",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09",
+      "email": "michael.b.paulson@gmail.com"
     },
     {
       "name": "Machine Learning Street Talk",
@@ -36764,7 +36765,8 @@
           "thumb": "https://i.ytimg.com/vi/4FZy1lBNykA/hq720.jpg"
         }
       ],
-      "updated": "2026-12-08"
+      "updated": "2026-12-09",
+      "email": "bjordan@yamaha.com"
     },
     {
       "name": "Crumb",
@@ -36775,7 +36777,9 @@
       "location": "Canada",
       "niche": "AI & Cybersecurity",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-crumb.jpg"
+      "avatar": "assets/avatars/youtube-crumb.jpg",
+      "email": "Crumb@CrusaderTalent.com",
+      "updated": "2026-12-09"
     },
     {
       "name": "Green Code",
@@ -36797,7 +36801,9 @@
       "location": "United Kingdom",
       "niche": "AI & Cybersecurity",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-cyberwaffleuk.jpg"
+      "avatar": "assets/avatars/youtube-cyberwaffleuk.jpg",
+      "email": "cyberwaffleuk@proton.me",
+      "updated": "2026-12-09"
     },
     {
       "name": "Nifty",
@@ -36819,7 +36825,9 @@
       "location": "Canada",
       "niche": "AI & Cybersecurity",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-garyexplains.jpg"
+      "avatar": "assets/avatars/youtube-garyexplains.jpg",
+      "email": "garyexplains@hachyderm.io",
+      "updated": "2026-12-09"
     },
     {
       "name": "colsto",
@@ -36864,7 +36872,8 @@
         }
       ],
       "last_post": "2026-11-24",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09",
+      "email": "notexttospeech@gmail.com"
     },
     {
       "name": "ServeTheHome",
@@ -51219,6 +51228,619 @@
       "status": "unverified",
       "niche": "Fitness",
       "avatar": "assets/avatars/threads-pamela_rf.jpg"
+    },
+    {
+      "name": "IppSec",
+      "handle": "@ippsec",
+      "link": "https://www.youtube.com/@ippsec",
+      "platform": "YouTube",
+      "followers": 323000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "ippsec@gmail.com",
+      "avatar": "assets/avatars/youtube-ippsec.jpg"
+    },
+    {
+      "name": "Techlore",
+      "handle": "@techlore",
+      "link": "https://www.youtube.com/@techlore",
+      "platform": "YouTube",
+      "followers": 317000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "contact@techlore.tech",
+      "avatar": "assets/avatars/youtube-techlore.jpg"
+    },
+    {
+      "name": "Cybercrime Magazine",
+      "handle": "@CybercrimeMagazine",
+      "link": "https://www.youtube.com/@CybercrimeMagazine",
+      "platform": "YouTube",
+      "followers": 1350000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "info@cybersecurityventures.com",
+      "avatar": "assets/avatars/youtube-cybercrimemagazine.jpg"
+    },
+    {
+      "name": "Privacy Guides",
+      "handle": "@PrivacyGuides",
+      "link": "https://www.youtube.com/@PrivacyGuides",
+      "platform": "YouTube",
+      "followers": 19300,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "jonah@privacyguides.org",
+      "avatar": "assets/avatars/youtube-privacyguides.jpg"
+    },
+    {
+      "name": "Big Brother Watch",
+      "handle": "@BigBrotherWatchHQ",
+      "link": "https://www.youtube.com/@BigBrotherWatchHQ",
+      "platform": "YouTube",
+      "followers": 106000,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "info@bigbrotherwatch.org.uk",
+      "avatar": "assets/avatars/youtube-bigbrotherwatchhq.jpg"
+    },
+    {
+      "name": "The Phone Guardian",
+      "handle": "@ThePhoneGuardian",
+      "link": "https://www.youtube.com/@ThePhoneGuardian",
+      "platform": "YouTube",
+      "followers": 85200,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "support@phoneguardianapp.com",
+      "avatar": "assets/avatars/youtube-thephoneguardian.jpg"
+    },
+    {
+      "name": "SketchyTech",
+      "handle": "@SketchyTech-HD",
+      "link": "https://www.youtube.com/@SketchyTech-HD",
+      "platform": "YouTube",
+      "followers": 6690,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "sketchytech07@gmail.com",
+      "avatar": "assets/avatars/youtube-sketchytech-hd.jpg"
+    },
+    {
+      "name": "Liron Segev",
+      "handle": "@LironSegev",
+      "link": "https://www.youtube.com/@LironSegev",
+      "platform": "YouTube",
+      "followers": 1180000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "liron@thetechieguy.com",
+      "avatar": "assets/avatars/youtube-lironsegev.jpg"
+    },
+    {
+      "name": "Billy Ellis",
+      "handle": "@BillyEllis",
+      "link": "https://www.youtube.com/@BillyEllis",
+      "platform": "YouTube",
+      "followers": 77300,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "billy@zygosec.com",
+      "avatar": "assets/avatars/youtube-billyellis.jpg"
+    },
+    {
+      "name": "LiveOverflow",
+      "handle": "@LiveOverflow",
+      "link": "https://www.youtube.com/@LiveOverflow",
+      "platform": "YouTube",
+      "followers": 951000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "fabian@securityflag.de",
+      "avatar": "assets/avatars/youtube-liveoverflow.jpg"
+    },
+    {
+      "name": "Secular Talk",
+      "handle": "@SecularTalk",
+      "link": "https://www.youtube.com/@SecularTalk",
+      "platform": "YouTube",
+      "followers": 2320000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "kylekulinski@hotmail.com",
+      "avatar": "assets/avatars/youtube-seculartalk.jpg"
+    },
+    {
+      "name": "Internet of Bugs",
+      "handle": "@InternetofBugs",
+      "link": "https://www.youtube.com/@InternetofBugs",
+      "platform": "YouTube",
+      "followers": 138000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "internetofbugs@ekhoinc.com",
+      "avatar": "assets/avatars/youtube-internetofbugs.jpg"
+    },
+    {
+      "name": "TheTekkitRealm",
+      "handle": "@TheTekkitRealm",
+      "link": "https://www.youtube.com/@TheTekkitRealm",
+      "platform": "YouTube",
+      "followers": 1960000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "infurness@thetekkitrealm.com",
+      "avatar": "assets/avatars/youtube-thetekkitrealm.jpg"
+    },
+    {
+      "name": "Inside Cloud and Security",
+      "handle": "@InsideCloudAndSecurity",
+      "link": "https://www.youtube.com/@InsideCloudAndSecurity",
+      "platform": "YouTube",
+      "followers": 124000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "pete.zerger@gmail.com",
+      "avatar": "assets/avatars/youtube-insidecloudandsecurity.jpg"
+    },
+    {
+      "name": "Boyd Clewis",
+      "handle": "@BoydClewis",
+      "link": "https://www.youtube.com/@BoydClewis",
+      "platform": "YouTube",
+      "followers": 347000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "boydclewis@outloudtalent.com",
+      "avatar": "assets/avatars/youtube-boydclewis.jpg"
+    },
+    {
+      "name": "World Science Festival",
+      "handle": "@WorldScienceFestival",
+      "link": "https://www.youtube.com/@WorldScienceFestival/featured",
+      "platform": "YouTube",
+      "followers": 1430000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "jzimmerman@worldsciencefestival.com",
+      "avatar": "assets/avatars/youtube-worldsciencefestival.jpg"
+    },
+    {
+      "name": "Paolo Reyes",
+      "handle": "@PaoloReyes1",
+      "link": "https://www.youtube.com/@PaoloReyes1",
+      "platform": "YouTube",
+      "followers": 27500,
+      "location": "Canada",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "paoloreyes.contact@gmail.com",
+      "avatar": "assets/avatars/youtube-paoloreyes1.jpg"
+    },
+    {
+      "name": "Sam Bent",
+      "handle": "@Sam_Bent",
+      "link": "https://www.youtube.com/@Sam_Bent",
+      "platform": "YouTube",
+      "followers": 79500,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "contact@sambent.com",
+      "avatar": "assets/avatars/youtube-sam_bent.jpg"
+    },
+    {
+      "name": "Alex Kantrowitz",
+      "handle": "@Alex.kantrowitz",
+      "link": "https://www.youtube.com/@Alex.kantrowitz",
+      "platform": "YouTube",
+      "followers": 73700,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "info@bigtechnology.com",
+      "avatar": "assets/avatars/youtube-alex.kantrowitz.jpg"
+    },
+    {
+      "name": "Amigoscode",
+      "handle": "@amigoscode",
+      "link": "https://www.youtube.com/@amigoscode/featured",
+      "platform": "YouTube",
+      "followers": 1090000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "hello@amigoscode.com",
+      "avatar": "assets/avatars/youtube-amigoscode.jpg"
+    },
+    {
+      "name": "Matt Brown",
+      "handle": "@mattbrwn",
+      "link": "https://www.youtube.com/@mattbrwn/featured",
+      "platform": "YouTube",
+      "followers": 222000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "info@matbrown.org",
+      "avatar": "assets/avatars/youtube-mattbrwn.jpg"
+    },
+    {
+      "name": "Fresh Forensics",
+      "handle": "@DouglasHabian-tq5ck",
+      "link": "https://www.youtube.com/@DouglasHabian-tq5ck",
+      "platform": "YouTube",
+      "followers": 28000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "freshforensicsllc@tuta.com",
+      "avatar": "assets/avatars/youtube-douglashabian-tq5ck.jpg"
+    },
+    {
+      "name": "The Intel Lab",
+      "handle": "@theintellab",
+      "link": "https://www.youtube.com/@theintellab",
+      "platform": "YouTube",
+      "followers": 63400,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "hi@switchfire.co",
+      "avatar": "assets/avatars/youtube-theintellab.jpg"
+    },
+    {
+      "name": "Andrew Jones",
+      "handle": "@andrewcyberjones",
+      "link": "https://www.youtube.com/@andrewcyberjones",
+      "platform": "YouTube",
+      "followers": 15700,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-andrewcyberjones.jpg"
+    },
+    {
+      "name": "Tadi",
+      "handle": "@tadii",
+      "link": "https://www.youtube.com/@tadii",
+      "platform": "YouTube",
+      "followers": 21200,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tadii.jpg"
+    },
+    {
+      "name": "Cyber Ryan",
+      "handle": "@cyberryan",
+      "link": "https://www.youtube.com/@cyberryan",
+      "platform": "YouTube",
+      "followers": 17500,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-cyberryan.jpg"
+    },
+    {
+      "name": "Griffin Wooldridge",
+      "handle": "@griffinwdesigns",
+      "link": "https://www.youtube.com/@griffinwdesigns",
+      "platform": "YouTube",
+      "followers": 40000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-griffinwdesigns.jpg"
+    },
+    {
+      "name": "Simon Crowe",
+      "handle": "@TheSimonCrowe",
+      "link": "https://www.youtube.com/@TheSimonCrowe",
+      "platform": "YouTube",
+      "followers": 11300,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thesimoncrowe.jpg"
+    },
+    {
+      "name": "Cloud Security Guy",
+      "handle": "@CloudSecurityGuy",
+      "link": "https://www.youtube.com/@CloudSecurityGuy",
+      "platform": "YouTube",
+      "followers": 27500,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-cloudsecurityguy.jpg"
+    },
+    {
+      "name": "Vuk Rosic",
+      "handle": "@vukrosic",
+      "link": "https://www.youtube.com/@vukrosic",
+      "platform": "YouTube",
+      "followers": 25900,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-vukrosic.jpg"
+    },
+    {
+      "name": "Mike Dion",
+      "handle": "@f9finance",
+      "link": "https://www.youtube.com/@f9finance",
+      "platform": "YouTube",
+      "followers": 32100,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-f9finance.jpg"
+    },
+    {
+      "name": "Motasem Hamdan",
+      "handle": "@MotasemHamdan",
+      "link": "https://www.youtube.com/@MotasemHamdan",
+      "platform": "YouTube",
+      "followers": 65700,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-motasemhamdan.jpg"
+    },
+    {
+      "name": "Pentest TV",
+      "handle": "@Pentest_TV",
+      "link": "https://www.youtube.com/@Pentest_TV",
+      "platform": "YouTube",
+      "followers": 10400,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-pentest_tv.jpg"
+    },
+    {
+      "name": "Dan Dingle",
+      "handle": "@dandingles",
+      "link": "https://www.youtube.com/@dandingles",
+      "platform": "YouTube",
+      "followers": 339000,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "dandingle@socialsynergize.co",
+      "avatar": "assets/avatars/youtube-dandingles.jpg"
+    },
+    {
+      "name": "AI CoreLab",
+      "handle": "@AICoreLab1",
+      "link": "https://www.youtube.com/@AICoreLab1",
+      "platform": "YouTube",
+      "followers": 72100,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-aicorelab1.jpg"
+    },
+    {
+      "name": "NORD Tech",
+      "handle": "@NordTechAI",
+      "link": "https://www.youtube.com/@NordTechAI",
+      "platform": "YouTube",
+      "followers": 3740000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "valleyoffinance@gmail.com",
+      "avatar": "assets/avatars/youtube-nordtechai.jpg"
+    },
+    {
+      "name": "River Cody",
+      "handle": "@RiverCody",
+      "link": "https://www.youtube.com/@RiverCody",
+      "platform": "YouTube",
+      "followers": 61400,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "rivercody@gmail.com",
+      "avatar": "assets/avatars/youtube-rivercody.jpg"
+    },
+    {
+      "name": "Matt Madigan",
+      "handle": "@MattMadigan2",
+      "link": "https://www.youtube.com/@MattMadigan2",
+      "platform": "YouTube",
+      "followers": 28200,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mattmadigan2.jpg"
+    },
+    {
+      "name": "Smart AI Tools",
+      "handle": "@SmartAITools22",
+      "link": "https://www.youtube.com/@SmartAITools22",
+      "platform": "YouTube",
+      "followers": 86100,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "TechAiCenter2@gmail.com",
+      "avatar": "assets/avatars/youtube-smartaitools22.jpg"
+    },
+    {
+      "name": "AI RoundTable",
+      "handle": "@airoundtable",
+      "link": "https://www.youtube.com/@airoundtable",
+      "platform": "YouTube",
+      "followers": 10800,
+      "location": "Canada",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "farzad@tableofai.com",
+      "avatar": "assets/avatars/youtube-airoundtable.jpg"
+    },
+    {
+      "name": "RegulatingAI | AI Policy & Governance",
+      "handle": "@The_Regulating_AI_Podcast",
+      "link": "https://www.youtube.com/@The_Regulating_AI_Podcast",
+      "platform": "YouTube",
+      "followers": 119000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-the_regulating_ai_podcast.jpg"
+    },
+    {
+      "name": "Kyle Balmer | AI with Kyle",
+      "handle": "@iamkylebalmer",
+      "link": "https://www.youtube.com/@iamkylebalmer",
+      "platform": "YouTube",
+      "followers": 80900,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-iamkylebalmer.jpg"
+    },
+    {
+      "name": "Everyday AI",
+      "handle": "@EverydayAI_",
+      "link": "https://www.youtube.com/@EverydayAI_",
+      "platform": "YouTube",
+      "followers": 26300,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-everydayai_.jpg"
+    },
+    {
+      "name": "Doom Debates",
+      "handle": "@DoomDebates",
+      "link": "https://www.youtube.com/@DoomDebates",
+      "platform": "YouTube",
+      "followers": 149000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-doomdebates.jpg"
+    },
+    {
+      "name": "Future Business Tech",
+      "handle": "@FutureBusinessTech",
+      "link": "https://www.youtube.com/@FutureBusinessTech",
+      "platform": "YouTube",
+      "followers": 168000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "tim@futurebusinesstech.com",
+      "avatar": "assets/avatars/youtube-futurebusinesstech.jpg"
+    },
+    {
+      "name": "Cyber Insecurity",
+      "handle": "@CyberInsecurity",
+      "link": "https://www.youtube.com/@CyberInsecurity",
+      "platform": "YouTube",
+      "followers": 38100,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-cyberinsecurity.jpg"
+    },
+    {
+      "name": "W J Pearce",
+      "handle": "@WJPearce_",
+      "link": "https://www.youtube.com/@WJPearce_",
+      "platform": "YouTube",
+      "followers": 10100,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-wjpearce_.jpg"
+    },
+    {
+      "name": "Josh Madakor",
+      "handle": "@JoshMadakor",
+      "link": "https://www.youtube.com/@JoshMadakor",
+      "platform": "YouTube",
+      "followers": 230000,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-joshmadakor.jpg"
+    },
+    {
+      "name": "Julian Issa",
+      "handle": "@TheBeyondTomorrowPodcast",
+      "link": "https://www.youtube.com/@TheBeyondTomorrowPodcast",
+      "platform": "YouTube",
+      "followers": 13000,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thebeyondtomorrowpodcast.jpg"
+    },
+    {
+      "name": "Dr Tommy Thompson",
+      "handle": "@AIandGames",
+      "link": "https://www.youtube.com/@AIandGames",
+      "platform": "YouTube",
+      "followers": 231000,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-aiandgames.jpg"
+    },
+    {
+      "name": "Kevin Wood",
+      "handle": "@kevinwoodrobotics",
+      "link": "https://www.youtube.com/@kevinwoodrobotics",
+      "platform": "YouTube",
+      "followers": 84400,
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "email": "kevin@kevinwoodrobotics.com",
+      "avatar": "assets/avatars/youtube-kevinwoodrobotics.jpg"
+    },
+    {
+      "name": "MyDFIR",
+      "handle": "@MyDFIR",
+      "link": "https://www.youtube.com/@MyDFIR",
+      "platform": "YouTube",
+      "followers": 92800,
+      "location": "Canada",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mydfir.jpg"
+    },
+    {
+      "name": "Tech with Gerard",
+      "handle": "@techwithgerard",
+      "link": "https://www.youtube.com/@techwithgerard",
+      "platform": "YouTube",
+      "followers": 27100,
+      "location": "United Kingdom",
+      "niche": "AI & Cybersecurity",
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-techwithgerard.jpg"
     }
   ]
 }

@@ -4537,7 +4537,9 @@
       "location": "United States",
       "name": "Cyber Scrilla",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-09"
     },
     {
       "email": "promoborch@gmail.com",
@@ -4776,7 +4778,9 @@
       "location": "United States",
       "name": "InfoSec Pat",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-09"
     },
     {
       "email": "howdy@chaiandcoaching.com",
@@ -53920,7 +53924,9 @@
       "location": "United States",
       "name": "Jon",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-09"
     },
     {
       "email": "mail@foragertax.com",
@@ -76990,7 +76996,11 @@
       "handle": "@lucaswalterai",
       "link": "https://youtube.com/@lucaswalterai",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Lucas Walter",
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-09"
     },
     {
       "followers": 5500,
@@ -80582,7 +80592,9 @@
       "location": "United States",
       "name": "Dylan",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-09"
     },
     {
       "email": "support@creditninja.com",
@@ -83731,7 +83743,11 @@
       "link": "https://youtube.com/@cyberwithben",
       "name": "Cyber with Ben",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "cyberwithben@gmail.com",
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-09"
     },
     {
       "followers": 99100,

@@ -7153,13 +7153,25 @@
       "handle": "@simplycyber",
       "link": "https://www.youtube.com/@SimplyCyber",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Simply Cyber",
+      "email": "sponsorship@simplycyber.io",
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "followers": 279000,
+      "updated": "2026-12-09"
     },
     {
       "handle": "@nahamsec",
       "link": "https://www.youtube.com/@NahamSec",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "NahamSec",
+      "email": "hello@nahamsec.com",
+      "location": "United States",
+      "niche": "AI & Cybersecurity",
+      "followers": 213000,
+      "updated": "2026-12-09"
     },
     {
       "handle": "@aistackengineer",
@@ -10328,7 +10340,8 @@
         }
       ],
       "last_post": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09",
+      "email": "Eli@elithecomputerguy.com"
     },
     {
       "avatar": "assets/avatars/youtube-nonstopdan.jpg",
@@ -96329,8 +96342,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06",
-      "views": 246366376
+      "updated": "2026-12-09",
+      "views": 246366376,
+      "email": "message4brady@gmail.com"
     },
     {
       "avatar": "assets/avatars/youtube-vlogbrothers.jpg",
@@ -108732,8 +108746,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06",
-      "views": 621861535
+      "updated": "2026-12-09",
+      "views": 621861535,
+      "email": "hello@economistfilms.com"
     },
     {
       "also_on": [
