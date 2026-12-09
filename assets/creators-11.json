@@ -14713,7 +14713,8 @@
       "name": "SavvyNik",
       "niche": "Tech",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/youtube-tombuck.jpg",
@@ -68447,7 +68448,9 @@
       "name": "Parthknowsai",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "parthknowsai@gmail.com",
+      "location": "United States"
     },
     {
       "followers": 65400,
@@ -68475,7 +68478,8 @@
       "name": "Dr. Josh C. Simmons",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "followers": 37200,
