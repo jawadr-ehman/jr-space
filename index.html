@@ -1534,6 +1534,18 @@ body.discover-on #discoverView{padding-bottom:0}
           <button class="ptab" type="button" data-ptab="X"><span class="pt-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x=".5" y=".5" width="23" height="23" rx="6" fill="#000000"/><path fill="#FFFFFF" d="M17.81 3.6h2.72l-5.95 6.8L21.6 20.4h-5.48l-4.29-5.61-4.91 5.61H4.19l6.36-7.27L3.6 3.6h5.62l3.88 5.13 4.71-5.13zm-.96 14.5h1.51L8.4 5.24H6.78l10.07 12.86z" transform="scale(.92) translate(1 1)"/></svg></span><span>X</span></button>
         </div>
 
+<div class="field">
+              <label for="fLocationText">Location, worldwide (add as many as you like)</label>
+              <div class="loc-combo" id="locCombo">
+                <input id="fLocationText" type="text" placeholder="Any, all locations" autocomplete="off" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-controls="locList" />
+                <button class="loc-clear" id="locClear" type="button" aria-label="Clear location" hidden>×</button>
+                <span class="loc-chev" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+                <div class="loc-list" id="locList" role="listbox" aria-label="Countries" hidden></div>
+                <input type="hidden" id="fLocation" value="" />
+              </div>
+              <div class="tag-chips" id="locChips"></div>
+            </div>
+
         <div class="fsec">
           <button class="fsec-head" type="button" aria-expanded="true"><span>Creator</span><span class="fsec-chev" aria-hidden="true">▾</span></button>
           <div class="fsec-body">
@@ -1641,17 +1653,7 @@ body.discover-on #discoverView{padding-bottom:0}
 <div class="fsec">
           <button class="fsec-head" type="button" aria-expanded="true"><span>Demographics</span><span class="fsec-chev" aria-hidden="true">▾</span></button>
           <div class="fsec-body">
-            <div class="field">
-              <label for="fLocationText">Location, worldwide (add as many as you like)</label>
-              <div class="loc-combo" id="locCombo">
-                <input id="fLocationText" type="text" placeholder="Any, all locations" autocomplete="off" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-controls="locList" />
-                <button class="loc-clear" id="locClear" type="button" aria-label="Clear location" hidden>×</button>
-                <span class="loc-chev" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-                <div class="loc-list" id="locList" role="listbox" aria-label="Countries" hidden></div>
-                <input type="hidden" id="fLocation" value="" />
-              </div>
-              <div class="tag-chips" id="locChips"></div>
-            </div>
+            
             <div class="field">
               <label>Gender / Type</label>
               <div class="gender-row" id="genderRow">
