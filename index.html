@@ -1006,6 +1006,17 @@ body.discover-on .workspace{margin:0}
 .workspace{min-height:calc(100vh - 70px)}
 .panel-wrap{min-height:calc(100vh - 70px)}
 .dash{align-items:stretch}
+/* full-height app layout also on laptop widths (861px and up), not only very wide screens */
+@media (min-width:861px){
+  body.discover-on{height:100vh;display:flex;flex-direction:column;overflow:hidden}
+  body.discover-on .main{flex:1;display:flex;flex-direction:column;min-height:0}
+  body.discover-on .workspace{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:0}
+  body.discover-on .panel-wrap{flex:1;min-height:0;display:flex;flex-direction:column}
+  body.discover-on .dash{flex:1;min-height:0}
+  body.discover-on .leftcol{overflow-y:auto;min-height:0}
+  body.discover-on .results-col{display:flex;flex-direction:column;min-height:0}
+  body.discover-on .results-scroll{flex:1;overflow-y:auto;min-height:0}
+}
 /* landing */
 .land-hero{background:linear-gradient(135deg,#071426 0%,#0a2a5e 55%,#1d4ed8 100%);border-bottom:1px solid #0a2a5e}
 .land-hero h1{font-family:"Inter","Sora",sans-serif;color:#ffffff}
