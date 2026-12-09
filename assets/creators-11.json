@@ -12443,7 +12443,8 @@
       "name": "Dan Koe",
       "niche": "one-person business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-jamesclear.jpg",
@@ -15236,7 +15237,8 @@
       "name": "Greg Brockman",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-raoulgmi.jpg",
@@ -24913,26 +24915,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/872JcpP3FEM/hqdefault.jpg",
           "title": "The City.",
           "url": "https://www.youtube.com/watch?v=872JcpP3FEM",
-          "views": 736000
+          "views": 743000,
+          "thumb": "https://i.ytimg.com/vi/872JcpP3FEM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/h6E4_Bcmscg/hqdefault.jpg",
           "title": "Reform or Revolution? (1830 to 1832)",
           "url": "https://www.youtube.com/watch?v=h6E4_Bcmscg",
-          "views": 948000
+          "views": 962000,
+          "thumb": "https://i.ytimg.com/vi/h6E4_Bcmscg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Qw7xXYypFQ0/hqdefault.jpg",
           "title": "The July Revolution (1820 to 1830)",
           "url": "https://www.youtube.com/watch?v=Qw7xXYypFQ0",
-          "views": 1400000
+          "views": 1400000,
+          "thumb": "https://i.ytimg.com/vi/Qw7xXYypFQ0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 162488770
+      "views": 162488770,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-drachinifel.jpg",
@@ -36481,7 +36484,8 @@
       "name": "TODAY",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/threads-variety.jpg",
@@ -41457,7 +41461,7 @@
       "bio": "You were meant for more than just working to pay the bills. My mission is to help you master your money so you can build a life on your terms. Tune in every week for videos on what it takes to create financial freedom, get to your first million, and turn your life into your masterpiece 💫 📍: Los Angeles (prev. Mexico City and #vanlife) Want the playbook on how to go from $0 to $1M? Check out my bestselling book, Add A Zero! 📖 → addazero.com",
       "followers": 1090000,
       "handle": "@itsrosehan",
-      "last_post": "2026-11-17",
+      "last_post": "2026-11-18",
       "link": "https://www.youtube.com/@itsrosehan",
       "location": "United States",
       "name": "Rose Han",
@@ -41465,26 +41469,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/EBlj-ctQPwg/hqdefault.jpg",
           "title": "WHY Looking Poor Is IMPORTANT",
           "url": "https://www.youtube.com/watch?v=EBlj-ctQPwg",
-          "views": 272000
+          "views": 328000,
+          "thumb": "https://i.ytimg.com/vi/EBlj-ctQPwg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/vlMXVV7Do3o/hqdefault.jpg",
           "title": "8 Minimalist Money Rules You MUST Follow to Always be Financially Stable",
           "url": "https://www.youtube.com/watch?v=vlMXVV7Do3o",
-          "views": 1800000
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/vlMXVV7Do3o/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/dl0PsX9PdrI/hqdefault.jpg",
           "title": "10 Shocking Money Stats of the Average Person (2026)",
           "url": "https://www.youtube.com/watch?v=dl0PsX9PdrI",
-          "views": 165000
+          "views": 166000,
+          "thumb": "https://i.ytimg.com/vi/dl0PsX9PdrI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 55738079
+      "views": 55738079,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-coacheugeneteo.jpg",
@@ -42250,7 +42255,8 @@
       "name": "Joueur_du_Grenier",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-revedtv.jpg",
@@ -44001,7 +44007,14 @@
       "name": "Manny MUA",
       "niche": "Beauty",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@MannyMua733"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "also_on": [
@@ -44089,14 +44102,15 @@
       "avatar": "assets/avatars/tiktok-marklharrison.jpg",
       "bio": "Full time travel since 2017",
       "email": "marklharrison@iflytalent.com",
-      "followers": 1100000,
+      "followers": 1147923,
       "handle": "@marklharrison",
-      "likes": 38600000,
+      "likes": 38566551,
       "link": "https://www.tiktok.com/@marklharrison",
       "name": "Mark Harrison",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-kylegordonisgreat.jpg",
@@ -47727,7 +47741,7 @@
       "email": "leah@seejanedrill.com",
       "followers": 1090000,
       "handle": "@SeeJaneDrill",
-      "last_post": "2026-11-27",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@SeeJaneDrill",
       "location": "United States",
       "name": "seejanedrill",
@@ -47735,26 +47749,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/aq2JHCMbkU4/hqdefault.jpg",
+          "title": "This Tool Makes Beginners Look Like Pros",
+          "url": "https://www.youtube.com/watch?v=G1JTbrbcTII",
+          "views": 8100,
+          "thumb": "https://i.ytimg.com/vi/G1JTbrbcTII/hq720.jpg"
+        },
+        {
           "title": "No Water. No Power. 30 Days. Would You Survive? Pt. 3",
           "url": "https://www.youtube.com/watch?v=aq2JHCMbkU4",
-          "views": 6000
+          "views": 6900,
+          "thumb": "https://i.ytimg.com/vi/aq2JHCMbkU4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ZlJsvwVR-24/hqdefault.jpg",
           "title": "No Power. No Water. Would You Survive? Pt. 2",
           "url": "https://www.youtube.com/watch?v=ZlJsvwVR-24",
-          "views": 12000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/v7kBYHbNC9E/hqdefault.jpg",
-          "title": "No Power. No Water. Would You Survive?",
-          "url": "https://www.youtube.com/watch?v=v7kBYHbNC9E",
-          "views": 16000
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/ZlJsvwVR-24/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 225059774
+      "views": 225059774,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-vancouvercarpenter.jpg",
@@ -48348,26 +48363,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/V4k4dQf50y4/hqdefault.jpg",
           "title": "Inventing a \"Lazier\" Susan - Spins Itself!",
           "url": "https://www.youtube.com/watch?v=V4k4dQf50y4",
-          "views": 88000
+          "views": 104000,
+          "thumb": "https://i.ytimg.com/vi/V4k4dQf50y4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/m7i9IFCacTY/hqdefault.jpg",
           "title": "Giant Little LEGO-Style Set!",
           "url": "https://www.youtube.com/watch?v=m7i9IFCacTY",
-          "views": 212000
+          "views": 225000,
+          "thumb": "https://i.ytimg.com/vi/m7i9IFCacTY/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/UxzzqMvmFQw/hqdefault.jpg",
           "title": "Freeze Drying a NEW Kind of Candy!",
           "url": "https://www.youtube.com/watch?v=UxzzqMvmFQw",
-          "views": 566000
+          "views": 586000,
+          "thumb": "https://i.ytimg.com/vi/UxzzqMvmFQw/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 346929908
+      "views": 346929908,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-kitchenintheshire.jpg",
@@ -49040,7 +49056,8 @@
       "name": "Maya Higa",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-lydiaviolet.jpg",
@@ -54789,25 +54806,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/keGQPzOd7lA/hqdefault.jpg",
           "title": "First Englishman Describes Adventures in Shogunate Japan",
           "url": "https://www.youtube.com/watch?v=keGQPzOd7lA",
-          "views": 202000
+          "views": 204000,
+          "thumb": "https://i.ytimg.com/vi/keGQPzOd7lA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eT1P3xU1zkk/hqdefault.jpg",
           "title": "British Soldier Gives Chaotic First Hand Account of Zulu War",
           "url": "https://www.youtube.com/watch?v=eT1P3xU1zkk",
-          "views": 212000
+          "views": 212000,
+          "thumb": "https://i.ytimg.com/vi/eT1P3xU1zkk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/lSXEd6t7n6A/hqdefault.jpg",
           "title": "5 Wildest Predictions for the 21st Century from History",
           "url": "https://www.youtube.com/watch?v=lSXEd6t7n6A",
-          "views": 72000
+          "views": 72000,
+          "thumb": "https://i.ytimg.com/vi/lSXEd6t7n6A/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "voicesofthepast@lighthouseagents.com",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-notanothercookingshow.jpg",
@@ -55427,7 +55446,8 @@
       "name": "db",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-zerohedge.jpg",
@@ -66723,7 +66743,8 @@
       "name": "Sidemen",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/threads-seriea.jpg",
@@ -67858,7 +67879,30 @@
       "name": "Hobby Explorer",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hobby_explorer.jpg",
+      "reels": [
+        {
+          "title": "ChatGPT vs Claude vs Gemini: What's worth paying for?",
+          "url": "https://www.youtube.com/watch?v=7N2dEaFQSmU",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/7N2dEaFQSmU/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Unboxing Meta's $299 Muse Charm",
+          "url": "https://www.youtube.com/watch?v=6pgn2IEIR4Y",
+          "views": 72000,
+          "thumb": "https://i.ytimg.com/vi/6pgn2IEIR4Y/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Creating 400 videos taught me what my desk doesn't need",
+          "url": "https://www.youtube.com/watch?v=3rM4jxOm2kY",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/3rM4jxOm2kY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-09"
     },
     {
       "followers": 983000,
@@ -70268,7 +70312,8 @@
       "name": "Alex Hormozi",
       "niche": "Business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-ianbremmer.jpg",
@@ -75112,13 +75157,16 @@
     {
       "bio": "Follow me to laugh daily 😂 Help me reach 1.5M followers 💕 socialize@gmail.com",
       "email": "socialize@gmail.com",
-      "followers": 1100000,
+      "followers": 1118519,
       "handle": "@laugh",
-      "likes": 56800000,
+      "likes": 56827383,
       "link": "https://www.tiktok.com/@laugh",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Funniest Content! 😂",
+      "avatar": "assets/avatars/tiktok-laugh.jpg",
+      "updated": "2026-12-09"
     },
     {
       "followers": 1005347,
@@ -79944,33 +79992,34 @@
       "bio": "VODs from Tubbo's twitch channel",
       "followers": 1100000,
       "handle": "@TubboLive",
-      "last_post": "13d ago",
+      "last_post": "2026-12-05",
       "link": "https://www.youtube.com/@TubboLive",
       "name": "TubboLIVE",
       "niche": "Gaming",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/fgkNKlRe1fY/hqdefault.jpg",
-          "title": "Come To Brighton On The 5th..",
-          "url": "https://www.youtube.com/watch?v=fgkNKlRe1fY",
-          "views": 22000
+          "title": "The MCSR Boxing Press Conference",
+          "url": "https://www.youtube.com/watch?v=riGhABrTS2M",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/riGhABrTS2M/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/sgMQ-ntkGSE/hqdefault.jpg",
+          "title": "Come To Brighton On The 5th...",
+          "url": "https://www.youtube.com/watch?v=fgkNKlRe1fY",
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/fgkNKlRe1fY/hq720.jpg"
+        },
+        {
           "title": "It’s too late you failed…",
           "url": "https://www.youtube.com/watch?v=sgMQ-ntkGSE",
-          "views": 128000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/GgrTpiyk2rc/hqdefault.jpg",
-          "title": "I’m Hosting Minecraft’s Biggest PVP Tournament!",
-          "url": "https://www.youtube.com/watch?v=GgrTpiyk2rc",
-          "views": 52000
+          "views": 128000,
+          "thumb": "https://i.ytimg.com/vi/sgMQ-ntkGSE/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 186781410
+      "views": 186781410,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-zombiecleo.jpg",
@@ -82552,26 +82601,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/29K0R5S-v_k/hqdefault.jpg",
           "title": "Belle and the Meaning of Place",
           "url": "https://www.youtube.com/watch?v=29K0R5S-v_k",
-          "views": 376000
+          "views": 378000,
+          "thumb": "https://i.ytimg.com/vi/29K0R5S-v_k/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/2ubYGdMCQTA/hqdefault.jpg",
           "title": "Beast Games 2 Strong/Smart: an Exhaustive Review",
           "url": "https://www.youtube.com/watch?v=2ubYGdMCQTA",
-          "views": 1900000
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/2ubYGdMCQTA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0dwagg5wYY4/hqdefault.jpg",
           "title": "Why was I invited to Beast Studios?",
           "url": "https://www.youtube.com/watch?v=0dwagg5wYY4",
-          "views": 3200000
+          "views": 3200000,
+          "thumb": "https://i.ytimg.com/vi/0dwagg5wYY4/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 144193225
+      "views": 144193225,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-sarahz.jpg",
@@ -85677,14 +85727,15 @@
       "avatar": "assets/avatars/tiktok-sabrinamaecosplay.jpg",
       "bio": "Inquiries\nsabrinamaecosplay@gmail.com\n💃🏼Professional Dancer🦖\n🌴LA☀️",
       "email": "sabrinamaecosplay@gmail.com",
-      "followers": 1100000,
+      "followers": 1122429,
       "handle": "@sabrinamaecosplay",
-      "likes": 52400000,
+      "likes": 52398677,
       "link": "https://www.tiktok.com/@sabrinamaecosplay",
       "name": "Sabrina Mae",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-captaindvc2.jpg",
@@ -86598,26 +86649,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/gy662sV58fY/hqdefault.jpg",
           "title": "We Raced The Entire Length Of Japan - Finale",
           "url": "https://www.youtube.com/watch?v=gy662sV58fY",
-          "views": 944000
+          "views": 952000,
+          "thumb": "https://i.ytimg.com/vi/gy662sV58fY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/31b669NGSbU/hqdefault.jpg",
           "title": "We Raced The Entire Length Of Japan - Ep 7",
           "url": "https://www.youtube.com/watch?v=31b669NGSbU",
-          "views": 1100000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/31b669NGSbU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/xBJ3EvFzHRk/hqdefault.jpg",
           "title": "We Raced The Entire Length Of Japan - Ep 6",
           "url": "https://www.youtube.com/watch?v=xBJ3EvFzHRk",
-          "views": 1100000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/xBJ3EvFzHRk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 174031277
+      "views": 174031277,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-filmtheory.jpg",
@@ -106730,7 +106782,9 @@
       "name": "alexelcapo",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Nací en el 87 y me gusta jugar a videojuegos.Business: alexelcapo@l3tcraft-agency.com",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-saiiren.jpg",
@@ -106774,7 +106828,8 @@
       "name": "GTimeTV",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-pwgood.jpg",
@@ -109894,7 +109949,8 @@
           "views": 13056
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-twitch.jpg",

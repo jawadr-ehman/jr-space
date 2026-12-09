@@ -33810,7 +33810,14 @@
       "name": "properloud Team",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-ksi.jpg"
+      "avatar": "assets/avatars/youtube-ksi.jpg",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@KSI"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "email": "tptsecretary@gmail.com",

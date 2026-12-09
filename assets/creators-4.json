@@ -4134,7 +4134,14 @@
       "link": "https://www.instagram.com/bigthinkers/",
       "name": "MINDSET THERAPY™",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@bigthink"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,
@@ -61725,7 +61732,14 @@
       "link": "https://www.instagram.com/thenoelmiller/",
       "name": "Noel Miller",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@thenoelmiller"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,
