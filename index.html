@@ -2235,19 +2235,22 @@ function creatorDeepText(c){
 }
 function topicWordHit(deep, nd, w){
   if(deep.indexOf(w)!==-1) return true;
+  /* The squashed text (all spaces removed) is only trusted for words of 5+
+     letters: short words would otherwise match across word boundaries,
+     e.g. "gym" inside "technology meta" squashed together. */
   var nw=normTopicText(w);
-  if(nw && nd.indexOf(nw)!==-1) return true;
+  if(nw && nw.length>=5 && nd.indexOf(nw)!==-1) return true;
   if(w.length>3 && w.charAt(w.length-1)==="s"){
     var sg=w.slice(0,-1);
     if(deep.indexOf(sg)!==-1) return true;
     var ns=normTopicText(sg);
-    if(ns && nd.indexOf(ns)!==-1) return true;
+    if(ns && ns.length>=5 && nd.indexOf(ns)!==-1) return true;
   }
   if(w.length>4 && w.slice(-2)==="es"){
     var es2=w.slice(0,-2);
     if(deep.indexOf(es2)!==-1) return true;
     var ne2=normTopicText(es2);
-    if(ne2 && nd.indexOf(ne2)!==-1) return true;
+    if(ne2 && ne2.length>=5 && nd.indexOf(ne2)!==-1) return true;
   }
   return false;
 }
@@ -2680,6 +2683,7 @@ function applyFilters(){
   var relTerms=[];
   if(f.nicheTerms && f.nicheTerms.length) relTerms=relTerms.concat(f.nicheTerms);
   if(smartTags && smartTags.length) relTerms=relTerms.concat(smartTags);
+  if(f.q){ var qq=f.q.replace(/^#+/,"").trim(); if(qq){ relTerms.push(qq); qq.split(/\s+/).forEach(function(w){ if(w.length>=3) relTerms.push(w); }); } }
   if(relTerms.length && f.precision!=="fuzzy"){
     var lt=relTerms.map(function(t){ return String(t).toLowerCase().replace(/^#+/,"").trim(); }).filter(function(t){ return !!t; });
     if(lt.length){
