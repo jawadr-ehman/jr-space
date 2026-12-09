@@ -2313,7 +2313,7 @@
     {
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 163033270,
+      "followers": 163031891,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2326,7 +2326,7 @@
         "#handsdown",
         "#doordashpartner"
       ],
-      "likes": 2705314795,
+      "likes": 2705345235,
       "link": "https://www.tiktok.com/@khaby.lame",
       "location": "Milan, Milan, Italy",
       "name": "Khabane Lame",
@@ -2340,12 +2340,12 @@
     {
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160673018,
+      "followers": 160675560,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
       ],
-      "likes": 12409886013,
+      "likes": 12409966418,
       "link": "https://www.tiktok.com/@charlidamelio",
       "location": "Los Angeles, California, United States",
       "name": "charli d'amelio",
@@ -2359,9 +2359,9 @@
     {
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
       "bio": "Checkout My New Book! 👇",
-      "followers": 149673627,
+      "followers": 149683773,
       "handle": "@mrbeast",
-      "likes": 1593781910,
+      "likes": 1593886543,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -3166,15 +3166,23 @@
     {
       "bio": "🏆 UK’s Number One Food Reviewer\n🌍 Enq: foodreviewclub@zodiacglobal.com",
       "email": "foodreviewclub@zodiacglobal.com",
-      "followers": 989000,
+      "followers": 994657,
       "handle": "@foodreviewclub",
-      "likes": 17100000,
+      "likes": 17279124,
       "link": "https://www.tiktok.com/@foodreviewclub",
       "location": "London, England, United Kingdom",
       "name": "Food Review Club UK",
       "niche": "food",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-foodreviewclub.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@foodreviewclub"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "also_on": [
@@ -7135,19 +7143,19 @@
         {
           "title": "Jailer (Full Audio): Fazilpuria | Raees | Latest Haryanvi Song | T-Series",
           "url": "https://www.youtube.com/watch?v=8zriHeXrc6A",
-          "views": 369,
+          "views": 17000,
           "thumb": "https://i.ytimg.com/vi/8zriHeXrc6A/hq720.jpg"
         },
         {
           "title": "SARANGI (Lyrical Video): Hardik Bhardwaj | SCXTCH | Deepshikha Gehi | New Hindi Song | T-Series",
           "url": "https://www.youtube.com/watch?v=8UxhQCEG4wA",
-          "views": 1700,
+          "views": 32000,
           "thumb": "https://i.ytimg.com/vi/8UxhQCEG4wA/hq720.jpg"
         },
         {
           "title": "Malang: Chal Ghar Chalen 8K Video Song | Aditya Roy K,Disha P | Mithoon, Arijit Singh, Sayeed Quadri",
           "url": "https://www.youtube.com/watch?v=tGGjpfBbdMA",
-          "views": 20000,
+          "views": 93000,
           "thumb": "https://i.ytimg.com/vi/tGGjpfBbdMA/hq720.jpg"
         }
       ],
@@ -7176,19 +7184,19 @@
         {
           "title": "Bath Song | JJ’s Splashy Bath Time Adventure! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=NdiYz20K27Q",
-          "views": 996000,
+          "views": 1100000,
           "thumb": "https://i.ytimg.com/vi/NdiYz20K27Q/hq720.jpg"
         },
         {
           "title": "Old MacDonald | JJ and Bingo Meet the Farm Animals | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=cQMp_6XyCmg",
-          "views": 320000,
+          "views": 336000,
           "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg"
         },
         {
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 4700000,
+          "views": 4800000,
           "thumb": "https://i.ytimg.com/vi/seDeVYHihLs/hq720.jpg"
         }
       ],
@@ -7209,22 +7217,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "Crime After Call | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=mxdf63lNxpU",
+          "views": 269,
+          "thumb": "https://i.ytimg.com/vi/mxdf63lNxpU/hq720.jpg"
+        },
+        {
+          "title": "Team CID's Shocking Discovery In The Jungle | CID | Full Episode | Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=v3w_vOpbbr4",
+          "views": 75,
+          "thumb": "https://i.ytimg.com/vi/v3w_vOpbbr4/hq720.jpg"
+        },
+        {
           "title": "Karisma जी को देखकर HR ने गाया 'Pardesi Pardesi' | Indian Idol Legends Return | Ep 7 | Full Episode",
           "url": "https://www.youtube.com/watch?v=xVTHOEjV-cI",
-          "views": 35,
+          "views": 44000,
           "thumb": "https://i.ytimg.com/vi/xVTHOEjV-cI/hq720.jpg"
-        },
-        {
-          "title": "Team CID कैसे सुलझाएगी एक Businessman की गुत्थी? | CID | New Season | Full Episode",
-          "url": "https://www.youtube.com/watch?v=TbYJvbV441k",
-          "views": 1400,
-          "thumb": "https://i.ytimg.com/vi/TbYJvbV441k/hq720.jpg"
-        },
-        {
-          "title": "The Hunt for a Ruthless Serial Criminal | CID | New Season | Thrilling Cases",
-          "url": "https://www.youtube.com/watch?v=4NdlndShjOY",
-          "views": 3800,
-          "thumb": "https://i.ytimg.com/vi/4NdlndShjOY/hq720.jpg"
         }
       ],
       "status": "verified_pass",
@@ -7246,13 +7254,13 @@
         {
           "title": "A Volcano ERUPTS in the House! Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=10h8oDd-7pY",
-          "views": 155000,
+          "views": 291000,
           "thumb": "https://i.ytimg.com/vi/10h8oDd-7pY/hq720.jpg"
         },
         {
           "title": "Kid Wants a New Toy Car and opens a Car Wash!",
           "url": "https://www.youtube.com/watch?v=id-ihHyIYIA",
-          "views": 1500000,
+          "views": 1600000,
           "thumb": "https://i.ytimg.com/vi/id-ihHyIYIA/hq720.jpg"
         },
         {
@@ -7282,7 +7290,7 @@
       "hashtags": [
         "#WindowsPartner"
       ],
-      "last_post": "2026-11-27",
+      "last_post": "2026-11-28",
       "link": "https://www.youtube.com/@stokestwins",
       "location": "United States",
       "name": "Stokes Twins",
@@ -7292,7 +7300,7 @@
         {
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 8600000,
+          "views": 8700000,
           "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720.jpg"
         },
         {
@@ -7319,7 +7327,7 @@
       "email": "dianaromabiz@gmail.com",
       "followers": 138000000,
       "handle": "@kidsdianashow",
-      "last_post": "2026-12-08",
+      "last_post": "2026-12-09",
       "link": "https://www.youtube.com/@kidsdianashow",
       "location": "United States",
       "name": "Kids Diana Show",
@@ -7329,19 +7337,19 @@
         {
           "title": "Oliver Helps Santa Get Ready for Christmas!",
           "url": "https://www.youtube.com/watch?v=0ioetUAiX2w",
-          "views": 58000,
+          "views": 66000,
           "thumb": "https://i.ytimg.com/vi/0ioetUAiX2w/hq720.jpg"
         },
         {
           "title": "10 Best Stories for Kids | Diana and Roma",
           "url": "https://www.youtube.com/watch?v=GIl8az8pkZs",
-          "views": 685000,
+          "views": 724000,
           "thumb": "https://i.ytimg.com/vi/GIl8az8pkZs/hq720.jpg"
         },
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 564000,
+          "views": 573000,
           "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg"
         }
       ],

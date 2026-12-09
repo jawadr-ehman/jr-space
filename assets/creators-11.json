@@ -1188,7 +1188,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 219800
+      "views": 219800,
+      "avatar": "assets/avatars/youtube-wulffden.jpg",
+      "reels": [
+        {
+          "title": "Should these handhelds be getting bigger?",
+          "url": "https://www.youtube.com/watch?v=--FGw-Wsc8A",
+          "views": 127000,
+          "thumb": "https://i.ytimg.com/vi/--FGw-Wsc8A/hq720.jpg"
+        },
+        {
+          "title": "Dual screen Android apps are getting crazy",
+          "url": "https://www.youtube.com/watch?v=dAiuG2A-wkc",
+          "views": 248000,
+          "thumb": "https://i.ytimg.com/vi/dAiuG2A-wkc/hq720.jpg"
+        },
+        {
+          "title": "What console should you play GTA VI on?",
+          "url": "https://www.youtube.com/watch?v=8Rt3GuXiKTw",
+          "views": 196000,
+          "thumb": "https://i.ytimg.com/vi/8Rt3GuXiKTw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-09"
     },
     {
       "email": "cyberdopamine@sparkmedia.la",
@@ -2906,7 +2929,30 @@
       "name": "Matt Spears",
       "niche": "Traveling",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mattspears.jpg",
+      "reels": [
+        {
+          "title": "Clearing 100 Miles of Abandoned Railroad - Camping & Exploring",
+          "url": "https://www.youtube.com/watch?v=enqb2V3Jr00",
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/enqb2V3Jr00/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Building a Mini Excavator to Clear Abandoned Railroads",
+          "url": "https://www.youtube.com/watch?v=zDHrJ4-5lqQ",
+          "views": 2400000,
+          "thumb": "https://i.ytimg.com/vi/zDHrJ4-5lqQ/hq720.jpg"
+        },
+        {
+          "title": "1000 Miles Across Alaska on $1000 Motorcycle",
+          "url": "https://www.youtube.com/watch?v=oNq4rCP8juA",
+          "views": 3600000,
+          "thumb": "https://i.ytimg.com/vi/oNq4rCP8juA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29",
+      "updated": "2026-12-09"
     },
     {
       "email": "contact@autoshenanigans.com",
@@ -11461,7 +11507,8 @@
       "name": "Pieter Levels",
       "niche": "indie hacking",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-balajis.jpg",
@@ -15426,7 +15473,8 @@
       "name": "Matthew Yglesias",
       "niche": "Politics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-bariweiss.jpg",
@@ -23438,7 +23486,9 @@
       "name": "Kayla Sims",
       "niche": "cozy",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-negaoryx.jpg",
@@ -27706,25 +27756,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/E6SABTTGVcQ/hqdefault.jpg",
+          "title": "Best Air Purifier Buying Guide 2026 🚨 | Avoid These 3 Scams Before You Buy!",
+          "url": "https://www.youtube.com/watch?v=mN7Aw4Or7DA",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/mN7Aw4Or7DA/hq720.jpg"
+        },
+        {
           "title": "TOP 5 Best Phones Under 15,000 to 22,000 | Best 5G Phones Under 22,000",
           "url": "https://www.youtube.com/watch?v=E6SABTTGVcQ",
-          "views": 1400
+          "views": 3500,
+          "thumb": "https://i.ytimg.com/vi/E6SABTTGVcQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/vM6EWQakB3s/hqdefault.jpg",
           "title": "Top 5 Must-Have Gadgets for Content Creators in 2026 🔥 | Mic, Tripod, RGB Light & More!",
           "url": "https://www.youtube.com/watch?v=vM6EWQakB3s",
-          "views": 2600
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/IVX_hlGTtQw/hqdefault.jpg",
-          "title": "Samsung S27 Series: BIG Compromises? 😳 India Launch Date & Specs!",
-          "url": "https://www.youtube.com/watch?v=IVX_hlGTtQw",
-          "views": 3800
+          "views": 2600,
+          "thumb": "https://i.ytimg.com/vi/vM6EWQakB3s/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-01",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-therealgadgetzone.jpg",
@@ -28947,7 +28999,14 @@
       "name": "Ramit Sethi",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ramitsethi"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-drboycewatkins1.jpg",
@@ -29992,7 +30051,8 @@
       "name": "Business Insider",
       "niche": "news/business",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/threads-engadget.jpg",
@@ -32227,7 +32287,8 @@
       "name": "Erik Voorhees",
       "niche": "Crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-cryptohayes.jpg",
@@ -37732,15 +37793,16 @@
       "avatar": "assets/avatars/tiktok-milesabovetech.jpg",
       "bio": "Daily tech videos. Austin, TX. Milesabovetech@gmail.com",
       "email": "Milesabovetech@gmail.com",
-      "followers": 991700,
+      "followers": 991882,
       "handle": "@milesabovetech",
-      "likes": 68300000,
+      "likes": 68422581,
       "link": "https://www.tiktok.com/@milesabovetech",
       "location": "Austin, TX",
       "name": "Milesabovetech",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-ufdtech.jpg",
@@ -37993,32 +38055,33 @@
       "avatar": "assets/avatars/youtube-731woodworks.jpg",
       "followers": 975000,
       "handle": "@731Woodworks",
-      "last_post": "2026-11-28",
+      "last_post": "2026-12-10",
       "link": "https://www.youtube.com/@731Woodworks",
       "name": "731 Woodworks",
       "niche": "Woodworking",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/34rPKS9DIpk/hqdefault.jpg",
-          "title": "SawStop and Festool NEVER Do This… (Cyber Monday tool deals)",
-          "url": "https://www.youtube.com/watch?v=34rPKS9DIpk",
-          "views": 86000
+          "title": "It's Time to Quit Festool (best budget alternatives)",
+          "url": "https://www.youtube.com/watch?v=pqbTmpguKHI",
+          "views": 1100,
+          "thumb": "https://i.ytimg.com/vi/pqbTmpguKHI/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/3NiVuYvgeLQ/hqdefault.jpg",
-          "title": "Home Depot Just Did What Amazon Couldn't (Cyber Monday Tool Deals)",
-          "url": "https://www.youtube.com/watch?v=3NiVuYvgeLQ",
-          "views": 120000
+          "title": "This Finally Did What SawStop Couldn't…",
+          "url": "https://www.youtube.com/watch?v=eI4N4R03OZg",
+          "views": 279000,
+          "thumb": "https://i.ytimg.com/vi/eI4N4R03OZg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/4q_XXP8MhtU/hqdefault.jpg",
-          "title": "Something Strange Is Happening at Lowe's This Black Friday (never seen this before)",
-          "url": "https://www.youtube.com/watch?v=4q_XXP8MhtU",
-          "views": 379000
+          "title": "Something Strange Is Happening to Woodworking Tools…",
+          "url": "https://www.youtube.com/watch?v=4MJ-HqJtOgU",
+          "views": 179000,
+          "thumb": "https://i.ytimg.com/vi/4MJ-HqJtOgU/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-loungeguru.jpg",
@@ -38427,32 +38490,33 @@
       "avatar": "assets/avatars/youtube-splattercatgaming.jpg",
       "followers": 995000,
       "handle": "@Splattercatgaming",
-      "last_post": "2026-11-30",
+      "last_post": "2026-12-09",
       "link": "https://www.youtube.com/@Splattercatgaming",
       "name": "Splattercatgaming",
       "niche": "Gaming",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/1O6x-rI4HO4/hqdefault.jpg",
-          "title": "A Fresh Deep Space Mining Sandbox That's Pretty Sweet! - Zero Mass",
-          "url": "https://www.youtube.com/watch?v=1O6x-rI4HO4",
-          "views": 170000
+          "title": "There's a New Base Building Heavy Mech Strategy RPG In Town! - Steel Core",
+          "url": "https://www.youtube.com/watch?v=Hse-6s50NN4",
+          "views": 93000,
+          "thumb": "https://i.ytimg.com/vi/Hse-6s50NN4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/TmPjx6lXTok/hqdefault.jpg",
-          "title": "A New Undead Apocalypse RPG Where You ARE The Evil Overlord! - Lord of Undead",
-          "url": "https://www.youtube.com/watch?v=TmPjx6lXTok",
-          "views": 121000
+          "title": "An Exceptional New Castle Defense Strategy Sandbox! - Aldmark Calls for Aid",
+          "url": "https://www.youtube.com/watch?v=EoL1KsJt0pk",
+          "views": 118000,
+          "thumb": "https://i.ytimg.com/vi/EoL1KsJt0pk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/VNB7Snsyy-o/hqdefault.jpg",
-          "title": "A Deep and Satisfying New Medieval Strategy RPG! - Zodiac Legion",
-          "url": "https://www.youtube.com/watch?v=VNB7Snsyy-o",
-          "views": 104000
+          "title": "A New Post Apocalyptic Wasteland Scavenging Survival RPG! - Witherbloom",
+          "url": "https://www.youtube.com/watch?v=yWfxr7-HxPs",
+          "views": 108000,
+          "thumb": "https://i.ytimg.com/vi/yWfxr7-HxPs/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-thebarbellpath.jpg",
@@ -44750,32 +44814,34 @@
       "avatar": "assets/avatars/youtube-clintsreptiles.jpg",
       "followers": 992000,
       "handle": "@ClintsReptiles",
-      "last_post": "2d ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@ClintsReptiles",
       "name": "Clint's Reptiles",
       "niche": "Animals",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/6RnpXyASuNk/hqdefault.jpg",
+          "title": "There Is ZERO Evidence That T. rex Had Lips!",
+          "url": "https://www.youtube.com/watch?v=bWTuhiPiQTg",
+          "views": 170000,
+          "thumb": "https://i.ytimg.com/vi/bWTuhiPiQTg/hq720.jpg"
+        },
+        {
           "title": "Evolutionary Biologist Reacts to Creationist Arguments",
           "url": "https://www.youtube.com/watch?v=6RnpXyASuNk",
-          "views": 303000
+          "views": 380000,
+          "thumb": "https://i.ytimg.com/vi/6RnpXyASuNk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/anELrtI20zw/hqdefault.jpg",
           "title": "The Most Complete Guide to Amphibians Ever Made!",
           "url": "https://www.youtube.com/watch?v=anELrtI20zw",
-          "views": 130000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/pA5tqT0FhD0/hqdefault.jpg",
-          "title": "Zoologist Reacts to TERRIBLE (and Terribly Viral) Animal Videos",
-          "url": "https://www.youtube.com/watch?v=pA5tqT0FhD0",
-          "views": 1200000
+          "views": 152000,
+          "thumb": "https://i.ytimg.com/vi/anELrtI20zw/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "clintsreptiles+business@gmail.com",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-greatscottlab.jpg",
@@ -47894,7 +47960,7 @@
       "bio": "I produce how-to DIY home improvement videos to help people of all skill levels. I've been a professional in the construction industry for decades and share my knowledge with you to empower DIYers.",
       "followers": 995000,
       "handle": "@HouseImprovements",
-      "last_post": "2026-11-22",
+      "last_post": "2026-11-26",
       "link": "https://www.youtube.com/@HouseImprovements",
       "location": "Canada",
       "name": "HouseImprovements",
@@ -47902,26 +47968,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/cg8-YX5VYlI/hqdefault.jpg",
           "title": "How to Install Drywall Outside Corner Bead",
           "url": "https://www.youtube.com/watch?v=cg8-YX5VYlI",
-          "views": 8700
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/cg8-YX5VYlI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/zs3ZsD9iRrM/hqdefault.jpg",
           "title": "How To Cut In Paint with a Paint Roller",
           "url": "https://www.youtube.com/watch?v=zs3ZsD9iRrM",
-          "views": 146000
+          "views": 146000,
+          "thumb": "https://i.ytimg.com/vi/zs3ZsD9iRrM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/dqseBNOVh_0/hqdefault.jpg",
           "title": "How To Mud Inside Drywall Corners",
           "url": "https://www.youtube.com/watch?v=dqseBNOVh_0",
-          "views": 9400
+          "views": 9700,
+          "thumb": "https://i.ytimg.com/vi/dqseBNOVh_0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 225315297
+      "views": 225315297,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-seejanedrill.jpg",
@@ -48277,26 +48344,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/idcUTDJWCEk/hqdefault.jpg",
           "title": "E200 Toutes les bonnes choses ont une fin",
           "url": "https://www.youtube.com/watch?v=idcUTDJWCEk",
-          "views": 51000
+          "views": 54000,
+          "thumb": "https://i.ytimg.com/vi/idcUTDJWCEk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/kTSnYNClAao/hqdefault.jpg",
-          "title": "E199 Et si on se rencontrait ?",
+          "title": "E199 Et si on se rencontrait ?",
           "url": "https://www.youtube.com/watch?v=kTSnYNClAao",
-          "views": 20000
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/kTSnYNClAao/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/N1eYmYiNXYo/hqdefault.jpg",
           "title": "E198 Pourquoi regardons-nous ailleurs ?",
           "url": "https://www.youtube.com/watch?v=N1eYmYiNXYo",
-          "views": 17000
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/N1eYmYiNXYo/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 45858126
+      "views": 45858126,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-learnfrenchwithalexa.jpg",
@@ -49328,7 +49396,8 @@
       "name": "Towelliee",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-averagejonas.jpg",
@@ -49339,7 +49408,8 @@
       "name": "AverageJonas",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-pengu.jpg",
@@ -49350,7 +49420,8 @@
       "name": "Pengu",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-liz0n.jpg",
@@ -68144,7 +68215,30 @@
       "name": "Matthew McConaughey",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-matthewmcconaughey.jpg",
+      "reels": [
+        {
+          "title": "Truth Slave",
+          "url": "https://www.youtube.com/watch?v=cQ6ZgF6HSmo",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/cQ6ZgF6HSmo/hq720.jpg"
+        },
+        {
+          "title": "Thanksgiving Tax",
+          "url": "https://www.youtube.com/watch?v=t_ezr8SSyk0",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/t_ezr8SSyk0/hq720.jpg"
+        },
+        {
+          "title": "We All Need Something Worth Fighting For",
+          "url": "https://www.youtube.com/watch?v=xIgqAW847LM",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/xIgqAW847LM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-09"
     },
     {
       "followers": 974000,
@@ -68154,7 +68248,31 @@
       "name": "Alexandrus",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "alexandrusbusiness@protonmail.com",
+      "avatar": "assets/avatars/youtube-alexandrus1337.jpg",
+      "reels": [
+        {
+          "title": "🔎 Binance Hack Explained: Why Crypto Self-Custody Matters | Mixin Wallet + Messenger",
+          "url": "https://www.youtube.com/watch?v=3CCW7SugT0c",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/3CCW7SugT0c/hq720.jpg"
+        },
+        {
+          "title": "☝️ Axi Select Explained: How It Works & What It Takes to Qualify for Funded account?",
+          "url": "https://www.youtube.com/watch?v=YhcLrtdaUeQ",
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/YhcLrtdaUeQ/hq720.jpg"
+        },
+        {
+          "title": "🌱 How to Make AI Videos with ChatGPT + CapCut (Full Workflow)",
+          "url": "https://www.youtube.com/watch?v=QuqAZbDOhnA",
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/QuqAZbDOhnA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-09"
     },
     {
       "followers": 872000,
@@ -69812,23 +69930,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/lXiT7k0FkZ8/hqdefault.jpg",
+          "title": "They Never Wanted Anyone to Find This",
+          "url": "https://www.youtube.com/watch?v=3SBPYFXqLBU",
+          "views": 875000,
+          "thumb": "https://i.ytimg.com/vi/3SBPYFXqLBU/hq720_custom_1.jpg"
+        },
+        {
           "title": "Members Only: Sneak Peek at My Next Adventure!",
-          "url": "https://www.youtube.com/watch?v=lXiT7k0FkZ8"
+          "url": "https://www.youtube.com/watch?v=lXiT7k0FkZ8",
+          "thumb": "https://i.ytimg.com/vi/lXiT7k0FkZ8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/9ucpglSpx-c/hqdefault.jpg",
           "title": "Exclusive Adventure #1: Investigating a Strange Island Structure I Found on Google Earth",
-          "url": "https://www.youtube.com/watch?v=9ucpglSpx-c"
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/pb1Tg1n7AgQ/hqdefault.jpg",
-          "title": "I Investigated the World's Deadliest Ghost Town",
-          "url": "https://www.youtube.com/watch?v=pb1Tg1n7AgQ"
+          "url": "https://www.youtube.com/watch?v=9ucpglSpx-c",
+          "thumb": "https://i.ytimg.com/vi/9ucpglSpx-c/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 182029146
+      "views": 182029146,
+      "last_post": "2026-12-06",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-puthettutravelvlog.jpg",
@@ -73369,26 +73490,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/q5D_jh-37EE/hqdefault.jpg",
           "title": "EATING A 2.5 POUND BURGER ON DAY 30/75 HARD",
           "url": "https://www.youtube.com/watch?v=q5D_jh-37EE",
-          "views": 179000
+          "views": 179000,
+          "thumb": "https://i.ytimg.com/vi/q5D_jh-37EE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/cidn5Fy1-Ek/hqdefault.jpg",
           "title": "I ATE A 20 PATTY BIG MAC IN 20 MINUTES",
           "url": "https://www.youtube.com/watch?v=cidn5Fy1-Ek",
-          "views": 241000
+          "views": 241000,
+          "thumb": "https://i.ytimg.com/vi/cidn5Fy1-Ek/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/IrMIG9VWuzk/hqdefault.jpg",
           "title": "I DID THE XXXL KING FATBURGER CHALLENGE TWICE IN ONE SITTING",
           "url": "https://www.youtube.com/watch?v=IrMIG9VWuzk",
-          "views": 207000
+          "views": 208000,
+          "thumb": "https://i.ytimg.com/vi/IrMIG9VWuzk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 492871484
+      "views": 492871484,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-kimliztoo.jpg",
@@ -78157,7 +78279,8 @@
       "name": "Kansas City Chiefs",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/threads-yankees.jpg",
@@ -81637,7 +81760,8 @@
       "name": "Markiplier",
       "niche": "Gaming",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/threads-shawnmendes.jpg",
@@ -104674,14 +104798,15 @@
     {
       "avatar": "assets/avatars/tiktok-the1975.jpg",
       "bio": "Being Funny In A Foreign Language. Out now.",
-      "followers": 992300,
+      "followers": 993285,
       "handle": "@the1975",
-      "likes": 19500000,
+      "likes": 19497187,
       "link": "https://www.tiktok.com/@the1975",
       "name": "the1975",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-tameimpala.jpg",
@@ -108819,9 +108944,9 @@
     {
       "avatar": "assets/avatars/tiktok-skrillex.jpg",
       "bio": "✋✋✋",
-      "followers": 1000000,
+      "followers": 1027951,
       "handle": "@skrillex",
-      "likes": 8000000,
+      "likes": 7959112,
       "link": "https://www.tiktok.com/@skrillex",
       "name": "skrillex",
       "niche": "Music",
@@ -108833,7 +108958,7 @@
           "handle": "@Skrillex"
         }
       ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-buzzfeed.jpg",

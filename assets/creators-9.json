@@ -1490,7 +1490,29 @@
       "location": "United States",
       "name": "Facto dream",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-factoddreamofficial.jpg",
+      "reels": [
+        {
+          "title": "I Tested Creatify Boreal: AI Video for Just 1¢/Second! | creatify.ai",
+          "url": "https://www.youtube.com/watch?v=YQRfgWdLP9c",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/YQRfgWdLP9c/hq720.jpg"
+        },
+        {
+          "title": "AI Ad Generator for AI UGC Ads & AI Video Ads (No Actor) | Flova AI | Flova AI + Seedance 2.5",
+          "url": "https://www.youtube.com/watch?v=Q79wNU-Gw7s",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/Q79wNU-Gw7s/hq720.jpg"
+        },
+        {
+          "title": "This Mobile Fishing Game Has Rewards and Mystery Boxes",
+          "url": "https://www.youtube.com/watch?v=z-RG3ebpP1A",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/z-RG3ebpP1A/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "email": "cryptosjyt@outlook.com",
@@ -14376,7 +14398,9 @@
       "name": "Andy E",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-andyelliottofficial.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "tomnashyt@gmail.com",
@@ -14566,7 +14590,30 @@
       "name": "jacqueline",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-viyaura.jpg",
+      "reels": [
+        {
+          "title": "I Tried VIRAL Christmas DIY Crafts",
+          "url": "https://www.youtube.com/watch?v=v_qFWWobWhM",
+          "views": 316000,
+          "thumb": "https://i.ytimg.com/vi/v_qFWWobWhM/hq720.jpg"
+        },
+        {
+          "title": "how to ACTUALLY grow on social media (as an artist)",
+          "url": "https://www.youtube.com/watch?v=T8XKMrDED88",
+          "views": 254000,
+          "thumb": "https://i.ytimg.com/vi/T8XKMrDED88/hq720.jpg"
+        },
+        {
+          "title": "I Tried VIRAL Food DIY Squishies",
+          "url": "https://www.youtube.com/watch?v=OtGpThiGmj8",
+          "views": 790000,
+          "thumb": "https://i.ytimg.com/vi/OtGpThiGmj8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-09"
     },
     {
       "email": "info@smarttradingblueprint.com",
@@ -19302,7 +19349,9 @@
       "location": "Lebanon",
       "name": "Hasan",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hasanaboulhasan.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "felix@goatacademy.org",
@@ -21055,7 +21104,40 @@
       "location": "United States",
       "name": "Ramit",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ramitsethi.jpg",
+      "reels": [
+        {
+          "title": "“We have $1M. Why is she skipping lunch to save money?”",
+          "url": "https://www.youtube.com/watch?v=NR5psRTtLJY",
+          "views": 117000,
+          "thumb": "https://i.ytimg.com/vi/NR5psRTtLJY/hq720_custom_2.jpg"
+        },
+        {
+          "title": "What $0 vs $100K Gets You in College Admissions...",
+          "url": "https://www.youtube.com/watch?v=KuhesJS3ya0",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/KuhesJS3ya0/hq720.jpg"
+        },
+        {
+          "title": "\"We have $1.8M in assets but live month to month. Are we screwed?\"",
+          "url": "https://www.youtube.com/watch?v=sJOui_mFOQ0",
+          "views": 278000,
+          "thumb": "https://i.ytimg.com/vi/sJOui_mFOQ0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@ramit"
+        },
+        {
+          "platform": "X",
+          "handle": "@ramit"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "email": "tickcreekranch417@gmail.com",
@@ -25870,7 +25952,9 @@
       "name": "Sebastian",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-sebb.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "help@mikebashi.org",
@@ -26535,7 +26619,9 @@
       "name": "Cyrus",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-cyrusjanssen.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "contato@arthurdiniz.com",
@@ -30250,7 +30336,9 @@
       "location": "Spain",
       "name": "Marc",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-marc_vidal.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "tombobetdesign@gmail.com",
@@ -41605,7 +41693,30 @@
       "name": "Will",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-willpatersondesign.jpg",
+      "reels": [
+        {
+          "title": "Graphic Designer's Review of the MacBook Pro ProLED XDR",
+          "url": "https://www.youtube.com/watch?v=Vl7ZuNKd6Yg",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/Vl7ZuNKd6Yg/hq720_custom_3.jpg"
+        },
+        {
+          "title": "I Branded a 200 Year Old British Pub ✍️",
+          "url": "https://www.youtube.com/watch?v=UR67XcfQdUc",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/UR67XcfQdUc/hq720.jpg"
+        },
+        {
+          "title": "A Designers Review of the iPad Mini OLED",
+          "url": "https://www.youtube.com/watch?v=G53BSwLV1Qo",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/G53BSwLV1Qo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-09"
     },
     {
       "email": "thomascargill555@hotmail.co.uk",

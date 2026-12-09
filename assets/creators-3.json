@@ -54448,7 +54448,14 @@
       "link": "https://www.instagram.com/foodreviewclub",
       "name": "Food Review Club",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@foodreviewclub"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "avatar": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-19/626157248_18030063008784958_4578355755970170464_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GMBmUiU_ouosPw5AAGCO94lNlok-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JlWy3pvCBhIQ7kNvwE85spo&_nc_oc=AdpsZITYqELHkDGsY39PfPu0CuUth0UiHlUW7ecY2jV4CLAj2YlFHl0jmOd5bTs3YMID0WneMg_5B5G9q_rNzGOe&_nc_zt=24&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=8KvgNAkSb4LV3Tr-G_Buag&_nc_ss=7260f&oh=00_AQQ9zpcTtUYAKMR04Ggyk-rpmYgw0m-3VFiUrfWveHsqgQ&oe=6AF6EA5B",

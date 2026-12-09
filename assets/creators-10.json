@@ -2406,7 +2406,30 @@
       "name": "Karl Conrad",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-karlconrad.jpg",
+      "reels": [
+        {
+          "title": "My Favourite HOME TECH Gifts for 2026!",
+          "url": "https://www.youtube.com/watch?v=BIY1Mx0qBJk",
+          "views": 141000,
+          "thumb": "https://i.ytimg.com/vi/BIY1Mx0qBJk/hq720.jpg"
+        },
+        {
+          "title": "Xiaomi 18 Pro Max VS iPhone 18 Pro Max - WHICH IS BETTER?",
+          "url": "https://www.youtube.com/watch?v=xSgwvryBpuM",
+          "views": 173000,
+          "thumb": "https://i.ytimg.com/vi/xSgwvryBpuM/hq720.jpg"
+        },
+        {
+          "title": "My Favourite Tech GIFT Ideas in 2026!",
+          "url": "https://www.youtube.com/watch?v=wwWpdf4fnA0",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/wwWpdf4fnA0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-09"
     },
     {
       "email": "coltcapperrunegiveaway@gmail.com",
@@ -3878,7 +3901,31 @@
       "link": "https://youtube.com/@familyofficeclub",
       "name": "Centimillionaire Strategies",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "Richard@FamilyOffices.com",
+      "avatar": "assets/avatars/youtube-familyofficeclub.jpg",
+      "reels": [
+        {
+          "title": "Pro Athletes Reveal the Money Mistakes They'd Never Repeat",
+          "url": "https://www.youtube.com/watch?v=1mLZLbMnViY",
+          "views": 63,
+          "thumb": "https://i.ytimg.com/vi/1mLZLbMnViY/hq720.jpg"
+        },
+        {
+          "title": "Exclusive Interview: Inside Kevin Harrington's Team on How They Pick Winners and Build Portfolios",
+          "url": "https://www.youtube.com/watch?v=NpB83lXaUo4",
+          "views": 186,
+          "thumb": "https://i.ytimg.com/vi/NpB83lXaUo4/hq720.jpg"
+        },
+        {
+          "title": "2,400 Cold Calls to Buy a $140M Insurance Company | 3 Deal Case Studies Pt. 3",
+          "url": "https://www.youtube.com/watch?v=MJvyv-gk82o",
+          "views": 202,
+          "thumb": "https://i.ytimg.com/vi/MJvyv-gk82o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-09"
     },
     {
       "followers": 605000,
@@ -18168,12 +18215,17 @@
       "updated": "2026-12-08"
     },
     {
-      "followers": 978800,
+      "followers": 1391076,
       "handle": "@thisisnotaprilatall",
       "link": "https://tiktok.com/@thisisnotaprilatall",
       "name": "Abrilly",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "24 Heel clicking and Transition fan 🤸🏾‍♀️ Email for inquiries: apriljoyjohnston@gmail.com",
+      "email": "apriljoyjohnston@gmail.com",
+      "avatar": "assets/avatars/tiktok-thisisnotaprilatall.jpg",
+      "likes": 93931216,
+      "updated": "2026-12-09"
     },
     {
       "followers": 949300,
