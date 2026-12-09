@@ -3401,7 +3401,7 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
     el.appendChild(srcs[i%srcs.length].cloneNode(true));
     layer.appendChild(el);
     var c={el:el, x:Math.random()*600, y:-80-Math.random()*560, vx:0, vy:0,
-      base:26+Math.random()*38, rot:Math.random()*24-12, vr:(Math.random()*20-10),
+      base:0.9+Math.random()*1.1, rot:Math.random()*24-12, vr:(Math.random()*20-10),
       ph:Math.random()*6.28, sc:small?0.62:1, held:false, dx:0, dy:0, px:0, py:0};
     el.style.opacity=small?"0.55":"0.95";
     el.addEventListener("pointerdown", function(ev){
@@ -3435,9 +3435,9 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
       if(!c.held){
         c.vy += (c.base - c.vy)*0.02*dt;
         var dx=c.x+27-mouse.x, dy=c.y+27-mouse.y, d2=dx*dx+dy*dy;
-        if(d2<16900 && d2>1){ var d=Math.sqrt(d2), f=(130-d)/130*2.6; c.vx += (dx/d)*f*dt; c.vy += (dy/d)*f*dt; }
+        if(d2<22500 && d2>1){ var d=Math.sqrt(d2), f=(150-d)/150*1.5; c.vx += (dx/d)*f*dt; c.vy += (dy/d)*f*dt; }
         c.vx *= 0.96;
-        c.x += (c.vx + Math.sin(ts/900 + c.ph)*0.45)*dt;
+        c.x += (c.vx + Math.sin(ts/900 + c.ph)*0.3)*dt;
         c.y += c.vy*dt;
         c.rot += c.vr*0.016*dt;
         if(c.y > H+70){ c.y=-80; c.x=Math.random()*Math.max(60,W-60); c.vx=0; }
