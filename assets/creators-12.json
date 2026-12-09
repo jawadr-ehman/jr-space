@@ -51405,7 +51405,29 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "info@cybersecurityventures.com",
-      "avatar": "assets/avatars/youtube-cybercrimemagazine.jpg"
+      "avatar": "assets/avatars/youtube-cybercrimemagazine.jpg",
+      "reels": [
+        {
+          "title": "COMPROMISES! Episode 2: Agents and Swarms | A Cylake Cybersecurity Comedy",
+          "url": "https://www.youtube.com/watch?v=IHb4cpS6wEQ",
+          "views": 359000,
+          "thumb": "https://i.ytimg.com/vi/IHb4cpS6wEQ/hq720.jpg"
+        },
+        {
+          "title": "COMPROMISES! Episode 1: Puddles | A Cylake Cybersecurity Comedy",
+          "url": "https://www.youtube.com/watch?v=tNJnZI042Nc",
+          "views": 743000,
+          "thumb": "https://i.ytimg.com/vi/tNJnZI042Nc/hq720.jpg"
+        },
+        {
+          "title": "Love Story: Mom's Keyboard Tattoo Helps Nonverbal Autistic Son Talk To Her",
+          "url": "https://www.youtube.com/watch?v=pKn6xwkms5E",
+          "views": 110000,
+          "thumb": "https://i.ytimg.com/vi/pKn6xwkms5E/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "name": "Privacy Guides",
@@ -51465,7 +51487,29 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "liron@thetechieguy.com",
-      "avatar": "assets/avatars/youtube-lironsegev.jpg"
+      "avatar": "assets/avatars/youtube-lironsegev.jpg",
+      "reels": [
+        {
+          "title": "WiFi 8 isn't Faster WiFi...so what's the point?",
+          "url": "https://www.youtube.com/watch?v=UQZFHWZFs74",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/UQZFHWZFs74/hq720_custom_3.jpg"
+        },
+        {
+          "title": "I'm never buying an expensive laptop again (Here’s Why)",
+          "url": "https://www.youtube.com/watch?v=kSc2keqkFuo",
+          "views": 349000,
+          "thumb": "https://i.ytimg.com/vi/kSc2keqkFuo/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Make your own FREE VPN in 5 minutes! (No technical skill needed)",
+          "url": "https://www.youtube.com/watch?v=yDX96cDo24M",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/yDX96cDo24M/hq720_custom_3.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-09"
     },
     {
       "name": "Billy Ellis",
@@ -51501,7 +51545,29 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "kylekulinski@hotmail.com",
-      "avatar": "assets/avatars/youtube-seculartalk.jpg"
+      "avatar": "assets/avatars/youtube-seculartalk.jpg",
+      "reels": [
+        {
+          "title": "WE LIVE IN HELL | The Kyle Kulinski Show",
+          "url": "https://www.youtube.com/watch?v=lRlWov3engM",
+          "views": 174000,
+          "thumb": "https://i.ytimg.com/vi/lRlWov3engM/hq720_custom_3.jpg"
+        },
+        {
+          "title": "‘All In’ Tech Bro FCKING HATES YOU & This Clip Proves It | The Kyle Kulinski Show",
+          "url": "https://www.youtube.com/watch?v=W5xxDDlT_dk",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/W5xxDDlT_dk/hq720_custom_1.jpg"
+        },
+        {
+          "title": "BERNIE DECLARES NATIONAL AI EMERGENCY | The Kyle Kulinski Show",
+          "url": "https://www.youtube.com/watch?v=xsRlJQxX-WU",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/xsRlJQxX-WU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-09"
     },
     {
       "name": "Internet of Bugs",
@@ -51525,7 +51591,29 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "infurness@thetekkitrealm.com",
-      "avatar": "assets/avatars/youtube-thetekkitrealm.jpg"
+      "avatar": "assets/avatars/youtube-thetekkitrealm.jpg",
+      "reels": [
+        {
+          "title": "Forcing Scammers to Beat Minecraft or Lose $10,000",
+          "url": "https://www.youtube.com/watch?v=kWvB3TujeeI",
+          "views": 555000,
+          "thumb": "https://i.ytimg.com/vi/kWvB3TujeeI/hq720.jpg"
+        },
+        {
+          "title": "Lambo Scammer Rages When I Show Up At His Address",
+          "url": "https://www.youtube.com/watch?v=W6Ey6TlD77s",
+          "views": 117000,
+          "thumb": "https://i.ytimg.com/vi/W6Ey6TlD77s/hq720.jpg"
+        },
+        {
+          "title": "I Made My PC Background Tech Support Scammer's Personal Photos (Again)",
+          "url": "https://www.youtube.com/watch?v=fW7hpR9sLMk",
+          "views": 366000,
+          "thumb": "https://i.ytimg.com/vi/fW7hpR9sLMk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-09"
     },
     {
       "name": "Inside Cloud and Security",
@@ -51561,7 +51649,8 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "jzimmerman@worldsciencefestival.com",
-      "avatar": "assets/avatars/youtube-worldsciencefestival.jpg"
+      "avatar": "assets/avatars/youtube-worldsciencefestival.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Paolo Reyes",
@@ -51609,7 +51698,8 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "hello@amigoscode.com",
-      "avatar": "assets/avatars/youtube-amigoscode.jpg"
+      "avatar": "assets/avatars/youtube-amigoscode.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Matt Brown",
@@ -51790,7 +51880,29 @@
       "niche": "AI & Cybersecurity",
       "status": "unverified",
       "email": "valleyoffinance@gmail.com",
-      "avatar": "assets/avatars/youtube-nordtechai.jpg"
+      "avatar": "assets/avatars/youtube-nordtechai.jpg",
+      "reels": [
+        {
+          "title": "Small Business Marketing: Edit a 15-Second Product Ad with an AI Video Editor | Dreamina + CapCut PC",
+          "url": "https://www.youtube.com/watch?v=_SDKC1JLpjI",
+          "views": 171000,
+          "thumb": "https://i.ytimg.com/vi/_SDKC1JLpjI/hq720.jpg"
+        },
+        {
+          "title": "I Edited an Entire Commercial Using ChatGPT & CapCut! (AI Video Editing)",
+          "url": "https://www.youtube.com/watch?v=dhulLEHhc-0",
+          "views": 173000,
+          "thumb": "https://i.ytimg.com/vi/dhulLEHhc-0/hq720.jpg"
+        },
+        {
+          "title": "CapCut Plugin for ChatGPT: AI Video Editor Turns Raw Footage into an Editable Video",
+          "url": "https://www.youtube.com/watch?v=_sYSuMVclxI",
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/_sYSuMVclxI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-28",
+      "updated": "2026-12-09"
     },
     {
       "name": "River Cody",
@@ -52252,12 +52364,13 @@
       "handle": "@imdb",
       "link": "https://www.tiktok.com/@imdb",
       "platform": "TikTok",
-      "followers": 2300000,
-      "likes": 121800000,
+      "followers": 2278966,
+      "likes": 121836128,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Helping you identify “that person from that one movie” since 1990. 🔍",
-      "avatar": "assets/avatars/tiktok-imdb.jpg"
+      "avatar": "assets/avatars/tiktok-imdb.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Showtime",
@@ -52276,12 +52389,13 @@
       "handle": "@starz",
       "link": "https://www.tiktok.com/@starz",
       "platform": "TikTok",
-      "followers": 1700000,
-      "likes": 38900000,
+      "followers": 1666588,
+      "likes": 38952759,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "We're all adults here.\nThe final season of #PValley is here! Watch new episodes every Friday.\nBinge all eps of #BloodOfMyBlood S2 and #SWATExiles S1 now.",
-      "avatar": "assets/avatars/tiktok-starz.jpg"
+      "avatar": "assets/avatars/tiktok-starz.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Hallmark Channel",
@@ -52300,140 +52414,162 @@
       "handle": "@dailymail",
       "link": "https://www.tiktok.com/@dailymail",
       "platform": "TikTok",
-      "followers": 27200000,
-      "likes": 122900000,
+      "followers": 27253618,
+      "likes": 4421185844,
       "niche": "News",
       "status": "unverified",
       "bio": "Bringing you the biggest News, Entertainment and Internet Culture stories from around the world 🌎 🗞️",
-      "avatar": "assets/avatars/tiktok-dailymail.jpg"
+      "avatar": "assets/avatars/tiktok-dailymail.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "The Sun",
       "handle": "@thesun",
       "link": "https://www.tiktok.com/@thesun",
       "platform": "TikTok",
-      "followers": 4700000,
-      "likes": 517500000,
+      "followers": 4679665,
+      "likes": 517554784,
       "niche": "News",
       "status": "unverified",
       "bio": "The best news, showbiz and viral videos from The Sun",
-      "avatar": "assets/avatars/tiktok-thesun.jpg"
+      "avatar": "assets/avatars/tiktok-thesun.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "LADbible",
       "handle": "@ladbible",
       "link": "https://www.tiktok.com/@ladbible",
       "platform": "TikTok",
-      "followers": 16200000,
-      "likes": 1600000000,
+      "followers": 16226100,
+      "likes": 1582103348,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Stuff to show the LADs 👍",
-      "avatar": "assets/avatars/tiktok-ladbible.jpg"
+      "avatar": "assets/avatars/tiktok-ladbible.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "UNILAD",
       "handle": "@unilad",
       "link": "https://www.tiktok.com/@unilad",
       "platform": "TikTok",
-      "followers": 4600000,
-      "likes": 299400000,
+      "followers": 4565795,
+      "likes": 299349222,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "The best entertaining content from around the world 🌍",
-      "avatar": "assets/avatars/tiktok-unilad.jpg"
+      "avatar": "assets/avatars/tiktok-unilad.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Pubity",
       "handle": "@pubity",
       "link": "https://www.tiktok.com/@pubity",
       "platform": "TikTok",
-      "followers": 18600000,
+      "followers": 18626327,
       "niche": "Entertainment",
       "status": "unverified",
       "email": "Contactus@pubitygroup.com",
-      "bio": "Bringing entertainment and positive news to a community of many 🫂\n\nContactus@pubitygroup.com"
+      "bio": "Bringing entertainment and positive news to a community of many 🫂\n\nContactus@pubitygroup.com",
+      "avatar": "assets/avatars/tiktok-pubity.jpg",
+      "likes": 4141238387,
+      "updated": "2026-12-09"
     },
     {
       "name": "AJ+",
       "handle": "@ajplus",
       "link": "https://www.tiktok.com/@ajplus",
       "platform": "TikTok",
-      "followers": 2200000,
-      "likes": 155300000,
+      "followers": 2196725,
+      "likes": 155329094,
       "niche": "News",
       "status": "unverified",
       "bio": "AJ+ lifts up underrepresented voices and focuses on issues of social justice.",
-      "avatar": "assets/avatars/tiktok-ajplus.jpg"
+      "avatar": "assets/avatars/tiktok-ajplus.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ajplus"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "Insider",
       "handle": "@insider",
       "link": "https://www.tiktok.com/@insider",
       "platform": "TikTok",
-      "followers": 3500000,
-      "likes": 120400000,
+      "followers": 3513067,
+      "likes": 120394398,
       "niche": "News",
       "status": "unverified",
-      "bio": "A section of @Business Insider.\n\nWant more? Longer videos here! 👇"
+      "bio": "A section of @Business Insider.\n\nWant more? Longer videos here! 👇",
+      "avatar": "assets/avatars/tiktok-insider.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "ABC",
       "handle": "@abcnetwork",
       "link": "https://www.tiktok.com/@abcnetwork",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 18600000,
+      "followers": 1305922,
+      "likes": 18641074,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "friends, family, and good t.v.",
-      "avatar": "assets/avatars/tiktok-abcnetwork.jpg"
+      "avatar": "assets/avatars/tiktok-abcnetwork.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "The Late Late Show",
       "handle": "@latelateshow",
       "link": "https://www.tiktok.com/@latelateshow",
       "platform": "TikTok",
-      "followers": 8600000,
-      "likes": 190700000,
+      "followers": 8582958,
+      "likes": 190664907,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Late Late Show with James Corden’s official TikTok",
-      "avatar": "assets/avatars/tiktok-latelateshow.jpg"
+      "avatar": "assets/avatars/tiktok-latelateshow.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "colbertlateshow",
       "handle": "@colbertlateshow",
       "link": "https://www.tiktok.com/@colbertlateshow",
       "platform": "TikTok",
-      "followers": 4400000,
-      "likes": 292900000,
+      "followers": 4426592,
+      "likes": 292937088,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "The Late Show with Stephen Colbert",
-      "avatar": "assets/avatars/tiktok-colbertlateshow.jpg"
+      "avatar": "assets/avatars/tiktok-colbertlateshow.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Atlantic Records",
       "handle": "@atlanticrecords",
       "link": "https://www.tiktok.com/@atlanticrecords",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 18400000,
+      "followers": 1153441,
+      "likes": 18412745,
       "niche": "Music",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-atlanticrecords.jpg"
+      "avatar": "assets/avatars/tiktok-atlanticrecords.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Interscope Records",
       "handle": "@interscope",
       "link": "https://www.tiktok.com/@interscope",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 16000000,
+      "followers": 1259170,
+      "likes": 15995648,
       "niche": "Music",
       "status": "unverified",
-      "bio": "The best of Interscope and Geffen Records artists"
+      "bio": "The best of Interscope and Geffen Records artists",
+      "avatar": "assets/avatars/tiktok-interscope.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Republic Records",
@@ -52487,24 +52623,26 @@
       "handle": "@sonymusic",
       "link": "https://www.tiktok.com/@sonymusic",
       "platform": "TikTok",
-      "followers": 1700000,
-      "likes": 120400000,
+      "followers": 1708177,
+      "likes": 120659248,
       "niche": "Music",
       "status": "unverified",
       "bio": "home to all of your favorite sounds 🎶",
-      "avatar": "assets/avatars/tiktok-sonymusic.jpg"
+      "avatar": "assets/avatars/tiktok-sonymusic.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Wendy’s",
       "handle": "@wendys",
       "link": "https://www.tiktok.com/@wendys",
       "platform": "TikTok",
-      "followers": 2400000,
-      "likes": 12700000,
+      "followers": 2383299,
+      "likes": 12659694,
       "niche": "Food",
       "status": "unverified",
       "bio": "Knock out your holiday shopping in one go at the Wendy's Shop",
-      "avatar": "assets/avatars/tiktok-wendys.jpg"
+      "avatar": "assets/avatars/tiktok-wendys.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Krispy Kreme",
@@ -52523,12 +52661,13 @@
       "handle": "@guinnessworldrecords",
       "link": "https://www.tiktok.com/@guinnessworldrecords",
       "platform": "TikTok",
-      "followers": 29200000,
-      "likes": 614900000,
+      "followers": 29195359,
+      "likes": 614912094,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "The global authority on record breaking achievements since 1955 🌍 Be Part Of It",
-      "avatar": "assets/avatars/tiktok-guinnessworldrecords.jpg"
+      "avatar": "assets/avatars/tiktok-guinnessworldrecords.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Smithsonian Channel",
@@ -52540,55 +52679,66 @@
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "The official TikTok of Smithsonian Channel\nStream our shows on Paramount Plus!",
-      "avatar": "assets/avatars/tiktok-smithsonianchannel.jpg"
+      "avatar": "assets/avatars/tiktok-smithsonianchannel.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@SmithsonianChannel"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "PBS",
       "handle": "@pbs",
       "link": "https://www.tiktok.com/@pbs",
       "platform": "TikTok",
-      "followers": 1500000,
-      "likes": 11900000,
+      "followers": 1471568,
+      "likes": 11878316,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "NOBODY PANIC BUT ITS ALMOST THE END OF THE YEAR",
-      "avatar": "assets/avatars/tiktok-pbs.jpg"
+      "avatar": "assets/avatars/tiktok-pbs.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "npr",
       "handle": "@npr",
       "link": "https://www.tiktok.com/@npr",
       "platform": "TikTok",
-      "followers": 2000000,
-      "likes": 38700000,
+      "followers": 1954256,
+      "likes": 38712242,
       "niche": "News",
       "status": "unverified",
       "bio": "Independent. Nonprofit. News.",
-      "avatar": "assets/avatars/tiktok-npr.jpg"
+      "avatar": "assets/avatars/tiktok-npr.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "The Associated Press",
       "handle": "@apnews",
       "link": "https://www.tiktok.com/@apnews",
       "platform": "TikTok",
-      "followers": 3700000,
-      "likes": 110500000,
+      "followers": 3699293,
+      "likes": 110580943,
       "niche": "News",
       "status": "unverified",
       "bio": "Our fact-based journalism is powered by you.\n⬇️ Donate to our year-end campaign:",
-      "avatar": "assets/avatars/tiktok-apnews.jpg"
+      "avatar": "assets/avatars/tiktok-apnews.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Reuters",
       "handle": "@reuters",
       "link": "https://www.tiktok.com/@reuters",
       "platform": "TikTok",
-      "followers": 4800000,
-      "likes": 180400000,
+      "followers": 4822415,
+      "likes": 180472035,
       "niche": "News",
       "status": "unverified",
       "bio": "Top and breaking news, photos and videos from Reuters. Follow @Reuters Showbiz for lifestyle and entertainment coverage.",
-      "avatar": "assets/avatars/tiktok-reuters.jpg"
+      "avatar": "assets/avatars/tiktok-reuters.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "HuffPost",
@@ -52652,23 +52802,24 @@
           "title": "Trying New Makeup Gets More and More Chaotic lolol",
           "url": "https://www.youtube.com/watch?v=P8DMpRX7fQA",
           "views": 45000,
-          "thumb": "https://i.ytimg.com/vi/P8DMpRX7fQA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/P8DMpRX7fQA/hq720.jpg"
         },
         {
           "title": "Makeup For When You Literally CAN'T",
           "url": "https://www.youtube.com/watch?v=_T3Vo5zZ0kg",
           "views": 93000,
-          "thumb": "https://i.ytimg.com/vi/_T3Vo5zZ0kg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/_T3Vo5zZ0kg/hq720.jpg"
         },
         {
           "title": "How To PERFECT Your Base Makeup",
           "url": "https://www.youtube.com/watch?v=Hd8R8kb7N00",
           "views": 194000,
-          "thumb": "https://i.ytimg.com/vi/Hd8R8kb7N00/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Hd8R8kb7N00/hq720.jpg"
         }
       ],
-      "last_post": "8d ago",
-      "avatar": "assets/avatars/youtube-alexandraanele.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-alexandraanele.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Jamie Genevieve",
@@ -52718,24 +52869,25 @@
         {
           "title": "Nietzsche’s Most Important Tool for Self-Transformation",
           "url": "https://www.youtube.com/watch?v=sEZ8gc09YkM",
-          "views": 54000,
-          "thumb": "https://i.ytimg.com/vi/sEZ8gc09YkM/hqdefault.jpg"
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/sEZ8gc09YkM/hq720.jpg"
         },
         {
           "title": "Kakistocracy - Are We Ruled By the Worst?",
           "url": "https://www.youtube.com/watch?v=L2PHH59F_1g",
           "views": 604000,
-          "thumb": "https://i.ytimg.com/vi/L2PHH59F_1g/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/L2PHH59F_1g/hq720.jpg"
         },
         {
           "title": "The Psychology of NPCs - The Unthinking Masses",
           "url": "https://www.youtube.com/watch?v=guKgTf-oZ04",
           "views": 248000,
-          "thumb": "https://i.ytimg.com/vi/guKgTf-oZ04/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/guKgTf-oZ04/hq720.jpg"
         }
       ],
-      "last_post": "5d ago",
-      "avatar": "assets/avatars/youtube-academyofideas.jpg"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-academyofideas.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "linguamarina",
@@ -52753,23 +52905,25 @@
           "title": "Why You Freeze When You Speak English",
           "url": "https://www.youtube.com/watch?v=qMUJBlTjTXg",
           "views": 39000,
-          "thumb": "https://i.ytimg.com/vi/qMUJBlTjTXg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/qMUJBlTjTXg/hq720.jpg"
         },
         {
           "title": "The future of this channel and some life updates",
           "url": "https://www.youtube.com/watch?v=8JpCahAP3p4",
           "views": 92000,
-          "thumb": "https://i.ytimg.com/vi/8JpCahAP3p4/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/8JpCahAP3p4/hq720.jpg"
         },
         {
           "title": "I analyzed 120,000 words by native speakers. Here's what they actually say",
           "url": "https://www.youtube.com/watch?v=SgHutTmrtLc",
           "views": 56000,
-          "thumb": "https://i.ytimg.com/vi/SgHutTmrtLc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/SgHutTmrtLc/hq720.jpg"
         }
       ],
-      "last_post": "13d ago",
-      "avatar": "assets/avatars/youtube-linguamarina.jpg"
+      "last_post": "2026-11-26",
+      "avatar": "assets/avatars/youtube-linguamarina.jpg",
+      "email": "partnerships@marinamogilko.co",
+      "updated": "2026-12-09"
     },
     {
       "name": "OxfordUnion",
@@ -52784,26 +52938,27 @@
       "views": 385408247,
       "reels": [
         {
-          "title": "This House Believes that the UK Should Withdraw From the ECHR -    Dane Luo - Opp",
+          "title": "This House Believes that the UK Should Withdraw From the ECHR - Dane Luo - Opp",
           "url": "https://www.youtube.com/watch?v=VoZsL5cqJxQ",
-          "views": 6000,
-          "thumb": "https://i.ytimg.com/vi/VoZsL5cqJxQ/hqdefault.jpg"
+          "views": 6100,
+          "thumb": "https://i.ytimg.com/vi/VoZsL5cqJxQ/hq720.jpg"
         },
         {
           "title": "This House Believes that the UK Should Withdraw From the ECHR - Martin Howe - Prop",
           "url": "https://www.youtube.com/watch?v=SacEvO2uZro",
           "views": 3600,
-          "thumb": "https://i.ytimg.com/vi/SacEvO2uZro/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/SacEvO2uZro/hq720.jpg"
         },
         {
           "title": "This House Believes that the UK Should Withdraw From the ECHR - Lord Peter Lilley - Prop",
           "url": "https://www.youtube.com/watch?v=qWVd3zt20pM",
           "views": 2000,
-          "thumb": "https://i.ytimg.com/vi/qWVd3zt20pM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/qWVd3zt20pM/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-oxfordunion.jpg"
+      "last_post": "2026-12-04",
+      "avatar": "assets/avatars/youtube-oxfordunion.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Cambridge Union",
@@ -52855,24 +53010,25 @@
         {
           "title": "The Cartels' Secret Technology | Narco Subs, Mega Drug Tunnels & More | Free Documentary",
           "url": "https://www.youtube.com/watch?v=FXSyAnWEklA",
-          "views": 140000,
-          "thumb": "https://i.ytimg.com/vi/FXSyAnWEklA/hqdefault.jpg"
+          "views": 142000,
+          "thumb": "https://i.ytimg.com/vi/FXSyAnWEklA/hq720_custom_3.jpg"
         },
         {
           "title": "World's Most Dangerous Roads | Pakistan: One Wrong Move, 200 Meters Down | Free Documentary",
           "url": "https://www.youtube.com/watch?v=p-PEgPCVsNY",
-          "views": 197000,
-          "thumb": "https://i.ytimg.com/vi/p-PEgPCVsNY/hqdefault.jpg"
+          "views": 200000,
+          "thumb": "https://i.ytimg.com/vi/p-PEgPCVsNY/hq720_custom_3.jpg"
         },
         {
           "title": "When Inmates Make the Rules | Inside the Philippines' Toughest Prisons | Free Documentary",
           "url": "https://www.youtube.com/watch?v=c4tgJi5pv9w",
-          "views": 182000,
-          "thumb": "https://i.ytimg.com/vi/c4tgJi5pv9w/hqdefault.jpg"
+          "views": 184000,
+          "thumb": "https://i.ytimg.com/vi/c4tgJi5pv9w/hq720_custom_1.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-freedocumentary.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-freedocumentary.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Real Stories",
@@ -52889,24 +53045,26 @@
         {
           "title": "The Attack on Pearl Harbor: America's Darkest Morning",
           "url": "https://www.youtube.com/watch?v=dZYMpG5E0oQ",
-          "views": 8600,
-          "thumb": "https://i.ytimg.com/vi/dZYMpG5E0oQ/hqdefault.jpg"
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/dZYMpG5E0oQ/hq720.jpg"
         },
         {
           "title": "Rebel Rabbis: Meet The Anti-Zionist Jews Against Israel",
           "url": "https://www.youtube.com/watch?v=P12tpnsuSA0",
           "views": 16000,
-          "thumb": "https://i.ytimg.com/vi/P12tpnsuSA0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/P12tpnsuSA0/hq720.jpg"
         },
         {
           "title": "From Sea to Studio: Training in Isadora Duncan with Lori Belalove",
           "url": "https://www.youtube.com/watch?v=ema8k1Jxjl8",
           "views": 9400,
-          "thumb": "https://i.ytimg.com/vi/ema8k1Jxjl8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ema8k1Jxjl8/hq720.jpg"
         }
       ],
-      "last_post": "12h ago",
-      "avatar": "assets/avatars/youtube-realstories.jpg"
+      "last_post": "2026-12-09",
+      "avatar": "assets/avatars/youtube-realstories.jpg",
+      "email": "owned-enquiries@littledotstudios.com",
+      "updated": "2026-12-09"
     },
     {
       "name": "Journeyman Pictures",
@@ -52921,26 +53079,27 @@
       "views": 938377314,
       "reels": [
         {
+          "title": "Loving Karma | Trailer | Available Now",
+          "url": "https://www.youtube.com/watch?v=ZR_sktNTKqM",
+          "views": 30,
+          "thumb": "https://i.ytimg.com/vi/ZR_sktNTKqM/hq720.jpg"
+        },
+        {
+          "title": "The Shepherd and the Bear | Trailer | Available Now",
+          "url": "https://www.youtube.com/watch?v=bzQcO7E_684",
+          "views": 80,
+          "thumb": "https://i.ytimg.com/vi/bzQcO7E_684/hq720.jpg"
+        },
+        {
           "title": "Christmas Pop-Up | Trailer | Available Now",
           "url": "https://www.youtube.com/watch?v=5nVL5FgeZ84",
           "views": 1900,
-          "thumb": "https://i.ytimg.com/vi/5nVL5FgeZ84/hqdefault.jpg"
-        },
-        {
-          "title": "An Eye for an Eye | Trailer | Available Now",
-          "url": "https://www.youtube.com/watch?v=uQxZhy8oBx4",
-          "views": 2500,
-          "thumb": "https://i.ytimg.com/vi/uQxZhy8oBx4/hqdefault.jpg"
-        },
-        {
-          "title": "I See No Death | Trailer | Coming Soon",
-          "url": "https://www.youtube.com/watch?v=MfyP1NBzMxk",
-          "views": 3900,
-          "thumb": "https://i.ytimg.com/vi/MfyP1NBzMxk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/5nVL5FgeZ84/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-journeyman.jpg"
+      "last_post": "2026-12-09",
+      "avatar": "assets/avatars/youtube-journeyman.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "MS NOW",
@@ -52957,24 +53116,25 @@
         {
           "title": "The Last Word with Lawrence O'Donnell - Dec. 8 | Audio Only",
           "url": "https://www.youtube.com/watch?v=0qeiP4ZQ5X0",
-          "views": 1500,
-          "thumb": "https://i.ytimg.com/vi/0qeiP4ZQ5X0/hqdefault.jpg"
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/0qeiP4ZQ5X0/hq720.jpg"
         },
         {
           "title": "Incoming House Budget Committee calls for defunding Iran war ahead of government shutdown deadline",
           "url": "https://www.youtube.com/watch?v=rttwijJW7Lc",
-          "views": 2300,
-          "thumb": "https://i.ytimg.com/vi/rttwijJW7Lc/hqdefault.jpg"
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/rttwijJW7Lc/hq720.jpg"
         },
         {
           "title": "'She's a force': AOC's Senate run is a big boost for the progressive movement",
           "url": "https://www.youtube.com/watch?v=uhUwu-G3EjE",
-          "views": 3100,
-          "thumb": "https://i.ytimg.com/vi/uhUwu-G3EjE/hqdefault.jpg"
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/uhUwu-G3EjE/hq720.jpg"
         }
       ],
-      "last_post": "51 min ago",
-      "avatar": "assets/avatars/youtube-msnow.jpg"
+      "last_post": "2026-12-09",
+      "avatar": "assets/avatars/youtube-msnow.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "The Guardian",
@@ -52991,24 +53151,25 @@
         {
           "title": "NAZA | Watch the official documentary",
           "url": "https://www.youtube.com/watch?v=DZTgLBZ9Zuc",
-          "views": 3500000,
-          "thumb": "https://i.ytimg.com/vi/DZTgLBZ9Zuc/hqdefault.jpg"
+          "views": 3600000,
+          "thumb": "https://i.ytimg.com/vi/DZTgLBZ9Zuc/hq720.jpg"
         },
         {
           "title": "NAZA: the story behind the film",
           "url": "https://www.youtube.com/watch?v=FHzIyQm96wk",
-          "views": 182000,
-          "thumb": "https://i.ytimg.com/vi/FHzIyQm96wk/hqdefault.jpg"
+          "views": 186000,
+          "thumb": "https://i.ytimg.com/vi/FHzIyQm96wk/hq720.jpg"
         },
         {
-          "title": "Inside the UK's growing datacentre battle | Anywhere but Westminster",
+          "title": "We finally got inside a datacentre. Here’s what’s happening | Anywhere but Westminster",
           "url": "https://www.youtube.com/watch?v=V1qdRs80S5o",
-          "views": 143000,
-          "thumb": "https://i.ytimg.com/vi/V1qdRs80S5o/hqdefault.jpg"
+          "views": 144000,
+          "thumb": "https://i.ytimg.com/vi/V1qdRs80S5o/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-theguardian.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-theguardian.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Financial Times",
@@ -53026,24 +53187,25 @@
         {
           "title": "The small Swedish town helping power the world | FT Energy Source",
           "url": "https://www.youtube.com/watch?v=kVGVnDR_xTU",
-          "views": 162000,
-          "thumb": "https://i.ytimg.com/vi/kVGVnDR_xTU/hqdefault.jpg"
+          "views": 170000,
+          "thumb": "https://i.ytimg.com/vi/kVGVnDR_xTU/hq720.jpg"
         },
         {
           "title": "The microorganisms making mighty returns for metal miners | FT Rethink",
           "url": "https://www.youtube.com/watch?v=1ZRVg_br6XI",
-          "views": 8700,
-          "thumb": "https://i.ytimg.com/vi/1ZRVg_br6XI/hqdefault.jpg"
+          "views": 9200,
+          "thumb": "https://i.ytimg.com/vi/1ZRVg_br6XI/hq720.jpg"
         },
         {
           "title": "Can you plan for a job that doesn’t exist? | FT Working It",
           "url": "https://www.youtube.com/watch?v=y3vlTh50hEM",
-          "views": 426000,
-          "thumb": "https://i.ytimg.com/vi/y3vlTh50hEM/hqdefault.jpg"
+          "views": 428000,
+          "thumb": "https://i.ytimg.com/vi/y3vlTh50hEM/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-financialtimes.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-financialtimes.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "AJ+",
@@ -53060,24 +53222,35 @@
         {
           "title": "2026, Year Of The AI Hater",
           "url": "https://www.youtube.com/watch?v=bBIGpESa44Q",
-          "views": 7000,
+          "views": 7100,
           "thumb": "https://i.ytimg.com/vi/bBIGpESa44Q/hqdefault.jpg"
         },
         {
           "title": "The Unsolved Case of a Palestinian Man Assassinated in California",
           "url": "https://www.youtube.com/watch?v=-Z0P78R5iEw",
           "views": 18000,
-          "thumb": "https://i.ytimg.com/vi/-Z0P78R5iEw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/-Z0P78R5iEw/hq720.jpg"
         },
         {
           "title": "It’s Bisan From Gaza, And This Is School After 3 Years Of Genocide",
           "url": "https://www.youtube.com/watch?v=xl2sba_FYvE",
           "views": 94000,
-          "thumb": "https://i.ytimg.com/vi/xl2sba_FYvE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/xl2sba_FYvE/hq720_custom_2.jpg"
         }
       ],
-      "last_post": "6d ago",
-      "avatar": "assets/avatars/youtube-ajplus.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-ajplus.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@ajplus"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "@ajplus"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "WeRateDogs",
@@ -53094,24 +53267,25 @@
         {
           "title": "Dog Gets New Necklace",
           "url": "https://www.youtube.com/watch?v=48erKF4j2Fo",
-          "views": 265000,
-          "thumb": "https://i.ytimg.com/vi/48erKF4j2Fo/hqdefault.jpg"
+          "views": 266000,
+          "thumb": "https://i.ytimg.com/vi/48erKF4j2Fo/hq720.jpg"
         },
         {
           "title": "She Got Her First Guide Dog at 14",
           "url": "https://www.youtube.com/watch?v=vYBNXe7CiB8",
-          "views": 63000,
-          "thumb": "https://i.ytimg.com/vi/vYBNXe7CiB8/hqdefault.jpg"
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/vYBNXe7CiB8/hq720.jpg"
         },
         {
           "title": "Golden Retriever Caught Taking Snacks From The Fridge",
           "url": "https://www.youtube.com/watch?v=chu92zysYCQ",
-          "views": 194000,
-          "thumb": "https://i.ytimg.com/vi/chu92zysYCQ/hqdefault.jpg"
+          "views": 195000,
+          "thumb": "https://i.ytimg.com/vi/chu92zysYCQ/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-weratedogs.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-weratedogs.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Simon's Cat",
@@ -53126,26 +53300,34 @@
       "views": 1843346392,
       "reels": [
         {
-          "title": "Cats do Catnip - Colour Double Bills",
+          "title": "The Ultimate Catnip High",
           "url": "https://www.youtube.com/watch?v=7UTiHoAKY14",
-          "views": 184000,
-          "thumb": "https://i.ytimg.com/vi/7UTiHoAKY14/hqdefault.jpg"
+          "views": 186000,
+          "thumb": "https://i.ytimg.com/vi/7UTiHoAKY14/hq720_custom_3.jpg"
         },
         {
           "title": "Icecapade - 4K",
           "url": "https://www.youtube.com/watch?v=OwjQYhCrWGM",
-          "views": 67000,
-          "thumb": "https://i.ytimg.com/vi/OwjQYhCrWGM/hqdefault.jpg"
+          "views": 68000,
+          "thumb": "https://i.ytimg.com/vi/OwjQYhCrWGM/hq720_custom_1.jpg"
         },
         {
           "title": "Catty Christmas",
           "url": "https://www.youtube.com/watch?v=qlqrvltAuTI",
-          "views": 692000,
-          "thumb": "https://i.ytimg.com/vi/qlqrvltAuTI/hqdefault.jpg"
+          "views": 742000,
+          "thumb": "https://i.ytimg.com/vi/qlqrvltAuTI/hq720_custom_2.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-simonscat.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-simonscat.jpg",
+      "email": "igg@simonscat.com",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@simonscatofficial"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "Cole and Marmalade",
@@ -53164,23 +53346,24 @@
           "title": "Marmalade Dreams 🧡",
           "url": "https://www.youtube.com/watch?v=2GQGQZpKuXI",
           "views": 59000,
-          "thumb": "https://i.ytimg.com/vi/2GQGQZpKuXI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/2GQGQZpKuXI/hq720.jpg"
         },
         {
           "title": "Goodbye Marmalade 🌈",
           "url": "https://www.youtube.com/watch?v=f0RH2uvwHSU",
           "views": 514000,
-          "thumb": "https://i.ytimg.com/vi/f0RH2uvwHSU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/f0RH2uvwHSU/hq720.jpg"
         },
         {
           "title": "First Vet Visit for Stray Cat",
           "url": "https://www.youtube.com/watch?v=0LtzgtgWlxA",
           "views": 54000,
-          "thumb": "https://i.ytimg.com/vi/0LtzgtgWlxA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/0LtzgtgWlxA/hq720.jpg"
         }
       ],
-      "last_post": "3w ago",
-      "avatar": "assets/avatars/youtube-coleandmarmalade.jpg"
+      "last_post": "2026-11-18",
+      "avatar": "assets/avatars/youtube-coleandmarmalade.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Matti Haapoja",
@@ -53195,26 +53378,28 @@
       "views": 140909976,
       "reels": [
         {
-          "title": "Can you REALLY SEE the DIFFERENCE 1080 VS 4K?",
-          "url": "https://www.youtube.com/watch?v=_x-u8mUSFss",
-          "views": 3400000,
-          "thumb": "https://i.ytimg.com/vi/_x-u8mUSFss/hqdefault.jpg"
+          "title": "Nikon ZR Firmware 2.0 is MASSIVE Improvement",
+          "url": "https://www.youtube.com/watch?v=FIgf9L2OJ3c",
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/FIgf9L2OJ3c/hq720.jpg"
         },
         {
-          "title": "iPhone 12 & 12 Pro Cinematic Footage and Photos Camera Test",
-          "url": "https://www.youtube.com/watch?v=B9nITQPLnzI",
-          "views": 2400000,
-          "thumb": "https://i.ytimg.com/vi/B9nITQPLnzI/hqdefault.jpg"
+          "title": "I hacked my Sony FX3 To Get OPEN GATE",
+          "url": "https://www.youtube.com/watch?v=GpJo1uq9RM8",
+          "views": 119000,
+          "thumb": "https://i.ytimg.com/vi/GpJo1uq9RM8/hq720.jpg"
         },
         {
-          "title": "COLOR CORRECT Like A PRO",
-          "url": "https://www.youtube.com/watch?v=tMtM4fyGH70",
-          "views": 2100000,
-          "thumb": "https://i.ytimg.com/vi/tMtM4fyGH70/hqdefault.jpg"
+          "title": "MacBook Pro PROLED XDR // What Tech Reviewers got wrong.",
+          "url": "https://www.youtube.com/watch?v=7H4Q8L14Mdw",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/7H4Q8L14Mdw/hq720.jpg"
         }
       ],
-      "last_post": "7y ago",
-      "avatar": "assets/avatars/youtube-mattih.jpg"
+      "last_post": "2026-12-02",
+      "avatar": "assets/avatars/youtube-mattih.jpg",
+      "email": "CONTACTMATTIH@GMAIL.COM",
+      "updated": "2026-12-09"
     },
     {
       "name": "JesseDriftwood",
@@ -53265,24 +53450,25 @@
         {
           "title": "Diary of a Disney Employee 2",
           "url": "https://www.youtube.com/watch?v=3HSl0VWmDJI",
-          "views": 179000,
-          "thumb": "https://i.ytimg.com/vi/3HSl0VWmDJI/hqdefault.jpg"
+          "views": 181000,
+          "thumb": "https://i.ytimg.com/vi/3HSl0VWmDJI/hq720.jpg"
         },
         {
           "title": "rented out super nintendo world🍄",
           "url": "https://www.youtube.com/watch?v=9IZBCz1sFJc",
           "views": 100000,
-          "thumb": "https://i.ytimg.com/vi/9IZBCz1sFJc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/9IZBCz1sFJc/hq720.jpg"
         },
         {
           "title": "Animator's Positive Hot Take",
           "url": "https://www.youtube.com/watch?v=ZHiKvtR6cGY",
           "views": 244000,
-          "thumb": "https://i.ytimg.com/vi/ZHiKvtR6cGY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ZHiKvtR6cGY/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-swoozie.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-swoozie.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "John Michael Godier",
@@ -53468,24 +53654,25 @@
         {
           "title": "Edinburgh’s Hidden Faith Trail: Buddhist Bank Temple to Roslin Chapel’s Bagpipe Angel",
           "url": "https://www.youtube.com/watch?v=_kZNSJNn6YI",
-          "views": 6500,
-          "thumb": "https://i.ytimg.com/vi/_kZNSJNn6YI/hqdefault.jpg"
+          "views": 7000,
+          "thumb": "https://i.ytimg.com/vi/_kZNSJNn6YI/hq720.jpg"
         },
         {
           "title": "The Forgotten Hero of Pearl Harbor - Joe George’s Incredible Rescue",
           "url": "https://www.youtube.com/watch?v=rgkCny7NaTw",
-          "views": 11000,
-          "thumb": "https://i.ytimg.com/vi/rgkCny7NaTw/hqdefault.jpg"
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/rgkCny7NaTw/hq720.jpg"
         },
         {
           "title": "Cnut’s Trench at London Bridge: Inside the 1016 Siege of London",
           "url": "https://www.youtube.com/watch?v=I60IfJTHwIw",
-          "views": 39000,
-          "thumb": "https://i.ytimg.com/vi/I60IfJTHwIw/hqdefault.jpg"
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/I60IfJTHwIw/hq720.jpg"
         }
       ],
-      "last_post": "14h ago",
-      "avatar": "assets/avatars/youtube-absolutehistory.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-absolutehistory.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Timeline",
@@ -53537,23 +53724,30 @@
           "title": "Beyond Stonewall: Exploring LGBTQ+ History Through the Smithsonian Archives 🏳️‍🌈 Smithsonian Channel",
           "url": "https://www.youtube.com/watch?v=3G1wZPeZZTQ",
           "views": 256000,
-          "thumb": "https://i.ytimg.com/vi/3G1wZPeZZTQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/3G1wZPeZZTQ/hq720.jpg"
         },
         {
           "title": "The Extreme Conditions Needed to Store Beer-Making Yeast 🍻 Inside the Factory | Smithsonian Channel",
           "url": "https://www.youtube.com/watch?v=GXUuwJpmevM",
           "views": 49000,
-          "thumb": "https://i.ytimg.com/vi/GXUuwJpmevM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/GXUuwJpmevM/hq720.jpg"
         },
         {
           "title": "Knowledge Knockout: Episode 3 | Smithsonian Channel",
           "url": "https://www.youtube.com/watch?v=7HMUr5LgTTA",
           "views": 12000,
-          "thumb": "https://i.ytimg.com/vi/7HMUr5LgTTA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/7HMUr5LgTTA/hq720.jpg"
         }
       ],
       "last_post": "2y ago",
-      "avatar": "assets/avatars/youtube-smithsonianchannel.jpg"
+      "avatar": "assets/avatars/youtube-smithsonianchannel.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@smithsonianchannel"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "Epimetheus",
@@ -53653,7 +53847,8 @@
           "thumb": "assets/reelthumbs/x-lelepons-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-lelepons.jpg"
+      "avatar": "assets/avatars/x-lelepons.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "King Bach",
@@ -53685,7 +53880,14 @@
           "views": 3233
         }
       ],
-      "avatar": "assets/avatars/x-kingbach.jpg"
+      "avatar": "assets/avatars/x-kingbach.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@kingbach"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "Rudy Mancuso",
@@ -53741,7 +53943,8 @@
           "views": 2060869
         }
       ],
-      "avatar": "assets/avatars/x-wizkhalifa.jpg"
+      "avatar": "assets/avatars/x-wizkhalifa.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Lia",
@@ -53803,7 +54006,8 @@
           "thumb": "assets/reelthumbs/x-kaitlancollins-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-kaitlancollins.jpg"
+      "avatar": "assets/avatars/x-kaitlancollins.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Sean Hannity 🇺🇸",
@@ -53836,7 +54040,8 @@
           "thumb": "assets/reelthumbs/x-seanhannity-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-seanhannity.jpg"
+      "avatar": "assets/avatars/x-seanhannity.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Megyn Kelly",
@@ -53868,7 +54073,8 @@
           "thumb": "assets/reelthumbs/x-megynkelly-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-megynkelly.jpg"
+      "avatar": "assets/avatars/x-megynkelly.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Piers Morgan",
@@ -53896,7 +54102,8 @@
           "thumb": "assets/reelthumbs/x-piersmorgan-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-piersmorgan.jpg"
+      "avatar": "assets/avatars/x-piersmorgan.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Bill Maher",
@@ -53928,7 +54135,8 @@
           "thumb": "assets/reelthumbs/x-billmaher-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-billmaher.jpg"
+      "avatar": "assets/avatars/x-billmaher.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Ari Melber, MS NOW",
@@ -53958,7 +54166,8 @@
           "views": 27027
         }
       ],
-      "avatar": "assets/avatars/x-arimelber.jpg"
+      "avatar": "assets/avatars/x-arimelber.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Nicolle Wallace",
@@ -53988,7 +54197,8 @@
           "url": "https://x.com/NicolleDWallace/status/1853820817122955619"
         }
       ],
-      "avatar": "assets/avatars/x-nicolledwallace.jpg"
+      "avatar": "assets/avatars/x-nicolledwallace.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "David Goggins",
@@ -54143,7 +54353,14 @@
           "thumb": "assets/reelthumbs/x-theovon-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-theovon.jpg"
+      "avatar": "assets/avatars/x-theovon.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@theovon"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "Andrew Schulz 👑HEZI",
@@ -54206,7 +54423,8 @@
           "thumb": "assets/reelthumbs/x-chrisrock-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-chrisrock.jpg"
+      "avatar": "assets/avatars/x-chrisrock.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Kumail Nanjiani",
@@ -54238,7 +54456,8 @@
           "thumb": "assets/reelthumbs/x-kumailn-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-kumailn.jpg"
+      "avatar": "assets/avatars/x-kumailn.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "John Mulaney",
@@ -54268,7 +54487,8 @@
           "url": "https://x.com/mulaney/status/2125706187748569300"
         }
       ],
-      "avatar": "assets/avatars/x-mulaney.jpg"
+      "avatar": "assets/avatars/x-mulaney.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Stephen A Smith",
@@ -54300,7 +54520,8 @@
           "thumb": "assets/reelthumbs/x-stephenasmith-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-stephenasmith.jpg"
+      "avatar": "assets/avatars/x-stephenasmith.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Skip Bayless",
@@ -54329,7 +54550,8 @@
           "views": 90771
         }
       ],
-      "avatar": "assets/avatars/x-realskipbayless.jpg"
+      "avatar": "assets/avatars/x-realskipbayless.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Colin Cowherd",
@@ -54360,7 +54582,8 @@
           "views": 100828
         }
       ],
-      "avatar": "assets/avatars/x-colincowherd.jpg"
+      "avatar": "assets/avatars/x-colincowherd.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Pat McAfee",
@@ -54390,7 +54613,8 @@
           "thumb": "assets/reelthumbs/x-patmcafeeshow-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-patmcafeeshow.jpg"
+      "avatar": "assets/avatars/x-patmcafeeshow.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "JJ Watt",
@@ -54420,7 +54644,8 @@
           "views": 417997
         }
       ],
-      "avatar": "assets/avatars/x-jjwatt.jpg"
+      "avatar": "assets/avatars/x-jjwatt.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Gayle King",
@@ -54541,7 +54766,8 @@
           "views": 21658
         }
       ],
-      "avatar": "assets/avatars/x-hodakotb.jpg"
+      "avatar": "assets/avatars/x-hodakotb.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "AmaLee",
@@ -55281,7 +55507,8 @@
       "followers": 3538873,
       "status": "unverified",
       "niche": "Travel",
-      "avatar": "assets/avatars/threads-earthpix.jpg"
+      "avatar": "assets/avatars/threads-earthpix.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "BEAUTIFUL DESTINATIONS",
@@ -55291,7 +55518,8 @@
       "followers": 3753205,
       "status": "unverified",
       "niche": "Travel",
-      "avatar": "assets/avatars/threads-beautifuldestinations.jpg"
+      "avatar": "assets/avatars/threads-beautifuldestinations.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Lonely Planet",
@@ -55390,7 +55618,9 @@
       "platform": "Threads",
       "followers": 5033682,
       "status": "unverified",
-      "niche": "Travel"
+      "niche": "Travel",
+      "avatar": "assets/avatars/threads-natgeotravel.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Tasty Japan-人気No.1簡単料理・幸せレシピ",
@@ -55400,7 +55630,8 @@
       "followers": 1204511,
       "status": "unverified",
       "niche": "Food",
-      "avatar": "assets/avatars/threads-tastyjapan.jpg"
+      "avatar": "assets/avatars/threads-tastyjapan.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "BBC Earth",
@@ -55410,7 +55641,8 @@
       "followers": 1542242,
       "status": "unverified",
       "niche": "Science",
-      "avatar": "assets/avatars/threads-bbcearth.jpg"
+      "avatar": "assets/avatars/threads-bbcearth.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Entrepreneur",
@@ -55439,7 +55671,8 @@
       "followers": 1106340,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/threads-ultabeauty.jpg"
+      "avatar": "assets/avatars/threads-ultabeauty.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "GoPro",
@@ -55449,7 +55682,8 @@
       "followers": 2341725,
       "status": "unverified",
       "niche": "Technology",
-      "avatar": "assets/avatars/threads-gopro.jpg"
+      "avatar": "assets/avatars/threads-gopro.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "SoundCloud",
@@ -55468,7 +55702,8 @@
       "followers": 1280777,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/threads-sneakernews.jpg"
+      "avatar": "assets/avatars/threads-sneakernews.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Food & Wine",

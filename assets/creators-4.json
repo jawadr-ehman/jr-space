@@ -13768,6 +13768,10 @@
         {
           "handle": "@TheoVon",
           "platform": "YouTube"
+        },
+        {
+          "platform": "X",
+          "handle": "@TheoVon"
         }
       ],
       "followers": 0,
@@ -13776,7 +13780,7 @@
       "name": "Theo Von",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,
@@ -18596,7 +18600,14 @@
       "link": "https://www.instagram.com/ajplus/",
       "name": "AJ+",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ajplus"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,

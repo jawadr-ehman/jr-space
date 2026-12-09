@@ -33868,7 +33868,14 @@
       "name": "Simon's Cat",
       "niche": "pets",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@SimonsCat"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "bio": "Fox and rescues, wildlife education",
