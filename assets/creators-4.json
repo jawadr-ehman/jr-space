@@ -48492,7 +48492,14 @@
       "link": "https://www.instagram.com/karltondennis/",
       "name": "Karlton Dennis",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@karltondennis"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,

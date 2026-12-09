@@ -43091,7 +43091,14 @@
       "location": "United States",
       "name": "Gabrielle Cerberville",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@chaoticforager"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/639748758_18560774776003179_4327482981323787075_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GJbKISZrmkcj7fBBAENLWvHXTg48bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=pceSLzZDKIsQ7kNvwFtT4PP&_nc_oc=AdoboJb1CuH9TsTDmAxzne-f-T3-mzSrM30-vf5ogCKrPsmu8PQpWhoyv-XFQFiO77Lbl3CUb0e2CvBU9EFBWVGH&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=rrquhGYW_Y_AIrwsc7NpeA&_nc_ss=7260f&oh=00_AQQE91xrg0qisvHcah74mwutsPuqxynrs9Ku4khtCznVHw&oe=6AF6C1FC",
@@ -52992,14 +52999,22 @@
     {
       "bio": "Your 🍄 auntie!\n\nForaging/mycology/fun!\n\nPhD @ UVA\n\nbiz: chaoticforager@gmail.com",
       "email": "chaoticforager@gmail.com",
-      "followers": 1100000,
+      "followers": 1142112,
       "handle": "@chaoticforager",
-      "likes": 22700000,
+      "likes": 22723695,
       "link": "https://www.tiktok.com/@chaoticforager",
       "location": "United States",
       "name": "🍄Mushroom Auntie🍄",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-chaoticforager.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@chaoticforager"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "also_on": [
@@ -71773,7 +71788,14 @@
       "link": "https://tiktok.com/@pamela_rf",
       "name": "Pamela",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PamelaRf1"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/3e1c56f7863f5fcd860074a7d07aef52~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=46ed0c20&x-expires=1794391200&x-signature=DTbMOOtALyBoqBwXvGH5Mij7R%2Fo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",

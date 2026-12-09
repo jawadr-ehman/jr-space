@@ -561,7 +561,31 @@
       "link": "https://youtube.com/@freesaloneducation",
       "name": "Free Salon Education",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "Matt@FreeSalonEducation.com",
+      "avatar": "assets/avatars/youtube-freesaloneducation.jpg",
+      "reels": [
+        {
+          "title": "BALAYAGE FOR MEN AND SHORT HAIR - How to Balayage Short Hair With a Comb",
+          "url": "https://www.youtube.com/watch?v=qo1KgmFzWAE",
+          "views": 506,
+          "thumb": "https://i.ytimg.com/vi/qo1KgmFzWAE/hq720.jpg"
+        },
+        {
+          "title": "(Triangular) Bob Haircut Tutorial",
+          "url": "https://www.youtube.com/watch?v=vsUj35oYjIQ",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/vsUj35oYjIQ/hq720.jpg"
+        },
+        {
+          "title": "Simple Face Frame Haircut Technique | Full Class",
+          "url": "https://www.youtube.com/watch?v=m0Zx0S2brHE",
+          "views": 1600,
+          "thumb": "https://i.ytimg.com/vi/m0Zx0S2brHE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "followers": 870000,
@@ -6998,7 +7022,28 @@
       "link": "https://youtube.com/@theramseyshowepisodes",
       "name": "The Ramsey Show",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-theramseyshowepisodes.jpg",
+      "reels": [
+        {
+          "title": "Stop Expecting New Results From Old Habits | December 9, 2026",
+          "url": "https://www.youtube.com/watch?v=MT8RR_H-FlA",
+          "thumb": "https://i.ytimg.com/vi/MT8RR_H-FlA/hq720.jpg"
+        },
+        {
+          "title": "A Goal Without a Plan Is a Wish | December 8, 2026",
+          "url": "https://www.youtube.com/watch?v=--FiRPCT0eg",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/--FiRPCT0eg/hq720.jpg"
+        },
+        {
+          "title": "Simplify Your Finances, Change Your Life | December 7, 2026",
+          "url": "https://www.youtube.com/watch?v=Y4ks0FOOTxc",
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/Y4ks0FOOTxc/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 576000,
@@ -18753,12 +18798,17 @@
       "updated": "2026-11-27"
     },
     {
-      "followers": 1100000,
+      "followers": 1140875,
       "handle": "@drayyofficial",
       "link": "https://tiktok.com/@drayyofficial",
       "name": "DeAndre Thomas",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Miami. Fitness | God | Lifestyle @YOUNGLA • code DRAY 📧: deandre@night.co",
+      "email": "deandre@night.co",
+      "avatar": "assets/avatars/tiktok-drayyofficial.jpg",
+      "likes": 12577009,
+      "updated": "2026-12-09"
     },
     {
       "followers": 1000000,
@@ -18849,12 +18899,17 @@
       "status": "unverified"
     },
     {
-      "followers": 1100000,
+      "followers": 1055548,
       "handle": "@trinityaniyahh",
       "link": "https://tiktok.com/@trinityaniyahh",
       "name": "Trinity Aniyah",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "📍ATL | DTX | NYC Spelman College Alum your fav degreed divamaxxing bestie ✨🐆💖 trinityaniyahconnect@gmail.com 📧",
+      "email": "trinityaniyahconnect@gmail.com",
+      "avatar": "assets/avatars/tiktok-trinityaniyahh.jpg",
+      "likes": 63970000,
+      "updated": "2026-12-09"
     },
     {
       "followers": 593500,

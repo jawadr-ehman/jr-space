@@ -10340,7 +10340,30 @@
       "name": "Nonstop Dan",
       "niche": "Travel",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "hi@nonstopdan.com",
+      "reels": [
+        {
+          "title": "I've Been Working on This All Year...",
+          "url": "https://www.youtube.com/watch?v=SL_sKp9WbFs",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/SL_sKp9WbFs/hq720.jpg"
+        },
+        {
+          "title": "Delta vs American vs United: Which First Class Should You Book?",
+          "url": "https://www.youtube.com/watch?v=cwYt8fyxW_A",
+          "views": 88000,
+          "thumb": "https://i.ytimg.com/vi/cwYt8fyxW_A/hq720.jpg"
+        },
+        {
+          "title": "Delta First Class Has a Big Problem",
+          "url": "https://www.youtube.com/watch?v=OQescrjk2Rg",
+          "views": 166000,
+          "thumb": "https://i.ytimg.com/vi/OQescrjk2Rg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-28",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-andrewyng.jpg",
@@ -11448,7 +11471,8 @@
       "name": "Garry Tan",
       "niche": "startups",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-shaanvp.jpg",
@@ -13603,7 +13627,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 259000
+      "views": 259000,
+      "reels": [
+        {
+          "title": "I Built a Winter Shelter in the Rockies | Catch & Cook",
+          "url": "https://www.youtube.com/watch?v=7-eTJK5tnpw",
+          "views": 178000,
+          "thumb": "https://i.ytimg.com/vi/7-eTJK5tnpw/hq720.jpg"
+        },
+        {
+          "title": "5 Nights Winter Survival Camping in the Rockies | The Movie",
+          "url": "https://www.youtube.com/watch?v=XJqilTNWazU",
+          "views": 446000,
+          "thumb": "https://i.ytimg.com/vi/XJqilTNWazU/hq720.jpg"
+        },
+        {
+          "title": "Flying Into the Arctic Circle to Hunt Moose",
+          "url": "https://www.youtube.com/watch?v=xaRkkc3o4zE",
+          "views": 354000,
+          "thumb": "https://i.ytimg.com/vi/xaRkkc3o4zE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-drewsimms.jpg",
@@ -14288,7 +14334,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 72900
+      "views": 72900,
+      "reels": [
+        {
+          "title": "Solo Overnight Staying Warm with What Nature Provides",
+          "url": "https://www.youtube.com/watch?v=Am2rmkbtL-Y",
+          "views": 88000,
+          "thumb": "https://i.ytimg.com/vi/Am2rmkbtL-Y/hq720.jpg"
+        },
+        {
+          "title": "DIY New York Style Bacon Egg and Cheese",
+          "url": "https://www.youtube.com/watch?v=gY2c9aj1CQI",
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/gY2c9aj1CQI/hq720.jpg"
+        },
+        {
+          "title": "Corporals Corner Rabbit Camp and Testing a Budget 3 Tool Option from Walmart",
+          "url": "https://www.youtube.com/watch?v=3SrNOaWWw6c",
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/3SrNOaWWw6c/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-adventureviper.jpg",
@@ -14706,14 +14774,15 @@
     {
       "avatar": "assets/avatars/tiktok-lilylifts_.jpg",
       "bio": "Making the gym a lil less scary✨🧚 @Gymshark ATHLETE - LILY10 @The Night Club founder🏃🏼‍♀️",
-      "followers": 1100000,
+      "followers": 1145656,
       "handle": "@lilylifts_",
-      "likes": 148500000,
+      "likes": 148916662,
       "link": "https://www.tiktok.com/@lilylifts_",
       "name": "Lils",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-juliagal_.jpg",
@@ -21251,13 +21320,16 @@
     },
     {
       "avatar": "assets/avatars/tiktok-nathandoancomedy.jpg",
-      "followers": 1100000,
+      "followers": 1077064,
       "handle": "@nathandoancomedy",
       "link": "https://www.tiktok.com/@nathandoancomedy",
       "name": "Nathan Doan",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Ty for watching :)",
+      "likes": 20930033,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-featjon.jpg",
@@ -21375,14 +21447,18 @@
     },
     {
       "avatar": "assets/avatars/tiktok-itsbabykelz.jpg",
-      "followers": 1100000,
+      "followers": 1112256,
       "handle": "@itsbabykelz",
       "link": "https://www.tiktok.com/@itsbabykelz",
       "location": "United States",
       "name": "kelly",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "your beauty & lifestyle bestie 💌: info@teamkelz.com",
+      "email": "info@teamkelz.com",
+      "likes": 61974676,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-kaylaryan.jpg",
@@ -22873,7 +22949,8 @@
       "niche": "Bitcoin, crypto news",
       "platform": "X",
       "status": "unverified",
-      "views": 36546
+      "views": 36546,
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/twitch-player5.jpg",
@@ -27318,15 +27395,17 @@
     {
       "avatar": "assets/avatars/tiktok-whor3chata_.jpg",
       "email": "shelby.marra@thedigitalbrandarchitects.com",
-      "followers": 1100000,
+      "followers": 1143005,
       "handle": "@whor3chata_",
-      "likes": 125400000,
+      "likes": 125604502,
       "link": "https://www.tiktok.com/@whor3chata_",
       "location": "Mexico",
       "name": "Paloma Sanchez",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "INSTA: @la.palomasanchez 📧: shelby.marra@thedigitalbrandarchitects.com 🇲🇽",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-emilywoodmakeup.jpg",
@@ -27344,14 +27423,16 @@
     {
       "avatar": "assets/avatars/tiktok-bonitravo.jpg",
       "email": "alix@thedigitalbrandarchitects.com",
-      "followers": 1100000,
+      "followers": 1143689,
       "handle": "@bonitravo",
-      "likes": 51400000,
+      "likes": 51477191,
       "link": "https://www.tiktok.com/@bonitravo",
       "name": "Toni Bravo",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "⭐️ alix@thedigitalbrandarchitects.com ToniBravoTeam@unitedtalent.com",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/tiktok-zitacherrry.jpg",
@@ -32000,7 +32081,8 @@
       "name": "Scott Melker",
       "niche": "Crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-tyler.jpg",
@@ -32010,7 +32092,8 @@
       "name": "Tyler Winklevoss",
       "niche": "Crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-peterlbrandt.jpg",
@@ -34509,6 +34592,10 @@
         {
           "handle": "@thatlittlepuff",
           "platform": "Instagram"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@thatlittlepuff"
         }
       ],
       "avatar": "assets/avatars/youtube-thatlittlepuff.jpg",
@@ -34540,7 +34627,7 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-villagecookingchannel.jpg",
@@ -38695,7 +38782,8 @@
       "name": "Megan Amram",
       "niche": "Comedy, writing",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/x-squawka.jpg",
@@ -53896,7 +53984,13 @@
       "niche": "Sports",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-02"
+      "updated": "2026-12-09",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BarstoolSportsTV"
+        }
+      ]
     },
     {
       "also_on": [
@@ -72055,7 +72149,13 @@
       "niche": "Beauty",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-09",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Hudabeauty"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-lawbymike.jpg",

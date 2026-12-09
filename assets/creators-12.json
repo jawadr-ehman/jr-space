@@ -44290,12 +44290,13 @@
       "handle": "@razer",
       "link": "https://www.tiktok.com/@razer",
       "platform": "TikTok",
-      "followers": 4500000,
-      "likes": 34300000,
+      "followers": 4518833,
+      "likes": 34303403,
       "niche": "Technology",
       "status": "unverified",
       "bio": "For Gamers. By Gamers.",
-      "avatar": "assets/avatars/tiktok-razer.jpg"
+      "avatar": "assets/avatars/tiktok-razer.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Logitech",
@@ -44314,48 +44315,52 @@
       "handle": "@corsair",
       "link": "https://www.tiktok.com/@corsair",
       "platform": "TikTok",
-      "followers": 1200000,
-      "likes": 24500000,
+      "followers": 1207954,
+      "likes": 24538697,
       "niche": "Technology",
       "status": "unverified",
       "bio": "Play to Your Level\n🖥️⌨️🎧🎮🌈",
-      "avatar": "assets/avatars/tiktok-corsair.jpg"
+      "avatar": "assets/avatars/tiktok-corsair.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "MSI",
       "handle": "@msi",
       "link": "https://www.tiktok.com/@msi",
       "platform": "TikTok",
-      "followers": 2000000,
-      "likes": 4900000,
+      "followers": 1980676,
+      "likes": 4897258,
       "niche": "Technology",
       "status": "unverified",
       "bio": "Tech Meets Aesthetic",
-      "avatar": "assets/avatars/tiktok-msi.jpg"
+      "avatar": "assets/avatars/tiktok-msi.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "ASUS",
       "handle": "@asus",
       "link": "https://www.tiktok.com/@asus",
       "platform": "TikTok",
-      "followers": 1800000,
-      "likes": 6500000,
+      "followers": 1765797,
+      "likes": 6474227,
       "niche": "Technology",
       "status": "unverified",
       "bio": "The official ASUS account!\n#ASUS\n⬇️ Link to our upcoming event ⬇️",
-      "avatar": "assets/avatars/tiktok-asus.jpg"
+      "avatar": "assets/avatars/tiktok-asus.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Lenovo",
       "handle": "@lenovo",
       "link": "https://www.tiktok.com/@lenovo",
       "platform": "TikTok",
-      "followers": 1900000,
-      "likes": 63300000,
+      "followers": 1886987,
+      "likes": 63336520,
       "niche": "Technology",
       "status": "unverified",
       "bio": "Have you tried turning it off and on again?",
-      "avatar": "assets/avatars/tiktok-lenovo.jpg"
+      "avatar": "assets/avatars/tiktok-lenovo.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "dell",
@@ -44410,11 +44415,13 @@
       "handle": "@nvidia",
       "link": "https://www.tiktok.com/@nvidia",
       "platform": "TikTok",
-      "followers": 1500000,
+      "followers": 1534473,
       "niche": "Technology",
       "status": "unverified",
       "bio": "NVIDIA pioneered accelerated computing to tackle challenges no one else can solve.\n\nOur work is transforming the world’s industries.",
-      "avatar": "assets/avatars/tiktok-nvidia.jpg"
+      "avatar": "assets/avatars/tiktok-nvidia.jpg",
+      "likes": 0,
+      "updated": "2026-12-09"
     },
     {
       "name": "Investopedia",
@@ -44456,12 +44463,13 @@
       "handle": "@cnbc",
       "link": "https://www.tiktok.com/@cnbc",
       "platform": "TikTok",
-      "followers": 1400000,
-      "likes": 31800000,
+      "followers": 1442527,
+      "likes": 31823346,
       "niche": "Finance",
       "status": "unverified",
       "bio": "First in business worldwide — and maybe one day on TikTok. 💰",
-      "avatar": "assets/avatars/tiktok-cnbc.jpg"
+      "avatar": "assets/avatars/tiktok-cnbc.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Yahoo Finance",
@@ -44479,25 +44487,33 @@
       "handle": "@thatlittlepuff",
       "link": "https://www.tiktok.com/@thatlittlepuff",
       "platform": "TikTok",
-      "followers": 32000000,
-      "likes": 837100000,
+      "followers": 31997472,
+      "likes": 837093295,
       "niche": "Pets",
       "status": "unverified",
       "email": "contact@thatlittlepuff.com",
       "bio": "📮contact@thatlittlepuff.com",
-      "avatar": "assets/avatars/tiktok-thatlittlepuff.jpg"
+      "avatar": "assets/avatars/tiktok-thatlittlepuff.jpg",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ThatLittlePuff"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "weratedogs",
       "handle": "@weratedogs",
       "link": "https://www.tiktok.com/@weratedogs",
       "platform": "TikTok",
-      "followers": 4200000,
-      "likes": 213900000,
+      "followers": 4167239,
+      "likes": 213921610,
       "niche": "Pets",
       "status": "unverified",
       "bio": "Your Only Source for Professional Dog Ratings\nNonprofit: @15/10 Foundation ❤️‍🩹\nShow: @The Dogs Were Good (again) 🥇\n🐶 all links👇",
-      "avatar": "assets/avatars/tiktok-weratedogs.jpg"
+      "avatar": "assets/avatars/tiktok-weratedogs.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Chewy",
@@ -44540,12 +44556,13 @@
       "handle": "@southpark",
       "link": "https://www.tiktok.com/@southpark",
       "platform": "TikTok",
-      "followers": 8200000,
-      "likes": 149400000,
+      "followers": 8214495,
+      "likes": 149381707,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "New episodes now streaming on Paramount+.",
-      "avatar": "assets/avatars/tiktok-southpark.jpg"
+      "avatar": "assets/avatars/tiktok-southpark.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "The Simpsons",
@@ -44564,36 +44581,39 @@
       "handle": "@spongebob",
       "link": "https://www.tiktok.com/@spongebob",
       "platform": "TikTok",
-      "followers": 3600000,
-      "likes": 73200000,
+      "followers": 3592465,
+      "likes": 73156451,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Goofy Goober certified ⭐️ Official SpongeBob 🍍Stream on @ParamountPlus",
-      "avatar": "assets/avatars/tiktok-spongebob.jpg"
+      "avatar": "assets/avatars/tiktok-spongebob.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "DC",
       "handle": "@dc",
       "link": "https://www.tiktok.com/@dc",
       "platform": "TikTok",
-      "followers": 2900000,
-      "likes": 59800000,
+      "followers": 2864593,
+      "likes": 59849139,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "The official home of DC!",
-      "avatar": "assets/avatars/tiktok-dc.jpg"
+      "avatar": "assets/avatars/tiktok-dc.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "tubi",
       "handle": "@tubi",
       "link": "https://www.tiktok.com/@tubi",
       "platform": "TikTok",
-      "followers": 2800000,
-      "likes": 126700000,
+      "followers": 2752601,
+      "likes": 126690178,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "ho ho hold the subscription",
-      "avatar": "assets/avatars/tiktok-tubi.jpg"
+      "avatar": "assets/avatars/tiktok-tubi.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Roku",
@@ -44612,36 +44632,39 @@
       "handle": "@billboard",
       "link": "https://www.tiktok.com/@billboard",
       "platform": "TikTok",
-      "followers": 5100000,
-      "likes": 269300000,
+      "followers": 5077563,
+      "likes": 269353053,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "music 🎵 charts 📈 news 📰",
-      "avatar": "assets/avatars/tiktok-billboard.jpg"
+      "avatar": "assets/avatars/tiktok-billboard.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Rolling Stone",
       "handle": "@rollingstone",
       "link": "https://www.tiktok.com/@rollingstone",
       "platform": "TikTok",
-      "followers": 1300000,
-      "likes": 113200000,
+      "followers": 1289718,
+      "likes": 113268421,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "Not the band.",
-      "avatar": "assets/avatars/tiktok-rollingstone.jpg"
+      "avatar": "assets/avatars/tiktok-rollingstone.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "VH1",
       "handle": "@vh1",
       "link": "https://www.tiktok.com/@vh1",
       "platform": "TikTok",
-      "followers": 2500000,
-      "likes": 45800000,
+      "followers": 2466579,
+      "likes": 45858685,
       "niche": "Entertainment",
       "status": "unverified",
       "bio": "The official TikTok for VH1, where pop culture comes to PARTY! 💅",
-      "avatar": "assets/avatars/tiktok-vh1.jpg"
+      "avatar": "assets/avatars/tiktok-vh1.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Anne of All Trades",
@@ -44727,24 +44750,26 @@
         {
           "title": "No One Is Telling You the Truth About Paid Parking, So I Have To (And How to Fight Back)",
           "url": "https://www.youtube.com/watch?v=6sZUlfKNslM",
-          "views": 32000,
-          "thumb": "https://i.ytimg.com/vi/6sZUlfKNslM/hqdefault.jpg"
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/6sZUlfKNslM/hq720.jpg"
         },
         {
           "title": "Ford’s $4.2 Billion Collapse (Why China & France Are Building Their Next Cars)",
           "url": "https://www.youtube.com/watch?v=UBo72HKReCQ",
-          "views": 77000,
-          "thumb": "https://i.ytimg.com/vi/UBo72HKReCQ/hqdefault.jpg"
+          "views": 79000,
+          "thumb": "https://i.ytimg.com/vi/UBo72HKReCQ/hq720.jpg"
         },
         {
           "title": "This Massive New Ford Recall Scares the Crap Out of Me (704K Cars & No Fix!)",
           "url": "https://www.youtube.com/watch?v=COCCz4-NTsM",
-          "views": 77000,
-          "thumb": "https://i.ytimg.com/vi/COCCz4-NTsM/hqdefault.jpg"
+          "views": 78000,
+          "thumb": "https://i.ytimg.com/vi/COCCz4-NTsM/hq720.jpg"
         }
       ],
-      "last_post": "14h ago",
-      "avatar": "assets/avatars/youtube-scottykilmer.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-scottykilmer.jpg",
+      "email": "Scotty.mechanic@gmail.com",
+      "updated": "2026-12-09"
     },
     {
       "name": "Hoovies Garage",
@@ -44759,26 +44784,27 @@
       "email": "hooviesgaragebiz@gmail.com",
       "reels": [
         {
+          "title": "I Bought An Electric Escalade For $60,000 Off, But The Battery Failed And Parts Have Fallen Off!",
+          "url": "https://www.youtube.com/watch?v=K-5ptiOtjpM",
+          "views": 100000,
+          "thumb": "https://i.ytimg.com/vi/K-5ptiOtjpM/hq720.jpg"
+        },
+        {
           "title": "Selling $5 Cars At My Dealership Was A HORRIBLE IDEA That Backfired Immediately",
           "url": "https://www.youtube.com/watch?v=1kHVchyf2MA",
-          "views": 488000,
-          "thumb": "https://i.ytimg.com/vi/1kHVchyf2MA/hqdefault.jpg"
+          "views": 491000,
+          "thumb": "https://i.ytimg.com/vi/1kHVchyf2MA/hq720.jpg"
         },
         {
           "title": "Finding Parts To Fix My $2,000,000 Mercedes Gullwing Engine Is Impossible. 1 Year Ownership Disaster",
           "url": "https://www.youtube.com/watch?v=lkHekzNZdRc",
-          "views": 598000,
-          "thumb": "https://i.ytimg.com/vi/lkHekzNZdRc/hqdefault.jpg"
-        },
-        {
-          "title": "Driving My Cheap Mercedes AMG GTS Cross Country Was A Miserable Experience",
-          "url": "https://www.youtube.com/watch?v=N3wzVALRVEY",
-          "views": 510000,
-          "thumb": "https://i.ytimg.com/vi/N3wzVALRVEY/hqdefault.jpg"
+          "views": 600000,
+          "thumb": "https://i.ytimg.com/vi/lkHekzNZdRc/hq720.jpg"
         }
       ],
-      "last_post": "8d ago",
-      "avatar": "assets/avatars/youtube-hooviesgarage.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-hooviesgarage.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "WatchJRGo",
@@ -44827,26 +44853,27 @@
       "views": 992494615,
       "reels": [
         {
-          "title": "We Tested Temu's Off-Road Go-Karts!",
+          "title": "We Bought 3 Electric Go-Carts From TEMU",
           "url": "https://www.youtube.com/watch?v=tx_mcA0XztA",
           "views": 1200000,
-          "thumb": "https://i.ytimg.com/vi/tx_mcA0XztA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/tx_mcA0XztA/hq720_custom_3.jpg"
         },
         {
           "title": "Taking Our SUPERCARS Camping Was a Bad Idea!",
           "url": "https://www.youtube.com/watch?v=baEDo_KSA3k",
-          "views": 457000,
-          "thumb": "https://i.ytimg.com/vi/baEDo_KSA3k/hqdefault.jpg"
+          "views": 460000,
+          "thumb": "https://i.ytimg.com/vi/baEDo_KSA3k/hq720.jpg"
         },
         {
           "title": "Our WRECKED ZR1 Finally COMES TO LIFE!!!",
           "url": "https://www.youtube.com/watch?v=KEt_5ezWby4",
-          "views": 597000,
-          "thumb": "https://i.ytimg.com/vi/KEt_5ezWby4/hqdefault.jpg"
+          "views": 598000,
+          "thumb": "https://i.ytimg.com/vi/KEt_5ezWby4/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-goonzquad.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-goonzquad.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "B is for Build",
@@ -44864,23 +44891,24 @@
           "title": "We Turned VW's Electric Van Into THIS?! - THE FINALE",
           "url": "https://www.youtube.com/watch?v=UT9b36ylQlg",
           "views": 178000,
-          "thumb": "https://i.ytimg.com/vi/UT9b36ylQlg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/UT9b36ylQlg/hq720.jpg"
         },
         {
           "title": "We Turned a Brand New VW Into a Real-Life Comic Book",
           "url": "https://www.youtube.com/watch?v=oua3dfus9ZY",
           "views": 220000,
-          "thumb": "https://i.ytimg.com/vi/oua3dfus9ZY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/oua3dfus9ZY/hq720.jpg"
         },
         {
           "title": "My Cancer Is Back and Now Im Really Behind Schedule...",
           "url": "https://www.youtube.com/watch?v=EY_hT_wZaPE",
           "views": 359000,
-          "thumb": "https://i.ytimg.com/vi/EY_hT_wZaPE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/EY_hT_wZaPE/hq720.jpg"
         }
       ],
       "last_post": "1mo ago",
-      "avatar": "assets/avatars/youtube-bisforbuild.jpg"
+      "avatar": "assets/avatars/youtube-bisforbuild.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "TheSmokingTire",
@@ -44931,24 +44959,25 @@
         {
           "title": "IT'S HERE! Collecting My New MYSTERY CAR",
           "url": "https://www.youtube.com/watch?v=_UirCmdQXPY",
-          "views": 551000,
-          "thumb": "https://i.ytimg.com/vi/_UirCmdQXPY/hqdefault.jpg"
+          "views": 556000,
+          "thumb": "https://i.ytimg.com/vi/_UirCmdQXPY/hq720.jpg"
         },
         {
           "title": "I Drove 1,000 Miles to Buy My NEWEST FERRARI!",
           "url": "https://www.youtube.com/watch?v=kVQBUc5kOcw",
-          "views": 470000,
-          "thumb": "https://i.ytimg.com/vi/kVQBUc5kOcw/hqdefault.jpg"
+          "views": 471000,
+          "thumb": "https://i.ytimg.com/vi/kVQBUc5kOcw/hq720.jpg"
         },
         {
           "title": "I'VE BOUGHT a 296 SPECIALE A and THIS is My Spec!",
           "url": "https://www.youtube.com/watch?v=K1VyNI9yP3A",
           "views": 574000,
-          "thumb": "https://i.ytimg.com/vi/K1VyNI9yP3A/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/K1VyNI9yP3A/hq720.jpg"
         }
       ],
-      "last_post": "9d ago",
-      "avatar": "assets/avatars/youtube-shmee150.jpg"
+      "last_post": "2026-11-29",
+      "avatar": "assets/avatars/youtube-shmee150.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "ThatDudeinBlue",
@@ -44964,26 +44993,27 @@
       "email": "Thatdudeinblue@gmail.com",
       "reels": [
         {
-          "title": "Building the Most Famous Video Game Car Ever.",
+          "title": "Slaying the Streets in a BMW M3 GTR",
           "url": "https://www.youtube.com/watch?v=WKkxyph-HYU",
-          "views": 34000,
-          "thumb": "https://i.ytimg.com/vi/WKkxyph-HYU/hqdefault.jpg"
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/WKkxyph-HYU/hq720.jpg"
         },
         {
           "title": "I Finally Drove the Toyota AE86 - Nostalgia at it's Finest",
           "url": "https://www.youtube.com/watch?v=bUgsB9amcB0",
-          "views": 70000,
-          "thumb": "https://i.ytimg.com/vi/bUgsB9amcB0/hqdefault.jpg"
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/bUgsB9amcB0/hq720.jpg"
         },
         {
           "title": "The 2027 Mustang Cobra Situation is Crazy",
           "url": "https://www.youtube.com/watch?v=58SmBTwr-jk",
           "views": 188000,
-          "thumb": "https://i.ytimg.com/vi/58SmBTwr-jk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/58SmBTwr-jk/hq720.jpg"
         }
       ],
-      "last_post": "7d ago",
-      "avatar": "assets/avatars/youtube-thatdudeinblue.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-thatdudeinblue.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Adam LZ",
@@ -44998,26 +45028,27 @@
       "views": 1165238870,
       "reels": [
         {
-          "title": "Bringing My Mazda Cosmo Back to Life After 4.5 Years",
+          "title": "The Mazda Cosmo First Start We've All Been Waiting For",
           "url": "https://www.youtube.com/watch?v=qVHLhEuZ2LA",
-          "views": 280000,
-          "thumb": "https://i.ytimg.com/vi/qVHLhEuZ2LA/hqdefault.jpg"
+          "views": 355000,
+          "thumb": "https://i.ytimg.com/vi/qVHLhEuZ2LA/hq720_custom_2.jpg"
         },
         {
-          "title": "The True Cost of the LZ Compound Flood",
+          "title": "How Much Damage Did the Flood Really Do?",
           "url": "https://www.youtube.com/watch?v=A1g3sm8qHw8",
           "views": 1300000,
-          "thumb": "https://i.ytimg.com/vi/A1g3sm8qHw8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/A1g3sm8qHw8/hq720_custom_3.jpg"
         },
         {
           "title": "LZ Compound Flood - Cleanup Begins",
           "url": "https://www.youtube.com/watch?v=mFtn6FDgp1U",
-          "views": 724000,
-          "thumb": "https://i.ytimg.com/vi/mFtn6FDgp1U/hqdefault.jpg"
+          "views": 726000,
+          "thumb": "https://i.ytimg.com/vi/mFtn6FDgp1U/hq720.jpg"
         }
       ],
-      "last_post": "15h ago",
-      "avatar": "assets/avatars/youtube-adamlz.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-adamlz.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Tj Hunt",
@@ -45032,26 +45063,27 @@
       "views": 814700325,
       "reels": [
         {
-          "title": "I Bought a $7000 GT3RS from China",
+          "title": "I Bought a Porsche MiniCar from China",
           "url": "https://www.youtube.com/watch?v=kL3Cfi9va_k",
-          "views": 3300000,
-          "thumb": "https://i.ytimg.com/vi/kL3Cfi9va_k/hqdefault.jpg"
+          "views": 3400000,
+          "thumb": "https://i.ytimg.com/vi/kL3Cfi9va_k/hq720_custom_3.jpg"
         },
         {
           "title": "Camping in Extreme Cold with My Porsche GT3",
           "url": "https://www.youtube.com/watch?v=SPrkf_P1D-c",
-          "views": 228000,
-          "thumb": "https://i.ytimg.com/vi/SPrkf_P1D-c/hqdefault.jpg"
+          "views": 229000,
+          "thumb": "https://i.ytimg.com/vi/SPrkf_P1D-c/hq720_custom_1.jpg"
         },
         {
           "title": "EVERYBODY KEEPS TRYING TO BUY MY CAR",
           "url": "https://www.youtube.com/watch?v=zI2glr2YjE0",
           "views": 264000,
-          "thumb": "https://i.ytimg.com/vi/zI2glr2YjE0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/zI2glr2YjE0/hq720.jpg"
         }
       ],
-      "last_post": "7d ago",
-      "avatar": "assets/avatars/youtube-tjhunt_.jpg"
+      "last_post": "2026-12-02",
+      "avatar": "assets/avatars/youtube-tjhunt_.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "TheStraightPipes",
@@ -45068,24 +45100,25 @@
         {
           "title": "LAGUNA SECA! 2027 BMW M4 Legacy Edition Review",
           "url": "https://www.youtube.com/watch?v=EwCE3rgkE7w",
-          "views": 2000,
-          "thumb": "https://i.ytimg.com/vi/EwCE3rgkE7w/hqdefault.jpg"
+          "views": 50000,
+          "thumb": "https://i.ytimg.com/vi/EwCE3rgkE7w/hq720.jpg"
         },
         {
-          "title": "BETTER THAN TESLA! 2027 Mercedes-Benz GLC 400 Review",
+          "title": "BETTER THAN BMW! 2027 Mercedes-Benz GLC 400 Review",
           "url": "https://www.youtube.com/watch?v=4M23yfahBy8",
-          "views": 136000,
-          "thumb": "https://i.ytimg.com/vi/4M23yfahBy8/hqdefault.jpg"
+          "views": 139000,
+          "thumb": "https://i.ytimg.com/vi/4M23yfahBy8/hq720.jpg"
         },
         {
           "title": "PEAK 90's! 93 Geo Tracker Review",
           "url": "https://www.youtube.com/watch?v=37WEM_zJL5s",
-          "views": 206000,
-          "thumb": "https://i.ytimg.com/vi/37WEM_zJL5s/hqdefault.jpg"
+          "views": 210000,
+          "thumb": "https://i.ytimg.com/vi/37WEM_zJL5s/hq720.jpg"
         }
       ],
-      "last_post": "1h ago",
-      "avatar": "assets/avatars/youtube-thestraightpipes.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-thestraightpipes.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Seen Through Glass",
@@ -45136,24 +45169,36 @@
         {
           "title": "10 MIN PILATES CORE STRENGTH - advanced, 360° abs, slow & controlled",
           "url": "https://www.youtube.com/watch?v=LtO4gaEUitc",
-          "views": 129000,
-          "thumb": "https://i.ytimg.com/vi/LtO4gaEUitc/hqdefault.jpg"
+          "views": 137000,
+          "thumb": "https://i.ytimg.com/vi/LtO4gaEUitc/hq720_custom_1.jpg"
         },
         {
           "title": "6 MIN MORNING ROUTINE - every day for: Lymph Activation, Longevity, Health & reduce Puffiness",
           "url": "https://www.youtube.com/watch?v=JDbtOtE5wjo",
-          "views": 262000,
-          "thumb": "https://i.ytimg.com/vi/JDbtOtE5wjo/hqdefault.jpg"
+          "views": 263000,
+          "thumb": "https://i.ytimg.com/vi/JDbtOtE5wjo/hq720.jpg"
         },
         {
           "title": "20 MIN SHANGHAI DANCE WORKOUT - all levels - happy, cute, fun, playful",
           "url": "https://www.youtube.com/watch?v=dQqezMeNspA",
-          "views": 288000,
-          "thumb": "https://i.ytimg.com/vi/dQqezMeNspA/hqdefault.jpg"
+          "views": 290000,
+          "thumb": "https://i.ytimg.com/vi/dQqezMeNspA/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-pamelarf1.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-pamelarf1.jpg",
+      "email": "pamela@biancoberlin.com",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@pamela_rf"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@pamela_rf"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "Sam Sulek",
@@ -45168,26 +45213,27 @@
       "views": 386709791,
       "reels": [
         {
-          "title": "The Bulk Rebirth Day 81 - Chest 254.2 lbs ",
+          "title": "The Bulk Rebirth Day 82 - Arms 254.2 lbs",
+          "url": "https://www.youtube.com/watch?v=Z-EtdWqhMiA",
+          "views": 2800,
+          "thumb": "https://i.ytimg.com/vi/Z-EtdWqhMiA/hq720.jpg"
+        },
+        {
+          "title": "The Bulk Rebirth Day 81 - Chest 254.2 lbs",
           "url": "https://www.youtube.com/watch?v=V7n76v2pTQ0",
-          "views": 57000,
-          "thumb": "https://i.ytimg.com/vi/V7n76v2pTQ0/hqdefault.jpg"
+          "views": 84000,
+          "thumb": "https://i.ytimg.com/vi/V7n76v2pTQ0/hq720.jpg"
         },
         {
           "title": "The Bulk Rebirth Day 80 - Arms 253 lbs",
           "url": "https://www.youtube.com/watch?v=MRTJcW8-Rzc",
-          "views": 105000,
-          "thumb": "https://i.ytimg.com/vi/MRTJcW8-Rzc/hqdefault.jpg"
-        },
-        {
-          "title": "Have You Been Training Hard? The Bulk Rebirth Day 79 - Planet Chestnes",
-          "url": "https://www.youtube.com/watch?v=Xa15t-PCzdY",
-          "views": 109000,
-          "thumb": "https://i.ytimg.com/vi/Xa15t-PCzdY/hqdefault.jpg"
+          "views": 111000,
+          "thumb": "https://i.ytimg.com/vi/MRTJcW8-Rzc/hq720.jpg"
         }
       ],
-      "last_post": "15h ago",
-      "avatar": "assets/avatars/youtube-sam_sulek.jpg"
+      "last_post": "2026-12-09",
+      "avatar": "assets/avatars/youtube-sam_sulek.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Mathologer",
@@ -45239,23 +45285,24 @@
           "title": "Niter Ice",
           "url": "https://www.youtube.com/watch?v=xQ5oDp75sNI",
           "views": 1700000,
-          "thumb": "https://i.ytimg.com/vi/xQ5oDp75sNI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/xQ5oDp75sNI/hq720.jpg"
         },
         {
           "title": "Potassium Nitrate From My Own Pee",
           "url": "https://www.youtube.com/watch?v=QKfKeJruynw",
           "views": 737000,
-          "thumb": "https://i.ytimg.com/vi/QKfKeJruynw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/QKfKeJruynw/hq720.jpg"
         },
         {
           "title": "Pressurizing a Chicken Coop to Clean it.",
           "url": "https://www.youtube.com/watch?v=jYspl74j5eM",
           "views": 235000,
-          "thumb": "https://i.ytimg.com/vi/jYspl74j5eM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/jYspl74j5eM/hq720.jpg"
         }
       ],
       "last_post": "2mo ago",
-      "avatar": "assets/avatars/youtube-thecodyreeder.jpg"
+      "avatar": "assets/avatars/youtube-thecodyreeder.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Stock Market Live",
@@ -45303,23 +45350,34 @@
           "title": "SNATCHED BADDIES STARRING HUDA & CARDI B",
           "url": "https://www.youtube.com/watch?v=YMHTU7J1l7U",
           "views": 241000,
-          "thumb": "https://i.ytimg.com/vi/YMHTU7J1l7U/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/YMHTU7J1l7U/hq720.jpg"
         },
         {
           "title": "MEET EASY BAKE PRESSED 🤎",
           "url": "https://www.youtube.com/watch?v=9OwGyPM_yaM",
           "views": 5000000,
-          "thumb": "https://i.ytimg.com/vi/9OwGyPM_yaM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/9OwGyPM_yaM/hq720.jpg"
         },
         {
           "title": "BEHIND THE SCENES: THE DUO GAMES",
           "url": "https://www.youtube.com/watch?v=3rByrO626uc",
           "views": 2900000,
-          "thumb": "https://i.ytimg.com/vi/3rByrO626uc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/3rByrO626uc/hq720.jpg"
         }
       ],
       "last_post": "3mo ago",
-      "avatar": "assets/avatars/youtube-hudabeauty.jpg"
+      "avatar": "assets/avatars/youtube-hudabeauty.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@hudabeauty"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@hudabeauty"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "KathleenLights",
@@ -45337,23 +45395,25 @@
           "title": "FULL FACE CHATTY GRWM - Current go-to foundation routine",
           "url": "https://www.youtube.com/watch?v=cVdqGWEQ-Mo",
           "views": 185000,
-          "thumb": "https://i.ytimg.com/vi/cVdqGWEQ-Mo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/cVdqGWEQ-Mo/hq720.jpg"
         },
         {
           "title": "MY SPRING OBSESSIONS - Books, Makeup, Polish + Perfume",
           "url": "https://www.youtube.com/watch?v=AsRAF9VoQzw",
           "views": 148000,
-          "thumb": "https://i.ytimg.com/vi/AsRAF9VoQzw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/AsRAF9VoQzw/hq720.jpg"
         },
         {
           "title": "Changing the way we launch color in 2026 - Hi! What’s new?",
           "url": "https://www.youtube.com/watch?v=Nkk4Ia8Ve6s",
           "views": 61000,
-          "thumb": "https://i.ytimg.com/vi/Nkk4Ia8Ve6s/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Nkk4Ia8Ve6s/hq720.jpg"
         }
       ],
       "last_post": "8mo ago",
-      "avatar": "assets/avatars/youtube-kathleenlights.jpg"
+      "avatar": "assets/avatars/youtube-kathleenlights.jpg",
+      "email": "kathleenlights22@gmail.com",
+      "updated": "2026-12-09"
     },
     {
       "name": "Desi Perkins",
@@ -45372,23 +45432,24 @@
           "title": "Bride of Frankenstein | DESI PERKINS",
           "url": "https://www.youtube.com/watch?v=Jlfm2_KcHsw",
           "views": 59000,
-          "thumb": "https://i.ytimg.com/vi/Jlfm2_KcHsw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Jlfm2_KcHsw/hq720.jpg"
         },
         {
           "title": "The Real Housewives of Disney: Vlog",
           "url": "https://www.youtube.com/watch?v=wQEp3yLcDKQ",
           "views": 45000,
-          "thumb": "https://i.ytimg.com/vi/wQEp3yLcDKQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/wQEp3yLcDKQ/hq720.jpg"
         },
         {
           "title": "WE ARE SO BACK! GRWM and LUSTRELUX",
           "url": "https://www.youtube.com/watch?v=Nq1d0GdN--Y",
           "views": 247000,
-          "thumb": "https://i.ytimg.com/vi/Nq1d0GdN--Y/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Nq1d0GdN--Y/hq720.jpg"
         }
       ],
       "last_post": "1mo ago",
-      "avatar": "assets/avatars/youtube-desiperkins.jpg"
+      "avatar": "assets/avatars/youtube-desiperkins.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "PatrickStarrr",
@@ -45406,24 +45467,35 @@
         {
           "title": "Meet the NEW Powder Melt Soft Matte Setting Spray! | PatrickStarrr",
           "url": "https://www.youtube.com/watch?v=omTp-rcKsto",
-          "views": 14000,
-          "thumb": "https://i.ytimg.com/vi/omTp-rcKsto/hqdefault.jpg"
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/omTp-rcKsto/hq720.jpg"
         },
         {
           "title": "We Transformed Into Beyoncé & Lady Gaga! ft. Nikita Dragun | PatrickStarrr",
           "url": "https://www.youtube.com/watch?v=MOr2ziMfUio",
           "views": 61000,
-          "thumb": "https://i.ytimg.com/vi/MOr2ziMfUio/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/MOr2ziMfUio/hq720.jpg"
         },
         {
           "title": "Get Ready with Me in Mexico City | PatrickStarrr",
           "url": "https://www.youtube.com/watch?v=_UjchNbAzHg",
           "views": 55000,
-          "thumb": "https://i.ytimg.com/vi/_UjchNbAzHg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/_UjchNbAzHg/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-patrickstarrr.jpg"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-patrickstarrr.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@patrickstarrr"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "@patrickstarrr"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "RawBeautyKristi",
@@ -45476,23 +45548,24 @@
           "title": "Guess The Secret NBA Champion",
           "url": "https://www.youtube.com/watch?v=II77KvpE-aw",
           "views": 2700000,
-          "thumb": "https://i.ytimg.com/vi/II77KvpE-aw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/II77KvpE-aw/hq720_custom_1.jpg"
         },
         {
           "title": "16 Countries Compete 1v1 For $10,000",
           "url": "https://www.youtube.com/watch?v=ni548K8sbLk",
           "views": 3300000,
-          "thumb": "https://i.ytimg.com/vi/ni548K8sbLk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ni548K8sbLk/hq720.jpg"
         },
         {
           "title": "Every Time I Score, The Defender Gets Shorter",
           "url": "https://www.youtube.com/watch?v=TRXY6Mvpa0w",
           "views": 4000000,
-          "thumb": "https://i.ytimg.com/vi/TRXY6Mvpa0w/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/TRXY6Mvpa0w/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-jesser.jpg"
+      "last_post": "2026-12-06",
+      "avatar": "assets/avatars/youtube-jesser.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "House of Highlights",
@@ -45509,23 +45582,25 @@
         {
           "title": "STEPH CURRY IS BACK 🔥 47 PTS & 9 THREES in His Return vs Pelicans",
           "url": "https://www.youtube.com/watch?v=sncGgzyX0Go",
-          "views": 141000,
-          "thumb": "https://i.ytimg.com/vi/sncGgzyX0Go/hqdefault.jpg"
+          "views": 147000,
+          "thumb": "https://i.ytimg.com/vi/sncGgzyX0Go/hq720.jpg"
         },
         {
           "title": "SCOTTIE BARNES Went OFF for 54 POINTS & TIED the RAPTORS RECORD 🔥",
           "url": "https://www.youtube.com/watch?v=zQ10lnFuYrs",
-          "views": 11000,
-          "thumb": "https://i.ytimg.com/vi/zQ10lnFuYrs/hqdefault.jpg"
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/zQ10lnFuYrs/hq720.jpg"
         },
         {
           "title": "Tyrese Haliburton Flips Off the Crowd With His Injured Finger After a LOGO THREE vs Heat 😂",
           "url": "https://www.youtube.com/watch?v=TDbBlc3rMR4",
-          "views": 11000,
-          "thumb": "https://i.ytimg.com/vi/TDbBlc3rMR4/hqdefault.jpg"
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/TDbBlc3rMR4/hq720.jpg"
         }
       ],
-      "last_post": "15h ago"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-houseofhighlights.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "The Score",
@@ -45543,23 +45618,24 @@
           "title": "The Score - Fighting For (Official Lyric Video)",
           "url": "https://www.youtube.com/watch?v=uf1M263w_fQ",
           "views": 622000,
-          "thumb": "https://i.ytimg.com/vi/uf1M263w_fQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/uf1M263w_fQ/hq720.jpg"
         },
         {
           "title": "The Score - Superhuman (Official Visualizer)",
           "url": "https://www.youtube.com/watch?v=xlRKXtIg080",
-          "views": 384000,
-          "thumb": "https://i.ytimg.com/vi/xlRKXtIg080/hqdefault.jpg"
+          "views": 385000,
+          "thumb": "https://i.ytimg.com/vi/xlRKXtIg080/hq720.jpg"
         },
         {
           "title": "The Score - Redemption Song (Official Visualizer)",
           "url": "https://www.youtube.com/watch?v=lCDA0vpVF3k",
           "views": 367000,
-          "thumb": "https://i.ytimg.com/vi/lCDA0vpVF3k/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/lCDA0vpVF3k/hq720.jpg"
         }
       ],
       "last_post": "2y ago",
-      "avatar": "assets/avatars/youtube-thescoremusic.jpg"
+      "avatar": "assets/avatars/youtube-thescoremusic.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Barstool Sports",
@@ -45576,24 +45652,31 @@
         {
           "title": "Dave Portnoy Revokes Rico Bosco’s Raise | VIVA TV",
           "url": "https://www.youtube.com/watch?v=Mhz0NJ_btuI",
-          "views": 222000,
-          "thumb": "https://i.ytimg.com/vi/Mhz0NJ_btuI/hqdefault.jpg"
+          "views": 227000,
+          "thumb": "https://i.ytimg.com/vi/Mhz0NJ_btuI/hq720.jpg"
         },
         {
           "title": "Previewing The LAST Conference Championship Weekend EVER - Barstool College Football Show Week 14",
           "url": "https://www.youtube.com/watch?v=ucnTI9SzW-4",
           "views": 62000,
-          "thumb": "https://i.ytimg.com/vi/ucnTI9SzW-4/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ucnTI9SzW-4/hq720.jpg"
         },
         {
           "title": "We Made The Elf Breakfast Spaghetti | Lowering The Bar Black Friday Special",
           "url": "https://www.youtube.com/watch?v=EzbKc8PgG-I",
           "views": 59000,
-          "thumb": "https://i.ytimg.com/vi/EzbKc8PgG-I/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/EzbKc8PgG-I/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-barstoolsportstv.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-barstoolsportstv.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@barstoolsports"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "name": "KOT4Q",
@@ -45609,24 +45692,25 @@
         {
           "title": "I Traded Everyone On The Nuggets Except Nikola Jokic",
           "url": "https://www.youtube.com/watch?v=DyCBxln_x7s",
-          "views": 122000,
-          "thumb": "https://i.ytimg.com/vi/DyCBxln_x7s/hqdefault.jpg"
+          "views": 135000,
+          "thumb": "https://i.ytimg.com/vi/DyCBxln_x7s/hq720.jpg"
         },
         {
           "title": "I Rebuilt The Charlotte Hornets in NBA 2K27",
           "url": "https://www.youtube.com/watch?v=G7v57IcmHiI",
           "views": 183000,
-          "thumb": "https://i.ytimg.com/vi/G7v57IcmHiI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/G7v57IcmHiI/hq720.jpg"
         },
         {
-          "title": "I Tried To Win MVP With The 60th Pick In The Draft ",
+          "title": "I Tried To Win MVP With The 60th Pick In The Draft",
           "url": "https://www.youtube.com/watch?v=pduwci_IL5Q",
-          "views": 376000,
-          "thumb": "https://i.ytimg.com/vi/pduwci_IL5Q/hqdefault.jpg"
+          "views": 377000,
+          "thumb": "https://i.ytimg.com/vi/pduwci_IL5Q/hq720.jpg"
         }
       ],
-      "last_post": "21h ago",
-      "avatar": "assets/avatars/youtube-kot4q.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-kot4q.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Stephen Colbert",
@@ -45680,7 +45764,8 @@
           "thumb": "assets/reelthumbs/x-porsche-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-porsche.jpg"
+      "avatar": "assets/avatars/x-porsche.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Ferrari",
@@ -45712,7 +45797,8 @@
           "thumb": "assets/reelthumbs/x-ferrari-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-ferrari.jpg"
+      "avatar": "assets/avatars/x-ferrari.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Lamborghini",
@@ -45745,7 +45831,8 @@
           "thumb": "assets/reelthumbs/x-lamborghini-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-lamborghini.jpg"
+      "avatar": "assets/avatars/x-lamborghini.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Rivian",
@@ -45929,7 +46016,8 @@
           "views": 906329
         }
       ],
-      "avatar": "assets/avatars/x-npr.jpg"
+      "avatar": "assets/avatars/x-npr.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Wolf Blitzer",
@@ -45960,7 +46048,8 @@
           "views": 66923
         }
       ],
-      "avatar": "assets/avatars/x-wolfblitzer.jpg"
+      "avatar": "assets/avatars/x-wolfblitzer.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Rachel Maddow",
@@ -45992,7 +46081,8 @@
           "views": 197625
         }
       ],
-      "avatar": "assets/avatars/x-maddow.jpg"
+      "avatar": "assets/avatars/x-maddow.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Chris Hayes",
@@ -46019,7 +46109,8 @@
           "url": "https://x.com/chrislhayes/status/2128234318640140294"
         }
       ],
-      "avatar": "assets/avatars/x-chrislhayes.jpg"
+      "avatar": "assets/avatars/x-chrislhayes.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "David Frum",
@@ -46077,7 +46168,8 @@
           "thumb": "assets/reelthumbs/x-davidaxelrod-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-davidaxelrod.jpg"
+      "avatar": "assets/avatars/x-davidaxelrod.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Jonathan Chait",
@@ -46166,7 +46258,8 @@
           "thumb": "assets/reelthumbs/x-rbreich-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-rbreich.jpg"
+      "avatar": "assets/avatars/x-rbreich.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Chuck Palahniuk",
@@ -46341,7 +46434,8 @@
           "thumb": "assets/reelthumbs/x-tonyrobbins-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-tonyrobbins.jpg"
+      "avatar": "assets/avatars/x-tonyrobbins.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Brian Chesky",
@@ -46370,7 +46464,8 @@
           "views": 218774
         }
       ],
-      "avatar": "assets/avatars/x-bchesky.jpg"
+      "avatar": "assets/avatars/x-bchesky.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Reid Hoffman",
@@ -46483,7 +46578,8 @@
           "url": "https://x.com/levie/status/2129092696388354389"
         }
       ],
-      "avatar": "assets/avatars/x-levie.jpg"
+      "avatar": "assets/avatars/x-levie.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Casey Neistat",
@@ -46513,7 +46609,8 @@
           "thumb": "assets/reelthumbs/x-casey-3.jpg"
         }
       ],
-      "avatar": "assets/avatars/x-casey.jpg"
+      "avatar": "assets/avatars/x-casey.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Lobanjicaa",
@@ -47320,7 +47417,8 @@
       "followers": 1419295,
       "status": "unverified",
       "niche": "Comedy",
-      "avatar": "assets/avatars/threads-tiffanyhaddish.jpg"
+      "avatar": "assets/avatars/threads-tiffanyhaddish.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Hannibal Buress",
@@ -47410,7 +47508,8 @@
       "followers": 1663509,
       "status": "unverified",
       "niche": "Comedy",
-      "avatar": "assets/avatars/threads-sethrogen.jpg"
+      "avatar": "assets/avatars/threads-sethrogen.jpg",
+      "updated": "2026-12-09"
     },
     {
       "name": "Jorma Taccone",

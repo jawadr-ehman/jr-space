@@ -163,7 +163,30 @@
       "location": "United States",
       "name": "Ben",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-benmallah.jpg",
+      "reels": [
+        {
+          "title": "When eviction goes wrong",
+          "url": "https://www.youtube.com/watch?v=pUCXTz2VWoA",
+          "views": 150000,
+          "thumb": "https://i.ytimg.com/vi/pUCXTz2VWoA/hq720.jpg"
+        },
+        {
+          "title": "How 1 CIA agent stole $194M",
+          "url": "https://www.youtube.com/watch?v=O9L8o43K6Vg",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/O9L8o43K6Vg/hq720.jpg"
+        },
+        {
+          "title": "Teaching my wife real estate investing",
+          "url": "https://www.youtube.com/watch?v=FR_YoMBj9WY",
+          "views": 289000,
+          "thumb": "https://i.ytimg.com/vi/FR_YoMBj9WY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-09"
     },
     {
       "email": "jack.motley@adoorrealestate.com",
@@ -2730,7 +2753,30 @@
       "location": "United States",
       "name": "Craig Percoco",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-craig_percoco.jpg",
+      "reels": [
+        {
+          "title": "I Locked Myself In My Room Until I Made A $60k/Month Trading Strategy",
+          "url": "https://www.youtube.com/watch?v=VSipymqL2HA",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/VSipymqL2HA/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I Finally Reveal My Most EFFECTIVE Day Trading Strategy",
+          "url": "https://www.youtube.com/watch?v=WZ2DSpOSXgQ",
+          "views": 114000,
+          "thumb": "https://i.ytimg.com/vi/WZ2DSpOSXgQ/hq720.jpg"
+        },
+        {
+          "title": "LIVE TRADING CRYPTO - How I Make $10,423 Risking $2k (My 10x Strategy)",
+          "url": "https://www.youtube.com/watch?v=ofp1ntgx8kk",
+          "views": 163000,
+          "thumb": "https://i.ytimg.com/vi/ofp1ntgx8kk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-09"
     },
     {
       "email": "inquiries@wgmilabs.com",
@@ -2870,7 +2916,30 @@
       "location": "United States",
       "name": "NASS",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-nasscrypto.jpg",
+      "reels": [
+        {
+          "title": "I Used AI to Find a Product and Talk to Suppliers (SourcingAI 3.0)",
+          "url": "https://www.youtube.com/watch?v=f_EBiKIkC2o",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/f_EBiKIkC2o/hq720.jpg"
+        },
+        {
+          "title": "What Happens to Bitcoin Next?",
+          "url": "https://www.youtube.com/watch?v=jntzTqmdqcQ",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/jntzTqmdqcQ/hq720.jpg"
+        },
+        {
+          "title": "I Built a Dropshipping Store by Chatting With an AI Agent",
+          "url": "https://www.youtube.com/watch?v=e4h2o6YxugU",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/e4h2o6YxugU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-18",
+      "updated": "2026-12-09"
     },
     {
       "email": "cryplash@gmail.com",
@@ -15589,7 +15658,30 @@
       "name": "Kevin",
       "niche": "stock market",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-kevinoleary.jpg",
+      "reels": [
+        {
+          "title": "Markets Go Up. Markets Go Down.",
+          "url": "https://www.youtube.com/watch?v=Ik4PaQeHS0I",
+          "views": 3300,
+          "thumb": "https://i.ytimg.com/vi/Ik4PaQeHS0I/hqdefault.jpg"
+        },
+        {
+          "title": "Own a Piece of History",
+          "url": "https://www.youtube.com/watch?v=LgWX-G2GjZs",
+          "views": 4300,
+          "thumb": "https://i.ytimg.com/vi/LgWX-G2GjZs/hq720.jpg"
+        },
+        {
+          "title": "Nvidia hearings behind closed doors",
+          "url": "https://www.youtube.com/watch?v=C_EAvOndOWs",
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/C_EAvOndOWs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "ryanscribner@creatorsagency.co",
@@ -16390,7 +16482,36 @@
       "name": "Karlton",
       "niche": "Wealth Management",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-karltondennis.jpg",
+      "reels": [
+        {
+          "title": "5 Tax Strategies Your CPA Missed",
+          "url": "https://www.youtube.com/watch?v=XNVDGkXIEUs",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/XNVDGkXIEUs/hq720.jpg"
+        },
+        {
+          "title": "Rolls-Royces, Caviar, and Million-Dollar Meetings: An 8-Figure CEO in Miami",
+          "url": "https://www.youtube.com/watch?v=zY-3EdaD4NI",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/zY-3EdaD4NI/hq720.jpg"
+        },
+        {
+          "title": "Teaching 300+ Doctors How to Pay $0 in Taxes LIVE in Nashville",
+          "url": "https://www.youtube.com/watch?v=WuI7Tr3zKQc",
+          "views": 5600,
+          "thumb": "https://i.ytimg.com/vi/WuI7Tr3zKQc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-25",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@karltondennis"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "email": "kahantazadaq7@gmail.com",
@@ -18910,7 +19031,30 @@
       "name": "Robert",
       "niche": "Skincare Product",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-robertwelsh.jpg",
+      "reels": [
+        {
+          "title": "TESTING THE MOST OVERHYPED MAKEUP OF 2026!! Are they worth the hype??",
+          "url": "https://www.youtube.com/watch?v=abrOLk5LZO0",
+          "views": 8900,
+          "thumb": "https://i.ytimg.com/vi/abrOLk5LZO0/hq720.jpg"
+        },
+        {
+          "title": "STOP taking bad makeup advice.... 👀",
+          "url": "https://www.youtube.com/watch?v=LYiF189g3Ao",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/LYiF189g3Ao/hq720.jpg"
+        },
+        {
+          "title": "Skindinavia is being messy AGAIN!!! | Freak out over Maybelline setting spray",
+          "url": "https://www.youtube.com/watch?v=ozLiIVGQ2yY",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/ozLiIVGQ2yY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-09"
     },
     {
       "email": "dionna@hickoxmediagroup.com",
@@ -21280,7 +21424,9 @@
       "name": "Nomad",
       "niche": "Hong Kong",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-nomadcapitalist.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "investwithsven@gmail.com",
@@ -32223,7 +32369,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "AI",
-      "updated": "2026-11-28"
+      "updated": "2026-12-09",
+      "avatar": "assets/avatars/youtube-santrelmedia.jpg",
+      "reels": [
+        {
+          "title": "Google Ads Tutorial 2027 (Step by Step) How To Use Google Ads",
+          "url": "https://www.youtube.com/watch?v=Z9EpCT_VfMg",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/Z9EpCT_VfMg/hq720_custom_3.jpg"
+        },
+        {
+          "title": "WordPress Tutorial for Beginners (Step-by-Step) 2026",
+          "url": "https://www.youtube.com/watch?v=FZdmqrE2tOY",
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/FZdmqrE2tOY/hq720.jpg"
+        },
+        {
+          "title": "Higgsfield AI Tutorial for Beginners 2026 (Complete Guide)",
+          "url": "https://www.youtube.com/watch?v=JUMw14sB9XA",
+          "views": 3700,
+          "thumb": "https://i.ytimg.com/vi/JUMw14sB9XA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07"
     },
     {
       "email": "hanifshan@gmail.com",
@@ -33606,7 +33774,9 @@
       "location": "Brazil",
       "name": "Felipe",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-felipericardo1.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "nazirlouis38@gmail.com",
@@ -36910,7 +37080,30 @@
       "name": "Mike",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mikedeeofficial.jpg",
+      "reels": [
+        {
+          "title": "The AI Notetaker I Actually Use: Wispr Flow vs Granola (my pick)",
+          "url": "https://www.youtube.com/watch?v=45GP7was0Vw",
+          "views": 3800,
+          "thumb": "https://i.ytimg.com/vi/45GP7was0Vw/hq720.jpg"
+        },
+        {
+          "title": "How I Grew a 3-Person Business to 7 Figures With Viktor, My AI Employee",
+          "url": "https://www.youtube.com/watch?v=0AlhpfeiPv8",
+          "views": 1300,
+          "thumb": "https://i.ytimg.com/vi/0AlhpfeiPv8/hq720.jpg"
+        },
+        {
+          "title": "How to Automate Video Creation with Claude Code (5 easy steps)",
+          "url": "https://www.youtube.com/watch?v=dVH9wY2alyQ",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/dVH9wY2alyQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-11",
+      "updated": "2026-12-09"
     },
     {
       "email": "team@automatedmarkter.net",
@@ -39365,7 +39558,30 @@
       "name": "Carlos",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-carlosdevis.jpg",
+      "reels": [
+        {
+          "title": "Works in a Warehouse and Now Generates $1,000 in Rent | EPISODE 583",
+          "url": "https://www.youtube.com/watch?v=WC67w93YzVU",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/WC67w93YzVU/hq720.jpg"
+        },
+        {
+          "title": "From Engineers to Investors: How They Bought 4 Apartments | EPISODE 582",
+          "url": "https://www.youtube.com/watch?v=EzV0qpgKb7Q",
+          "views": 6000,
+          "thumb": "https://i.ytimg.com/vi/EzV0qpgKb7Q/hq720.jpg"
+        },
+        {
+          "title": "Could You Support Your Family Without Working?",
+          "url": "https://www.youtube.com/watch?v=ockifuwXyGs",
+          "views": 5000,
+          "thumb": "https://i.ytimg.com/vi/ockifuwXyGs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "brian@upmethod.co",
@@ -40190,7 +40406,30 @@
       "name": "Jamie",
       "niche": "online marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-teacherstech.jpg",
+      "reels": [
+        {
+          "title": "New AI Video Model Happy Wan (The Test Seedance 2.5 Can't Run)",
+          "url": "https://www.youtube.com/watch?v=GU2fVpoCTKQ",
+          "views": 7400,
+          "thumb": "https://i.ytimg.com/vi/GU2fVpoCTKQ/hq720.jpg"
+        },
+        {
+          "title": "Best AI Presentation Makers: Turning a PDF into Slides",
+          "url": "https://www.youtube.com/watch?v=5ZnBLrxJ45k",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/5ZnBLrxJ45k/hq720.jpg"
+        },
+        {
+          "title": "How to Use Google Antigravity Step by Step (It Builds More Than Apps)",
+          "url": "https://www.youtube.com/watch?v=stp5ht7GHac",
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/stp5ht7GHac/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "mak@creativeastro.com",
@@ -45186,7 +45425,30 @@
       "name": "Justin",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-justinhanecom.jpg",
+      "reels": [
+        {
+          "title": "how to iterate on winning native & video ads dropshipping",
+          "url": "https://www.youtube.com/watch?v=Zc8VVBr9ghw",
+          "views": 4700,
+          "thumb": "https://i.ytimg.com/vi/Zc8VVBr9ghw/hq720.jpg"
+        },
+        {
+          "title": "how to copy winning video ads using claude (only 3 prompts)",
+          "url": "https://www.youtube.com/watch?v=th27kA0Qe_8",
+          "views": 6500,
+          "thumb": "https://i.ytimg.com/vi/th27kA0Qe_8/hq720.jpg"
+        },
+        {
+          "title": "$100k/day dropshipping with AI ads (Guest call ft. Yuanda W.)",
+          "url": "https://www.youtube.com/watch?v=kSnmFPXeZMo",
+          "views": 4700,
+          "thumb": "https://i.ytimg.com/vi/kSnmFPXeZMo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-26",
+      "updated": "2026-12-09"
     },
     {
       "email": "niklas@espmedia.de",
@@ -45879,7 +46141,30 @@
       "name": "Saj",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-howfinity.jpg",
+      "reels": [
+        {
+          "title": "How To Use Slack For Beginners 2026",
+          "url": "https://www.youtube.com/watch?v=oQAoHz_n93c",
+          "views": 2300,
+          "thumb": "https://i.ytimg.com/vi/oQAoHz_n93c/hq720.jpg"
+        },
+        {
+          "title": "Google Business Profile Tutorial 2026",
+          "url": "https://www.youtube.com/watch?v=d5eR5X2_jTU",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/d5eR5X2_jTU/hq720.jpg"
+        },
+        {
+          "title": "How To Use Dropbox 2026",
+          "url": "https://www.youtube.com/watch?v=0RhvwDXreAw",
+          "views": 1500,
+          "thumb": "https://i.ytimg.com/vi/0RhvwDXreAw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-09"
     },
     {
       "email": "hello@corporatesynergysolutions.com",
@@ -50630,7 +50915,30 @@
       "location": "United States",
       "name": "Michael",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-onerentalatatime.jpg",
+      "reels": [
+        {
+          "title": "How Bad Were The Housing Numbers in November?",
+          "url": "https://www.youtube.com/watch?v=VORvFbHOMUQ",
+          "views": 3,
+          "thumb": "https://i.ytimg.com/vi/VORvFbHOMUQ/hq720.jpg"
+        },
+        {
+          "title": "Are You Ready for the Fed? Real Estate Insights with Michael Zuber",
+          "url": "https://www.youtube.com/watch?v=wDraXrMP6mQ",
+          "views": 578,
+          "thumb": "https://i.ytimg.com/vi/wDraXrMP6mQ/hq720.jpg"
+        },
+        {
+          "title": "Why Your Friends Are Keeping You POOR (The Right Room Secret)",
+          "url": "https://www.youtube.com/watch?v=UGjYFTNsZyk",
+          "views": 413,
+          "thumb": "https://i.ytimg.com/vi/UGjYFTNsZyk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-09"
     },
     {
       "email": "kapelaa22@wp.pl",
@@ -53324,7 +53632,30 @@
       "location": "United States",
       "name": "Zwe",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-zwebackhd.jpg",
+      "reels": [
+        {
+          "title": "This 40K Barclaysman Rosicky SBC Changed EVERYTHING!!",
+          "url": "https://www.youtube.com/watch?v=tNxufPzRJp0",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/tNxufPzRJp0/hq720.jpg"
+        },
+        {
+          "title": "I Turned Into Lucia and went CRAZY in Chapter 2!! GTA 6",
+          "url": "https://www.youtube.com/watch?v=PP-bq6hMsiY",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/PP-bq6hMsiY/hq720.jpg"
+        },
+        {
+          "title": "I Sent 750 Tokens for Barclaysman Kermioglu and OMG!!",
+          "url": "https://www.youtube.com/watch?v=FkGanMOje_o",
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/FkGanMOje_o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "contact.ajslife@gmail.com",
@@ -56341,7 +56672,30 @@
       "location": "United States",
       "name": "John",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hooverinstitution.jpg",
+      "reels": [
+        {
+          "title": "The Iron Fist Is Made of Glass: Why Authoritarian Regimes Are Weaker Than They Look",
+          "url": "https://www.youtube.com/watch?v=mTy7_W9Ln1k",
+          "views": 2800,
+          "thumb": "https://i.ytimg.com/vi/mTy7_W9Ln1k/hq720.jpg"
+        },
+        {
+          "title": "The Future of Meat with Bruce Friedrich",
+          "url": "https://www.youtube.com/watch?v=BBa20jP9EE8",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/BBa20jP9EE8/hq720.jpg"
+        },
+        {
+          "title": "Rural Institutions and Community Health | Symposium On Domestic Rural Life & Institutions | 3/3",
+          "url": "https://www.youtube.com/watch?v=-7kH2Tp9Qds",
+          "views": 4000,
+          "thumb": "https://i.ytimg.com/vi/-7kH2Tp9Qds/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "micaelomota@gmail.com",
@@ -56732,7 +57086,30 @@
       "location": "United States",
       "name": "Marcello",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-marcelloascani.jpg",
+      "reels": [
+        {
+          "title": "A 29 anni ha creato un operatore telefonico da 1,25 MILIARDI 📱 Iliad",
+          "url": "https://www.youtube.com/watch?v=WmukMZp2Ua8",
+          "views": 257000,
+          "thumb": "https://i.ytimg.com/vi/WmukMZp2Ua8/hq720.jpg"
+        },
+        {
+          "title": "L’azienda di occhiali da 1Miliardo dietro Carrera, Polaroid e David Beckham 😎 Safilo",
+          "url": "https://www.youtube.com/watch?v=8VVX65APZx0",
+          "views": 73000,
+          "thumb": "https://i.ytimg.com/vi/8VVX65APZx0/hq720.jpg"
+        },
+        {
+          "title": "I Ran the NEW YORK MARATHON (Again)",
+          "url": "https://www.youtube.com/watch?v=Wxde7wEsXy8",
+          "views": 156000,
+          "thumb": "https://i.ytimg.com/vi/Wxde7wEsXy8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-09"
     },
     {
       "email": "kv@illyrianoptions.com",
@@ -57083,7 +57460,29 @@
       "location": "Australia",
       "name": "James",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-accountingstuff.jpg",
+      "reels": [
+        {
+          "title": "Cash Flow Statement Quiz: 20 Questions for Beginners",
+          "url": "https://www.youtube.com/watch?v=GY6ydsTZ3AI",
+          "thumb": "https://i.ytimg.com/vi/GY6ydsTZ3AI/hq720.jpg"
+        },
+        {
+          "title": "QuickBooks Online & Workforce Plans and Pricing (2027)",
+          "url": "https://www.youtube.com/watch?v=vR_TFMflEDY",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/vR_TFMflEDY/hq720.jpg"
+        },
+        {
+          "title": "CASH FLOW STATEMENT: Explained in (Almost) 2 Minutes!",
+          "url": "https://www.youtube.com/watch?v=x-BcBI5nBQM",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/x-BcBI5nBQM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-09"
     },
     {
       "email": "media@siteinspections.com.au",
@@ -62597,7 +62996,30 @@
       "location": "United States",
       "name": "Stanley",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-dirtmonkey.jpg",
+      "reels": [
+        {
+          "title": "Building a Building Pad - Start to Finish",
+          "url": "https://www.youtube.com/watch?v=JkQJeaMeWjA",
+          "views": 8600,
+          "thumb": "https://i.ytimg.com/vi/JkQJeaMeWjA/hq720.jpg"
+        },
+        {
+          "title": "I Flew to Italy To See A Machine That Eats Mountains",
+          "url": "https://www.youtube.com/watch?v=9VpTVzcQdLs",
+          "views": 77000,
+          "thumb": "https://i.ytimg.com/vi/9VpTVzcQdLs/hq720.jpg"
+        },
+        {
+          "title": "I've Never Seen a Trailer Like This... or a Price Like That.",
+          "url": "https://www.youtube.com/watch?v=4KKHwVjIPq4",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/4KKHwVjIPq4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "robert@investorlift.com",
@@ -68581,7 +69003,30 @@
       "location": "United States",
       "name": "Jacob",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-jacobaclifford.jpg",
+      "reels": [
+        {
+          "title": "Ethics and Financial Reporting | AP Business with Personal Finance 3.9",
+          "url": "https://www.youtube.com/watch?v=n-S-PE43qb8",
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/n-S-PE43qb8/hq720.jpg"
+        },
+        {
+          "title": "Cash Flow Statements | AP Business with Personal Finance 3.8",
+          "url": "https://www.youtube.com/watch?v=fmCNH3Oh23s",
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/fmCNH3Oh23s/hq720.jpg"
+        },
+        {
+          "title": "Is High School Economics Dying?",
+          "url": "https://www.youtube.com/watch?v=MdgTlciiD8Y",
+          "views": 9500,
+          "thumb": "https://i.ytimg.com/vi/MdgTlciiD8Y/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-09"
     },
     {
       "email": "podcast@thegrowth-lab.com",
@@ -72746,7 +73191,30 @@
       "name": "Pan",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-pantheorganizer.jpg",
+      "reels": [
+        {
+          "title": "The ULTIMATE Car Detailing Tools & Microfiber Guide! | CLEAN By Pan",
+          "url": "https://www.youtube.com/watch?v=Xz4O3nh-J_c",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/Xz4O3nh-J_c/hq720.jpg"
+        },
+        {
+          "title": "Alkaline Car Shampoo Explained! Why & When To Use It | CLEAN Academy",
+          "url": "https://www.youtube.com/watch?v=JMLkWeEizx4",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/JMLkWeEizx4/hq720.jpg"
+        },
+        {
+          "title": "Life Update: A Lot Has Happened Lately",
+          "url": "https://www.youtube.com/watch?v=4zfOTUuqoZI",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/4zfOTUuqoZI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-09"
     },
     {
       "email": "kmartpoker@gmail.com",
@@ -75668,7 +76136,30 @@
       "name": "Matthew",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-insidetruecrime.jpg",
+      "reels": [
+        {
+          "title": "AOL Scammer Finds Unlimited Money Glitch!",
+          "url": "https://www.youtube.com/watch?v=FN-bq4_qt50",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/FN-bq4_qt50/hq720.jpg"
+        },
+        {
+          "title": "Luxury Car Thief Sentenced to Death Row",
+          "url": "https://www.youtube.com/watch?v=9gDsX8PchVs",
+          "views": 66000,
+          "thumb": "https://i.ytimg.com/vi/9gDsX8PchVs/hq720.jpg"
+        },
+        {
+          "title": "New York's Best Bank Robbing Duo | Victor Shear & Mad Duck",
+          "url": "https://www.youtube.com/watch?v=wWwWHPhX1NI",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/wWwWHPhX1NI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "email": "landon@pest-launch.com",
@@ -78899,7 +79390,29 @@
       "status": "unverified",
       "location": "United States",
       "niche": "AI",
-      "updated": "2026-11-29"
+      "updated": "2026-12-09",
+      "avatar": "assets/avatars/youtube-aifinder11.jpg",
+      "reels": [
+        {
+          "title": "Create a Cinematic Product Ad with PixVerse V6 Multi-Shot AI | One Prompt, Multiple Scenes!",
+          "url": "https://www.youtube.com/watch?v=pbGi59fmJk0",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/pbGi59fmJk0/hq720.jpg"
+        },
+        {
+          "title": "Create Consistent AI Brand Ads, Social Posts & Posters | Magnific One Tutorial",
+          "url": "https://www.youtube.com/watch?v=ihBfGag9eVE",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/ihBfGag9eVE/hq720.jpg"
+        },
+        {
+          "title": "PhotoRoom AI Video Ad Maker: Turn Product Photos into Professional Video Ads in Minutes!",
+          "url": "https://www.youtube.com/watch?v=fi9esj75leM",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/fi9esj75leM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29"
     },
     {
       "email": "lucas.soaresyy@gmail.com",
@@ -79001,7 +79514,29 @@
       "status": "unverified",
       "location": "United States",
       "niche": "AI",
-      "updated": "2026-12-05"
+      "updated": "2026-12-09",
+      "avatar": "assets/avatars/youtube-bltv_photoshop.jpg",
+      "reels": [
+        {
+          "title": "Pollo Cinema vs Pollo MCP: I Made Two Christmas Movie Trailers",
+          "url": "https://www.youtube.com/watch?v=XS86Xv00_hM",
+          "views": 8500,
+          "thumb": "https://i.ytimg.com/vi/XS86Xv00_hM/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Will Photoshop Still Matter in 5 Years? I Made Two AIs Debate It",
+          "url": "https://www.youtube.com/watch?v=zpEqkdhauw8",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/zpEqkdhauw8/hq720.jpg"
+        },
+        {
+          "title": "My New Apple M5 Ultra Got Crushed in These AI Tests | Olares One",
+          "url": "https://www.youtube.com/watch?v=RpW8cxFSa-o",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/RpW8cxFSa-o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08"
     },
     {
       "email": "mytech.coo@gmail.com",
