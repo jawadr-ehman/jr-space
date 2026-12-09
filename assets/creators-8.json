@@ -92662,7 +92662,7 @@
       "bio": "",
       "email": "",
       "location": "Dallas, Texas, United States",
-      "avatar": "",
+      "avatar": "assets/avatars/threads-leanadeebb.jpg",
       "niche": "fitness",
       "status": "unverified",
       "er": "",
@@ -92671,7 +92671,7 @@
       "likes": "",
       "sponsored": null,
       "reels": [],
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "fail_reason": "",
       "last_post": "",
       "muslim_evidence": ""
@@ -98524,7 +98524,7 @@
       "bio": "🌱 Improve your prostate, sexual, and overall health with practical yoga in English — designed especially for busy and inflexible men suffering from prostate and urinary bladder issues.\n✅ Join thousands worldwide who've improved vitality & wellness: My prostate revival course ➡ https://yogawithamit.com/prostate-course/\nHi, I'm Amit Namdev – an E-RYT 500 yoga teacher since 2004, EFT & NLP therapist, and Ambassador @FitIndia, based in Vietnam.\nOn this channel, you'll find practical routines for:\n• Prostate and men's health\n• Sexual vitality & confidence\n• Stress relief and relaxation after work\n• Breathing techniques (Pranayama) for energy & focus\n• Gentle yoga for beginners and seniors\n• EFT therapy sessions\n• All from home or office.\n🤙 Subscribe & hit the bell so you never miss a video!\n📌 I'm also available for workshops or group sessions worldwide – feel free to contact me! WhatsApp: https://www.whatsapp.com/channel/0029VaDHSRk1noz6pKF5kU41\nBe well! — Amit",
       "email": "",
       "location": "Vietnam",
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-yogawithamit.jpg",
       "niche": "yoga",
       "status": "unverified",
       "er": "",
@@ -98532,10 +98532,29 @@
       "hashtags": [],
       "likes": "",
       "sponsored": false,
-      "reels": [],
-      "updated": "2026-11-23",
+      "reels": [
+        {
+          "title": "Relieve Knee Pain Fast: 7 Simple Exercises You Can Do at Home",
+          "url": "https://www.youtube.com/watch?v=64P5lhS6eY8",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/64P5lhS6eY8/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Sitting All Day? 10-Minute Routine to Fix Your Spine & Posture",
+          "url": "https://www.youtube.com/watch?v=tuzxtF7KYL8",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/tuzxtF7KYL8/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Fix Tight Hamstrings & Knee Pain FOR GOOD! (20-Min Routine)",
+          "url": "https://www.youtube.com/watch?v=kNEDRMweSO0",
+          "views": 2000,
+          "thumb": "https://i.ytimg.com/vi/kNEDRMweSO0/hq720_custom_3.jpg"
+        }
+      ],
+      "updated": "2026-12-09",
       "fail_reason": "",
-      "last_post": "",
+      "last_post": "2026-12-06",
       "muslim_evidence": ""
     },
     {
@@ -100265,11 +100284,36 @@
       ],
       "likes": "",
       "sponsored": true,
-      "reels": [],
-      "updated": "2026-11-24",
+      "reels": [
+        {
+          "title": "FIRST HALF MARATHON as a mom of 2 | postpartum return to running, what's next",
+          "url": "https://www.youtube.com/watch?v=8Q5ft_j7l5A",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/8Q5ft_j7l5A/hq720.jpg"
+        },
+        {
+          "title": "MEALS WE EAT EVERY WEEK! meal rotation as a mom of 2 (kid-friendly recipes)",
+          "url": "https://www.youtube.com/watch?v=8FPg7w5HLCM",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/8FPg7w5HLCM/hq720.jpg"
+        },
+        {
+          "title": "TRAINING FOR PREGNANCY | How I Prepared As A Second Time Mom",
+          "url": "https://www.youtube.com/watch?v=ceDrt3EdyQw",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/ceDrt3EdyQw/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-09",
       "fail_reason": "",
       "last_post": "",
-      "muslim_evidence": ""
+      "muslim_evidence": "",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@abby"
+        }
+      ]
     },
     {
       "handle": "@Downshiftology",

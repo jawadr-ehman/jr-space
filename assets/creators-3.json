@@ -1942,7 +1942,14 @@
       "link": "https://www.instagram.com/sorelleamore/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@SorelleAmore"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,

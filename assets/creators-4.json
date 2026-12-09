@@ -4317,7 +4317,14 @@
       "link": "https://www.instagram.com/hypebeast/",
       "name": "Jean-Paul Xavier",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Hypebeast"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,
@@ -12445,7 +12452,14 @@
       "link": "https://www.instagram.com/extra.emily",
       "name": "emily 😀",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@extraemily"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,
@@ -19358,7 +19372,14 @@
       "link": "https://www.instagram.com/jacksdiningroom/",
       "name": "Jack’s Dining Room",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@jacksdiningroom"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 0,

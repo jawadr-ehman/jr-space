@@ -39453,7 +39453,14 @@
       "link": "https://www.instagram.com/abby/",
       "name": "Abby",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@AbbyPollock"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 11800,

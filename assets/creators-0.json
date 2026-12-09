@@ -2313,7 +2313,7 @@
     {
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 163034166,
+      "followers": 163032871,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2326,7 +2326,7 @@
         "#handsdown",
         "#doordashpartner"
       ],
-      "likes": 2704906711,
+      "likes": 2704925548,
       "link": "https://www.tiktok.com/@khaby.lame",
       "location": "Milan, Milan, Italy",
       "name": "Khabane Lame",
@@ -2340,12 +2340,12 @@
     {
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160663499,
+      "followers": 160666775,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
       ],
-      "likes": 12409703931,
+      "likes": 12409777384,
       "link": "https://www.tiktok.com/@charlidamelio",
       "location": "Los Angeles, California, United States",
       "name": "charli d'amelio",
@@ -2359,9 +2359,9 @@
     {
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
       "bio": "Checkout My New Book! 👇",
-      "followers": 149646136,
+      "followers": 149655886,
       "handle": "@mrbeast",
-      "likes": 1593525228,
+      "likes": 1593599827,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -5778,7 +5778,14 @@
       "name": "Amazon",
       "niche": "e-commerce",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Amazon"
+        }
+      ],
+      "updated": "2026-12-09"
     },
     {
       "followers": 1500000,
@@ -7111,7 +7118,7 @@
       "hashtags": [
         "#Prahaar"
       ],
-      "last_post": "2026-12-08",
+      "last_post": "2026-12-09",
       "link": "https://www.youtube.com/@tseries",
       "location": "India",
       "name": "T-Series",
@@ -7119,22 +7126,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "TU MAIN HUM (Official Video): AKHIL SACHDEVA | T-SERIES",
+          "url": "https://www.youtube.com/watch?v=hUU1yRPm8tw",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/hUU1yRPm8tw/hq720.jpg"
+        },
+        {
           "title": "NAZM (Full Audio): Aniket Shukla | Shreya Basu | New Hindi Song | T-Series",
           "url": "https://www.youtube.com/watch?v=1ZADpzWw_lc",
-          "views": 52000,
+          "views": 59000,
           "thumb": "https://i.ytimg.com/vi/1ZADpzWw_lc/hq720.jpg"
         },
         {
           "title": "AOT: Swarth Hai Ya (Full Video): Dulquer Salmaan | Satvika | GV Prakash | Pavan Sadineni",
           "url": "https://www.youtube.com/watch?v=neBxb-Kc2yM",
-          "views": 61000,
+          "views": 68000,
           "thumb": "https://i.ytimg.com/vi/neBxb-Kc2yM/hq720.jpg"
-        },
-        {
-          "title": "AOT: Khabon Ke Rang (Full Video): Dulquer Salmaan | Satvika | GV Prakash | Pavan Sadineni",
-          "url": "https://www.youtube.com/watch?v=qbn1te3NHSg",
-          "views": 151000,
-          "thumb": "https://i.ytimg.com/vi/qbn1te3NHSg/hq720.jpg"
         }
       ],
       "sponsored": false,
@@ -7162,19 +7169,19 @@
         {
           "title": "Bath Song | JJ’s Splashy Bath Time Adventure! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=NdiYz20K27Q",
-          "views": 489000,
+          "views": 648000,
           "thumb": "https://i.ytimg.com/vi/NdiYz20K27Q/hq720.jpg"
         },
         {
           "title": "Ol' MacDonald | JJ and Bingo Meet the Farm Animals | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=cQMp_6XyCmg",
-          "views": 286000,
+          "views": 297000,
           "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg"
         },
         {
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 4400000,
+          "views": 4500000,
           "thumb": "https://i.ytimg.com/vi/seDeVYHihLs/hq720.jpg"
         }
       ],
@@ -7187,7 +7194,7 @@
       "bio": "Sony Entertainment Television is one of the leading Hindi General Entertainment channels in India. Since its launch in October 1995, SET has created a unique...",
       "followers": 190000000,
       "handle": "@setindia",
-      "last_post": "2026-12-08",
+      "last_post": "2026-12-09",
       "link": "https://www.youtube.com/@setindia",
       "location": "India",
       "name": "SET India",
@@ -7195,22 +7202,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "Dia's Popularity |The Kapil Sharma Show|Celebrity Birthday Special|Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=eRHQ0Tv0kN8",
+          "views": 6,
+          "thumb": "https://i.ytimg.com/vi/eRHQ0Tv0kN8/hq720.jpg"
+        },
+        {
+          "title": "Rahat Ji's Voice |The Kapil Sharma Show|Celebrity Birthday Special|Sign up for Sony LIV on YouTube",
+          "url": "https://www.youtube.com/watch?v=Kb11sT2k18o",
+          "views": 33,
+          "thumb": "https://i.ytimg.com/vi/Kb11sT2k18o/hq720.jpg"
+        },
+        {
           "title": "The Mastermind | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=4udB0XfA-CY",
-          "views": 2100,
+          "views": 2800,
           "thumb": "https://i.ytimg.com/vi/4udB0XfA-CY/hq720.jpg"
-        },
-        {
-          "title": "CID Is On The Hunt For The Weapons Trainer | CID | Full Episode | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=mQ9PVnOnGDA",
-          "views": 164,
-          "thumb": "https://i.ytimg.com/vi/mQ9PVnOnGDA/hq720.jpg"
-        },
-        {
-          "title": "किसके निशाने पर है Team CID? | CID | Most Viewed | New Year Countdown 2027",
-          "url": "https://www.youtube.com/watch?v=yibRjxLB9I8",
-          "views": 22000,
-          "thumb": "https://i.ytimg.com/vi/yibRjxLB9I8/hq720.jpg"
         }
       ],
       "status": "verified_pass",
@@ -7315,19 +7322,19 @@
         {
           "title": "Oliver Helps Santa Get Ready for Christmas!",
           "url": "https://www.youtube.com/watch?v=0ioetUAiX2w",
-          "views": 37000,
+          "views": 43000,
           "thumb": "https://i.ytimg.com/vi/0ioetUAiX2w/hq720.jpg"
         },
         {
           "title": "10 Best Stories for Kids | Diana and Roma",
           "url": "https://www.youtube.com/watch?v=GIl8az8pkZs",
-          "views": 582000,
+          "views": 614000,
           "thumb": "https://i.ytimg.com/vi/GIl8az8pkZs/hq720.jpg"
         },
         {
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 543000,
+          "views": 550000,
           "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg"
         }
       ],

@@ -19363,7 +19363,9 @@
       "location": "United States",
       "name": "Marko",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-whiteboardfinance.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "mikechipman@ymail.com",
@@ -19491,7 +19493,30 @@
       "location": "Australia",
       "name": "Brandon",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-newmoneyyoutube.jpg",
+      "reels": [
+        {
+          "title": "The AI Trade Is Now In Uncharted Territory...",
+          "url": "https://www.youtube.com/watch?v=ZGJSxVq8bHo",
+          "views": 122000,
+          "thumb": "https://i.ytimg.com/vi/ZGJSxVq8bHo/hq720.jpg"
+        },
+        {
+          "title": "Michael Burry: The TRUTH About the Anthropic and OpenAI IPOs...",
+          "url": "https://www.youtube.com/watch?v=RVKV45INs4o",
+          "views": 231000,
+          "thumb": "https://i.ytimg.com/vi/RVKV45INs4o/hq720.jpg"
+        },
+        {
+          "title": "You Only Need to Get Rich Once. (Mohnish Pabrai Interview)",
+          "url": "https://www.youtube.com/watch?v=ugwLvcyRPKc",
+          "views": 313000,
+          "thumb": "https://i.ytimg.com/vi/ugwLvcyRPKc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-09"
     },
     {
       "email": "info@cambriainvestments.com",
@@ -20862,7 +20887,30 @@
       "location": "Israel",
       "name": "Flux Academy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-fluxacademy.jpg",
+      "reels": [
+        {
+          "title": "Chef VS Pro Designer Building a Website With AI",
+          "url": "https://www.youtube.com/watch?v=cHiFRlzlE5U",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/cHiFRlzlE5U/hq720.jpg"
+        },
+        {
+          "title": "Build a Website with AI For Beginners in 2026 (Relume Crash Course)",
+          "url": "https://www.youtube.com/watch?v=0xzUw4NnzFk",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/0xzUw4NnzFk/hq720.jpg"
+        },
+        {
+          "title": "Designer reveals real $29k proposal",
+          "url": "https://www.youtube.com/watch?v=_cP7l_hFcVw",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/_cP7l_hFcVw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-25",
+      "updated": "2026-12-09"
     },
     {
       "email": "spencerhilbert42@gmail.com",
@@ -27733,7 +27781,9 @@
       "name": "Anthony",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-anthonyoneal.jpg",
+      "updated": "2026-12-09"
     },
     {
       "email": "support@supermoneyuniversity.com",
