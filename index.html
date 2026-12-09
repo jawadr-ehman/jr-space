@@ -922,11 +922,11 @@
 
 </style>
 <style>
-/* JR Space v4 theme, added 2026-12-09. Full screen layout added the same evening. One block: remove this whole block to revert. */
+/* JR Space v4 theme, added 2026-12-09. Full screen layout added the same evening. Original blue and black identity restored the same evening (v5). One block: remove this whole block to revert. */
 :root{
-  --bg:#edf2f8; --surface:#ffffff; --surface2:#eef3fa; --ink:#0a1e33; --muted:#51677e;
-  --line:#d9e3ef; --navy:#0a1e33; --accent:#2563eb; --accent2:#0ea5e9; --accent-dark:#1d4ed8; --accent-soft:#e2ebfd;
-  --chip:#e8eff9; --shadow:0 1px 2px rgba(10,30,51,.05),0 10px 30px rgba(10,30,51,.06); --shadow-lg:0 24px 60px rgba(10,30,51,.16); --radius:16px;
+  --bg:#f4f6f9; --surface:#ffffff; --surface2:#f1f5f9; --ink:#0d1b2e; --muted:#5b6b82;
+  --line:#e2e8f0; --navy:#071426; --accent:#2563eb; --accent2:#6d28d9; --accent-dark:#1d4ed8; --accent-soft:#eaf0fe;
+  --chip:#eef2f7; --shadow:0 2px 6px rgba(7,20,38,.08),0 14px 32px rgba(7,20,38,.09); --shadow-lg:0 28px 70px rgba(7,20,38,.20); --radius:16px;
 }
 html{scrollbar-color:#b9c9de transparent}
 ::-webkit-scrollbar{width:10px;height:10px}
@@ -942,10 +942,10 @@ button{font-family:"Inter","DM Sans",system-ui,sans-serif}
 .side-btn{width:78px;font-size:11px;border-radius:14px}
 .side-btn.active{background:var(--accent-soft);color:var(--accent-dark);box-shadow:inset 3px 0 0 var(--accent)}
 .side-btn:hover{transform:translateY(-1px)}
-.topbar{position:sticky;top:0;z-index:55;margin:0;padding:16px 22px;border-left:0;border-right:0;border-top:0;border-radius:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px}
-.topbar .tb-main{color:var(--ink);font-size:17px}
-.topbar .tb-main b{color:var(--accent)}
-.topbar .tb-sub{color:var(--muted)}
+.topbar{position:sticky;top:0;z-index:55;margin:0;padding:16px 22px;background:linear-gradient(120deg,#071426 0%,#0a2a5e 55%,#1d4ed8 100%);border:0;border-bottom:1px solid #0a2a5e;border-radius:0;box-shadow:0 10px 30px rgba(7,20,38,.25)}
+.topbar .tb-main{color:#ffffff;font-size:17px}
+.topbar .tb-main b{color:#93c5fd}
+.topbar .tb-sub{color:#c7d6f2}
 .top-logo{border-color:var(--line)}
 .workspace{margin:0;border-radius:0;border:0}
 body.discover-on .workspace{margin:0}
@@ -1000,13 +1000,13 @@ body.discover-on .workspace{margin:0}
 .mode-tabs{display:none!important}
 #searchPanel{display:none!important}
 /* landing */
-.land-hero{background:radial-gradient(720px 340px at 18% 0%,#d7e7ff 0%,rgba(215,231,255,0) 60%),linear-gradient(135deg,#eaf2fe 0%,#ffffff 62%);border-bottom:1px solid var(--line)}
-.land-hero h1{font-family:"Inter","Sora",sans-serif;color:var(--ink)}
-.land-sub{color:#33506e}
-.land-hero .land-try{background:#0a1e33;color:#fff}
+.land-hero{background:linear-gradient(135deg,#071426 0%,#0a2a5e 55%,#1d4ed8 100%);border-bottom:1px solid #0a2a5e}
+.land-hero h1{font-family:"Inter","Sora",sans-serif;color:#ffffff}
+.land-sub{color:#c7d6f2}
+.land-hero .land-try{background:#111111;color:#fff}
 .land-hero .land-try:hover{background:var(--accent-dark)}
-.land-hero .land-demo{border-color:#0a1e33;color:#0a1e33}
-.land-micro{color:var(--muted)}</style>
+.land-hero .land-demo{border-color:rgba(255,255,255,.7);color:#fff}
+.land-micro{color:#94a3b8}</style>
 </head>
 <body>
 <script>try{var _s=JSON.parse(localStorage.getItem("jrs_session_v1")||"null");var _us=JSON.parse(localStorage.getItem("jrs_users_v1")||"[]");var _ok=false;if(_s){for(var _i=0;_i<_us.length;_i++){if(_us[_i].email===_s){_ok=true;break;}}}if(!_ok)document.documentElement.classList.add("gate-out");}catch(e){document.documentElement.classList.add("gate-out");}</script>
