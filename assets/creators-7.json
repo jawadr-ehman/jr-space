@@ -46851,7 +46851,14 @@
       "location": "United States",
       "name": "Homesteading Family",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@HomesteadingFamily"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "meagan@growingupherbal.com",
@@ -48891,7 +48898,36 @@
       "name": "Homesteading Family",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 48500
+      "views": 48500,
+      "avatar": "assets/avatars/youtube-homesteadingfamily.jpg",
+      "reels": [
+        {
+          "title": "The Easy, SAFE Way to Pressure Can | Pot Roast Dinner in a Jar",
+          "url": "https://www.youtube.com/watch?v=iFAP0-ERejQ",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/iFAP0-ERejQ/hq720.jpg"
+        },
+        {
+          "title": "What I've Learned About Homesteading From Other Cultures",
+          "url": "https://www.youtube.com/watch?v=0-ju-RzA5qs",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/0-ju-RzA5qs/hq720.jpg"
+        },
+        {
+          "title": "Why I Changed My Mind About Electric Pressure Canners",
+          "url": "https://www.youtube.com/watch?v=yWIVzBlYuTs",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/yWIVzBlYuTs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@homesteadingfamily"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "mountainpatriot1620@gmail.com",
@@ -49990,7 +50026,30 @@
       "name": "Physicians Committee",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 17000
+      "views": 17000,
+      "avatar": "assets/avatars/youtube-physicianscommittee.jpg",
+      "reels": [
+        {
+          "title": "New School Lunch Rules: A Recipe for Chronic Disease? | Amie Hamlin",
+          "url": "https://www.youtube.com/watch?v=DeQveVSSjGA",
+          "views": 6100,
+          "thumb": "https://i.ytimg.com/vi/DeQveVSSjGA/hq720.jpg"
+        },
+        {
+          "title": "Mission Critical Update | December 4, 2026",
+          "url": "https://www.youtube.com/watch?v=HHI-SxKROQU",
+          "views": 3300,
+          "thumb": "https://i.ytimg.com/vi/HHI-SxKROQU/hqdefault.jpg"
+        },
+        {
+          "title": "Doctors Sue Government Over Secret Dietary Guidelines Panel | Dr. Neal Barnard",
+          "url": "https://www.youtube.com/watch?v=FCoeRO8k2LE",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/FCoeRO8k2LE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/j04nknzneqHBxXE5gcj0aKW-HSjIoye2OMO2Dn2-2GrkoGiFevfWm0upzvfHA_p4dMNsowF3Cg=s900-c-k-c0x00ffffff-no-rj",

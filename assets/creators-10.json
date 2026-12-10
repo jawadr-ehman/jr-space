@@ -1840,7 +1840,9 @@
       "location": "United States",
       "name": "Nick",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-nicknimmin.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "info@makehijrah.com",

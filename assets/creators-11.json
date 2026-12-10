@@ -1114,7 +1114,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 100300
+      "views": 100300,
+      "avatar": "assets/avatars/youtube-thebradcolbow.jpg",
+      "reels": [
+        {
+          "title": "Digital Artist's Gift Guide",
+          "url": "https://www.youtube.com/watch?v=zBa5anBodVs",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/zBa5anBodVs/hq720.jpg"
+        },
+        {
+          "title": "Cheap VS Expensive Monitors... What Are you Giving up?",
+          "url": "https://www.youtube.com/watch?v=ddIJlJi8zD8",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/ddIJlJi8zD8/hq720.jpg"
+        },
+        {
+          "title": "Wacom’s $860 Million Private Equity Buyout - What Does it Mean?",
+          "url": "https://www.youtube.com/watch?v=499H6Dsx12Q",
+          "views": 107000,
+          "thumb": "https://i.ytimg.com/vi/499H6Dsx12Q/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-10"
     },
     {
       "email": "stevendivish.yt@gmail.com",
@@ -2391,7 +2414,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 383200
+      "views": 383200,
+      "avatar": "assets/avatars/youtube-bushcrafthakankarahan.jpg",
+      "reels": [
+        {
+          "title": "3 Days SURVIVAL in -17°C SNOWSTORM; No Tent, No Sleeping Bag. WINTER Extreme Camping, BUSHCRAFT",
+          "url": "https://www.youtube.com/watch?v=JPIkcyUBM5c",
+          "views": 592000,
+          "thumb": "https://i.ytimg.com/vi/JPIkcyUBM5c/hq720.jpg"
+        },
+        {
+          "title": "Winter Snow Camping with My Dog - Survival (No Tent, No Sleeping Bag) Bushcraft Shelter",
+          "url": "https://www.youtube.com/watch?v=v3wOJB9p6L8",
+          "views": 173000,
+          "thumb": "https://i.ytimg.com/vi/v3wOJB9p6L8/hq720.jpg"
+        },
+        {
+          "title": "3 Days SOLO SURVIVAL CAMPING In Rain Forest; Fish Cooking. Bushcraft Shelter UNDER FALLEN BIG TREE",
+          "url": "https://www.youtube.com/watch?v=3Z2kG-2d27k",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/3Z2kG-2d27k/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-10"
     },
     {
       "email": "support@danbeckeroutdoors.com",
@@ -7609,7 +7655,14 @@
       "name": "Tim Schofield",
       "niche": "tech",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@qbking77"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "tony@tonytechbytes.com",
@@ -10252,13 +10305,34 @@
       "bio": "Exploring new places, meeting amazing people, and experiencing different cultures.",
       "followers": 933000,
       "handle": "@urbanvlogger86",
-      "last_post": "2026-11-23",
+      "last_post": "2026-12-01",
       "link": "https://www.youtube.com/@urbanvlogger86",
       "name": "Urban Vlogger",
       "niche": "Travel",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 38584596
+      "views": 38584596,
+      "reels": [
+        {
+          "title": "Iran’s peculiar village.🇮🇷 Iran’s peculiar village.",
+          "url": "https://www.youtube.com/watch?v=gzKnb7eWqwU",
+          "views": 174000,
+          "thumb": "https://i.ytimg.com/vi/gzKnb7eWqwU/hq720.jpg"
+        },
+        {
+          "title": "I Got Into Trouble the Moment I Arrived in Iran! 🇮🇷😱 Something Went Wrong the Moment I Landed in ...",
+          "url": "https://www.youtube.com/watch?v=eIw4Hb977P8",
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/eIw4Hb977P8/hq720.jpg"
+        },
+        {
+          "title": "Trapped Inside IRAN during the War 🇮🇷 I got stuck in Iran!",
+          "url": "https://www.youtube.com/watch?v=LiTh2-wuBDI",
+          "views": 252000,
+          "thumb": "https://i.ytimg.com/vi/LiTh2-wuBDI/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-beingatraveler.jpg",
@@ -16414,7 +16488,7 @@
       "bio": "There's always something to learn! We create courses and tutorials on tech-related topics since 2016!",
       "followers": 924000,
       "handle": "@academind",
-      "last_post": "2026-11-27",
+      "last_post": "2026-11-28",
       "link": "https://www.youtube.com/@academind",
       "location": "Germany",
       "name": "Academind",
@@ -16422,26 +16496,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/ea84HRN8FOc/hqdefault.jpg",
           "title": "It's all about decisions. A look behind the scenes!",
           "url": "https://www.youtube.com/watch?v=ea84HRN8FOc",
-          "views": 6754
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/ea84HRN8FOc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Jesl78tutnY/hqdefault.jpg",
           "title": "Everything changed!",
           "url": "https://www.youtube.com/watch?v=Jesl78tutnY",
-          "views": 43785
+          "views": 79000,
+          "thumb": "https://i.ytimg.com/vi/Jesl78tutnY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/yHgFTUeqqgs/hqdefault.jpg",
           "title": "How eMudhra's broken keys put HTTPS at risk",
           "url": "https://www.youtube.com/watch?v=yHgFTUeqqgs",
-          "views": 15090
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/yHgFTUeqqgs/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 81053187
+      "views": 81053187,
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-netninja.jpg",
@@ -19829,7 +19904,29 @@
       "name": "Welch Labs",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Fei-Fei Li’s $8B World Model",
+          "url": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
+          "views": 354000,
+          "thumb": "https://i.ytimg.com/vi/hORDMRY_bZ0/hq720.jpg"
+        },
+        {
+          "title": "The most cited paper of the century is a brilliant hack",
+          "url": "https://www.youtube.com/watch?v=QgH9sr7G13Q",
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/QgH9sr7G13Q/hq720.jpg"
+        },
+        {
+          "title": "Yann LeCun's $1B Bet Against LLMs [Part 2]",
+          "url": "https://www.youtube.com/watch?v=v_jDvpEGTIg",
+          "views": 270000,
+          "thumb": "https://i.ytimg.com/vi/v_jDvpEGTIg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-26",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-bostondynamics.jpg",
@@ -19910,7 +20007,29 @@
       "name": "JACK AI & TECH",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "🔥 I Opened Santa’s AI MYSTERY BOX… Then Made CINEMATIC Holiday Ads! (Wizstar R1)",
+          "url": "https://www.youtube.com/watch?v=7-e6b74Z2Lc",
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/7-e6b74Z2Lc/hq720.jpg"
+        },
+        {
+          "title": "🔥 I Turned ONE Product Photo Into a CINEMATIC AI Commercial! (CapCut Web + Seedance 2.5 Flash)",
+          "url": "https://www.youtube.com/watch?v=a7KjMmFvqQU",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/a7KjMmFvqQU/hq720.jpg"
+        },
+        {
+          "title": "🔥 I Made an AI Animated Series Solo With AI | Multiple Episodes, One Workflow",
+          "url": "https://www.youtube.com/watch?v=tLsqKl4grDQ",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/tLsqKl4grDQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-jakeonepageyoutube.jpg",
@@ -22910,7 +23029,8 @@
       "name": "Guillermo Rauch",
       "niche": "Web development, AI, dev tools",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-polina_marinova.jpg",
@@ -24678,26 +24798,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/v62Tj9byHlA/hqdefault.jpg",
           "title": "Qualitying The Life Out of Games",
           "url": "https://www.youtube.com/watch?v=v62Tj9byHlA",
-          "views": 1400000
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/v62Tj9byHlA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/knXjtvIoBpg/hqdefault.jpg",
           "title": "How We Play Games",
           "url": "https://www.youtube.com/watch?v=knXjtvIoBpg",
-          "views": 1000000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/knXjtvIoBpg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/MNPDDH8Ap9Y/hqdefault.jpg",
           "title": "The Best Mechanics From \"Bad\" Games",
           "url": "https://www.youtube.com/watch?v=MNPDDH8Ap9Y",
-          "views": 1000000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/MNPDDH8Ap9Y/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 106154792
+      "views": 106154792,
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-drbenmiles.jpg",
@@ -33251,7 +33372,8 @@
       "name": "The Associated Press (AP)",
       "niche": "News",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-pbs.jpg",
@@ -40630,15 +40752,16 @@
       "avatar": "assets/avatars/tiktok-shereinabdelhady.jpg",
       "bio": "sherein@yaragroup.co | @YOUNGLA @YoungLA for Her @KAGED | code: SHEREIN | TRAIN WITH ME",
       "email": "sherein@yaragroup.co",
-      "followers": 941300,
+      "followers": 942145,
       "handle": "@shereinabdelhady",
-      "likes": 62500000,
+      "likes": 62732589,
       "link": "https://www.tiktok.com/@shereinabdelhady",
       "location": "Egypt",
       "name": "shoosh",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-nicofelich.jpg",
@@ -43262,7 +43385,8 @@
       "name": "Grant Cardone",
       "niche": "Business & Real Estate",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-imangadzhi.jpg",
@@ -45942,7 +46066,8 @@
       "name": "Maria Popova",
       "niche": "Education",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-jenlucpiquant.jpg",
@@ -49642,7 +49767,8 @@
       "name": "TBJZL",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-uhsnow.jpg",
@@ -55843,7 +55969,8 @@
       "name": "Ilya Sutskever",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-huggingface.jpg",
@@ -56669,7 +56796,8 @@
       "name": "Tieghan Gerard",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-andyhearnden.jpg",
@@ -64865,25 +64993,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/KChOEI1qPD4/hqdefault.jpg",
           "title": "My New Overkill NAS Setup",
           "url": "https://www.youtube.com/watch?v=KChOEI1qPD4",
-          "views": 283000
+          "views": 285000,
+          "thumb": "https://i.ytimg.com/vi/KChOEI1qPD4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/CNivjytkxsY/hqdefault.jpg",
           "title": "Gemini now makes sense.. Google Pixel 11 Pro",
           "url": "https://www.youtube.com/watch?v=CNivjytkxsY",
-          "views": 45000
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/CNivjytkxsY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/kvKdojSV62o/hqdefault.jpg",
-          "title": "Sony FX5 - who is this actually for? ",
+          "title": "Sony FX5 - who is this actually for?",
           "url": "https://www.youtube.com/watch?v=kvKdojSV62o",
-          "views": 35000
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/kvKdojSV62o/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "adam@twowest.com",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-thiojoe.jpg",
@@ -73769,7 +73899,7 @@
       "email": "josh@excellentlaborer.com",
       "followers": 934000,
       "handle": "@TheExcellentLaborer",
-      "last_post": "5d ago",
+      "last_post": "2026-12-08",
       "link": "https://www.youtube.com/@TheExcellentLaborer",
       "location": "United States",
       "name": "The Excellent Laborer",
@@ -73777,26 +73907,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/TRkGFnlXo4o/hqdefault.jpg",
+          "title": "How To Wire A Main Electrical Panel With An Exterior Disconnect | START TO FINISH!",
+          "url": "https://www.youtube.com/watch?v=waVyIO0pYY4",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/waVyIO0pYY4/hq720.jpg"
+        },
+        {
           "title": "Best Lowe's Black Friday Tool Deals 2026! | $298 Tool Chest & More!",
           "url": "https://www.youtube.com/watch?v=TRkGFnlXo4o",
-          "views": 9500
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/TRkGFnlXo4o/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/V9tfHqHDb6E/hqdefault.jpg",
           "title": "How to Add an Outlet From Another Outlet | For Beginners!",
           "url": "https://www.youtube.com/watch?v=V9tfHqHDb6E",
-          "views": 24000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/I5RzEHuqO1E/hqdefault.jpg",
-          "title": "Best Lowe’s Early Black Friday Tool Deals! | My Top Picks!",
-          "url": "https://www.youtube.com/watch?v=I5RzEHuqO1E",
-          "views": 27000
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/V9tfHqHDb6E/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 174891853
+      "views": 174891853,
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-bignibbles.jpg",
@@ -79352,15 +79483,16 @@
     {
       "avatar": "assets/avatars/tiktok-dasha.jpg",
       "bio": "welcome to Dashville 💋",
-      "followers": 938100,
+      "followers": 937740,
       "handle": "@dasha",
-      "likes": 26000000,
+      "likes": 25986070,
       "link": "https://www.tiktok.com/@dasha",
       "location": "United States",
       "name": "Dasha",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-djagonline.jpg",
@@ -81177,7 +81309,9 @@
       "name": "SilverName",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "По вопросам рекламы и сотрудничества: an@teamspirit.gg",
+      "updated": "2026-12-10"
     },
     {
       "followers": 478477,
@@ -85101,7 +85235,8 @@
       "name": "The Chainsmokers",
       "niche": "Music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-calvinharris.jpg",
@@ -104971,14 +105106,15 @@
     {
       "avatar": "assets/avatars/tiktok-tameimpala.jpg",
       "bio": "Deadbeat out now.",
-      "followers": 940400,
+      "followers": 952469,
       "handle": "@tameimpala",
-      "likes": 13500000,
+      "likes": 13855145,
       "link": "https://www.tiktok.com/@tameimpala",
       "name": "Tame Impala",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-naomiosaka.jpg",
