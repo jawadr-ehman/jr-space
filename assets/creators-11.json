@@ -43895,7 +43895,9 @@
       "name": "a16z",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "jane@a16z.com",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-julian-ivanov.jpg",
