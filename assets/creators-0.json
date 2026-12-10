@@ -1968,8 +1968,8 @@
       "platform": "Instagram",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 649300,
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "views": 649300
     },
     {
       "email": "business@MKBHD.com",
@@ -2000,6 +2000,12 @@
       "updated": "2026-11-30"
     },
     {
+      "also_on": [
+        {
+          "handle": "@Hudabeauty",
+          "platform": "YouTube"
+        }
+      ],
       "avatar": "assets/avatars/instagram-hudabeauty.jpg",
       "bio": "BEAUTY IS SELF MADE 🩷 / By Makeup Artist & Blogger @huda / Products tested on Huda, NOT animals / Tune into @hudahotline 📞",
       "followers": 56149943,
@@ -2012,13 +2018,7 @@
       "sponsored": false,
       "status": "verified_pass",
       "updated": "2026-12-10",
-      "views": 7240600,
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@Hudabeauty"
-        }
-      ]
+      "views": 7240600
     },
     {
       "avatar": "https://scontent.cdninstagram.com/v/t51.2885-19/473439218_599424159548250_2801883601808003136_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ccb=7-5&_nc_sid=1d7a5b&_nc_ohc=4Z7dI4YcR6kQ7kNvgE8vVhG&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.cdninstagram.com&_nc_gid=3uJgqP1HhN5W7kN1Y0Q&oh=00_AYCvY9YqP6hZqY9vQnG0nRz0nM7mJz3Rz2xY&oe=691AD1F5",
@@ -2140,6 +2140,7 @@
     {
       "bio": "Owner of @sweat / A female fitness app, by women, for women / Jae, Arna, Jax",
       "followers": 15400000,
+      "gender": "female",
       "handle": "@kayla_itsines",
       "hashtags": [
         "#DubaiRide",
@@ -2178,6 +2179,7 @@
         }
       ],
       "status": "verified_pass",
+      "updated": "2026-12-10",
       "views": 321100
     },
     {
@@ -2728,6 +2730,7 @@
     {
       "bio": "actress / singer 🇧🇷",
       "followers": 31700000,
+      "gender": "female",
       "handle": "@larissamanoela",
       "hashtags": [
         "#booktok",
@@ -2741,6 +2744,7 @@
       "platform": "TikTok",
       "sponsored": true,
       "status": "verified_pass",
+      "updated": "2026-12-10",
       "views": 187850
     },
     {
@@ -2879,6 +2883,7 @@
       "avatar": "assets/avatars/tiktok-angelrai07.jpg",
       "bio": "Singer, model, actress official a/c watch my latest song “whatsapp ka no” ..",
       "followers": 14400000,
+      "gender": "female",
       "handle": "@angelrai07",
       "likes": 101392,
       "link": "https://www.tiktok.com/@angelrai07",
@@ -2886,7 +2891,8 @@
       "name": "Angel Rai",
       "niche": "dance",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-demibagby.jpg",
@@ -2935,6 +2941,12 @@
       "views": 22044
     },
     {
+      "also_on": [
+        {
+          "handle": "@EmilyMariko",
+          "platform": "YouTube"
+        }
+      ],
       "avatar": "assets/avatars/tiktok-emilymariko.jpg",
       "bio": "Bay Area California",
       "followers": 12000000,
@@ -2981,14 +2993,8 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 1025400,
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@EmilyMariko"
-        }
-      ],
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "views": 1025400
     },
     {
       "avatar": "assets/avatars/tiktok-billnye.jpg",
@@ -3164,6 +3170,13 @@
       "updated": "2026-11-29"
     },
     {
+      "also_on": [
+        {
+          "handle": "@foodreviewclub",
+          "platform": "Instagram"
+        }
+      ],
+      "avatar": "assets/avatars/tiktok-foodreviewclub.jpg",
       "bio": "🏆 UK’s Number One Food Reviewer\n🌍 Enq: foodreviewclub@zodiacglobal.com",
       "email": "foodreviewclub@zodiacglobal.com",
       "followers": 994657,
@@ -3175,13 +3188,6 @@
       "niche": "food",
       "platform": "TikTok",
       "status": "verified_pass",
-      "avatar": "assets/avatars/tiktok-foodreviewclub.jpg",
-      "also_on": [
-        {
-          "platform": "Instagram",
-          "handle": "@foodreviewclub"
-        }
-      ],
       "updated": "2026-12-09"
     },
     {
@@ -3906,6 +3912,12 @@
       "views": 560817
     },
     {
+      "also_on": [
+        {
+          "handle": "@xQcOW",
+          "platform": "YouTube"
+        }
+      ],
       "avatar": "assets/avatars/twitch-xqc.jpg",
       "bio": "THE BEST AT ABSOLUTELY EVERYTHING. THE JUICER. LEADER OF THE JUICERS.",
       "followers": 12648163,
@@ -3942,14 +3954,8 @@
         }
       ],
       "status": "verified_pass",
-      "views": 444125,
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@xQcOW"
-        }
-      ],
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "views": 444125
     },
     {
       "avatar": "assets/avatars/twitch-thegrefg.jpg",
@@ -4054,6 +4060,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@shroud",
+          "platform": "X"
+        }
+      ],
       "avatar": "assets/avatars/twitch-shroud.jpg",
       "bio": "I'm back baby",
       "followers": 11292376,
@@ -4064,12 +4076,6 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "X",
-          "handle": "@shroud"
-        }
-      ],
       "updated": "2026-12-07"
     },
     {
@@ -4386,6 +4392,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@PamelaRf1",
+          "platform": "YouTube"
+        }
+      ],
       "bio": "🇩🇪29, Forbes 30 under 30\n🍫founder @naturally_pam & @ela.beauty\n📱Recipes & Workout Plans: Pam App\n🍰Food: @pamgoesnuts\nImprint:@pr_impressum",
       "followers": 9100000,
       "handle": "@pamela_rf",
@@ -4395,12 +4407,6 @@
       "niche": "fitness",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@PamelaRf1"
-        }
-      ],
       "updated": "2026-12-09"
     },
     {
@@ -4426,6 +4432,12 @@
       "views": 17870000
     },
     {
+      "also_on": [
+        {
+          "handle": "@KingBach",
+          "platform": "X"
+        }
+      ],
       "avatar": "assets/avatars/instagram-kingbach.jpg",
       "bio": "Film Director Watch my Stand up comedy special on YouTube! 🎟 kingbach@madebyall.com Co-Owner of @ajevio_ @thezeusnetwork 🤍RIP Mommy🤍",
       "email": "kingbach@madebyall.com",
@@ -4441,14 +4453,8 @@
       "platform": "Instagram",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 10788600,
-      "also_on": [
-        {
-          "platform": "X",
-          "handle": "@KingBach"
-        }
-      ],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "views": 10788600
     },
     {
       "also_on": [
@@ -4950,6 +4956,7 @@
     {
       "avatar": "assets/avatars/threads-realmadrid.jpg",
       "bio": "⚽️ Official profile of Real Madrid C.F. / 🏆 15 times European Champions / 🌍 FIFA Best Club of the 20th Century",
+      "brand": true,
       "followers": 19400000,
       "handle": "@realmadrid",
       "link": "https://www.threads.net/@realmadrid",
@@ -4957,7 +4964,8 @@
       "name": "Real Madrid",
       "niche": "sports",
       "platform": "Threads",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-natgeo.jpg",
@@ -5640,6 +5648,12 @@
       "views": 275250
     },
     {
+      "also_on": [
+        {
+          "handle": "@patrickstarrr",
+          "platform": "YouTube"
+        }
+      ],
       "followers": 4200000,
       "handle": "@patrickstarrr",
       "link": "https://www.instagram.com/patrickstarrr",
@@ -5648,12 +5662,6 @@
       "niche": "makeup",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@patrickstarrr"
-        }
-      ],
       "updated": "2026-12-09"
     },
     {
@@ -5786,6 +5794,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@Amazon",
+          "platform": "YouTube"
+        }
+      ],
       "followers": 6900000,
       "handle": "@amazon",
       "link": "https://www.instagram.com/amazon",
@@ -5794,12 +5808,6 @@
       "niche": "e-commerce",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@Amazon"
-        }
-      ],
       "updated": "2026-12-09"
     },
     {
@@ -6795,6 +6803,7 @@
     {
       "avatar": "assets/avatars/tiktok-tiktok.jpg",
       "bio": "Your next discovery is waiting on TikTok.",
+      "brand": true,
       "followers": 97249920,
       "handle": "@tiktok",
       "hashtags": [
@@ -6810,7 +6819,7 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "updated": "2026-11-30",
+      "updated": "2026-12-10",
       "views": 567050
     },
     {
@@ -7141,22 +7150,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/8zriHeXrc6A/hq720.jpg",
           "title": "Jailer (Full Audio): Fazilpuria | Raees | Latest Haryanvi Song | T-Series",
           "url": "https://www.youtube.com/watch?v=8zriHeXrc6A",
-          "views": 28000,
-          "thumb": "https://i.ytimg.com/vi/8zriHeXrc6A/hq720.jpg"
+          "views": 28000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/8UxhQCEG4wA/hq720.jpg",
           "title": "SARANGI (Lyrical Video): Hardik Bhardwaj | SCXTCH | Deepshikha Gehi | New Hindi Song | T-Series",
           "url": "https://www.youtube.com/watch?v=8UxhQCEG4wA",
-          "views": 42000,
-          "thumb": "https://i.ytimg.com/vi/8UxhQCEG4wA/hq720.jpg"
+          "views": 42000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/tGGjpfBbdMA/hq720.jpg",
           "title": "Malang: Chal Ghar Chalen 8K Video Song | Aditya Roy K,Disha P | Mithoon, Arijit Singh, Sayeed Quadri",
           "url": "https://www.youtube.com/watch?v=tGGjpfBbdMA",
-          "views": 129000,
-          "thumb": "https://i.ytimg.com/vi/tGGjpfBbdMA/hq720.jpg"
+          "views": 129000
         }
       ],
       "sponsored": false,
@@ -7182,22 +7191,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/NdiYz20K27Q/hq720.jpg",
           "title": "Bath Song | JJ’s Splashy Bath Time Adventure! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=NdiYz20K27Q",
-          "views": 1400000,
-          "thumb": "https://i.ytimg.com/vi/NdiYz20K27Q/hq720.jpg"
+          "views": 1400000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg",
           "title": "Old MacDonald | JJ and Bingo Meet the Farm Animals | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=cQMp_6XyCmg",
-          "views": 359000,
-          "thumb": "https://i.ytimg.com/vi/cQMp_6XyCmg/hq720.jpg"
+          "views": 359000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/seDeVYHihLs/hq720.jpg",
           "title": "Wheels on the Santa Bus 🎅🛞 | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=seDeVYHihLs",
-          "views": 4800000,
-          "thumb": "https://i.ytimg.com/vi/seDeVYHihLs/hq720.jpg"
+          "views": 4800000
         }
       ],
       "status": "verified_pass",
@@ -7217,22 +7226,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/mxdf63lNxpU/hq720.jpg",
           "title": "Crime After Call | Crime Patrol Satark S2 | Inspector Series | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=mxdf63lNxpU",
-          "views": 3300,
-          "thumb": "https://i.ytimg.com/vi/mxdf63lNxpU/hq720.jpg"
+          "views": 3300
         },
         {
+          "thumb": "https://i.ytimg.com/vi/v3w_vOpbbr4/hq720.jpg",
           "title": "Team CID's Shocking Discovery In The Jungle | CID | Full Episode | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=v3w_vOpbbr4",
-          "views": 183,
-          "thumb": "https://i.ytimg.com/vi/v3w_vOpbbr4/hq720.jpg"
+          "views": 183
         },
         {
+          "thumb": "https://i.ytimg.com/vi/xVTHOEjV-cI/hq720.jpg",
           "title": "Karisma जी को देखकर HR ने गाया 'Pardesi Pardesi' | Indian Idol Legends Return | Ep 7 | Full Episode",
           "url": "https://www.youtube.com/watch?v=xVTHOEjV-cI",
-          "views": 74000,
-          "thumb": "https://i.ytimg.com/vi/xVTHOEjV-cI/hq720.jpg"
+          "views": 74000
         }
       ],
       "status": "verified_pass",
@@ -7252,22 +7261,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/10h8oDd-7pY/hq720.jpg",
           "title": "A Volcano ERUPTS in the House! Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=10h8oDd-7pY",
-          "views": 418000,
-          "thumb": "https://i.ytimg.com/vi/10h8oDd-7pY/hq720.jpg"
+          "views": 418000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/id-ihHyIYIA/hq720.jpg",
           "title": "Kid Wants a New Toy Car and opens a Car Wash!",
           "url": "https://www.youtube.com/watch?v=id-ihHyIYIA",
-          "views": 1600000,
-          "thumb": "https://i.ytimg.com/vi/id-ihHyIYIA/hq720.jpg"
+          "views": 1600000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/p5ttc0BRcro/hq720.jpg",
           "title": "Kids Learn Mall Safety Rules and Other Useful Stories",
           "url": "https://www.youtube.com/watch?v=p5ttc0BRcro",
-          "views": 1500000,
-          "thumb": "https://i.ytimg.com/vi/p5ttc0BRcro/hq720.jpg"
+          "views": 1500000
         }
       ],
       "sponsored": true,
@@ -7298,22 +7307,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/j_TZx1U0e2E/hq720_custom_3.jpg",
           "title": "Last To Leave Minecraft Bunker Wins $10,000!",
           "url": "https://www.youtube.com/watch?v=j_TZx1U0e2E",
-          "views": 35000,
-          "thumb": "https://i.ytimg.com/vi/j_TZx1U0e2E/hq720_custom_3.jpg"
+          "views": 35000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720.jpg",
           "title": "I Survived GTA 6 Stars In Real Life!",
           "url": "https://www.youtube.com/watch?v=333WqYlOths",
-          "views": 8800000,
-          "thumb": "https://i.ytimg.com/vi/333WqYlOths/hq720.jpg"
+          "views": 8800000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/Hkjp36hjzqo/hq720.jpg",
           "title": "$1 vs $500,000,000 Futuristic Tech!",
           "url": "https://www.youtube.com/watch?v=Hkjp36hjzqo",
-          "views": 22000000,
-          "thumb": "https://i.ytimg.com/vi/Hkjp36hjzqo/hq720.jpg"
+          "views": 22000000
         }
       ],
       "sponsored": true,
@@ -7335,22 +7344,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/0ioetUAiX2w/hq720.jpg",
           "title": "Oliver Helps Santa Get Ready for Christmas!",
           "url": "https://www.youtube.com/watch?v=0ioetUAiX2w",
-          "views": 78000,
-          "thumb": "https://i.ytimg.com/vi/0ioetUAiX2w/hq720.jpg"
+          "views": 78000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/GIl8az8pkZs/hq720.jpg",
           "title": "10 Best Stories for Kids | Diana and Roma",
           "url": "https://www.youtube.com/watch?v=GIl8az8pkZs",
-          "views": 756000,
-          "thumb": "https://i.ytimg.com/vi/GIl8az8pkZs/hq720.jpg"
+          "views": 756000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg",
           "title": "Cardboard Train to the Rescue!",
           "url": "https://www.youtube.com/watch?v=uaU6v9sZd_I",
-          "views": 584000,
-          "thumb": "https://i.ytimg.com/vi/uaU6v9sZd_I/hq720.jpg"
+          "views": 584000
         }
       ],
       "sponsored": false,

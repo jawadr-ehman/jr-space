@@ -6346,6 +6346,7 @@
       "updated": "2026-11-29"
     },
     {
+      "avatar": "assets/avatars/threads-amazon.jpg",
       "followers": 1203698,
       "handle": "@amazon",
       "link": "https://www.threads.net/@amazon",
@@ -6354,7 +6355,6 @@
       "niche": "e-commerce",
       "platform": "Threads",
       "status": "verified_pass",
-      "avatar": "assets/avatars/threads-amazon.jpg",
       "updated": "2026-12-08"
     },
     {
@@ -6370,6 +6370,7 @@
     {
       "avatar": "assets/avatars/x-youtube.jpg",
       "bio": "like and subscribe",
+      "brand": true,
       "followers": 68800000,
       "handle": "@YouTube",
       "hashtags": [
@@ -6382,6 +6383,7 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
+      "updated": "2026-12-10",
       "views": 1839887
     },
     {
@@ -6983,22 +6985,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg",
           "title": "Drive Around Earth In Lamborghini, Keep It!",
           "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
-          "views": 131000000,
-          "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg"
+          "views": 131000000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720.jpg",
           "title": "$250,000 Hunger Games In Real Life",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
-          "views": 118000000,
-          "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720.jpg"
+          "views": 118000000
         },
         {
+          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg",
           "title": "Beat Professional Athlete, Win $100,000",
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
-          "views": 109000000,
-          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg"
+          "views": 109000000
         }
       ],
       "sponsored": true,
@@ -10758,12 +10760,14 @@
     },
     {
       "followers": 22291,
+      "gender": "female",
       "handle": "@ariellerosetattoo",
       "link": "https://www.instagram.com/ariellerosetattoo/",
       "location": "Denver",
       "name": "ARI ROSE (she/her)",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "followers": 7937,
@@ -14264,12 +14268,14 @@
       "bio": "Girl Dad 🎀   🎬 Unscripted humour 😅\n📖 #1 Best Selling Author of Pixie Dust ✨\nEnquirys: jaykaylaughs@gmail.com\n👇Book and everything else.",
       "email": "jaykaylaughs@gmail.com",
       "followers": 64099,
+      "gender": "male",
       "handle": "@jaykaylaughs",
       "link": "https://www.tiktok.com/@jaykaylaughs",
       "location": "United Kingdom",
       "name": "JAYKAY | LAUGHS",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "bio": "📲harveyday16@outlook.com\n\n⇩ Socials ⇩",
@@ -25405,12 +25411,14 @@
       "bio": "‎قوتك تبدأ من هنا 💪🏼 وأنا معاك لهدفك 📩\n1st Saudi Female International \nWeightlifting Referee  🇸🇦\n• Athlete\n• Certified Fitness Coach \n‎• 669455 موثوق‎",
       "email": "lil.reem.fitness@gmail.com",
       "followers": 110300,
+      "gender": "female",
       "handle": "@lil.reema_fitness",
       "link": "https://www.instagram.com/lil.reema_fitness",
       "name": "Reem",
       "niche": "Fitness",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "M.edo524@yahoo.com",
@@ -28491,6 +28499,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@Alexandrosthenics",
+          "platform": "YouTube"
+        }
+      ],
       "email": "alexandrosthenics@gmail.com",
       "followers": 703000,
       "handle": "@alexandrosthenics",
@@ -28498,12 +28512,6 @@
       "name": "Alex",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@Alexandrosthenics"
-        }
-      ],
       "updated": "2026-12-08"
     },
     {
@@ -28947,6 +28955,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@b.palmer_",
+          "platform": "TikTok"
+        }
+      ],
       "email": "Brandonpalmer223@gmail.com",
       "followers": 1300000,
       "handle": "@b.palmer_",
@@ -28954,12 +28968,6 @@
       "name": "Brandon",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "TikTok",
-          "handle": "@b.palmer_"
-        }
-      ],
       "updated": "2026-12-07"
     },
     {
@@ -30717,6 +30725,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@NoelDeyzel",
+          "platform": "YouTube"
+        }
+      ],
       "email": "deyzelindustries@gmail.com",
       "followers": 6600000,
       "handle": "@noeldeyzel_bodybuilder",
@@ -30724,12 +30738,6 @@
       "name": "NOEL",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@NoelDeyzel"
-        }
-      ],
       "updated": "2026-12-10"
     },
     {
@@ -34840,6 +34848,7 @@
       "bio": "Mom of 5\nMy Home Gym Equipment link below 👇🏻",
       "email": "courtney.bisig@exprealty.com",
       "followers": 110000,
+      "gender": "female",
       "handle": "@courtneybisig",
       "hashtags": [
         "#momlife",
@@ -34857,9 +34866,16 @@
       "link": "https://www.instagram.com/courtneybisig/",
       "name": "COURTNEY",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
+      "also_on": [
+        {
+          "handle": "@RyanHumiston",
+          "platform": "YouTube"
+        }
+      ],
       "avatar": "https://scontent-mia5-1.cdninstagram.com/v/t51.2885-19/319545005_846533386641693_1090275374377853482_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GK3eCxMdIc3p6gEDACriJS2tbyEPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=-o6XUDX1SH4Q7kNvwFql3QH&_nc_oc=AdoNKQ5fMl4Wk8IpFtvRgPVF2Xc3C9vvITptLN5hhciaChuKTwm0o1_glvxq83r2pvDmcjD_dcuE8zTz1J0u-3U_&_nc_zt=24&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQSmzLsGMgDJbSxBl7CsW0HhIYLqNFdncuSYRxhQBSNmIw&oe=6AF6E5DB",
       "bio": "NEW PROGRAM IS LIVE! - go unf*ck your life",
       "email": "ryanhumistonprograms@gmail.com",
@@ -34869,12 +34885,6 @@
       "name": "Ryan",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@RyanHumiston"
-        }
-      ],
       "updated": "2026-12-07"
     },
     {
@@ -39454,6 +39464,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@AbbyPollock",
+          "platform": "YouTube"
+        }
+      ],
       "email": "abby@dulcedo.com",
       "followers": 742000,
       "handle": "@abby",
@@ -39461,12 +39477,6 @@
       "name": "Abby",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@AbbyPollock"
-        }
-      ],
       "updated": "2026-12-09"
     },
     {
@@ -45624,11 +45634,13 @@
       "avatar": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/464632233_515780181370552_6101892467891690537_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GKm5sRu4Jn5uGdUBACncUM7eRq5UbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MjYuQzMifQ%3D%3D&_nc_ohc=P3Yo2scewnkQ7kNvwEYinSq&_nc_oc=AdrSWAt9U3U8DjlJNAsTxy9iYK6qrmQwbEvruSpB_fh9wleV5IJg2f52KuQdrCOGdDOZkmvypLH3xMLjVBtB2uZF&_nc_zt=24&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQTEMUfyj_mYxuAVwtxlO5eFrPcSm0LTKo_N1-2KsM5Iew&oe=6AF6D11F",
       "bio": "📲 Contact 586-321-0003 to get started\n💪🏻 B.S. & 6x Fitness Certified\n✝️ Husband & Boy Dad of 2\n🏀 Former Pro Overseas Hooper & NCAA Athlete",
       "followers": 435500,
+      "gender": "male",
       "handle": "@b_orr21",
       "link": "https://www.instagram.com/b_orr21",
       "name": "Brian Orr | Certified Trainer & Nutrition Coach | Shelby Twp, Mi",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/451392786_482714521176595_506636193894323857_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GBK15xoTCpC7BrcBAJFWbR-v7gcHbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dknimNvRqEcQ7kNvwE9CeDY&_nc_oc=AdomNO_9cddjneHPUP_E0qnQ514Es1R4UC0FRjlVxK6Ro_q8hbevDMD_L34sj4uZ-D8OnHomHyofjeJaXhu5OIlp&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQQzVPze_R89yDWkllfKwdDCRsoSwsjDumufKfFpBVJpbQ&oe=6AF70F40",
@@ -46516,11 +46528,13 @@
       "bio": "mom of 5 who loves:\n✝️ Jesus • 🏋🏻‍♀️ lifting heavy weights\n🍳 home cooked meals • 📚 a good book\n ↓ pre/postnatal fitness @trainwithrae.app ↓",
       "email": "hi.raexnicole@gmail.com",
       "followers": 103000,
+      "gender": "female",
       "handle": "@raexnicole",
       "link": "https://www.instagram.com/raexnicole",
       "name": "RAE | Mom Fitness",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "elodie.coulombe2@gmail.com",
@@ -48872,11 +48886,13 @@
       "bio": "For the girls 🫶🏼 Vegas📍\n📧 hellocelinaa@yahoo.com\nFitness | Health | Lifestyle | Boy Mom🏀",
       "email": "hellocelinaa@yahoo.com",
       "followers": 102000,
+      "gender": "female",
       "handle": "@hellocelinaaaa",
       "link": "https://www.instagram.com/hellocelinaaaa/",
       "name": "Celina",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "rosemrybak@gmail.com",
@@ -48948,6 +48964,7 @@
       "bio": "IFBB Figure Pro 🇧🇷🇺🇸\nMom of 3 | Veteran Wife",
       "email": "silhudson10@gmail.com",
       "followers": 98700,
+      "gender": "female",
       "handle": "@silhudsonifbbpro",
       "hashtags": [
         "#ifbbpro",
@@ -48964,7 +48981,8 @@
       "link": "https://www.instagram.com/silhudsonifbbpro",
       "name": "Silvana",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "office@gauerfitness.com",
@@ -50104,6 +50122,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@Heatherrobertsoncom",
+          "platform": "YouTube"
+        }
+      ],
       "avatar": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/552817690_18526088194001382_4097073571410719636_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GBpU8yDmieEJYdFBAJSzk7q0uts4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=5OvcyKhomS8Q7kNvwG31kqz&_nc_oc=Adp-P2sEXTbPk079t8cNn2EE9HT3Mp9xyooFMBgbq4agYFMnxIDhc3ueEMLRdLMVkmIpL3yD2db5iHxlP8QB_ZDp&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=M6MHQ1hv3-39vbSuw61SCw&_nc_ss=7260f&oh=00_AQSmOKpP-FhRsu7vqk8TjeQ9Q1dCidWCOXOeaPTjgigdjg&oe=6AF6BBC6",
       "followers": 460000,
       "handle": "@heatherrobertsoncom",
@@ -50111,12 +50135,6 @@
       "name": "Heather",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@Heatherrobertsoncom"
-        }
-      ],
       "updated": "2026-12-08"
     },
     {
@@ -51081,11 +51099,13 @@
       "bio": "fitness trainer| girl mom ♡  n 💍   🇻🇪\n💌segoviaandrelys19@gmail.com \n@onesol dc: andrelys \nworkout programs ⇩",
       "email": "segoviaandrelys19@gmail.com",
       "followers": 385000,
+      "gender": "female",
       "handle": "@andrelyss",
       "link": "https://www.instagram.com/andrelyss",
       "name": "Andrelys Segovia",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-19/563896129_17912152926229292_2936127889884318201_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GEFfnCEsk1QYAqM-APkJrHPCOL8obmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WcFDSCm-3UIQ7kNvwF_6SgV&_nc_oc=AdphwLXwK4Y4oX-PFeZGP62C1__Co-kNQlVkm4ty8A0jcU2YEZuvAu6q4ZBeHIMbKufBD5rddmTpp6lMlMneO0CQ&_nc_zt=24&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=9LHtJmELBT4KNIEvsNJOsQ&_nc_ss=7260f&oh=00_AQSzvYUtXMWi3VbdjgvYqoSRDKRQRZRsR6wm8sKqiksbuQ&oe=6AF70BAC",
@@ -51219,6 +51239,7 @@
       "bio": "30 | CPT | Pre/Postnatal Training\nMom of 2 🤍 2× C-section mama\nCollabs: collabwithwendye@gmail.com",
       "email": "collabwithwendye@gmail.com",
       "followers": 105000,
+      "gender": "female",
       "handle": "@wendyespinosaa",
       "hashtags": [
         "#postpartum",
@@ -51236,7 +51257,8 @@
       "link": "https://www.instagram.com/wendyespinosaa",
       "name": "Wendy Espinosa",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "followers": 129000,
@@ -54829,11 +54851,13 @@
       "bio": "@nova\nEx-firefighter medic → strength coach\nBuilt for 12-hr shifts & real life\nMom of 3 (+1 in April 🐣)\n👇🏼Comment \"SLAY\" to apply",
       "email": "presleykpfit@gmail.com",
       "followers": 437000,
+      "gender": "female",
       "handle": "@presleykp.fit",
       "link": "https://www.instagram.com/presleykp.fit",
       "name": "Presley Pritchard | Online Coach",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/887212784_18646135942033873_1434431194377744243_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GPDK4TTRMULVjz5CAHPvn0OSH_gTbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=rC_2gDiQFMYQ7kNvwFPD3Gn&_nc_oc=Ado-8JPqgEuM10ymk25czdikXHaLf1v-2KSwyOqBFU5F36q3B-j6MuxkRu35yj1aIPrPpAP9lsbwFhhOKftlxD3y&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=MZALmptka2lKsjhkT6oHow&_nc_ss=7260f&oh=00_AQSzpdHEKXZme16WD_ZKI0TlBW0cfqPc_1fcRhTJJcUcCw&oe=6AF6B842",
@@ -56463,6 +56487,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@ScottHermanFitness",
+          "platform": "YouTube"
+        }
+      ],
       "avatar": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/59767593_372097530063782_1040753868121571328_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GCn7jwOm6xm1a1IBAAAAAAAhgHEObkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MjkuQzMifQ%3D%3D&_nc_ohc=WcaOiZcrsa0Q7kNvwF5uglU&_nc_oc=AdrT22rOTmR8yinwNO-tL1J1TxbI_PiRN8wTGc1Z74R5u94Kp-DNR3M81Vge638C50RNY96eCVa7LrK3iUP4JiEn&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQSFqje_a6pLHwRBl6ezCuaeKwMxMktc457sB4Ja6EIE9Q&oe=6AF73F0A",
       "email": "affiliates@scotthermanfitness.com",
       "followers": 139000,
@@ -56480,12 +56510,6 @@
       "name": "Scott",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@ScottHermanFitness"
-        }
-      ],
       "updated": "2026-12-09"
     },
     {
@@ -57114,6 +57138,12 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@jeffloagz",
+          "platform": "YouTube"
+        }
+      ],
       "email": "info@jeffloagz.com",
       "followers": 1100000,
       "handle": "@jeffloagz",
@@ -57121,12 +57151,6 @@
       "name": "JEFF",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@jeffloagz"
-        }
-      ],
       "updated": "2026-12-08"
     },
     {
@@ -57270,11 +57294,13 @@
       "avatar": "https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/277293774_683624049527812_3354683942251125323_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GM4qhxAEzKGgwG0CAEvalYdFO44ubkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy42NDAuQzMifQ%3D%3D&_nc_ohc=S-rEfNvCiTAQ7kNvwFwc5Un&_nc_oc=AdpRY6Zhnib7GFtZ3ZWD7pjwWp0es7dkYY4x11NWwEpgvajJw0wPNgeOWL7ua1by8IKALxmQLsJpu-bGEZ-c58-Z&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQTzHsh5cUmKbKd-s97vZXzhQRINvgBtbPELo8GCKbLBLw&oe=6AF6DB6D",
       "bio": "💕Mom of 4 💍 \nHelping women become the best version of themselves💪🏼\n🍂JOIN MY FALL CHALLENGE🍂\n@pescience ‘Anely’\n@oneractive ‘Anely’",
       "followers": 432000,
+      "gender": "female",
       "handle": "@anely.kebfit",
       "link": "https://www.instagram.com/anely.kebfit/",
       "name": "ANELY",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "followers": 5798,
@@ -57503,18 +57529,18 @@
       "status": "verified_pass"
     },
     {
+      "also_on": [
+        {
+          "handle": "@coacheugeneteo",
+          "platform": "YouTube"
+        }
+      ],
       "followers": 811000,
       "handle": "@coacheugeneteo",
       "link": "https://www.instagram.com/coacheugeneteo/",
       "name": "Eugene",
       "platform": "Instagram",
       "status": "verified_pass",
-      "also_on": [
-        {
-          "platform": "YouTube",
-          "handle": "@coacheugeneteo"
-        }
-      ],
       "updated": "2026-12-07"
     },
     {
@@ -58891,11 +58917,13 @@
       "bio": "👋 Pelvic Floor PT\n❤️ Mom of 3 \n⬇️ Pelvic floor-first workouts for pregnancy/postpartum\n📲 Join the Movement Through Motherhood app",
       "email": "contact@drmaehughes.com",
       "followers": 374000,
+      "gender": "female",
       "handle": "@dr.maehughes",
       "link": "https://www.instagram.com/dr.maehughes/",
       "name": "Mae",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-19/560360251_18532281763017960_7762388147954221573_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GDtrZiHotFwXA9dBAAWCg8fkirlrbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=h8NXmDRY4n4Q7kNvwFbRSRi&_nc_oc=AdpjZQj6BwcFgsP9binzPs5vWniO1i_l1hhAY-GktDJbkZ-IbRBQxjTTRhj0edxiCMTMKaDXuUaZgPvM46DE_kS_&_nc_zt=24&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=QcMWLY4-jazikwQJI-uCMQ&_nc_ss=7260f&oh=00_AQQbCdItdE53ambw5tvlsPAWzcXN9jYg8rQGCvEaBe42zw&oe=6AF6DAFB",
@@ -60834,11 +60862,13 @@
       "bio": "Science-based, body recomp fitness for busy women\n100,000+ women trained\nB.S. | CPT | Nutritionist | Mom of 3\nHoliday Plan coming 11/1 ↓",
       "email": "contact@laurengleisberg.com",
       "followers": 367000,
+      "gender": "female",
       "handle": "@laurengleisberg",
       "link": "https://www.instagram.com/laurengleisberg/",
       "name": "Lauren",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/681122722_17944365462180681_8102401311658383125_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ig_cache_key=GKIbmShJ0xcpTsA-ABWXDokQg3FwbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=w2nJlS_pM5wQ7kNvwGxRbTt&_nc_oc=AdqOeRh06ZLm5JRIkr14NRr-2eyh7iwRTQ4XcHKp1mqUGqyyPRElMkJNGAh34SY-W4Y06NIb9PhCdRwaMOhKA4GP&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=KeV5S2t9p0lZ3nJWt8HDow&_nc_ss=7260f&oh=00_AQRWHZH7oC5GcWGgRgSS9Pm-ALpELTXHlaIFXI4jcsKMXA&oe=6AF71B6B",
@@ -62809,11 +62839,13 @@
       "bio": "𝐇𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐒𝐮𝐫𝐠𝐞𝐫𝐲 𝐅𝐫𝐞𝐞-𝐌𝐞𝐭𝐡𝐨𝐝\nMom of 3🤱🏽75lbs Down\n🗣️Sis you DON’T need a tummy tuck 🤷🏽‍♀️",
       "email": "bthebody.help@gmail.com",
       "followers": 337000,
+      "gender": "female",
       "handle": "@bthebody_",
       "link": "https://www.instagram.com/bthebody_/",
       "name": "bthebody",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/656661796_18598480552008170_5744946645149562718_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GCTdIyfqGaoyOBNCAF43tiWJJrpPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lEYni25_A1MQ7kNvwFAj7aD&_nc_oc=Adp49jcivQHMeFCVIfkc-MgNRwVG_WGxTmqQpJP8JL2i8mbIYg_qEBarwpUVbBRfEqfuj20a3SYmsnpgYiZ72fen&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=dp_pJpe90duv3L_PiyfF8Q&_nc_ss=7260f&oh=00_AQQJVdioYyG_snAbv0LVbIu8j9icN8ym0yMtqAT7fVyQLg&oe=6AF6EF0F",
@@ -63069,11 +63101,13 @@
       "bio": "Jesus first\n@lauriekate 💍\nFather of 5\n@mayhemathlete \n2021 Fittest man in 🇦🇺/ CFG Indi 16th\n2024 CFG Team 🥈",
       "email": "royce.dunne@gmail.com",
       "followers": 222300,
+      "gender": "male",
       "handle": "@roycey_boy",
       "link": "https://www.instagram.com/roycey_boy",
       "name": "Royce",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-mia5-1.cdninstagram.com/v/t51.82787-19/534315224_17968934474940396_4959907744128511462_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GNgA2R-s-16UptY-AOYtfYfQIdVEbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=SAEsXzrq0D0Q7kNvwHtR6mi&_nc_oc=AdpPVKSnBDCIoI_gsM9qW2mSposlPds_7cbsp7nnKr9CtEDXyFYJ3K5qlFHpzd4ZMlyxbbWevpO0rtUgGtcMvOAU&_nc_zt=24&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=xVRql99gd0YvnWXwvCwjog&_nc_ss=7260f&oh=00_AQQS_LIvHXjjK8GwUR5wq_XUQD9w0gUzz4yyrv1OJB-aAA&oe=6AF747AE",
@@ -65233,6 +65267,7 @@
       "bio": "strength in every season \nmom of 2 | fitness & lifestyle creator\n@aybl • @oxyshred\n💌 arianathompsoninfo@gmail.com",
       "email": "arianathompsoninfo@gmail.com",
       "followers": 97900,
+      "gender": "female",
       "handle": "@ms.thompson_",
       "hashtags": [
         "#explorepage",
@@ -65250,7 +65285,8 @@
       "link": "https://www.instagram.com/ms.thompson_/",
       "name": "Ariana",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "thestrination@gmail.com",
@@ -72962,11 +72998,13 @@
       "bio": "Mom of 4 • I lost 100 lbs & kept it off.\nI do hard things out loud. \nFounder: @thirstygirlhydration \n👇🏼 How I lost 100 lbs & what I’m doing now.",
       "email": "natashap@trend-mgmt.com",
       "followers": 488800,
+      "gender": "female",
       "handle": "@natashapehrson",
       "link": "https://www.instagram.com/natashapehrson",
       "name": "Tasha | Postpartum Weightloss",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "Juniorfitnutrition@jademarketing.co",
@@ -73350,11 +73388,13 @@
       "bio": "Wife | Mom of 3 \nMatthew 6:33 | 📍 Dallas \n📧 hello@jalisaevaughn.com",
       "email": "hello@jalisaevaughn.com",
       "followers": 291000,
+      "gender": "female",
       "handle": "@jalisaevaughn",
       "link": "https://www.instagram.com/jalisaevaughn",
       "name": "JaLisa E. Jefferson",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "email": "gurjeet000011@gmail.com",
@@ -73701,11 +73741,13 @@
     {
       "bio": "56, mom of 8, grandma\nEssentrics Instructor | Strength & flexibility for real life\nClasses & favorites 👇",
       "followers": 407700,
+      "gender": "female",
       "handle": "@dallasdynamicstretch",
       "link": "https://www.instagram.com/dallasdynamicstretch",
       "name": "Bethanne | Stretch & Strength",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/364133148_825396945798861_5717767388906049294_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GBw7tBXNxsCzse4CAA7PDmwll1lPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43ODAuQzMifQ%3D%3D&_nc_ohc=fRjXa90zgY8Q7kNvwE5dvKj&_nc_oc=Adr5932yrGF2nYmFf6Y539BOeeou7dmQ-KFaFDGEKHJFWTKseRw1dMkcIXvT3CkJJ4njr2fqeuerm2UuvpdxxaGc&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQRnhupNoQ5tb23yBZzH0b6OwSoB-bTfzDuiVMVTtOc7AQ&oe=6AF754B9",
