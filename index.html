@@ -1087,6 +1087,14 @@ body.discover-on #discoverView{padding-bottom:0}
 .land-hero{position:relative;overflow:hidden}
 .land-fall{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .land-hero-main{position:relative;z-index:1}
+/* help assistant polish (Jawad order 2026-12-11) */
+.help-msg a{color:#2563eb;font-weight:700;text-decoration:none}
+.help-msg a:hover{text-decoration:underline}
+.help-typing{display:inline-flex;gap:4px;align-items:center}
+.help-typing i{width:7px;height:7px;border-radius:50%;background:#94a3b8;animation:helpDot 1s infinite}
+.help-typing i:nth-child(2){animation-delay:.15s}
+.help-typing i:nth-child(3){animation-delay:.3s}
+@keyframes helpDot{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
 </style>
 </head>
 <body>
@@ -2081,7 +2089,7 @@ body.discover-on #discoverView{padding-bottom:0}
 <div class="help-panel" id="helpPanel" role="dialog" aria-label="JR Space help assistant">
   <div class="help-head"><div><b>JR Space Help</b><span>Ask about finding creators, emails, engagement and more</span></div><button class="help-close" id="helpClose" type="button" aria-label="Close help">&times;</button></div>
   <div class="help-body" id="helpBody"></div>
-  <div class="help-input"><input id="helpQ" type="text" placeholder="Type your question" autocomplete="off" /><button id="helpSend" type="button">Send</button></div>
+  <div class="help-input"><input id="helpQ" type="text" placeholder="Ask anything, for example: top fitness creators" autocomplete="off" /><button id="helpSend" type="button">Send</button></div>
 </div>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true">
@@ -5515,17 +5523,25 @@ var HELP_QA=[
  {q:"Where does the data come from?",k:["where does the data come from","data source","how do you get the data"],a:"Every creator in JR Space was found and checked on their own public profile or in public creator sheets. Nothing is copied from other finder tools, and a number is only recorded when it is plainly shown on the creator's own page."},
  {q:"How fresh is the data?",k:["how fresh","how often updated","data updated","refresh"],a:"New creators are added every day, and existing profiles are re-checked on a rolling basis, biggest creators first. Each profile shows the date its data was last refreshed."},
  {q:"Why can I not find a creator?",k:["cannot find","not found","missing creator","why is a creator not"],a:"The database grows every day but does not hold everyone yet. Try searching by name as well as by handle, since the two can differ, and use the username checker on this page for a live look at any TikTok or YouTube creator."},
- {q:"Who made JR Space?",k:["who made","who developed","developed by","founder"],a:"JR Space is developed by Jawad Rehman."}
+ {q:"Who made JR Space?",k:["who made","who developed","developed by","founder"],a:"JR Space is developed by Jawad Rehman."},
+ {q:"Can I export creators to CSV?",k:["export","csv","download list","download creators","spreadsheet","excel"],a:"Yes, free and unlimited. Open any list or campaign and use the CSV export button, or export just the emails. In Discover you can also download the filtered results, or tick creators with bulk select and export only those."},
+ {q:"What is the Companies section?",k:["companies","brands section","company data"],a:"Companies holds businesses with their industry, size and public contact email, so you can find brands to pitch as well as creators to work with. You can search it, filter by industry and size, and save companies."},
+ {q:"What are campaigns?",k:["campaigns","campaign"],a:"Campaigns group creators around one job: add creators, track their status from contacted to confirmed, and export the campaign or its emails as CSV when you are ready for outreach."},
+ {q:"What is Tracked?",k:["tracked","tracking","watch creators"],a:"Tracked is your watch list. Track a creator from their profile and they stay in the Tracked section so you can keep an eye on the ones you work with often."},
+ {q:"What is Saved?",k:["saved section","saved creators","bookmarks"],a:"Saved holds creators you bookmarked from their profile, a quick holding place before you move them into a list or campaign."},
+ {q:"How does bulk select work?",k:["bulk select","select many","select creators","checkbox"],a:"In Discover, tick the checkbox on creator rows to select many at once. The bar that appears lets you add them all to a list or export the selection as CSV."},
+ {q:"Does JR Space work on mobile?",k:["mobile","phone","tablet","app","android","iphone"],a:"Yes. JR Space works in the browser on phones, tablets, laptops and desktops, with the same database and features on every version. There is no app to install."},
+ {q:"How do I copy an email quickly?",k:["copy email","click email"],a:"In Discover results, click any email address under a creator and it copies straight away. The same works on creator profiles."}
 ];
-var HELP_CHIPS=["How many creators are on YouTube?","Find salon creators","Top fitness creators","How many creators have emails?","How do I find creators?","What is an engagement rate?"];
+var HELP_CHIPS=["How many creators are there?","Top fitness creators","Find salon creators with emails","Which platform has the most creators?","Keywords for skincare","How do I export a list to CSV?"];
 function helpAdd(cls, html){
   var b=document.getElementById("helpBody"); if(!b) return null;
   var d=document.createElement("div"); d.className="help-msg "+cls; d.innerHTML=html; b.appendChild(d); b.scrollTop=b.scrollHeight; return d;
 }
-function helpChips(){
+function helpChips(list){
   var b=document.getElementById("helpBody"); if(!b) return;
   var w=document.createElement("div"); w.className="help-chips";
-  w.innerHTML=HELP_CHIPS.map(function(c){ return '<button type="button" class="help-chip">'+esc(c)+'</button>'; }).join("");
+  w.innerHTML=(list||HELP_CHIPS).map(function(c){ return '<button type="button" class="help-chip">'+esc(c)+'</button>'; }).join("");
   w.querySelectorAll(".help-chip").forEach(function(ch){ ch.addEventListener("click", function(){ helpAsk(ch.textContent); }); });
   b.appendChild(w); b.scrollTop=b.scrollHeight;
 }
@@ -5597,6 +5613,199 @@ function helpMatchWords(c){
   if(c.hashtags) parts.push(Array.isArray(c.hashtags)? c.hashtags.join(" ") : String(c.hashtags));
   return parts.join(" ").toLowerCase();
 }
+
+/* Help upgrade (Jawad order 2026-12-11): Roman Urdu understanding, handle
+   lookup, follow-up questions, averages and database stats, clickable
+   results and an Open in Discover action. Answers stay in English. */
+var HELP_LAST=null;
+function helpNormalize(text){
+  var t=" "+String(text||"").toLowerCase()+" ";
+  t=t.replace(/\bsab se (bara|bari|bade|zyada|ziada)\b/g," biggest ");
+  t=t.replace(/\b(kitne|kitna|kitni)\b/g," how many ");
+  t=t.replace(/\b(dhundo|dhoondo|dhundho|talash karo|talash)\b/g," find ");
+  t=t.replace(/\bemail (wale|walay|wali)\b/g," with email ");
+  t=t.replace(/\b(chahiye|batao|btao|dikhao|dikha do|mujhe|mujhy|hain|hai|aur|bhi|ka|ki|ke|par|mein)\b/g," ");
+  t=t.replace(/\bsirf\b/g," only ");
+  t=t.replace(/\bse zyada\b/g," over ");
+  return t.replace(/\s+/g," ").trim();
+}
+function helpParseScope(low){
+  var plats=["Instagram","TikTok","YouTube","Twitch","LinkedIn","Threads","Facebook"];
+  var plat="";
+  for(var pi=0; pi<plats.length; pi++){ if(low.indexOf(" "+plats[pi].toLowerCase()+" ")!==-1){ plat=plats[pi]; break; } }
+  if(!plat && low.indexOf(" twitter ")!==-1) plat="X";
+  var country="";
+  if(typeof COUNTRIES!=="undefined"){
+    var sortedC=COUNTRIES.slice().sort(function(a,b){ return b.length-a.length; });
+    for(var ci=0; ci<sortedC.length; ci++){ if(low.indexOf(" "+sortedC[ci].toLowerCase()+" ")!==-1){ country=sortedC[ci]; break; } }
+  }
+  if(!country && low.indexOf(" uk ")!==-1) country="United Kingdom";
+  if(!country && (low.indexOf(" usa ")!==-1 || low.indexOf(" america ")!==-1)) country="United States";
+  return {plat:plat, country:country, wantEmail:/\bemail/.test(low)};
+}
+function helpScopeText(sc){
+  return (sc.topic? " for <b>"+esc(sc.topic)+"</b>" : "")+(sc.plat? " on <b>"+esc(sc.plat)+"</b>" : "")+(sc.country? " in <b>"+esc(sc.country)+"</b>" : "")+(sc.wantEmail? " with a public email" : "");
+}
+function helpRow(c, i){
+  var nm=esc(c.name||c.handle||"");
+  var head=(i!==undefined? (i+1)+". " : "")+(c.link? '<a href="'+esc(c.link)+'" target="_blank" rel="noopener"><b>'+nm+'</b></a>' : "<b>"+nm+"</b>");
+  return head+" "+esc(c.handle||"")+" · "+esc(c.platform||"")+"<br>"+
+    (c.followers? fmtInt(c.followers)+" followers" : "followers not recorded")+
+    (c.niche? " · "+esc(c.niche) : "")+(c.location? " · "+esc(c.location) : "")+"<br>"+
+    (c.email? '<a href="mailto:'+esc(c.email)+'">'+esc(c.email)+'</a>' : "no public email recorded");
+}
+function helpDataReady(){
+  if(typeof CREATORS==="undefined" || !CREATORS || !CREATORS.length){
+    loadCreatorData();
+    helpAdd("bot","The creator database is loading now. Give it a few seconds and ask again.");
+    return false;
+  }
+  return true;
+}
+function helpFilterScope(sc){
+  var set=CREATORS.filter(function(c){
+    if(sc.plat && c.platform!==sc.plat) return false;
+    if(sc.country && String(c.location||"").toLowerCase().indexOf(sc.country.toLowerCase())===-1) return false;
+    if(sc.wantEmail && !c.email) return false;
+    return true;
+  });
+  if(sc.topic && typeof topicMatch==="function"){
+    var tset=set.filter(function(c){ return topicMatch(c, sc.topic); });
+    if(tset.length) set=tset; else sc.topic="";
+  }
+  return set;
+}
+function helpTryHandle(text){
+  var m=String(text||"").match(/@([a-zA-Z0-9._]{2,40})/);
+  if(!m) return false;
+  if(!helpDataReady()) return true;
+  var h="@"+m[1].toLowerCase().replace(/\.+$/,"");
+  var rows=CREATORS.filter(function(c){ return String(c.handle||"").toLowerCase()===h; });
+  if(!rows.length){
+    helpAdd("bot","<b>"+esc(h)+"</b> is not in the JR Space database yet. The database grows every day. You can still check any TikTok or YouTube username live with the checker on this page.");
+    return true;
+  }
+  rows.sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
+  var body=rows.slice(0,4).map(function(c){ return helpRow(c); }).join("<br><br>");
+  helpAdd("bot","Here is <b>"+esc(h)+"</b> in JR Space"+(rows.length>1? " ("+rows.length+" platform accounts)" : "")+":<br><br>"+body);
+  return true;
+}
+function helpTryFollowup(text){
+  if(!HELP_LAST) return false;
+  var low=" "+text.toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ")+" ";
+  var words=low.trim().split(" ").filter(Boolean);
+  if(words.length>7) return false;
+  if(/\b(how many|top|biggest|find|search|keyword|hashtag|average|vs|versus|compare)\b/.test(low)) return false;
+  var sc=helpParseScope(low);
+  var starts=/^\s*(and|what about|only|in|on|with|from)\b/.test(low);
+  if(!starts && words.length>4) return false;
+  if(!starts && !sc.plat && !sc.country && !sc.wantEmail) return false;
+  if(!sc.plat && !sc.country && !sc.wantEmail) return false;
+  var merged={type:HELP_LAST.type, topic:HELP_LAST.topic||"",
+    plat:sc.plat||HELP_LAST.plat||"", country:sc.country||HELP_LAST.country||"",
+    wantEmail:sc.wantEmail||HELP_LAST.wantEmail||false};
+  var q="";
+  if(merged.type==="top") q="top "+merged.topic+" creators";
+  else if(merged.type==="search") q="find "+merged.topic+" creators";
+  else q="how many "+merged.topic+" creators";
+  if(merged.plat) q+=" on "+merged.plat;
+  if(merged.country) q+=" in "+merged.country;
+  if(merged.wantEmail) q+=" with email";
+  if(merged.type==="search") return helpTrySearch(q);
+  return helpTryData(q);
+}
+function helpTryStats(text){
+  var low=" "+text.toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ")+" ";
+  var isAvg=/\b(average|avg)\b/.test(low);
+  var isMostPlat=/which platform|platform has the most|most creators on which|biggest platform/.test(low);
+  var isCountries=/top countries|which countr|country has the most|most creators from/.test(low);
+  var isNiches=/top niches|most common niche|which niche|biggest niche/.test(low);
+  var platsAll=["Instagram","TikTok","YouTube","Twitch","LinkedIn","Threads","Facebook","X"];
+  var foundPlats=platsAll.filter(function(p){ return low.indexOf(" "+p.toLowerCase()+" ")!==-1 || (p==="X" && low.indexOf(" twitter ")!==-1); });
+  var isCompare=foundPlats.length>=2 && /\b(vs|versus|compare|compared|or|and)\b/.test(low);
+  if(!isAvg && !isMostPlat && !isCountries && !isNiches && !isCompare) return false;
+  if(!helpDataReady()) return true;
+  if(isCompare){
+    var parts=foundPlats.slice(0,3).map(function(p){
+      var n=0, em=0;
+      CREATORS.forEach(function(c){ if(c.platform===p){ n++; if(c.email) em++; } });
+      return "<b>"+p+"</b>: "+fmtInt(n)+" creators, "+fmtInt(em)+" with a public email";
+    });
+    helpAdd("bot",parts.join("<br>"));
+    return true;
+  }
+  if(isMostPlat){
+    var counts=platsAll.map(function(p){
+      var n=0; CREATORS.forEach(function(c){ if(c.platform===p) n++; });
+      return {p:p,n:n};
+    }).sort(function(a,b){ return b.n-a.n; });
+    helpAdd("bot","<b>"+counts[0].p+"</b> holds the most creators in JR Space.<br><br>"+
+      counts.map(function(x){ return x.p+": <b>"+fmtInt(x.n)+"</b>"; }).join(" · "));
+    return true;
+  }
+  if(isCountries || isNiches){
+    var bag={}, forms={};
+    CREATORS.forEach(function(c){
+      var v=isCountries? String(c.location||"").split(",").pop().trim() : String(c.niche||"").trim();
+      if(!v) return;
+      var key=v.toLowerCase();
+      bag[key]=(bag[key]||0)+1;
+      forms[key]=forms[key]||{};
+      forms[key][v]=(forms[key][v]||0)+1;
+    });
+    var ranked=Object.keys(bag).map(function(key){
+      var best=Object.keys(forms[key]).sort(function(a,b){ return forms[key][b]-forms[key][a]; })[0];
+      return {k:best,n:bag[key]};
+    })
+      .sort(function(a,b){ return b.n-a.n; }).slice(0,8);
+    if(!ranked.length){ helpAdd("bot","That is not recorded in the database yet."); return true; }
+    helpAdd("bot","Top "+(isCountries? "countries by recorded location" : "niches")+" in JR Space:<br><br>"+
+      ranked.map(function(x,i){ return (i+1)+". <b>"+esc(x.k)+"</b>: "+fmtInt(x.n); }).join("<br>")+
+      (isCountries? "<br><br>Location is only shown where the creator publishes it, so this covers recorded locations." : ""));
+    return true;
+  }
+  /* averages: always the mean, never the median */
+  var sc=helpParseScope(low);
+  var stopW={average:1,avg:1,followers:1,follower:1,views:1,likes:1,what:1,is:1,the:1,of:1,in:1,on:1,for:1,creators:1,creator:1,how:1,many:1,per:1,each:1};
+  sc.topic=low.trim().split(" ").filter(function(w){
+    return w.length>=3 && !stopW[w] && w!==sc.plat.toLowerCase() &&
+      (!sc.country || sc.country.toLowerCase().split(" ").indexOf(w)===-1);
+  }).join(" ").trim();
+  var set=helpFilterScope(sc);
+  var field=/\bviews\b/.test(low)? "views" : (/\blikes\b/.test(low)? "likes" : "followers");
+  var sum=0, n=0;
+  set.forEach(function(c){ var v=Number(c[field]); if(v>0){ sum+=v; n++; } });
+  if(!n){
+    helpAdd("bot","No "+field+" are recorded"+helpScopeText(sc)+" yet, so there is no honest average to give.");
+    return true;
+  }
+  var fieldLabel=field==="followers"? "follower count" : field;
+  helpAdd("bot","The average "+fieldLabel+helpScopeText(sc)+" is <b>"+fmtInt(Math.round(sum/n))+"</b>, worked out from "+fmtInt(n)+" creators with recorded "+field+".");
+  return true;
+}
+function helpOpenDiscover(topic){
+  var nav=document.getElementById("navDiscover");
+  if(nav) nav.click();
+  var qb=document.getElementById("qBasic");
+  if(qb) qb.value=topic;
+  if(typeof plainMirror==="function") plainMirror(topic, "qBasic");
+  var panel=document.getElementById("helpPanel");
+  if(panel) panel.classList.remove("open");
+}
+function helpSearchChips(topic){
+  var b=document.getElementById("helpBody"); if(!b) return;
+  var w=document.createElement("div"); w.className="help-chips";
+  w.innerHTML='<button type="button" class="help-chip" data-open-discover="1">Open in Discover</button>'+
+    '<button type="button" class="help-chip">Top '+esc(topic)+' creators</button>'+
+    '<button type="button" class="help-chip">How many '+esc(topic)+' creators have emails?</button>';
+  w.querySelectorAll(".help-chip").forEach(function(ch){
+    ch.addEventListener("click", function(){
+      if(ch.getAttribute("data-open-discover")) helpOpenDiscover(topic);
+      else helpAsk(ch.textContent);
+    });
+  });
+  b.appendChild(w); b.scrollTop=b.scrollHeight;
+}
 function helpTrySearch(text){
   var low=text.toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
   var trigger=/^(find|search|show|give|list|get|fetch)\b/.test(low) || /\b(creators|influencers|data)\b/.test(low) && /\b(for|in|about|on)\b/.test(low);
@@ -5613,12 +5822,21 @@ function helpTrySearch(text){
     helpAdd("bot","The creator database is loading now. Give it a few seconds and ask again.");
     return true;
   }
+  var sc=helpParseScope(" "+low+" ");
+  topic=topic.replace(/\bwith emails?\b|\bemails?\b/g," ")
+    .replace(new RegExp("\\b"+(sc.plat||"zzz").toLowerCase()+"\\b","g")," ")
+    .replace(/\btwitter\b/g," ");
+  if(sc.country) sc.country.toLowerCase().split(" ").forEach(function(w){ topic=topic.replace(new RegExp("\\b"+w+"\\b","g")," "); });
+  topic=topic.replace(/\b(in|on|at|from)\b/g," ").replace(/\s+/g," ").trim();
   var words=topic.split(" ").filter(function(w){ return w && ["in","on","at","of","the","a","an","and","or","for","with","from","to","by"].indexOf(w)<0; });
   if(!words.length){
     helpAdd("bot","Tell me a keyword or a niche and I will search the JR Space database for matching creators, for example: fitness, travel, skincare or gaming.");
     return true;
   }
   var hits=CREATORS.filter(function(c){
+    if(sc.plat && c.platform!==sc.plat) return false;
+    if(sc.country && String(c.location||"").toLowerCase().indexOf(sc.country.toLowerCase())===-1) return false;
+    if(sc.wantEmail && !c.email) return false;
     if(typeof topicMatch==="function" && topicMatch(c, topic)) return true;
     var hay=helpMatchWords(c);
     return words.every(function(w){
@@ -5630,10 +5848,11 @@ function helpTrySearch(text){
     helpAdd("bot","No creators in JR Space match <b>"+esc(topic)+"</b> yet. The database grows every day. Try a shorter or broader keyword, or ask me for keywords for this niche and search with those.");
     return true;
   }
-  var rows=hits.slice(0,8).map(function(c){
-    return "<b>"+esc(c.name||c.handle||"")+"</b> "+esc(c.handle||"")+" · "+esc(c.platform||"")+"<br>"+(c.followers? fmtInt(c.followers)+" followers" : "followers not recorded")+(c.niche? " · "+esc(c.niche) : "")+(c.location? " · "+esc(c.location) : "")+"<br>"+(c.email? esc(c.email) : "no public email recorded");
-  }).join("<br><br>");
-  helpAdd("bot","Found <b>"+hits.length+"</b> creators for <b>"+esc(topic)+"</b> in JR Space. Top "+Math.min(8,hits.length)+" by followers:<br><br>"+rows+"<br><br>Open Discover and search the same keyword to see them all with filters. A field is only shown when the creator publishes it, so a missing email or location means the creator has not made it public.");
+  var rows=hits.slice(0,8).map(function(c){ return helpRow(c); }).join("<br><br>");
+  HELP_LAST={type:"search", topic:topic, plat:sc.plat, country:sc.country, wantEmail:sc.wantEmail};
+  sc.topic=topic;
+  helpAdd("bot","Found <b>"+fmtInt(hits.length)+"</b> creators"+helpScopeText(sc)+" in JR Space. Top "+Math.min(8,hits.length)+" by followers:<br><br>"+rows+"<br><br>A field is only shown when the creator publishes it, so a missing email or location means the creator has not made it public.");
+  helpSearchChips(topic);
   return true;
 }
 /* Data questions (JR Space v6, 2026-12-09): counts and top lists are
@@ -5643,6 +5862,7 @@ function helpTryData(text){
   var isCount=/\b(how many|how much|total|count|number of|kitne|kitna)\b/.test(low);
   var isTop=/\b(top|biggest|largest|most followed)\b/.test(low);
   if(!isCount && !isTop) return false;
+  if(/\b(countries|niches)\b/.test(low)) return false;
   if(typeof CREATORS==="undefined" || !CREATORS || !CREATORS.length){
     loadCreatorData();
     helpAdd("bot","The creator database is loading now. Give it a few seconds and ask again.");
@@ -5661,19 +5881,31 @@ function helpTryData(text){
   if(!country && low.indexOf(" uk ")!==-1) country="United Kingdom";
   if(!country && (low.indexOf(" usa ")!==-1 || low.indexOf(" america ")!==-1)) country="United States";
   var wantEmail=/\bemail/.test(low);
-  var stopW={how:1,many:1,much:1,total:1,count:1,number:1,of:1,are:1,there:1,is:1,in:1,on:1,the:1,a:1,an:1,and:1,or:1,with:1,has:1,have:1,creators:1,creator:1,influencers:1,influencer:1,channels:1,channel:1,accounts:1,account:1,top:1,biggest:1,largest:1,most:1,followed:1,kitne:1,kitna:1,email:1,emails:1,platform:1,platforms:1,jr:1,space:1,show:1,me:1,give:1,list:1,find:1,search:1,for:1,from:1,by:1,all:1,only:1};
+  var gender=/\b(female|women|woman|girls)\b/.test(low)? "female" : (/\b(male|men|man|boys)\b/.test(low)? "male" : "");
+  var wantBrand=/\b(brands|brand accounts|brand)\b/.test(low);
+  var minF=0;
+  var thM=low.match(/\b(?:over|above|more than|at least)\s+([0-9]+(?:\.[0-9]+)?)\s*(k|m|million|lakh|crore|thousand)?\b/);
+  if(thM){
+    var mult={k:1000,m:1000000,million:1000000,lakh:100000,crore:10000000,thousand:1000}[thM[2]||""]||1;
+    minF=Math.round(parseFloat(thM[1])*mult);
+  }
+  var stopW={how:1,many:1,much:1,total:1,count:1,number:1,of:1,are:1,there:1,is:1,in:1,on:1,the:1,a:1,an:1,and:1,or:1,with:1,has:1,have:1,creators:1,creator:1,influencers:1,influencer:1,channels:1,channel:1,accounts:1,account:1,top:1,biggest:1,largest:1,most:1,followed:1,kitne:1,kitna:1,email:1,emails:1,platform:1,platforms:1,jr:1,space:1,show:1,me:1,give:1,list:1,find:1,search:1,for:1,from:1,by:1,all:1,only:1,female:1,women:1,woman:1,girls:1,male:1,men:1,man:1,boys:1,brand:1,brands:1,over:1,above:1,more:1,than:1,least:1,followers:1,subscribers:1,subs:1,million:1,lakh:1,crore:1,thousand:1};
   var topic=low.trim().split(" ").filter(function(w){ return w.length>=3 && !stopW[w] && w!==plat.toLowerCase() && (!country || country.toLowerCase().split(" ").indexOf(w)===-1); }).join(" ").trim();
   var set=CREATORS.filter(function(c){
     if(plat && c.platform!==plat) return false;
     if(country && String(c.location||"").toLowerCase().indexOf(country.toLowerCase())===-1) return false;
     if(wantEmail && !c.email) return false;
+    if(gender && c.gender!==gender) return false;
+    if(wantBrand && !(c.brand===true || c.is_brand===true || c.type==="brand")) return false;
+    if(minF && !(Number(c.followers)>minF)) return false;
     return true;
   });
   if(topic){
     var tset=set.filter(function(c){ return typeof topicMatch==="function" ? topicMatch(c, topic) : false; });
     if(tset.length) set=tset; else topic="";
   }
-  var scope=(topic? " for <b>"+esc(topic)+"</b>" : "")+(plat? " on <b>"+esc(plat)+"</b>" : "")+(country? " in <b>"+esc(country)+"</b>" : "")+(wantEmail? " with a public email" : "");
+  var scope=(topic? " for <b>"+esc(topic)+"</b>" : "")+(plat? " on <b>"+esc(plat)+"</b>" : "")+(country? " in <b>"+esc(country)+"</b>" : "")+(gender? " recorded as <b>"+gender+"</b>" : "")+(wantBrand? " that are <b>brands</b>" : "")+(minF? " with over <b>"+fmtInt(minF)+"</b> followers" : "")+(wantEmail? " with a public email" : "");
+  HELP_LAST={type:isTop? "top" : "count", topic:topic, plat:plat, country:country, wantEmail:wantEmail};
   if(isTop){
     var top=set.slice().sort(function(a,b){ return (b.followers||0)-(a.followers||0); });
     if(topic && typeof topicMatch==="function" && typeof relatedTerms==="function"){
@@ -5683,13 +5915,12 @@ function helpTryData(text){
     }
     top=top.slice(0,5);
     if(!top.length){ helpAdd("bot","No creators"+scope.replace(/<[^>]+>/g,"")+" are in JR Space yet. The database grows every day."); return true; }
-    var trows=top.map(function(c, i){
-      return (i+1)+". <b>"+esc(c.name||c.handle||"")+"</b> "+esc(c.handle||"")+" · "+esc(c.platform||"")+"<br>"+(c.followers? fmtInt(c.followers)+" followers" : "followers not recorded")+(c.niche? " · "+esc(c.niche) : "")+(c.location? " · "+esc(c.location) : "")+"<br>"+(c.email? esc(c.email) : "no public email recorded");
-    }).join("<br><br>");
+    var trows=top.map(function(c, i){ return helpRow(c, i); }).join("<br><br>");
     helpAdd("bot","Top "+top.length+" creators"+scope+" by followers:<br><br>"+trows);
+    if(topic) helpSearchChips(topic);
     return true;
   }
-  if(!topic && !plat && !country && !wantEmail){
+  if(!topic && !plat && !country && !wantEmail && !gender && !wantBrand && !minF){
     var bd=plats.concat(["X"]).map(function(p){
       var n=0; for(var i=0;i<CREATORS.length;i++) if(CREATORS[i].platform===p) n++;
       return p+": <b>"+fmtInt(n)+"</b>";
@@ -5700,12 +5931,18 @@ function helpTryData(text){
   }
   var topc=set.slice().sort(function(a,b){ return (b.followers||0)-(a.followers||0); }).slice(0,3);
   var ex=topc.length? "<br><br>Biggest by followers: "+topc.map(function(c){ return "<b>"+esc(c.name||c.handle||"")+"</b> "+esc(c.handle||"")+" ("+esc(c.platform||"")+(c.followers? ", "+fmtInt(c.followers) : "")+")"; }).join(", ") : "";
-  helpAdd("bot","There are <b>"+fmtInt(set.length)+"</b> creators"+scope+" in JR Space."+ex);
+  helpAdd("bot","There are <b>"+fmtInt(set.length)+"</b> creators"+scope+" in JR Space."+ex+
+    (gender? "<br><br>Gender is only recorded where the creator states it in their own bio, so this is a floor, not the full picture." : ""));
+  if(topic) helpSearchChips(topic);
   return true;
 }
 function helpAnswer(text){
+  text=helpNormalize(text);
   if(helpTryGenerate(text)) return;
+  if(helpTryHandle(text)) return;
+  if(helpTryFollowup(text)) return;
   if(helpTryData(text)) return;
+  if(helpTryStats(text)) return;
   if(helpTrySearch(text)) return;
   var q=" "+text.toLowerCase().replace(/[^a-z0-9 ]/g," ")+" ";
   var qw=q.trim().split(/\s+/);
@@ -5728,7 +5965,11 @@ function helpAsk(text){
   var t=String(text||"").trim(); if(!t) return;
   helpAdd("user", esc(t));
   var inp=document.getElementById("helpQ"); if(inp) inp.value="";
-  setTimeout(function(){ helpAnswer(t); }, 250);
+  var typing=helpAdd("bot",'<span class="help-typing"><i></i><i></i><i></i></span>');
+  setTimeout(function(){
+    if(typing && typing.parentNode) typing.parentNode.removeChild(typing);
+    helpAnswer(t);
+  }, 500);
 }
 (function(){
   var fab=document.getElementById("helpFab"), panel=document.getElementById("helpPanel"), close=document.getElementById("helpClose"), send=document.getElementById("helpSend"), inp=document.getElementById("helpQ");
