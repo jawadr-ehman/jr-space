@@ -61640,7 +61640,14 @@
       "link": "https://www.instagram.com/jenna_bariatricbestie/",
       "name": "Jenna",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@jenna_bariatricbestie"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "wabbyrose@thesociablesociety.com",

@@ -1226,7 +1226,30 @@
       "location": "India",
       "name": "Young Entrepreneurs",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-youngentrepreneursforum.jpg",
+      "reels": [
+        {
+          "title": "10 Decisions Every Business Owner Must Make in 2027",
+          "url": "https://www.youtube.com/watch?v=3D2V0iamb6k",
+          "views": 709,
+          "thumb": "https://i.ytimg.com/vi/3D2V0iamb6k/hq720.jpg"
+        },
+        {
+          "title": "5 Small Business Ideas to Start with Low Investment in 2027",
+          "url": "https://www.youtube.com/watch?v=UMIsMly_glE",
+          "views": 1500,
+          "thumb": "https://i.ytimg.com/vi/UMIsMly_glE/hq720.jpg"
+        },
+        {
+          "title": "5 Businesses You Can Start Tomorrow (Before Everyone Jumps In)",
+          "url": "https://www.youtube.com/watch?v=FJ0ubeSR14A",
+          "views": 1100,
+          "thumb": "https://i.ytimg.com/vi/FJ0ubeSR14A/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-10"
     },
     {
       "email": "info@hkcmanagement.de",

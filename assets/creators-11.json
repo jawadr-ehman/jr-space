@@ -1851,7 +1851,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 367800
+      "views": 367800,
+      "avatar": "assets/avatars/youtube-kentsurvival.jpg",
+      "reels": [
+        {
+          "title": "2 Days & Nights of Heavy Rain Camping",
+          "url": "https://www.youtube.com/watch?v=h82j1bcyeYU",
+          "views": 137000,
+          "thumb": "https://i.ytimg.com/vi/h82j1bcyeYU/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Was camping with BUC-EES in the RAIN a good idea !?",
+          "url": "https://www.youtube.com/watch?v=rniefnD-1zM",
+          "views": 219000,
+          "thumb": "https://i.ytimg.com/vi/rniefnD-1zM/hq720.jpg"
+        },
+        {
+          "title": "Heavy Rain in a MASSIVE Hot Tent",
+          "url": "https://www.youtube.com/watch?v=y2FG-7BUA8U",
+          "views": 544000,
+          "thumb": "https://i.ytimg.com/vi/y2FG-7BUA8U/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-nickjohnson.jpg",
@@ -5892,8 +5915,9 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26",
-      "views": 141300
+      "updated": "2026-12-10",
+      "views": 141300,
+      "avatar": "assets/avatars/youtube-nickackermanchannel.jpg"
     },
     {
       "email": "rgbtech.company@gmail.com",
@@ -37028,7 +37052,8 @@
       "name": "ELLE Magazine",
       "niche": "fashion",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-vanityfair.jpg",
@@ -41096,14 +41121,15 @@
     {
       "avatar": "assets/avatars/tiktok-bethanyydobson.jpg",
       "bio": "Recipe Ebook & 1-1 Coaching",
-      "followers": 890800,
+      "followers": 891683,
       "handle": "@bethanyydobson",
-      "likes": 12600000,
+      "likes": 12674359,
       "link": "https://www.tiktok.com/@bethanyydobson",
       "name": "Bethany Dobson",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-elektraps.jpg",
@@ -45033,23 +45059,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/9RX22wW9c_c/hqdefault.jpg",
-          "title": "Why you should believe the hype for the EXTREMELY LARGE TELESCOPE (visiting ESO HQ!)",
-          "url": "https://www.youtube.com/watch?v=9RX22wW9c_c"
+          "title": "Astrophysicist breaks down Interstellar",
+          "url": "https://www.youtube.com/watch?v=ZNzg5tDkNJ4",
+          "views": 209000,
+          "thumb": "https://i.ytimg.com/vi/ZNzg5tDkNJ4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/afylS3kSqco/hqdefault.jpg",
+          "title": "Why you should believe the hype for the EXTREMELY LARGE TELESCOPE (visiting ESO HQ!)",
+          "url": "https://www.youtube.com/watch?v=9RX22wW9c_c",
+          "views": 431000,
+          "thumb": "https://i.ytimg.com/vi/9RX22wW9c_c/hq720.jpg"
+        },
+        {
           "title": "Comets DIDN’T bring the ingredients for life to Earth? | Night Sky News November 2026",
           "url": "https://www.youtube.com/watch?v=afylS3kSqco",
-          "views": 206000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/Ss3CPR59gtI/hqdefault.jpg",
-          "title": "The engineering that makes the Extremely Large Telescope possible",
-          "url": "https://www.youtube.com/watch?v=Ss3CPR59gtI"
+          "views": 212000,
+          "thumb": "https://i.ytimg.com/vi/afylS3kSqco/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-04",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-thethoughtemporium.jpg",
@@ -60735,7 +60765,8 @@
       "name": "The Atlantic",
       "niche": "News",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "followers": 2831878,
@@ -72903,7 +72934,13 @@
       "niche": "Comedy",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-10",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@LawByMike"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-nikkietutorials.jpg",
@@ -74381,7 +74418,8 @@
       "name": "Tim Urban",
       "niche": "Education",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-ricksteves.jpg",
@@ -103567,7 +103605,9 @@
       "name": "chowh1",
       "niche": "Call of Duty: Warzone",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "L'animateur qui tue ton joueur pro préféré :D",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-blackelespanolito.jpg",
@@ -107708,7 +107748,9 @@
       "name": "vickypalami",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Juego Apex y me enojo mucho. Contacto: vicky@movdi.mx",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-alibumayetv.jpg",
