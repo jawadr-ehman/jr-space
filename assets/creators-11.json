@@ -30130,6 +30130,7 @@
     },
     {
       "bio": "Football club",
+      "brand": true,
       "followers": 136436124,
       "handle": "@RealMadrid",
       "link": "https://www.facebook.com/RealMadrid/",
@@ -30137,7 +30138,8 @@
       "name": "Real Madrid C.F.",
       "niche": "sports",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "bio": "Football club",
@@ -33343,13 +33345,15 @@
     },
     {
       "avatar": "assets/avatars/threads-mlb.jpg",
+      "brand": true,
       "followers": 2544434,
       "handle": "@mlb",
       "link": "https://www.threads.net/@mlb",
       "name": "MLB ⚾",
       "niche": "Sports",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-nhl.jpg",
@@ -33689,13 +33693,15 @@
       "status": "unverified"
     },
     {
+      "brand": true,
       "followers": 40309546,
       "handle": "@Marvel",
       "link": "https://www.facebook.com/Marvel",
       "name": "Marvel",
       "niche": "Entertainment",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "followers": 14977719,
@@ -50643,6 +50649,7 @@
           "platform": "YouTube"
         }
       ],
+      "brand": true,
       "followers": 182386868,
       "handle": "@realmadrid",
       "link": "https://www.instagram.com/realmadrid/",
@@ -62748,6 +62755,7 @@
         }
       ],
       "avatar": "assets/avatars/x-realmadrid.jpg",
+      "brand": true,
       "followers": 49510354,
       "handle": "@realmadrid",
       "link": "https://x.com/realmadrid",
@@ -62755,7 +62763,7 @@
       "niche": "Sports",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-10"
     },
     {
       "also_on": [
@@ -72332,6 +72340,7 @@
           "platform": "YouTube"
         }
       ],
+      "brand": true,
       "followers": 65471863,
       "handle": "@marvel",
       "link": "https://www.instagram.com/marvel",
@@ -81732,23 +81741,27 @@
     },
     {
       "avatar": "assets/avatars/threads-usopen.jpg",
+      "brand": true,
       "followers": 798793,
       "handle": "@usopen",
       "link": "https://www.threads.net/@usopen",
       "name": "US Open",
       "niche": "Tennis",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-australianopen.jpg",
+      "brand": true,
       "followers": 742346,
       "handle": "@australianopen",
       "link": "https://www.threads.net/@australianopen",
       "name": "Australian Open",
       "niche": "Tennis",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-copaamerica.jpg",
@@ -88658,6 +88671,7 @@
       "updated": "2026-12-10"
     },
     {
+      "brand": true,
       "followers": 32505740,
       "handle": "@arsenal",
       "link": "https://www.instagram.com/arsenal",
@@ -99863,13 +99877,15 @@
       "updated": "2026-12-10"
     },
     {
+      "brand": true,
       "followers": 394262,
       "handle": "@USOPEN",
       "link": "https://www.facebook.com/USOPEN",
       "name": "U.S. Open Championship",
       "niche": "Golf",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "brand": true,
