@@ -5751,7 +5751,30 @@
       "location": "United States",
       "name": "YouFact Tech",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-youfacttech.jpg",
+      "reels": [
+        {
+          "title": "25 Coolest AI Gadgets of 2026",
+          "url": "https://www.youtube.com/watch?v=rNQSvGfZD2o",
+          "views": 88000,
+          "thumb": "https://i.ytimg.com/vi/rNQSvGfZD2o/hq720.jpg"
+        },
+        {
+          "title": "Coolest Gadgets That Feel Like Magic",
+          "url": "https://www.youtube.com/watch?v=IWdzEEN7WfE",
+          "views": 5300,
+          "thumb": "https://i.ytimg.com/vi/IWdzEEN7WfE/hq720.jpg"
+        },
+        {
+          "title": "17 Gadgets You’ll Absolutely Want to Own",
+          "url": "https://www.youtube.com/watch?v=brlrZm3JOro",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/brlrZm3JOro/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-02",
+      "updated": "2026-12-10"
     },
     {
       "email": "help.neotech@gmail.com",
@@ -47978,7 +48001,36 @@
       "location": "United states",
       "name": "Andrea",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-andreapetrone7527.jpg",
+      "reels": [
+        {
+          "title": "How Great Leaders Turn Crisis Into Opportunity",
+          "url": "https://www.youtube.com/watch?v=KHUYiOQez10",
+          "views": 13,
+          "thumb": "https://i.ytimg.com/vi/KHUYiOQez10/hq720.jpg"
+        },
+        {
+          "title": "Why Playing It Safe Can Kill Innovation | The $2M Strategy",
+          "url": "https://www.youtube.com/watch?v=vxy41HSNcvE",
+          "views": 20,
+          "thumb": "https://i.ytimg.com/vi/vxy41HSNcvE/hq720.jpg"
+        },
+        {
+          "title": "Why Business Growth Can Destroy Company Culture!",
+          "url": "https://www.youtube.com/watch?v=3ydAVUMjBII",
+          "views": 31,
+          "thumb": "https://i.ytimg.com/vi/3ydAVUMjBII/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "also_on": [
+        {
+          "platform": "LinkedIn",
+          "handle": "@andreapetrone"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "contact@digital-rapport.com",

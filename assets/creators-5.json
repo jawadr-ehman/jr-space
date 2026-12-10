@@ -14659,7 +14659,14 @@
       "link": "https://www.instagram.com/channingtatum/",
       "name": "Channing Tatum",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@channingtatum"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "followers": 0,

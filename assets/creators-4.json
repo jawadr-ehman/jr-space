@@ -15957,7 +15957,14 @@
       "link": "https://www.instagram.com/mosseri/",
       "name": "Adam Mosseri",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@mosseri"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "followers": 0,

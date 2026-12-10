@@ -44507,13 +44507,15 @@
     {
       "bio": "For Business Promotion\nContact:  jaidikhan421@gmail.com",
       "email": "jaidikhan421@gmail.com",
-      "followers": 964300,
+      "followers": 943623,
       "handle": "@junaidpathanofficials",
-      "likes": 10100000,
+      "likes": 10145593,
       "link": "https://www.tiktok.com/@junaidpathanofficials",
       "name": "Junaid Pathan Officials",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-junaidpathanofficials.jpg",
+      "updated": "2026-12-10"
     },
     {
       "followers": 937600,
@@ -61036,13 +61038,15 @@
     {
       "bio": "Iram Mahmood official tiktok\nJoin my youtube by clicking link below",
       "email": "iramboss1993@gmail.com",
-      "followers": 967700,
+      "followers": 1003589,
       "handle": "@iram_mahmood",
-      "likes": 21900000,
+      "likes": 22075188,
       "link": "https://www.tiktok.com/@iram_mahmood",
       "name": "Iram Mahmood",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-iram_mahmood.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "info@rabiatrust.com",
@@ -66005,7 +66009,14 @@
       "name": "CARLI BYBEL",
       "niche": "lifestyle",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CarliBel55"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "followers": 4700000,

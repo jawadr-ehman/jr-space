@@ -53231,15 +53231,17 @@
     {
       "bio": "High School Sweethearts\n8 Years & Counting | Engaged\n💌 kcxdest@gmail.com | MI📍",
       "email": "kcxdest@gmail.com",
-      "followers": 959100,
+      "followers": 1018800,
       "handle": "@kcxdest",
-      "likes": 33300000,
+      "likes": 34805410,
       "link": "https://www.tiktok.com/@kcxdest",
       "location": "United States",
       "name": "kcxdest",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-kcxdest.jpg",
+      "updated": "2026-12-10"
     },
     {
       "bio": "🦄 Auntie and\nThis is an Adult account❗️✅\nYouTube: JeffersonFamilyOfficial\nFB:Dem girls London and Parys\nTT Page: @Herlyfe",
@@ -92045,7 +92047,7 @@
       "bio": "Hey guys! We're Rose and Rosie. We're a British married couple who have been creating content since the very start of our relationship! 12 years later and we now have a beautiful son called Ziggy. Some may describe us as the best lesbian YouTubers out there. And they'd be right. BUSINESS EMAIL ADDRESS: RoseandRosieMGMT@gmail.com",
       "email": "RoseandRosieMGMT@gmail.com",
       "location": "United Kingdom",
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-roseandrosie.jpg",
       "niche": "lifestyle",
       "status": "unverified",
       "er": "",
@@ -92053,10 +92055,29 @@
       "hashtags": [],
       "likes": "",
       "sponsored": true,
-      "reels": [],
-      "updated": "2026-11-18",
+      "reels": [
+        {
+          "title": "WE GOT A NEW CAT",
+          "url": "https://www.youtube.com/watch?v=uvgOvFIQ6kE",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/uvgOvFIQ6kE/hq720.jpg"
+        },
+        {
+          "title": "SNOG MARRY AVOID",
+          "url": "https://www.youtube.com/watch?v=2VJanRd7R7s",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/2VJanRd7R7s/hq720.jpg"
+        },
+        {
+          "title": "Why Rosie is Quitting YouTube",
+          "url": "https://www.youtube.com/watch?v=POPWMbqMl3g",
+          "views": 63000,
+          "thumb": "https://i.ytimg.com/vi/POPWMbqMl3g/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-10",
       "fail_reason": "",
-      "last_post": "",
+      "last_post": "2026-11-26",
       "muslim_evidence": ""
     },
     {
@@ -93499,9 +93520,9 @@
       "name": "Jess Yoga",
       "followers": 957000,
       "bio": "Welcome to the channel! I'm Jessica, a 500-hour certified yoga instructor with a passion for wellness and mindful movement. I'm here to support you in your yoga journey.",
-      "email": "",
+      "email": "richburg.jessica@gmail.com",
       "location": "",
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-jessicarichburg.jpg",
       "niche": "yoga",
       "status": "unverified",
       "er": "",
@@ -93509,10 +93530,29 @@
       "hashtags": [],
       "likes": "",
       "sponsored": false,
-      "reels": [],
-      "updated": "2026-11-20",
+      "reels": [
+        {
+          "title": "Chill Yoga In Bed | Relaxing & Gentle Stretch",
+          "url": "https://www.youtube.com/watch?v=ZlrdMkVP3e8",
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/ZlrdMkVP3e8/hq720.jpg"
+        },
+        {
+          "title": "20 Min Cozy Yoga Flow | Gentle & Slow Full Body Stretch",
+          "url": "https://www.youtube.com/watch?v=q5s71pLscP8",
+          "views": 89000,
+          "thumb": "https://i.ytimg.com/vi/q5s71pLscP8/hq720.jpg"
+        },
+        {
+          "title": "20 Min Full Body Mobility | Move Better & Feel Good",
+          "url": "https://www.youtube.com/watch?v=kbwcF-38p5I",
+          "views": 138000,
+          "thumb": "https://i.ytimg.com/vi/kbwcF-38p5I/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-10",
       "fail_reason": "",
-      "last_post": "",
+      "last_post": "2026-11-30",
       "muslim_evidence": ""
     },
     {

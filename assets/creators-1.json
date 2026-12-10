@@ -6975,7 +6975,7 @@
       "email": "chucky@mrbeastbusiness.com",
       "followers": 525000000,
       "handle": "@mrbeast",
-      "last_post": "2026-11-28",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@mrbeast",
       "location": "Greenville, North Carolina, United States",
       "name": "MrBeast",
@@ -6998,12 +6998,12 @@
           "title": "Beat Professional Athlete, Win $100,000",
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
           "views": 109000000,
-          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_1.jpg"
+          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg"
         }
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "views": 178500000
     },
     {
@@ -30723,7 +30723,14 @@
       "link": "https://www.instagram.com/noeldeyzel_bodybuilder/",
       "name": "NOEL",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@NoelDeyzel"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "annabel@nowfluence.co",
