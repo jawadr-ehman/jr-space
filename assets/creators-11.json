@@ -1399,7 +1399,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 352000
+      "views": 352000,
+      "avatar": "assets/avatars/youtube-howtomen.jpg",
+      "reels": [
+        {
+          "title": "15 Xiaomi Exclusive Features that Make Anyone Jealous!",
+          "url": "https://www.youtube.com/watch?v=vXji3sFV3Uw",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/vXji3sFV3Uw/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Top 15 Best Android Apps - December 2026!",
+          "url": "https://www.youtube.com/watch?v=fGkEOOmwYto",
+          "views": 257000,
+          "thumb": "https://i.ytimg.com/vi/fGkEOOmwYto/hq720.jpg"
+        },
+        {
+          "title": "20 Cool New Tech That's Actually Worth Buying!",
+          "url": "https://www.youtube.com/watch?v=go_BcFKJRNg",
+          "views": 225000,
+          "thumb": "https://i.ytimg.com/vi/go_BcFKJRNg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-10"
     },
     {
       "email": "reed@smarthomesolver.com",
@@ -7511,7 +7534,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 225100
+      "views": 225100,
+      "avatar": "assets/avatars/youtube-craterhq.jpg",
+      "reels": [
+        {
+          "title": "The ONLY $2000 Gaming PC to Build in 2027 Q1",
+          "url": "https://www.youtube.com/watch?v=iyFseIDae4M",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/iyFseIDae4M/hq720.jpg"
+        },
+        {
+          "title": "A 1440P Gaming PC Build EVERYONE is Sleeping on - $1600 Q4 2026",
+          "url": "https://www.youtube.com/watch?v=6_-2r9AFA_w",
+          "views": 204000,
+          "thumb": "https://i.ytimg.com/vi/6_-2r9AFA_w/hq720.jpg"
+        },
+        {
+          "title": "Build the Best RTX 5070 TI Gaming PC for $2000 - 2026",
+          "url": "https://www.youtube.com/watch?v=Ok6cT2LK2Ow",
+          "views": 208000,
+          "thumb": "https://i.ytimg.com/vi/Ok6cT2LK2Ow/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-27",
+      "updated": "2026-12-10"
     },
     {
       "er": "0.21%",
@@ -12805,6 +12851,10 @@
         {
           "handle": "@GeorgeNotFound",
           "platform": "YouTube"
+        },
+        {
+          "platform": "X",
+          "handle": "@GeorgeNotFound"
         }
       ],
       "avatar": "assets/avatars/twitch-georgenotfound.jpg",
@@ -12818,7 +12868,7 @@
       "niche": "Minecraft",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-sapnap.jpg",
@@ -13742,7 +13792,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 347100
+      "views": 347100,
+      "reels": [
+        {
+          "title": "STAY AWAY - This Airline is SHOCKINGLY BAD!",
+          "url": "https://www.youtube.com/watch?v=5CeXmNll7Ro",
+          "views": 556000,
+          "thumb": "https://i.ytimg.com/vi/5CeXmNll7Ro/hq720.jpg"
+        },
+        {
+          "title": "Crossing Africa on a Cargo Train! (Almost killed me)",
+          "url": "https://www.youtube.com/watch?v=jqExa20qQ3I",
+          "views": 137000,
+          "thumb": "https://i.ytimg.com/vi/jqExa20qQ3I/hq720.jpg"
+        },
+        {
+          "title": "YUCK! Flying The WORLD's FILTHIEST Plane!",
+          "url": "https://www.youtube.com/watch?v=Ps4sz_WANUE",
+          "views": 395000,
+          "thumb": "https://i.ytimg.com/vi/Ps4sz_WANUE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-hunter_pauley.jpg",
@@ -22088,25 +22160,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/6uYOnnz8o0g/hqdefault.jpg",
           "title": "Flower, Flow & the Origins of thatgamecompany - /noclip Documentary",
-          "url": "https://www.youtube.com/watch?v=6uYOnnz8o0g"
+          "url": "https://www.youtube.com/watch?v=6uYOnnz8o0g",
+          "views": 193000,
+          "thumb": "https://i.ytimg.com/vi/6uYOnnz8o0g/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/UWFfmD8n-xA/hqdefault.jpg",
           "title": "Why Supergiant Games Chose to Make a Sequel to Hades - Developing Hell II",
           "url": "https://www.youtube.com/watch?v=UWFfmD8n-xA",
-          "views": 243856
+          "views": 247000,
+          "thumb": "https://i.ytimg.com/vi/UWFfmD8n-xA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/V8KmVtswHpg/hqdefault.jpg",
           "title": "Hades: Developing Hell II - Teaser Trailer",
           "url": "https://www.youtube.com/watch?v=V8KmVtswHpg",
-          "views": 270015
+          "views": 270000,
+          "thumb": "https://i.ytimg.com/vi/V8KmVtswHpg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 90858032
+      "views": 90858032,
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-jacobgeller.jpg",
@@ -23366,7 +23440,8 @@
       "name": "Xavier Dang",
       "niche": "music",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-jinnytty.jpg",
@@ -24583,14 +24658,15 @@
       "avatar": "assets/avatars/tiktok-aymansbooks.jpg",
       "bio": "Books. Fast, trending book recommendations.",
       "email": "ayman@socialxtalent.com",
-      "followers": 912300,
+      "followers": 911886,
       "handle": "@aymansbooks",
-      "likes": 167500000,
+      "likes": 167607357,
       "link": "https://www.tiktok.com/@aymansbooks",
       "name": "Ayman",
       "niche": "books",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-ezeekat.jpg",
@@ -31474,26 +31550,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/gZNZWyV1xwE/hqdefault.jpg",
-          "title": "Stop Installing NVIDIA Driver 621.40 Until You Watch This!",
-          "url": "https://www.youtube.com/watch?v=gZNZWyV1xwE",
-          "views": 17000
+          "title": "PhotoCraft: Can This FREE Software Replace Adobe Photoshop?",
+          "url": "https://www.youtube.com/watch?v=V0yVD5WmEPk",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/V0yVD5WmEPk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Gt0RGVYThTA/hqdefault.jpg",
-          "title": "Before You Switch to Linux, Watch This (5 Big Problems)",
-          "url": "https://www.youtube.com/watch?v=Gt0RGVYThTA",
-          "views": 11000
+          "title": "Microsoft Just Released PC Assist – A FREE Tool for Windows!",
+          "url": "https://www.youtube.com/watch?v=mxB8TJj_6EM",
+          "views": 92000,
+          "thumb": "https://i.ytimg.com/vi/mxB8TJj_6EM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/AVA5VCn-isQ/hqdefault.jpg",
-          "title": "Update Your NAS Now (Critical Security Flaw)",
-          "url": "https://www.youtube.com/watch?v=AVA5VCn-isQ",
-          "views": 9000
+          "title": "Upgrade from Windows 10 To Windows 11 on Unsupported PC (2026)",
+          "url": "https://www.youtube.com/watch?v=BINtjHD5C5U",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/BINtjHD5C5U/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-10",
+      "last_post": "2026-12-09"
     },
     {
       "avatar": "assets/avatars/youtube-michaelmjd.jpg",
@@ -42318,7 +42395,8 @@
       "name": "WhoScored",
       "niche": "Sports",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-astrokatie.jpg",
@@ -47910,14 +47988,15 @@
       "avatar": "assets/avatars/tiktok-breakyourbudget.jpg",
       "bio": "La | money + career + life",
       "email": "michela@breakyourbudget.com",
-      "followers": 911200,
+      "followers": 912620,
       "handle": "@breakyourbudget",
-      "likes": 10800000,
+      "likes": 10781768,
       "link": "https://www.tiktok.com/@breakyourbudget",
       "name": "Michela Allocca",
       "niche": "Finance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-yourrichbff.jpg",
@@ -62113,7 +62192,13 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-02"
+      "updated": "2026-12-10",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@SSundee"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-grian.jpg",
@@ -80462,6 +80547,10 @@
         {
           "handle": "@sapnaplive",
           "platform": "Twitch"
+        },
+        {
+          "platform": "X",
+          "handle": "@Sapnap"
         }
       ],
       "avatar": "assets/avatars/youtube-sapnap.jpg",
@@ -80495,7 +80584,7 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "views": 310913710
     },
     {
@@ -91603,7 +91692,8 @@
       "name": "VICE",
       "niche": "News",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-mashable.jpg",

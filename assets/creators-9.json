@@ -60911,7 +60911,9 @@
       "location": "United States",
       "name": "Phil",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tubebuddy.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "saidoxbtl@gmail.com",
