@@ -13418,7 +13418,28 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 171500
+      "views": 171500,
+      "reels": [
+        {
+          "title": "Living With iPhone Duo – I Love It, But I'm Worried",
+          "url": "https://www.youtube.com/watch?v=m3jDBF0sbIU",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/m3jDBF0sbIU/hq720.jpg"
+        },
+        {
+          "title": "Unboxing the Zelda Switch 2 — It Was Worth the Chase!",
+          "url": "https://www.youtube.com/watch?v=YxJyE3ocyUk",
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/YxJyE3ocyUk/hq720.jpg"
+        },
+        {
+          "title": "iPhone Duo Displays - The Good, Bad & Ugly",
+          "url": "https://www.youtube.com/watch?v=2qWD3_aeT2U",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/2qWD3_aeT2U/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-chilledfossilofficial.jpg",
@@ -13566,7 +13587,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 288600
+      "views": 288600,
+      "reels": [
+        {
+          "title": "I Tried Out a Bunch of Tiny e-Readers",
+          "url": "https://www.youtube.com/watch?v=879ZGwAgAyA",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/879ZGwAgAyA/hq720.jpg"
+        },
+        {
+          "title": "Retroid Pocket Duo Lite Plus: Happy Medium",
+          "url": "https://www.youtube.com/watch?v=zjKFaEF6pDY",
+          "views": 142000,
+          "thumb": "https://i.ytimg.com/vi/zjKFaEF6pDY/hq720.jpg"
+        },
+        {
+          "title": "Anbernic RG DDS: Wonderfully Familiar",
+          "url": "https://www.youtube.com/watch?v=34kUZ4i1oZo",
+          "views": 359000,
+          "thumb": "https://i.ytimg.com/vi/34kUZ4i1oZo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-new3sct3ch.jpg",
@@ -14770,7 +14813,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 523400
+      "views": 523400,
+      "reels": [
+        {
+          "title": "The Surprising Reasons Brits and Americans Talk Differently",
+          "url": "https://www.youtube.com/watch?v=X1zZz5yNouE",
+          "views": 106000,
+          "thumb": "https://i.ytimg.com/vi/X1zZz5yNouE/hq720.jpg"
+        },
+        {
+          "title": "What Americans Don't Get About British People",
+          "url": "https://www.youtube.com/watch?v=znleo94YqWs",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/znleo94YqWs/hq720.jpg"
+        },
+        {
+          "title": "What Brits and Americans Get Wrong About This Season",
+          "url": "https://www.youtube.com/watch?v=BrXl8PJavvQ",
+          "views": 134000,
+          "thumb": "https://i.ytimg.com/vi/BrXl8PJavvQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-02",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-hardmanfishing.jpg",
@@ -15138,14 +15203,15 @@
     {
       "avatar": "assets/avatars/tiktok-drewbinsky.jpg",
       "bio": "VISITED EVERY COUNTRY IN THE WORLD. Next Goal: Meet Every President",
-      "followers": 866700,
+      "followers": 869605,
       "handle": "@drewbinsky",
-      "likes": 22300000,
+      "likes": 22361489,
       "link": "https://www.tiktok.com/@drewbinsky",
       "name": "Drew Binsky",
       "niche": "travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-thetraveltauruss.jpg",
@@ -23818,7 +23884,8 @@
       "name": "IMDb",
       "niche": "Film",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-naval.jpg",
@@ -24750,14 +24817,15 @@
       "avatar": "assets/avatars/tiktok-meeyatee.jpg",
       "bio": "Professional doodler and clothes haver. Layering and styling ideas.",
       "email": "management.meeyatee@gmail.com",
-      "followers": 868700,
+      "followers": 869458,
       "handle": "@meeyatee",
-      "likes": 38100000,
+      "likes": 38318473,
       "link": "https://www.tiktok.com/@meeyatee",
       "name": "Mia",
       "niche": "fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-toba_xi.jpg",
@@ -25964,7 +26032,8 @@
       "name": "Liz Ann Sonders",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-charliebilello.jpg",
@@ -25974,7 +26043,8 @@
       "name": "Charlie Bilello",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-aswathdamodaran.jpg",
@@ -39555,7 +39625,8 @@
       "name": "CodeMiko",
       "niche": "VTuber",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-gassymexican.jpg",
@@ -39997,7 +40068,8 @@
       "name": "Ted",
       "niche": "comedy",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-bestofdyingtwitter.jpg",
@@ -42777,7 +42849,8 @@
       "name": "TobiasFate",
       "niche": "League of Legends",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-nyanners.jpg",
@@ -49794,7 +49867,8 @@
       "name": "Buddha",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-brucedropemoff.jpg",
@@ -51905,25 +51979,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/zgI-SnA1ldU/hqdefault.jpg",
           "title": "Is this a DARK MATTER particle? - Sixty Symbols",
           "url": "https://www.youtube.com/watch?v=zgI-SnA1ldU",
-          "views": 252000
+          "views": 287000,
+          "thumb": "https://i.ytimg.com/vi/zgI-SnA1ldU/hq720_custom_2.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/1-dGyBPamUY/hqdefault.jpg",
           "title": "Aurora on an Exoplanet - Sixty Symbols",
           "url": "https://www.youtube.com/watch?v=1-dGyBPamUY",
-          "views": 37000
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/1-dGyBPamUY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/KWoWHFTFIDc/hqdefault.jpg",
           "title": "Professor Moriarty and the Physics of Holodecks - Sixty Symbols",
           "url": "https://www.youtube.com/watch?v=KWoWHFTFIDc",
-          "views": 55000
+          "views": 56000,
+          "thumb": "https://i.ytimg.com/vi/KWoWHFTFIDc/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-11-27",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-theendlessadventure.jpg",
@@ -63239,7 +63315,9 @@
       "name": "gTasty",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Based in Malta 🇲🇹 Mail: tasty@ins.gg⠀https://gtasty.com",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-s0mcs.jpg",
@@ -68629,7 +68707,31 @@
       "name": "AI Xplore",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "ads.aixplore@gmail.com",
+      "avatar": "assets/avatars/youtube-aixplore2.jpg",
+      "reels": [
+        {
+          "title": "Small Business Marketing: How to Make AI Videos for Black Friday with CapCut",
+          "url": "https://www.youtube.com/watch?v=7ZOxTbKLrg0",
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/7ZOxTbKLrg0/hq720.jpg"
+        },
+        {
+          "title": "Black Friday Marketing: Create a Cinematic Product Ad with CapCut Video Studio & AI Video Editor",
+          "url": "https://www.youtube.com/watch?v=AkUoSdAk-xo",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/AkUoSdAk-xo/hq720.jpg"
+        },
+        {
+          "title": "Black Friday Advertising: Create a Cinematic Product Ad with CapCut PC’s AI Video Editor",
+          "url": "https://www.youtube.com/watch?v=ukn7MgDd9jE",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/ukn7MgDd9jE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-10"
     },
     {
       "followers": 852000,
@@ -73101,26 +73203,29 @@
       "avatar": "assets/avatars/tiktok-lkgainss.jpg",
       "bio": "Ikgainsbusiness@gmail.com 📩 DAILY LIVES 🦍 Cameo ⬇️",
       "email": "Ikgainsbusiness@gmail.com",
-      "followers": 883800,
+      "followers": 881637,
       "handle": "@lkgainss",
-      "likes": 61000000,
+      "likes": 61104300,
       "link": "https://www.tiktok.com/@lkgainss",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Lk 🦍",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-charliecaruso8.jpg",
       "bio": "Business@charliecaruso.com  1:1 Coaching⬇️",
       "email": "Business@charliecaruso.com",
-      "followers": 878700,
+      "followers": 879017,
       "handle": "@charliecaruso8",
-      "likes": 178900000,
+      "likes": 179320865,
       "link": "https://www.tiktok.com/@charliecaruso8",
       "name": "Charlie Caruso",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/tiktok-riley.hemson.jpg",
@@ -78595,7 +78700,8 @@
       "name": "Milwaukee Bucks",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-dallascowboys.jpg",
@@ -78795,7 +78901,8 @@
       "niche": "Gaming",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "avatar": "assets/avatars/threads-twitch.jpg"
     },
     {
       "followers": 1727889,
@@ -81944,7 +82051,8 @@
       "name": "Apple TV",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-discovery.jpg",
@@ -93319,7 +93427,7 @@
       "bio": "Mark Normand is a fun-loving, New York comedian. Lotta comedy content if you want some yuks. “Soup to Nuts” Comedy Special out on Netflix 7/25 fatties!!! It’s a doozy. Give it a whirl, folks. Comedy!",
       "followers": 871000,
       "handle": "@MarkNormand",
-      "last_post": "4d ago",
+      "last_post": "2026-12-01",
       "link": "https://www.youtube.com/@MarkNormand",
       "location": "United States",
       "name": "mark normand",
@@ -93327,26 +93435,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/CbP6cCC66aM/hqdefault.jpg",
           "title": "Mark Normand's Insane Xanax Story w/ Steve-O | Steve-O's Wild Ride",
           "url": "https://www.youtube.com/watch?v=CbP6cCC66aM",
-          "views": 67000
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/CbP6cCC66aM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/rOX8v3Dw4Ok/hqdefault.jpg",
           "title": "Mark Normand ZINGERS for 19 Minutes Straight!!!",
           "url": "https://www.youtube.com/watch?v=rOX8v3Dw4Ok",
-          "views": 120000
+          "views": 137000,
+          "thumb": "https://i.ytimg.com/vi/rOX8v3Dw4Ok/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0v395gqyWAY/hqdefault.jpg",
           "title": "Joe List is Leaving Mark Normand ??? | Tuesday's with Stories!",
           "url": "https://www.youtube.com/watch?v=0v395gqyWAY",
-          "views": 22000
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/0v395gqyWAY/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 608143403
+      "views": 608143403,
+      "email": "",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-sammorril.jpg",
@@ -98211,7 +98321,8 @@
           "views": 56538
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-senwarren.jpg",
@@ -112284,7 +112395,8 @@
       "name": "PGA Tour",
       "niche": "Golf",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-intermiamicf.jpg",

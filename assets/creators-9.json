@@ -2864,7 +2864,30 @@
       "location": "United States",
       "name": "Financial Education",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-financialeducation.jpg",
+      "reels": [
+        {
+          "title": "Everything just changed for Stocks‼️",
+          "url": "https://www.youtube.com/watch?v=rJ3jb_sdcow",
+          "views": 108000,
+          "thumb": "https://i.ytimg.com/vi/rJ3jb_sdcow/hq720_custom_1.jpg"
+        },
+        {
+          "title": "They are Panic Selling at any price‼️",
+          "url": "https://www.youtube.com/watch?v=P0Rv65QwVGk",
+          "views": 124000,
+          "thumb": "https://i.ytimg.com/vi/P0Rv65QwVGk/hq720_custom_2.jpg"
+        },
+        {
+          "title": "This 1 Stock is BOOMING‼️",
+          "url": "https://www.youtube.com/watch?v=mLZE5F2J6vc",
+          "views": 129000,
+          "thumb": "https://i.ytimg.com/vi/mLZE5F2J6vc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "email": "idontdosponsorsvisitwebisiteforcoaching@gmail.com",
@@ -17723,7 +17746,30 @@
       "name": "Stoney",
       "niche": "agri farming",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-stoneyridgefarmer.jpg",
+      "reels": [
+        {
+          "title": "Let's upgrade the Old POWERSTROKE!!",
+          "url": "https://www.youtube.com/watch?v=zEeuVtPAEfw",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/zEeuVtPAEfw/hq720.jpg"
+        },
+        {
+          "title": "A Hard Lesson Learned on the Farm Today",
+          "url": "https://www.youtube.com/watch?v=XW9LNCY6EDI",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/XW9LNCY6EDI/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Heartbreaking Reality of Farming....They're all Gone | Fox Attacked",
+          "url": "https://www.youtube.com/watch?v=XBa-FPsseLg",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/XBa-FPsseLg/hq720_custom_3.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "email": "briansfarmingvideos@gmail.com",
@@ -19858,7 +19904,9 @@
       "location": "United States",
       "name": "Aswath",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-aswathdamodaranonvaluation.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "agrotill.business@gmail.com",
@@ -24508,7 +24556,9 @@
       "name": "Matt",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-makemoneymatt.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "info@nolanmolt.com",
@@ -33801,7 +33851,9 @@
       "location": "United States",
       "name": "Toasty",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-toastybros.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "thatoneav@gmail.com",
@@ -33851,7 +33903,9 @@
       "location": "United States",
       "name": "wpt Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-worldpokertour.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "anne@springfield-re.com",
@@ -38596,7 +38650,29 @@
       "name": "Umar",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-umarashraf28.jpg",
+      "reels": [
+        {
+          "title": "my worst trading month (losing -$1.4 Million)",
+          "url": "https://www.youtube.com/watch?v=8Q4bd3tlkTY",
+          "views": 151000,
+          "thumb": "https://i.ytimg.com/vi/8Q4bd3tlkTY/hq720.jpg"
+        },
+        {
+          "title": "watch this if you're struggling with day trading...",
+          "url": "https://www.youtube.com/watch?v=HMrrkr-SCZo",
+          "views": 255000,
+          "thumb": "https://i.ytimg.com/vi/HMrrkr-SCZo/hq720.jpg"
+        },
+        {
+          "title": "9 Things I Learned From Making $878,000 Trading in 57 Days…",
+          "url": "https://www.youtube.com/watch?v=Usr5uI1R8Ow",
+          "views": 251000,
+          "thumb": "https://i.ytimg.com/vi/Usr5uI1R8Ow/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "email": "axelamanifx@gmail.com",
@@ -42874,7 +42950,30 @@
       "name": "Kenji",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-kenjiexplains.jpg",
+      "reels": [
+        {
+          "title": "Never Clean Data Manually Again in Excel",
+          "url": "https://www.youtube.com/watch?v=uFkm73wbvDI",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/uFkm73wbvDI/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Excel’s NEW Entity & Dot Functions Are Game Changers!",
+          "url": "https://www.youtube.com/watch?v=m1oef3IxW1I",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/m1oef3IxW1I/hq720_custom_2.jpg"
+        },
+        {
+          "title": "20 Excel Cheat Codes I Wish I Knew Sooner",
+          "url": "https://www.youtube.com/watch?v=kKfgpGoQwxY",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/kKfgpGoQwxY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "email": "info@mrbizsolutions.com",
@@ -46941,7 +47040,30 @@
       "name": "Ryan",
       "niche": "samar abbass",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ryanjanus.jpg",
+      "reels": [
+        {
+          "title": "Everything 1,000 Retiree Tax Returns Taught Me in 18 Minutes",
+          "url": "https://www.youtube.com/watch?v=NqChg4qim_Y",
+          "views": 148000,
+          "thumb": "https://i.ytimg.com/vi/NqChg4qim_Y/hq720.jpg"
+        },
+        {
+          "title": "Once Your IRA Hits $2M, Converting to Roth TOO FAST Costs $691,000",
+          "url": "https://www.youtube.com/watch?v=E_p8raQkHAw",
+          "views": 3400,
+          "thumb": "https://i.ytimg.com/vi/E_p8raQkHAw/hq720.jpg"
+        },
+        {
+          "title": "$2M vs. $5M IRA: Why Every Roth Conversion Rule Breaks at a $5M IRA",
+          "url": "https://www.youtube.com/watch?v=_fl5j_-wvds",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/_fl5j_-wvds/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-20",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-curtiscrossland.jpg",
@@ -58727,7 +58849,30 @@
       "location": "United States",
       "name": "Eric",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-alphamentorsyt.jpg",
+      "reels": [
+        {
+          "title": "The Only 20 Minutes You Need To Stop Chasing And Find Happiness | Naval Ravinkat Motivation",
+          "url": "https://www.youtube.com/watch?v=34cfE4S-IKU",
+          "views": 2200,
+          "thumb": "https://i.ytimg.com/vi/34cfE4S-IKU/hq720_custom_2.jpg"
+        },
+        {
+          "title": "IT’S TIME TO BELIEVE IN YOU - Best Motivational Speeches Compilation | Marcus A. Taylor",
+          "url": "https://www.youtube.com/watch?v=sO6G7ulsZUM",
+          "views": 2800,
+          "thumb": "https://i.ytimg.com/vi/sO6G7ulsZUM/hq720.jpg"
+        },
+        {
+          "title": "Master Shi Heng Yi’s 15 Minutes of Life-Changing Advice (MUST WATCH)",
+          "url": "https://www.youtube.com/watch?v=O90rOOYBsIo",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/O90rOOYBsIo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "email": "david@linthicumresearch.com",
@@ -73092,7 +73237,30 @@
       "name": "Vermax",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-vermax.jpg",
+      "reels": [
+        {
+          "title": "I Built the FASTEST Gaming Setup for $350!",
+          "url": "https://www.youtube.com/watch?v=g1B-Sshb_7w",
+          "views": 3300,
+          "thumb": "https://i.ytimg.com/vi/g1B-Sshb_7w/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Building My DREAM Gaming Setup/ Room",
+          "url": "https://www.youtube.com/watch?v=ljyiB7w26o4",
+          "views": 111000,
+          "thumb": "https://i.ytimg.com/vi/ljyiB7w26o4/hq720.jpg"
+        },
+        {
+          "title": "$500 AMD vs NVIDIA Gaming PC!",
+          "url": "https://www.youtube.com/watch?v=GcL_4kqEZzk",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/GcL_4kqEZzk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-10"
     },
     {
       "email": "cgonzbiz@gmail.com",
@@ -75087,7 +75255,9 @@
       "name": "Learn With Shopify",
       "niche": "ferroz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-learnwithshopify.jpg",
+      "updated": "2026-12-10"
     },
     {
       "email": "axel@medianinja.ca",

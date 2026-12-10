@@ -48730,7 +48730,30 @@
       "name": "Leckere Rezepte",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 294647
+      "views": 294647,
+      "avatar": "assets/avatars/youtube-leckere-rezepte.jpg",
+      "reels": [
+        {
+          "title": "Rice and water will make all wrinkles disappear like you're 20 🌟 Homemade collagen and skin lifting.",
+          "url": "https://www.youtube.com/watch?v=LRnDbb5P7pU",
+          "views": 3200,
+          "thumb": "https://i.ytimg.com/vi/LRnDbb5P7pU/hq720.jpg"
+        },
+        {
+          "title": "Japanese rice mask erases wrinkles and dark spots in 10 minutes, even at 60! Extreme collagen.",
+          "url": "https://www.youtube.com/watch?v=1XigDTdADEQ",
+          "views": 2200,
+          "thumb": "https://i.ytimg.com/vi/1XigDTdADEQ/hqdefault.jpg"
+        },
+        {
+          "title": "Japanese Rice & Turmeric Secret for Glowing Skin After 50",
+          "url": "https://www.youtube.com/watch?v=Ddo5woLNzew",
+          "views": 7400,
+          "thumb": "https://i.ytimg.com/vi/Ddo5woLNzew/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/2cmQ1aiLBl4yp-ZlrJaPTdk_gbMOtFXh9Tygt7mpPbS9roOBiUSLNJvE7twa5huYWWaZr5vtjg=s900-c-k-c0x00ffffff-no-rj",

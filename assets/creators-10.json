@@ -593,7 +593,29 @@
       "link": "https://youtube.com/@martyblendz",
       "name": "MartyBlendz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-martyblendz.jpg",
+      "reels": [
+        {
+          "title": "I Tested The Best Barber Kit On Etsy",
+          "url": "https://www.youtube.com/watch?v=Bz6aqaw3DuE",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/Bz6aqaw3DuE/hq720.jpg"
+        },
+        {
+          "title": "Ranking My Subscribers' Barber Kits: S Tier to Trash",
+          "url": "https://www.youtube.com/watch?v=78-1E06Q0BQ",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/78-1E06Q0BQ/hq720.jpg"
+        },
+        {
+          "title": "Best Barber Kit for Beginners and Experienced Barbers | 2026",
+          "url": "https://www.youtube.com/watch?v=EEfJ0gWkn-k",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/EEfJ0gWkn-k/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "followers": 592000,
