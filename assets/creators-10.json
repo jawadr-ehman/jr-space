@@ -2331,7 +2331,6 @@
       "link": "https://youtube.com/@mobilereviewseh/featured",
       "location": "Canada",
       "name": "MobileReviewsEh",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2342,7 +2341,6 @@
       "link": "https://youtube.com/@stevesrealworld",
       "location": "United States",
       "name": "Steve's Real World",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2353,7 +2351,6 @@
       "link": "https://youtube.com/@migpredicts",
       "location": "United States",
       "name": "Mig Predictions",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2364,7 +2361,6 @@
       "link": "https://youtube.com/@thelinuxexp/videos",
       "location": "United States",
       "name": "The Linux Experiment",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified",
       "views": 137600,
@@ -2377,11 +2373,11 @@
       "link": "https://youtube.com/@techtablets/videos",
       "location": "United Kingdom",
       "name": "TechTablets",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified",
       "views": 57400,
-      "updated": "2026-11-26"
+      "updated": "2026-11-26",
+      "niche": "Tech"
     },
     {
       "email": "sethfowler@smallscreenmarketing.com",
@@ -2390,7 +2386,6 @@
       "link": "https://youtube.com/@techfowler/videos",
       "location": "United States",
       "name": "Tech Fowler",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified",
       "views": 131200,
@@ -2403,7 +2398,6 @@
       "link": "https://youtube.com/@insidegames/videos",
       "location": "United States",
       "name": "Inside Games",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2414,7 +2408,6 @@
       "link": "https://youtube.com/@heymarkl/videos",
       "location": "United States",
       "name": "Mark Linsangan",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2425,7 +2418,6 @@
       "link": "https://youtube.com/@initialfocus/videos",
       "location": "United States",
       "name": "michael tobin",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2436,7 +2428,6 @@
       "link": "https://youtube.com/@techbymattb/videos",
       "location": "United States",
       "name": "Tech By Matt",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified",
       "views": 137400,
@@ -2449,7 +2440,6 @@
       "link": "https://youtube.com/@notrodan/videos",
       "location": "United Kingdom",
       "name": "NotroDan",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2460,7 +2450,6 @@
       "link": "https://youtube.com/@karlconrad/videos",
       "location": "Canada",
       "name": "Karl Conrad",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified",
       "avatar": "assets/avatars/youtube-karlconrad.jpg",
@@ -2485,7 +2474,8 @@
         }
       ],
       "last_post": "2026-12-04",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "niche": "Tech"
     },
     {
       "email": "coltcapperrunegiveaway@gmail.com",
@@ -2494,7 +2484,6 @@
       "link": "https://youtube.com/@coltcapperrune/featured",
       "location": "United States",
       "name": "Colt Capperrune",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2525,7 +2514,6 @@
       "link": "https://youtube.com/@drinversor1351/featured",
       "location": "Argentina",
       "name": "Dr Inversor",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2536,7 +2524,6 @@
       "link": "https://youtube.com/@thedailytraders/videos",
       "location": "United States",
       "name": "The Daily Traders",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
@@ -2557,7 +2544,6 @@
       "link": "https://youtube.com/@goxyjecar/featured",
       "location": "United States",
       "name": "Jay",
-      "niche": "ferroz",
       "platform": "YouTube",
       "status": "unverified"
     },
