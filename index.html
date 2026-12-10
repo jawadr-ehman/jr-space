@@ -3423,10 +3423,9 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
 /* Falling platform logos on the landing panel: they rain down in the background, the mouse pushes them away, and any logo can be grabbed and thrown. */
 function initFall(layer, panel, isActive){
   if(!layer || !panel) return;
-  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var srcs=document.querySelectorAll(".gate-plat svg");
   if(!srcs.length) return;
-  var chips=[], W=0, H=0, mouse={x:-9999,y:-9999}, drag=null;
+  var chips=[], W=0, H=0, mouse={x:-9999,y:-9999}, drag=null, scattered=false;
   function size(){ var r=layer.getBoundingClientRect(); W=r.width; H=r.height; }
   function rel(ev){ var r=layer.getBoundingClientRect(); return {x:ev.clientX-r.left, y:ev.clientY-r.top}; }
   function makeChip(i, small){
@@ -3473,6 +3472,13 @@ function initFall(layer, panel, isActive){
     requestAnimationFrame(tick);
     if(!isActive()) return;
     if(!W) size();
+    if(!scattered && W && H){
+      scattered=true;
+      for(var s=0;s<chips.length;s++){
+        chips[s].x=Math.random()*Math.max(60,W-60);
+        chips[s].y=Math.random()*H;
+      }
+    }
     var dt=Math.min(32, ts-(last||ts))/16.7; last=ts; if(dt<=0) dt=1;
     for(var k=0;k<chips.length;k++){
       var c=chips[k];
