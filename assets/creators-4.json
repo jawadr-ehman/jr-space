@@ -48101,12 +48101,14 @@
       "status": "unverified"
     },
     {
+      "brand": true,
       "followers": 0,
       "handle": "@ferrari",
       "link": "https://www.instagram.com/ferrari/",
       "name": "Ferrari",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "followers": 0,

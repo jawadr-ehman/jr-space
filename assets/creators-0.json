@@ -6910,6 +6910,7 @@
     {
       "avatar": "assets/avatars/tiktok-realmadrid.jpg",
       "bio": "⚽️ The official Real Madrid C.F. account / 🏆 15 times European Champions",
+      "brand": true,
       "followers": 77100000,
       "handle": "@realmadrid",
       "hashtags": [
@@ -6958,6 +6959,7 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
+      "updated": "2026-12-10",
       "views": 1535990
     },
     {
