@@ -1083,6 +1083,10 @@ body.discover-on #discoverView{padding-bottom:0}
   .help-fab{right:14px;bottom:16px}
   .trow{padding:14px}
 }
+/* falling platform logos on the landing hero too, every version (Jawad order 2026-12-11) */
+.land-hero{position:relative;overflow:hidden}
+.land-fall{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.land-hero-main{position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -1119,6 +1123,7 @@ body.discover-on #discoverView{padding-bottom:0}
     </div>
   </header>
   <section class="land-hero">
+    <div class="land-fall" id="landFall" aria-hidden="true"></div>
     <div class="land-hero-main">
     <h1>Find creators worth<br>working with.</h1>
     <p class="land-sub">JR Space is the free creator finder. Search across 8 platforms, filter by followers, views and engagement, and run your outreach from one place, no paywall, no monthly cap.</p>
@@ -1129,7 +1134,6 @@ body.discover-on #discoverView{padding-bottom:0}
     <p class="land-micro">Free forever &bull; No credit card required</p>
     <p class="land-micro" id="landSharedNote" hidden style="color:var(--accent-dark);font-weight:700"></p>
     </div>
-    <div class="land-hero-card"><h3>The database, live</h3><div class="hrow"><span>Creators tracked</span><b id="landHeroTotal">-</b></div><div class="hrow"><span>Public emails</span><b id="landHeroEmails">-</b></div><div class="hrow"><span>Platforms</span><b>8</b></div><div class="hrow"><span>Price</span><b>Free</b></div></div>
   </section>
   <section class="land-plats" aria-label="Platforms">
     <span class="land-plat">Instagram</span><span class="land-plat">TikTok</span><span class="land-plat">YouTube</span><span class="land-plat">X</span><span class="land-plat">Twitch</span><span class="land-plat">LinkedIn</span><span class="land-plat">Threads</span><span class="land-plat">Facebook</span>
@@ -3417,13 +3421,11 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
   platHeadBtn.setAttribute("aria-expanded", opn?"true":"false");
 });
 /* Falling platform logos on the landing panel: they rain down in the background, the mouse pushes them away, and any logo can be grabbed and thrown. */
-(function(){
-  var layer=document.getElementById("gateFall");
-  if(!layer) return;
+function initFall(layer, panel, isActive){
+  if(!layer || !panel) return;
   if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var panel=document.getElementById("gateBrand");
   var srcs=document.querySelectorAll(".gate-plat svg");
-  if(!panel || !srcs.length) return;
+  if(!srcs.length) return;
   var chips=[], W=0, H=0, mouse={x:-9999,y:-9999}, drag=null;
   function size(){ var r=layer.getBoundingClientRect(); W=r.width; H=r.height; }
   function rel(ev){ var r=layer.getBoundingClientRect(); return {x:ev.clientX-r.left, y:ev.clientY-r.top}; }
@@ -3469,7 +3471,7 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
   var last=0;
   function tick(ts){
     requestAnimationFrame(tick);
-    if(!document.documentElement.classList.contains("gate-open")) return;
+    if(!isActive()) return;
     if(!W) size();
     var dt=Math.min(32, ts-(last||ts))/16.7; last=ts; if(dt<=0) dt=1;
     for(var k=0;k<chips.length;k++){
@@ -3491,7 +3493,14 @@ if(platHeadBtn) platHeadBtn.addEventListener("click", function(){
   }
   requestAnimationFrame(tick);
   window.addEventListener("resize", size);
-})();
+}
+initFall(document.getElementById("gateFall"), document.getElementById("gateBrand"), function(){
+  return document.documentElement.classList.contains("gate-open");
+});
+initFall(document.getElementById("landFall"), document.querySelector(".land-hero"), function(){
+  var h=document.documentElement;
+  return h.classList.contains("gate-out") && !h.classList.contains("gate-open");
+});
 document.getElementById("resetBtn").addEventListener("click", function(){ resetAll(false); render(); });
 document.getElementById("exportBtn").addEventListener("click", function(){ exportCSV(currentList, "jr-space-creators.csv"); toast("Exported "+fmtInt(currentList.length)+" creators to CSV"); });
 (function(){
