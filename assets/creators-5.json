@@ -53619,7 +53619,14 @@
       "link": "https://www.instagram.com/kalimuscle/",
       "name": "Kali Muscle",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@KaliMuscle"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "followers": 0,

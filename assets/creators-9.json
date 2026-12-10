@@ -81772,7 +81772,30 @@
       "name": "3D Crystal - Riyaz Datoo",
       "niche": "Business Coach",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-3dcrystal.jpg",
+      "reels": [
+        {
+          "title": "Howie Mandel Reacts to His Personalized 3D Crystal Gifts",
+          "url": "https://www.youtube.com/watch?v=dIaTCMGJq-k",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/dIaTCMGJq-k/hq720.jpg"
+        },
+        {
+          "title": "3D Crystal at Madame Tussauds London: Sell the Experience",
+          "url": "https://www.youtube.com/watch?v=7H2mMIV1qPQ",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/7H2mMIV1qPQ/hq720.jpg"
+        },
+        {
+          "title": "Howie Mandel & Amarah Datoo Behind the Scenes | 3DCrystal",
+          "url": "https://www.youtube.com/watch?v=Y2u2o68OdsM",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/Y2u2o68OdsM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-19",
+      "updated": "2026-12-10"
     },
     {
       "email": "alwaysmarcomgmt@gmail.com",

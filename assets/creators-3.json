@@ -32104,7 +32104,14 @@
       "link": "https://www.instagram.com/vshred",
       "name": "V Shred",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@vshred"
+        }
+      ],
+      "updated": "2026-12-10"
     },
     {
       "followers": 1300000,

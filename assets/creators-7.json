@@ -48914,7 +48914,30 @@
       "name": "Acre Homestead",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 188750
+      "views": 188750,
+      "avatar": "assets/avatars/youtube-acrehomestead.jpg",
+      "reels": [
+        {
+          "title": "Decorating for Christmas While the Roast Braises and the Ciabatta Rises",
+          "url": "https://www.youtube.com/watch?v=sZnPMhHY5Iw",
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/sZnPMhHY5Iw/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Cooking a Nontraditional Thanksgiving Feast with my Mom | Thanksgiving 2026",
+          "url": "https://www.youtube.com/watch?v=jt3pDf6v7y8",
+          "views": 270000,
+          "thumb": "https://i.ytimg.com/vi/jt3pDf6v7y8/hq720.jpg"
+        },
+        {
+          "title": "Thanksgiving Shopping With Mom at Costco and More (No Turkey This Year!)",
+          "url": "https://www.youtube.com/watch?v=RdGLVZmHLPY",
+          "views": 234000,
+          "thumb": "https://i.ytimg.com/vi/RdGLVZmHLPY/hq720_custom_2.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/xRWAAuCirc9hxWDvGIe3eiwsqPcK4WkM8cXUN9XkYa-3SkSH61ylUSHxL7FIK3KPPnNRuFlsS6Y=s900-c-k-c0x00ffffff-no-rj",

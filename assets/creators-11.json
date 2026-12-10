@@ -15520,7 +15520,9 @@
       "name": "Quin69",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Professional Kiwi Gamer.",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-kkatamina.jpg",
@@ -19040,7 +19042,8 @@
       "name": "MeidasTouch",
       "niche": "News/Media",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-rbreich.jpg",
@@ -22426,7 +22429,7 @@
       "avatar": "assets/avatars/youtube-makesomething.jpg",
       "followers": 947000,
       "handle": "@MakeSomething",
-      "last_post": "2026-11-28",
+      "last_post": "2026-12-01",
       "link": "https://www.youtube.com/@MakeSomething",
       "location": "United States",
       "name": "Make Something",
@@ -22434,25 +22437,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/5GEMU7zYY8g/hqdefault.jpg",
+          "title": "From a Cheap Drawer Organizer to Absolute Luxury",
+          "url": "https://www.youtube.com/watch?v=NIxWYJeYdUo",
+          "views": 72000,
+          "thumb": "https://i.ytimg.com/vi/NIxWYJeYdUo/hq720.jpg"
+        },
+        {
           "title": "I just solved the nuts and bolts problem",
           "url": "https://www.youtube.com/watch?v=5GEMU7zYY8g",
-          "views": 50025
+          "views": 153000,
+          "thumb": "https://i.ytimg.com/vi/5GEMU7zYY8g/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/zMrzgD2x178/hqdefault.jpg",
           "title": "You Can Now Make FINE FURNITURE with a Laser!",
-          "url": "https://www.youtube.com/watch?v=zMrzgD2x178"
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/5MMjhJs_Tx4/hqdefault.jpg",
-          "title": "This One Machine Cuts Nearly Everything!",
-          "url": "https://www.youtube.com/watch?v=5MMjhJs_Tx4",
-          "views": 45103
+          "url": "https://www.youtube.com/watch?v=zMrzgD2x178",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/zMrzgD2x178/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 107033264
+      "views": 107033264,
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-steveramsey.jpg",
@@ -38325,24 +38330,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Ql28-GinORw/hqdefault.jpg",
+          "title": "HYPERyuki: Snowboard Syndicate - this game is for me.",
+          "url": "https://www.youtube.com/watch?v=CfUhrHK6zmk",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/CfUhrHK6zmk/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Recent Music Pickups - Dec 2026 - Over 15 Albums!",
+          "url": "https://www.youtube.com/watch?v=6qbGca-tCNk",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/6qbGca-tCNk/hq720.jpg"
+        },
+        {
           "title": "38 GAME PICKUPS! Retro Games, Hidden Gems & Cool New Hardware!",
-          "url": "https://www.youtube.com/watch?v=Ql28-GinORw"
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/v96-jxnNRs0/hqdefault.jpg",
-          "title": "Remember When GTA Games Came With MAPS?!",
-          "url": "https://www.youtube.com/watch?v=v96-jxnNRs0",
-          "views": 107000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/VHD1_W_qD9Q/hqdefault.jpg",
-          "title": "Tour of ** NEW ** Pink Gorilla GAME STORE in Tempe Arizona!",
-          "url": "https://www.youtube.com/watch?v=VHD1_W_qD9Q",
-          "views": 423000
+          "url": "https://www.youtube.com/watch?v=Ql28-GinORw",
+          "views": 207000,
+          "thumb": "https://i.ytimg.com/vi/Ql28-GinORw/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-somecallmejohnny.jpg",
@@ -38880,7 +38888,8 @@
       "name": "Pentoshi",
       "niche": "Crypto trading, on-chain analysis",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-jimmysong.jpg",
@@ -41874,26 +41883,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/vnBAbCduGcI/hqdefault.jpg",
           "title": "The Race to Run GTA 6 on PC",
           "url": "https://www.youtube.com/watch?v=vnBAbCduGcI",
-          "views": 336000
+          "views": 553000,
+          "thumb": "https://i.ytimg.com/vi/vnBAbCduGcI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/rfN3sWV5r2Q/hqdefault.jpg",
           "title": "The BEST Emulators of 2026",
           "url": "https://www.youtube.com/watch?v=rfN3sWV5r2Q",
-          "views": 454000
+          "views": 511000,
+          "thumb": "https://i.ytimg.com/vi/rfN3sWV5r2Q/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/trT5jT-nGJo/hqdefault.jpg",
           "title": "The State of Retro Gaming in 2026...",
           "url": "https://www.youtube.com/watch?v=trT5jT-nGJo",
-          "views": 465000
+          "views": 506000,
+          "thumb": "https://i.ytimg.com/vi/trT5jT-nGJo/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 249670154
+      "views": 249670154,
+      "last_post": "2026-12-01",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-karljobst.jpg",
@@ -53424,7 +53435,8 @@
       "link": "https://www.threads.net/@bradley.thor",
       "name": "Thoren \"Thor\" Bradley",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-fitdadceo.jpg",
@@ -65814,7 +65826,8 @@
       "name": "Dario Amodei",
       "niche": "Tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-petermallouk.jpg",
@@ -78325,7 +78338,8 @@
       "name": "Los Angeles Dodgers",
       "niche": "Baseball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/threads-redsox.jpg",
@@ -84022,7 +84036,8 @@
       "name": "Ana Kasparian",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/x-kylekulinski.jpg",
@@ -89406,26 +89421,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/V04X299hq9c/hqdefault.jpg",
           "title": "Succession - How To Film a Car Scene",
           "url": "https://www.youtube.com/watch?v=V04X299hq9c",
-          "views": 65000
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/V04X299hq9c/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/uS-CXPJVtFI/hqdefault.jpg",
           "title": "What's In a Name? Why Character Names Matter",
           "url": "https://www.youtube.com/watch?v=uS-CXPJVtFI",
-          "views": 63000
+          "views": 63000,
+          "thumb": "https://i.ytimg.com/vi/uS-CXPJVtFI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/omn9OXRwTro/hqdefault.jpg",
           "title": "EXPLOSIONS in Movies: More Than Just Spectacle",
           "url": "https://www.youtube.com/watch?v=omn9OXRwTro",
-          "views": 46000
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/omn9OXRwTro/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 82077059
+      "views": 82077059,
+      "updated": "2026-12-10"
     },
     {
       "also_on": [
@@ -89816,7 +89832,7 @@
       "bio": "Website ► http://knowingbetter.tv\nStore ► http://store.nebula.tv/knowingbetter\nPatreon ► http://patreon.com/knowingbetter\nPaypal ► http://paypal.me/knowingbetter\n\nTwitter ► https://twitter.com/KnowingBetterYT\nTwitch ► https://twitch.tv/knowingbetteryt\nFacebook ► https://facebook.com/KnowingBetterYT\nInstagram ► https://instagram.com/knowingbetteryt\nReddit ► https://reddit.com/r/KnowingBetter\n\n--\n\nProduction Assistant/Community Manager - Rozarah\nhttps://twitter.com/AmandaLlara\n\nResearch Assistant/Moderator - Jesspsettle\nhttps://twitter.com/JessPSettle\n\nA/V Tech Consultant - The Inked Well\nhttps://www.youtube.com/@TheInkedWell\n\nGraphic Artist/Moderator - Donnythenuts\nhttps://www.youtube.com/@DonnyTheNerdfighter\n\nChannel Art/Animator - Tien Nguyen\nhttps://www.chrysanthemilk.com/",
       "followers": 950000,
       "handle": "@KnowingBetter",
-      "last_post": "5d ago",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@KnowingBetter",
       "location": "United States",
       "name": "Knowing Better",
@@ -89824,26 +89840,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/PvJ5odddzPw/hqdefault.jpg",
           "title": "Beyond Their Political Capacity | Hawaii: Corruption",
           "url": "https://www.youtube.com/watch?v=PvJ5odddzPw",
-          "views": 329000
+          "views": 373000,
+          "thumb": "https://i.ytimg.com/vi/PvJ5odddzPw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/QEzJ5JSx74o/hqdefault.jpg",
           "title": "We Intend to Eat Pork | Hawaii: Rise",
           "url": "https://www.youtube.com/watch?v=QEzJ5JSx74o",
-          "views": 572000
+          "views": 580000,
+          "thumb": "https://i.ytimg.com/vi/QEzJ5JSx74o/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/37Qzzs53GKw/hqdefault.jpg",
           "title": "So now you have no Hawaii video? | Announcement",
           "url": "https://www.youtube.com/watch?v=37Qzzs53GKw",
-          "views": 80000
+          "views": 80000,
+          "thumb": "https://i.ytimg.com/vi/37Qzzs53GKw/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 100554053
+      "views": 100554053,
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/youtube-lazerpig.jpg",
@@ -91429,7 +91446,9 @@
       "name": "SKIMS",
       "niche": "Fashion",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/threads-skims.jpg",
+      "updated": "2026-12-10"
     },
     {
       "followers": 291458,
@@ -103225,7 +103244,8 @@
       "name": "blackelespanolito",
       "niche": "Counter-Strike",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-10"
     },
     {
       "avatar": "assets/avatars/twitch-aspaszin.jpg",
