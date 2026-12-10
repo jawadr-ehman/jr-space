@@ -262,7 +262,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 97900
+      "views": 97900,
+      "last_post": "2026-12-09"
     },
     {
       "email": "business@craftcomputing.net",
@@ -322,7 +323,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 64800
+      "views": 64800,
+      "last_post": "2026-12-03"
     },
     {
       "email": "amstereoexp@yahoo.com",
@@ -466,7 +468,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 95900
+      "views": 95900,
+      "last_post": "2026-12-05"
     },
     {
       "email": "Hanstechtalk@outlook.com",
@@ -549,7 +552,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 154900
+      "views": 154900,
+      "last_post": "2026-12-09"
     },
     {
       "email": "liam@createdlabs.com",
@@ -1517,7 +1521,8 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 589400
+      "views": 589400,
+      "last_post": "2026-11-30"
     },
     {
       "email": "hello.shoppte@gmail.com",
@@ -6739,7 +6744,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 168300
+      "views": 168300,
+      "last_post": "2026-12-08"
     },
     {
       "email": "andy@andyslye.com",
@@ -7236,7 +7242,9 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-29"
+      "updated": "2026-11-29",
+      "last_post": "2026-11-27",
+      "views": 40461
     },
     {
       "handle": "@hamedbahram",
@@ -7248,7 +7256,13 @@
       "handle": "@anshlambajsr",
       "link": "https://www.youtube.com/@AnshLambaJSR",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Ansh Lamba",
+      "email": "anshlambacollab@gmail.com",
+      "location": "Canada",
+      "niche": "Coding",
+      "last_post": "2026-12-06",
+      "views": 71000
     },
     {
       "handle": "@ourowndevices1",
@@ -13300,7 +13314,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 141300
+      "views": 141300,
+      "last_post": "2026-12-07"
     },
     {
       "avatar": "assets/avatars/youtube-mr_matt_lee.jpg",
@@ -14895,7 +14910,10 @@
       "name": "Code to the Moon",
       "niche": "Tech",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "last_post": "2026-11-27",
+      "views": 79000
     },
     {
       "avatar": "assets/avatars/youtube-pursuitperfectsystem.jpg",
@@ -16574,7 +16592,8 @@
         }
       ],
       "status": "unverified",
-      "views": 22400316
+      "views": 22400316,
+      "email": "team@codewithania.com"
     },
     {
       "avatar": "assets/avatars/youtube-kevinpowell.jpg",
@@ -16608,7 +16627,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-09",
-      "views": 107427250
+      "views": 107427250,
+      "email": "hi@kevinpowell.co"
     },
     {
       "avatar": "assets/avatars/youtube-brocodez.jpg",
@@ -17477,7 +17497,9 @@
       "name": "bycloud",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-08",
+      "views": 114800
     },
     {
       "avatar": "assets/avatars/youtube-parkerprompts.jpg",
@@ -17489,7 +17511,9 @@
       "name": "Parker Prompts",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-08",
+      "views": 32700
     },
     {
       "avatar": "assets/avatars/youtube-pascal_bornet.jpg",
@@ -17604,7 +17628,9 @@
       "name": "AI Zayan",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-03",
+      "views": 31300
     },
     {
       "avatar": "assets/avatars/youtube-conorcreates123.jpg",
@@ -17992,7 +18018,9 @@
       "name": "Wanderloots",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "views": 55100
     },
     {
       "avatar": "assets/avatars/youtube-codesistency.jpg",
@@ -18016,7 +18044,9 @@
       "name": "UI Collective",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "views": 29520
     },
     {
       "avatar": "assets/avatars/youtube-collaborationsimplified.jpg",
@@ -18062,7 +18092,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "views": 54100
     },
     {
       "avatar": "assets/avatars/youtube-webdevsimplified.jpg",
@@ -18095,7 +18126,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "last_post": "2026-12-01",
+      "views": 157700
     },
     {
       "avatar": "assets/avatars/youtube-1littlecoder.jpg",
@@ -19787,7 +19820,9 @@
       "name": "Mike Mozg",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-07",
+      "views": 147640
     },
     {
       "avatar": "assets/avatars/youtube-fatherphi.jpg",
@@ -19961,7 +19996,9 @@
       "name": "Sabrina Ramonov 🍄",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-08",
+      "views": 29677
     },
     {
       "avatar": "assets/avatars/youtube-claude.jpg",
@@ -20133,7 +20170,9 @@
       "name": "Web Dev Cody",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-06",
+      "views": 32200
     },
     {
       "avatar": "assets/avatars/youtube-graceleungyl.jpg",
@@ -20145,7 +20184,9 @@
       "name": "Grace Leung",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-04",
+      "views": 92900
     },
     {
       "avatar": "assets/avatars/youtube-alexeynordweb3.jpg",
@@ -20294,7 +20335,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "views": 186000
     },
     {
       "avatar": "assets/avatars/youtube-futuretechpilot.jpg",
@@ -24884,7 +24926,8 @@
         }
       ],
       "status": "unverified",
-      "views": 59217260
+      "views": 59217260,
+      "email": "nick@nickchapsas.com"
     },
     {
       "avatar": "assets/avatars/youtube-conaticus.jpg",
@@ -30726,7 +30769,9 @@
       "name": "MATLAB TECH",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "views": 33700
     },
     {
       "avatar": "assets/avatars/youtube-youtech34.jpg",
@@ -44300,7 +44345,9 @@
       "name": "The Coding Gopher",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-08",
+      "views": 121400
     },
     {
       "avatar": "assets/avatars/youtube-ali.h.salem1.jpg",
@@ -45891,7 +45938,10 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "email": "team@fieldgearsupply.com",
+      "location": "United States",
+      "views": 2784600
     },
     {
       "avatar": "assets/avatars/youtube-mangostreet.jpg",
@@ -57557,7 +57607,9 @@
       "name": "AI EXPLORE",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-04",
+      "views": 71400
     },
     {
       "avatar": "assets/avatars/youtube-photoshoptrainingchannel.jpg",
@@ -57761,7 +57813,9 @@
       "name": "Zero to MVP",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-05",
+      "views": 32710
     },
     {
       "avatar": "assets/avatars/youtube-shaownshipsai.jpg",
@@ -65238,7 +65292,10 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "views": 197700,
+      "email": "TJBusiness@thiojoe.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/youtube-brancheducation.jpg",
@@ -68598,7 +68655,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "location": "United States",
+      "views": 541200
     },
     {
       "avatar": "assets/avatars/youtube-hobby_explorer.jpg",
@@ -68836,7 +68895,9 @@
       "name": "Daniel Davidson",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "views": 24996
     },
     {
       "followers": 240000,
@@ -72491,7 +72552,9 @@
       "name": "Ben Davis",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "views": 38400
     },
     {
       "avatar": "assets/avatars/youtube-betterstack.jpg",
@@ -72503,7 +72566,9 @@
       "name": "Better Stack",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-09",
+      "views": 118000
     },
     {
       "also_on": [

@@ -1473,7 +1473,10 @@
           "thumb": null
         }
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-02",
+      "niche": "Tech",
+      "last_post": "2026-12-08",
+      "views": 28900
     },
     {
       "email": "contact@techwithkunal.com",
@@ -1483,7 +1486,10 @@
       "location": "United Kingdom",
       "name": "Kunal Kushwaha",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "Coding",
+      "last_post": "2026-12-04",
+      "views": 45800
     },
     {
       "email": "softrevz@gmail.com",
@@ -2085,7 +2091,10 @@
       "location": "United States",
       "name": "Crosstalk Solutions",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "Tech",
+      "last_post": "2026-12-05",
+      "views": 115152
     },
     {
       "followers": 1410,
@@ -2877,7 +2886,9 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "AI",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "last_post": "2026-12-08",
+      "views": 44700
     },
     {
       "email": "kevin@zerotoux.com",
@@ -10750,7 +10761,13 @@
       "handle": "@makemoneywithstacyla",
       "link": "https://youtube.com/@makemoneywithstacyla",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Make Money with Stacy La",
+      "email": "stacyla@viralnationtalent.com",
+      "location": "Canada",
+      "niche": "Business",
+      "last_post": "2026-12-03",
+      "views": 43410
     },
     {
       "followers": 531000,
@@ -10841,7 +10858,11 @@
           "handle": "@BaddieinBiz"
         }
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "location": "United States",
+      "niche": "Business",
+      "last_post": "2026-12-03",
+      "views": 67600
     },
     {
       "followers": 63100,
@@ -11374,7 +11395,12 @@
       "handle": "@pitoneprogrammatoreofficial",
       "link": "https://youtube.com/@pitoneprogrammatoreofficial",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Pitone Programmatore",
+      "location": "Italy",
+      "niche": "Coding",
+      "last_post": "2026-11-21",
+      "views": 57500
     },
     {
       "followers": 1200,
