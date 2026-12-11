@@ -49800,7 +49800,30 @@
       "name": "Living Traditions Homestead",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 70333
+      "views": 70333,
+      "avatar": "assets/avatars/youtube-livingtraditionshomestead.jpg",
+      "reels": [
+        {
+          "title": "Sarah Has Breast Cancer – Our Plan Moving Forward.",
+          "url": "https://www.youtube.com/watch?v=kBLoukgDByY",
+          "views": 189000,
+          "thumb": "https://i.ytimg.com/vi/kBLoukgDByY/hq720.jpg"
+        },
+        {
+          "title": "No Electricity. No Water. Our Solution!",
+          "url": "https://www.youtube.com/watch?v=ADfSFk6WtSo",
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/ADfSFk6WtSo/hq720.jpg"
+        },
+        {
+          "title": "The Greatest Homestead News of All! We Are Becoming Grandparents!",
+          "url": "https://www.youtube.com/watch?v=oa00xVXo3WU",
+          "views": 80000,
+          "thumb": "https://i.ytimg.com/vi/oa00xVXo3WU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kwhMALgc0ljX1sOcYZc-durcdOK_iV4iya6QIe6JBZVWJr=s900-c-k-c0x00ffffff-no-rj",

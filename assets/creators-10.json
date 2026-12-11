@@ -1068,7 +1068,9 @@
       "location": "Spain",
       "name": "Finanzas",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-finanzasparatodosyt.jpg",
+      "updated": "2026-12-11"
     },
     {
       "email": "2is1gold@gmail.com",
@@ -1488,8 +1490,30 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "Coding",
-      "last_post": "2026-12-04",
-      "views": 45800
+      "last_post": "2026-12-05",
+      "views": 45800,
+      "avatar": "assets/avatars/youtube-kunalkushwaha.jpg",
+      "reels": [
+        {
+          "title": "I Raced an AI Agent to Fix a Bug. It Wasn't Close.",
+          "url": "https://www.youtube.com/watch?v=NBnZIdlXDoc",
+          "views": 66000,
+          "thumb": "https://i.ytimg.com/vi/NBnZIdlXDoc/hq720.jpg"
+        },
+        {
+          "title": "Can AI Pick Hackathon Winners? I Tested It Against Real Judges",
+          "url": "https://www.youtube.com/watch?v=6sAjEGRyyvA",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/6sAjEGRyyvA/hq720.jpg"
+        },
+        {
+          "title": "I Built an AI to Find Good First Issues (Claude Code + Zapier MCP)",
+          "url": "https://www.youtube.com/watch?v=rVSwfhxw8tU",
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/rVSwfhxw8tU/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "softrevz@gmail.com",
@@ -18303,12 +18327,17 @@
       "updated": "2026-12-10"
     },
     {
-      "followers": 846900,
+      "followers": 1115613,
       "handle": "@erik_cavanaugh",
       "link": "https://tiktok.com/@erik_cavanaugh",
       "name": "Erik Cavanaugh",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Book@erikcavanaugh.com Atlanta",
+      "email": "Book@erikcavanaugh.com",
+      "avatar": "assets/avatars/tiktok-erik_cavanaugh.jpg",
+      "likes": 52550684,
+      "updated": "2026-12-11"
     },
     {
       "followers": 780900,

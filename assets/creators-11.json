@@ -22015,13 +22015,17 @@
     },
     {
       "avatar": "assets/avatars/tiktok-heygreatnails.jpg",
-      "followers": 842000,
+      "followers": 861852,
       "handle": "@heygreatnails",
       "link": "https://www.tiktok.com/@heygreatnails",
       "name": "Aiste Haas",
       "niche": "Beauty, nails",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Inspiring Nail Art • Jewelry • Hand Care & Beauty heygreatnails@gmail.com",
+      "email": "heygreatnails@gmail.com",
+      "likes": 59542231,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-mattloveshair.jpg",
@@ -22564,26 +22568,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/hGNa-yhlCHY/hqdefault.jpg",
-          "title": "Use your thumbs",
-          "url": "https://www.youtube.com/watch?v=hGNa-yhlCHY",
-          "views": 8928
+          "title": "10 Levels of Advanced Listening",
+          "url": "https://www.youtube.com/watch?v=blWnqtNxhYA",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/blWnqtNxhYA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/qo88Ha16adU/hqdefault.jpg",
-          "title": "Repeats but not boring",
-          "url": "https://www.youtube.com/watch?v=qo88Ha16adU",
-          "views": 33810
+          "title": "10 Patterns I Wish I'd Practice Sooner",
+          "url": "https://www.youtube.com/watch?v=-Lsy2fpyGmo",
+          "views": 146000,
+          "thumb": "https://i.ytimg.com/vi/-Lsy2fpyGmo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eJ9l2OVMRX0/hqdefault.jpg",
-          "title": "Do you like groups of 7?",
-          "url": "https://www.youtube.com/watch?v=eJ9l2OVMRX0",
-          "views": 38815
+          "title": "Why some rhythms groove harder (feat. @RobAraujo )",
+          "url": "https://www.youtube.com/watch?v=AQqQAiko_70",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/AQqQAiko_70/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 89759187
+      "views": 89759187,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-charlescornellstudios.jpg",
@@ -23512,7 +23517,8 @@
       "name": "David Ha",
       "niche": "AI research",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-goodfellow_ian.jpg",
@@ -28121,14 +28127,15 @@
       "avatar": "assets/avatars/tiktok-paigecolemakeup.jpg",
       "bio": "FUTURE AWARD WINNING SFX ARTIST.",
       "email": "Team@paigecolemakeup.com",
-      "followers": 830000,
+      "followers": 830298,
       "handle": "@paigecolemakeup",
-      "likes": 26200000,
+      "likes": 26281557,
       "link": "https://www.tiktok.com/@paigecolemakeup",
       "name": "Paige Cole",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-christxiee.jpg",
@@ -28713,25 +28720,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/xN05ndpWW6I/hqdefault.jpg",
+          "title": "Strongman Tier List",
+          "url": "https://www.youtube.com/watch?v=kuHxecI_ECE",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/kuHxecI_ECE/hq720.jpg"
+        },
+        {
           "title": "Leg Training Envy?",
           "url": "https://www.youtube.com/watch?v=xN05ndpWW6I",
-          "views": 76000
+          "views": 77000,
+          "thumb": "https://i.ytimg.com/vi/xN05ndpWW6I/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/R7C9V5wuRo0/hqdefault.jpg",
           "title": "This is the NEW Ego Lifting",
           "url": "https://www.youtube.com/watch?v=R7C9V5wuRo0",
-          "views": 174000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/iBLzlFSvd9w/hqdefault.jpg",
-          "title": "The barbell was our gateway drug.",
-          "url": "https://www.youtube.com/watch?v=iBLzlFSvd9w",
-          "views": 88000
+          "views": 176000,
+          "thumb": "https://i.ytimg.com/vi/R7C9V5wuRo0/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-02",
+      "updated": "2026-12-11"
     },
     {
       "also_on": [
@@ -33861,7 +33870,8 @@
       "name": "Apple Music",
       "niche": "Music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-mtv.jpg",
@@ -36094,7 +36104,14 @@
       "name": "Matt Wolfe",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@mreflow"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-alliekmiller.jpg",
@@ -39528,7 +39545,8 @@
       "name": "Darth Vader",
       "niche": "Comedy, parody",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-meganamram.jpg",
@@ -41785,7 +41803,7 @@
       "bio": "I can teach you how to cook. Bonus content at patreon.com/shaq",
       "followers": 851000,
       "handle": "@InternetShaquille",
-      "last_post": "2026-11-26",
+      "last_post": "2026-12-10",
       "link": "https://www.youtube.com/@InternetShaquille",
       "location": "United States",
       "name": "Internet Shaquille",
@@ -41793,26 +41811,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/N0WbJBsuyaE/hqdefault.jpg",
+          "title": "Before You Put Oil in a Squeeze Bottle…",
+          "url": "https://www.youtube.com/watch?v=NQOoKJR3wXQ",
+          "views": 219000,
+          "thumb": "https://i.ytimg.com/vi/NQOoKJR3wXQ/hq720.jpg"
+        },
+        {
           "title": "Scared Of Undercooked Meat? Let Me Help You.",
           "url": "https://www.youtube.com/watch?v=N0WbJBsuyaE",
-          "views": 207000
+          "views": 246000,
+          "thumb": "https://i.ytimg.com/vi/N0WbJBsuyaE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/IaEEf_X2frA/hqdefault.jpg",
           "title": "They Let Me Go Nuts In a Beverly Hills Chocolate Shop",
           "url": "https://www.youtube.com/watch?v=IaEEf_X2frA",
-          "views": 107000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/7_5yDxd21ik/hqdefault.jpg",
-          "title": "How Should I Actually Pick a Recipe?",
-          "url": "https://www.youtube.com/watch?v=7_5yDxd21ik",
-          "views": 162000
+          "views": 117000,
+          "thumb": "https://i.ytimg.com/vi/IaEEf_X2frA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 177666437
+      "views": 177666437,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-theplanetd.jpg",
@@ -42716,7 +42735,8 @@
       "name": "Michio Kaku",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-mkobach.jpg",
@@ -42953,7 +42973,9 @@
       "name": "PirateSoftware",
       "niche": "Software and Game Development",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Hi, my name is Thor. I've been in the games industry since 2004. I worked for Blizzard Entertainment, Amazon Games Studios, the United States Department of Energy, and now I own my own studio called Pirate Software. I'm a game developer, a hacker, and a giant nerd. Ask me stuff!",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-cidcidoso.jpg",
@@ -51956,24 +51978,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/LiZWk-hgu7o/hqdefault.jpg",
           "title": "What's going on with fusion? | Don Lincoln",
           "url": "https://www.youtube.com/watch?v=LiZWk-hgu7o",
-          "views": 133000
+          "views": 138000,
+          "thumb": "https://i.ytimg.com/vi/LiZWk-hgu7o/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/9j1dtZXCkWg/hqdefault.jpg",
           "title": "Journey of the steel beams for DUNE",
-          "url": "https://www.youtube.com/watch?v=9j1dtZXCkWg"
+          "url": "https://www.youtube.com/watch?v=9j1dtZXCkWg",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/9j1dtZXCkWg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/DvgfjMuPs00/hqdefault.jpg",
           "title": "Muon g-2 | Whispers from dark matter",
           "url": "https://www.youtube.com/watch?v=DvgfjMuPs00",
-          "views": 46000
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/DvgfjMuPs00/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-11-20",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-carachanaranade.jpg",
@@ -53936,7 +53961,8 @@
       "name": "Tell Williams",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-bookersquared.jpg",
@@ -63603,7 +63629,9 @@
       "link": "https://www.twitch.tv/tck10",
       "name": "TcK10",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Contact: TcK10@prodigy-agency.gg-------------MAIOR BÍCEPS E BOM EM SIMPLESMENTE TODOS OS JOGOS MUITO HUMILDE E DEDICADO",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-pge4.jpg",
@@ -66643,7 +66671,8 @@
       "name": "Hindenburg Research",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-culperresearch.jpg",
@@ -67538,7 +67567,8 @@
       "name": "WNBA",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-postmalone.jpg",
@@ -68922,7 +68952,30 @@
       "name": "codecaine",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-codecaine.jpg",
+      "reels": [
+        {
+          "title": "The Steady State Protocol (365 Pages) | Official Lyric Video #fitover40 #training #education",
+          "url": "https://www.youtube.com/watch?v=BKn3__p5PoE",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/BKn3__p5PoE/hq720.jpg"
+        },
+        {
+          "title": "Fit At 45 🐐 Full Body Bodyweight Gauntlet Strength Power & Tendon Conditioning #fitover40 #challenge",
+          "url": "https://www.youtube.com/watch?v=Zw8QfkfiGr4",
+          "views": 125000,
+          "thumb": "https://i.ytimg.com/vi/Zw8QfkfiGr4/hq720.jpg"
+        },
+        {
+          "title": "Elite Leg Strength Foundation and Muscle Building 150 lb Duck walk 100lb Side Ankle Walk #fitover40",
+          "url": "https://www.youtube.com/watch?v=JfmUU0bRU1A",
+          "views": 417000,
+          "thumb": "https://i.ytimg.com/vi/JfmUU0bRU1A/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-11"
     },
     {
       "email": "Joshuafluke@thoughtleaders.io",
@@ -75261,7 +75314,8 @@
       "name": "VarsityGaming",
       "niche": "Rainbow Six Siege",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-dsensify.jpg",
@@ -80502,7 +80556,7 @@
       "bio": "Welcome to my channel!\nI'm an Australian gamer working within the realms of Minecraft with a passion for building!\nHere you'll find SMP Let's Plays, Timelapses, Builds to create and more!\n\nTwitter: @PearlescentMoon\nTwitch: PearlescentMoon\n\nFor business inquiries: \n**Please see the email below**\nPlease Note: I am not interested in video editors as I edit my own content. \nIf I am interested, I do the search on my own. Please do not email me with your services. Thanks!",
       "followers": 843000,
       "handle": "@pearlescentmoon",
-      "last_post": "6d ago",
+      "last_post": "2026-12-05",
       "link": "https://www.youtube.com/@pearlescentmoon",
       "location": "Australia",
       "name": "PearlescentMoon",
@@ -80510,26 +80564,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/8YD6GAFbVB4/hqdefault.jpg",
+          "title": "The Last Bright Yellow | Final Life: Episode 6",
+          "url": "https://www.youtube.com/watch?v=fbX0a8nQDxE",
+          "views": 172000,
+          "thumb": "https://i.ytimg.com/vi/fbX0a8nQDxE/hq720.jpg"
+        },
+        {
           "title": "More The Merrier! Defenses UP | Final Life: Episode 5",
           "url": "https://www.youtube.com/watch?v=8YD6GAFbVB4",
-          "views": 169000
+          "views": 186000,
+          "thumb": "https://i.ytimg.com/vi/8YD6GAFbVB4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/DP8Fo8oAAmQ/hqdefault.jpg",
           "title": "The Most Important Fight | Final Life: Episode 4",
           "url": "https://www.youtube.com/watch?v=DP8Fo8oAAmQ",
-          "views": 185000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/5_91M12fLjg/hqdefault.jpg",
-          "title": "Hiding in Minecraft Paintings | Hermitcraft 11: Episode 26",
-          "url": "https://www.youtube.com/watch?v=5_91M12fLjg",
-          "views": 111000
+          "views": 191000,
+          "thumb": "https://i.ytimg.com/vi/DP8Fo8oAAmQ/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 86420305
+      "views": 86420305,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-fwhip.jpg",
@@ -98361,7 +98416,8 @@
           "url": "https://x.com/BreneBrown/status/1521511771462328322"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-corybooker.jpg",
@@ -100231,7 +100287,8 @@
       "name": "Galatasaray",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "followers": 484950,
@@ -103577,7 +103634,8 @@
           "views": 16727
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-speakerpelosi.jpg",

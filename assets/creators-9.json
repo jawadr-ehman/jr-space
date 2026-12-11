@@ -5427,7 +5427,31 @@
       "name": "Vlad Kachur",
       "niche": "vladdoes@gmail.com.",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "vladdoes@gmail.com",
+      "avatar": "assets/avatars/youtube-vladkachur.jpg",
+      "reels": [
+        {
+          "title": "How Mahe Bayireddi Created and Scaled Phenom (Applied AI Company)",
+          "url": "https://www.youtube.com/watch?v=11hWImTJyF8",
+          "views": 719000,
+          "thumb": "https://i.ytimg.com/vi/11hWImTJyF8/hq720.jpg"
+        },
+        {
+          "title": "Snowflake CEO Sridhar Ramaswamy: Lessons on Building, Hiring and Leading",
+          "url": "https://www.youtube.com/watch?v=CrEJ-k2xtTc",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/CrEJ-k2xtTc/hq720.jpg"
+        },
+        {
+          "title": "How Assaf Resnick Created and Scaled BigPanda (Incident Management Platform)",
+          "url": "https://www.youtube.com/watch?v=5UzFYMRyetM",
+          "views": 715000,
+          "thumb": "https://i.ytimg.com/vi/5UzFYMRyetM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-27",
+      "updated": "2026-12-11"
     },
     {
       "email": "support@eastonuniversity.com",
@@ -5915,7 +5939,30 @@
       "location": "United States",
       "name": "Kiki Chanel",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-kikichanel.jpg",
+      "reels": [
+        {
+          "title": "THESE DELUSIONAL INFLUENCERS CAN'T STOP WORSHIPPING HAILEY BIEBER",
+          "url": "https://www.youtube.com/watch?v=NkFXquRkFE0",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/NkFXquRkFE0/hq720.jpg"
+        },
+        {
+          "title": "THE H3 CHEATING SCANDAL JUST GOT WORSE...",
+          "url": "https://www.youtube.com/watch?v=um527bbpB8I",
+          "views": 1300000,
+          "thumb": "https://i.ytimg.com/vi/um527bbpB8I/hq720.jpg"
+        },
+        {
+          "title": "THE SKIMS ADVENT CALENDAR DRAMA IS INSANE",
+          "url": "https://www.youtube.com/watch?v=hdiL-4hkiQ4",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/hdiL-4hkiQ4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-11"
     },
     {
       "email": "lagunabeachlove10@yahoo.com",
@@ -17577,7 +17624,36 @@
       "name": "Matt",
       "niche": "Digital marketing tools",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mreflow.jpg",
+      "reels": [
+        {
+          "title": "Sneaky AI Breakthroughs Everybody Missed",
+          "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/Bf2pAcn394M/hq720.jpg"
+        },
+        {
+          "title": "AI News: Did AI Just Break The Entire Internet?",
+          "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
+          "views": 212000,
+          "thumb": "https://i.ytimg.com/vi/vWbrjkqwXkQ/hq720.jpg"
+        },
+        {
+          "title": "AI News: This Is The Make or Break Week!!",
+          "url": "https://www.youtube.com/watch?v=wqNIzUmNt9M",
+          "views": 161000,
+          "thumb": "https://i.ytimg.com/vi/wqNIzUmNt9M/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@mreflow"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "paularoyt@gmail.com",
@@ -18593,7 +18669,29 @@
       "name": "Floydson",
       "niche": "Financial Services",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-floydsonyt.jpg",
+      "reels": [
+        {
+          "title": "I Played 100% of Graveyard Keeper 2",
+          "url": "https://www.youtube.com/watch?v=N84q1nzOuUw",
+          "views": 3100000,
+          "thumb": "https://i.ytimg.com/vi/N84q1nzOuUw/hq720.jpg"
+        },
+        {
+          "title": "I Played 100% of Inscryption",
+          "url": "https://www.youtube.com/watch?v=IYa20OFyVGA",
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/IYa20OFyVGA/hq720.jpg"
+        },
+        {
+          "title": "I Played 100% of Green Hell",
+          "url": "https://www.youtube.com/watch?v=zjaUMZL17OY",
+          "views": 2100000,
+          "thumb": "https://i.ytimg.com/vi/zjaUMZL17OY/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "finlay@chrisharrisoncars.com",
@@ -19846,7 +19944,30 @@
       "location": "United States",
       "name": "Mike",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-goldsilver.jpg",
+      "reels": [
+        {
+          "title": "Your GOLD Coins Held. BITCOIN Lost A Quarter In A Week",
+          "url": "https://www.youtube.com/watch?v=p7DcxFZGnbw",
+          "views": 4800,
+          "thumb": "https://i.ytimg.com/vi/p7DcxFZGnbw/hq720.jpg"
+        },
+        {
+          "title": "The Fed Flips To Cuts By Q2, Then GOLD Runs: Michael Pento",
+          "url": "https://www.youtube.com/watch?v=WAQ4BBqr7Ik",
+          "views": 57000,
+          "thumb": "https://i.ytimg.com/vi/WAQ4BBqr7Ik/hq720_custom_2.jpg"
+        },
+        {
+          "title": "GOLD Is Telling Us 'Something Wicked This Way Comes': Luke Gromen",
+          "url": "https://www.youtube.com/watch?v=-vyfObKizPU",
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/-vyfObKizPU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-11"
     },
     {
       "email": "hoffmann@soarfinancial.com",
@@ -20898,9 +21019,30 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-29",
-      "last_post": "2026-12-05",
-      "views": 208600
+      "updated": "2026-12-11",
+      "last_post": "2026-12-06",
+      "views": 208600,
+      "avatar": "assets/avatars/youtube-joshuamayo.jpg",
+      "reels": [
+        {
+          "title": "The Easiest Claude AI Side Hustle To Make Money in 2027",
+          "url": "https://www.youtube.com/watch?v=h3HbsaDEx4I",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/h3HbsaDEx4I/hq720.jpg"
+        },
+        {
+          "title": "How to Create Claude AI Short Dramas That Make Money in 2027 (Tutorial)",
+          "url": "https://www.youtube.com/watch?v=FX1ER3RJEaU",
+          "views": 80000,
+          "thumb": "https://i.ytimg.com/vi/FX1ER3RJEaU/hq720.jpg"
+        },
+        {
+          "title": "How To Start A YouTube Channel That ACTUALLY Makes Money In 2027",
+          "url": "https://www.youtube.com/watch?v=D0cMbAr7R8c",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/D0cMbAr7R8c/hq720.jpg"
+        }
+      ]
     },
     {
       "email": "ismail@iemediainternational.com",
@@ -21283,7 +21425,30 @@
       "location": "United States",
       "name": "Alex",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-fxalexg__.jpg",
+      "reels": [
+        {
+          "title": "A Boring Vice City Night in the Life of a Bugatti Owner",
+          "url": "https://www.youtube.com/watch?v=FF6tdB3cY90",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/FF6tdB3cY90/hq720.jpg"
+        },
+        {
+          "title": "I Got Funded $1M by a Regulated Firm to Prove It’s Not Luck",
+          "url": "https://www.youtube.com/watch?v=rJcbnxIkpAs",
+          "views": 201000,
+          "thumb": "https://i.ytimg.com/vi/rJcbnxIkpAs/hq720.jpg"
+        },
+        {
+          "title": "I got Funded with $1M in 7 Days to Prove its not Luck",
+          "url": "https://www.youtube.com/watch?v=ECQ2xJEaumI",
+          "views": 375000,
+          "thumb": "https://i.ytimg.com/vi/ECQ2xJEaumI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-11"
     },
     {
       "email": "coins.info3@gmail.com",
@@ -22294,7 +22459,9 @@
       "location": "India",
       "name": "Rahul",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-torahulj.jpg",
+      "updated": "2026-12-11"
     },
     {
       "email": "kevin@sensdat.com",
@@ -26779,7 +26946,9 @@
       "name": "Mary",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-logicallyanswered.jpg",
+      "updated": "2026-12-11"
     },
     {
       "email": "carson@summitsolutionsai.com",
@@ -43103,7 +43272,30 @@
       "name": "Jonathan",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Jewelry"
+      "niche": "Jewelry",
+      "avatar": "assets/avatars/youtube-crmjewelers.jpg",
+      "reels": [
+        {
+          "title": "Rolex Actually Made This Diamond Daytona",
+          "url": "https://www.youtube.com/watch?v=gT_1f29MqFk",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/gT_1f29MqFk/hq720.jpg"
+        },
+        {
+          "title": "HE WANTED $14,500 FOR HIS ROLEX… WE MADE 3 DIFFERENT OFFERS",
+          "url": "https://www.youtube.com/watch?v=0R-Lvhclfig",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/0R-Lvhclfig/hq720.jpg"
+        },
+        {
+          "title": "He Came From INDIA for His First Rolex… But It Was Over Budget",
+          "url": "https://www.youtube.com/watch?v=UyHPlKnlYgw",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/UyHPlKnlYgw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-11"
     },
     {
       "email": "business@randolph.gg",
@@ -58300,7 +58492,30 @@
       "location": "United States",
       "name": "Cole",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-colehastings.jpg",
+      "reels": [
+        {
+          "title": "Gen Z's Ugly Epidemic",
+          "url": "https://www.youtube.com/watch?v=9FzEGB5I1YA",
+          "views": 147000,
+          "thumb": "https://i.ytimg.com/vi/9FzEGB5I1YA/hq720.jpg"
+        },
+        {
+          "title": "Gen Z Is Imagining A Future Without Capitalism",
+          "url": "https://www.youtube.com/watch?v=MLj9Rna0Wuc",
+          "views": 194000,
+          "thumb": "https://i.ytimg.com/vi/MLj9Rna0Wuc/hq720.jpg"
+        },
+        {
+          "title": "Gen Z's Sex Recession",
+          "url": "https://www.youtube.com/watch?v=r8OBgPCJdcM",
+          "views": 92000,
+          "thumb": "https://i.ytimg.com/vi/r8OBgPCJdcM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-11"
     },
     {
       "email": "georgi@aigmarketer.com",
@@ -61450,7 +61665,30 @@
       "name": "Pol",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Marketing"
+      "niche": "Marketing",
+      "avatar": "assets/avatars/youtube-polcorominas.jpg",
+      "reels": [
+        {
+          "title": "AI is destroying JOBS. Why aren't tech companies hiring anymore?",
+          "url": "https://www.youtube.com/watch?v=h0wWT9u-L5o",
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/h0wWT9u-L5o/hq720.jpg"
+        },
+        {
+          "title": "AI will wipe out humanity by 2030... Or are they lying to us? 🤯",
+          "url": "https://www.youtube.com/watch?v=EAnwLnHIAac",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/EAnwLnHIAac/hq720.jpg"
+        },
+        {
+          "title": "This AI creates FULL VIDEOS for you (and it changes EVERYTHING) 🤯 Dreamina Canvas",
+          "url": "https://www.youtube.com/watch?v=6CMD2y_DsdU",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/6CMD2y_DsdU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-28",
+      "updated": "2026-12-11"
     },
     {
       "email": "business@lifepriced.com",
@@ -67313,7 +67551,30 @@
       "location": "United States",
       "name": "Defi",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-defiorbit.jpg",
+      "reels": [
+        {
+          "title": "DeFi Orbit: The Data Layer for DeFi | Solana × MtnDAO Demo Day",
+          "url": "https://www.youtube.com/watch?v=EFtnZRgdl38",
+          "views": 65,
+          "thumb": "https://i.ytimg.com/vi/EFtnZRgdl38/hq720.jpg"
+        },
+        {
+          "title": "I Replaced My Bank With DeFi — Here’s How You Can Too",
+          "url": "https://www.youtube.com/watch?v=LI3w8ViORa0",
+          "views": 515,
+          "thumb": "https://i.ytimg.com/vi/LI3w8ViORa0/hq720.jpg"
+        },
+        {
+          "title": "Uniswap V3 Crash Course — How Concentrated Liquidity Works",
+          "url": "https://www.youtube.com/watch?v=7Is6B1SV1LI",
+          "views": 375,
+          "thumb": "https://i.ytimg.com/vi/7Is6B1SV1LI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-20",
+      "updated": "2026-12-11"
     },
     {
       "email": "blake@shieldlinefinancial.com",
@@ -76117,7 +76378,32 @@
       "handle": "@funny4",
       "link": "https://youtube.com/@funny4",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Funny 4",
+      "email": "sofiya0510@hotmail.com",
+      "avatar": "assets/avatars/youtube-funny4.jpg",
+      "reels": [
+        {
+          "title": "В некоторых коробках просто клад! Распаковка дешёвых потерянных посылок, но находки сплошные подарки",
+          "url": "https://www.youtube.com/watch?v=EDrhTJ3SHxw",
+          "views": 450000,
+          "thumb": "https://i.ytimg.com/vi/EDrhTJ3SHxw/hq720.jpg"
+        },
+        {
+          "title": "Мы это сделали) Праздничная Красота из распаковок🎄Болеем но украшаем двор к Рождеству находками/ США",
+          "url": "https://www.youtube.com/watch?v=3-fOtbOTMuA",
+          "views": 382000,
+          "thumb": "https://i.ytimg.com/vi/3-fOtbOTMuA/hq720.jpg"
+        },
+        {
+          "title": "Получилось сказочно! Новый опыт на Ёлочной ферме🎄Украшаем дом к Рождеству - красота из распаковок",
+          "url": "https://www.youtube.com/watch?v=CbFrMy4beG8",
+          "views": 405000,
+          "thumb": "https://i.ytimg.com/vi/CbFrMy4beG8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-11"
     },
     {
       "followers": 17400,
