@@ -5883,7 +5883,29 @@
       "location": "United States",
       "name": "Neo Tech HD",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-neotechhd.jpg",
+      "reels": [
+        {
+          "title": "New Bike Inventions That Are On Next Level ▶ 2",
+          "url": "https://www.youtube.com/watch?v=h2ef6xUNZUs",
+          "views": 1400,
+          "thumb": "https://i.ytimg.com/vi/h2ef6xUNZUs/hqdefault.jpg"
+        },
+        {
+          "title": "New Bike Inventions That Are On Another Level ▶ 1",
+          "url": "https://www.youtube.com/watch?v=uv0o_rCCh4U",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/uv0o_rCCh4U/hq720.jpg"
+        },
+        {
+          "title": "Amazing Tools Inventions That Are At Next Level ▶ 2",
+          "url": "https://www.youtube.com/watch?v=Vx6R7ZDx0XM",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/Vx6R7ZDx0XM/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "kikichanelyoutube@yahoo.com",
@@ -15975,7 +15997,30 @@
       "name": "Ryan",
       "niche": "stock market",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ryanscribner.jpg",
+      "reels": [
+        {
+          "title": "How To Invest In The S&P 500 For Beginners",
+          "url": "https://www.youtube.com/watch?v=JlXAK5XK2b8",
+          "views": 3900,
+          "thumb": "https://i.ytimg.com/vi/JlXAK5XK2b8/hq720_custom_2.jpg"
+        },
+        {
+          "title": "GoDaddy Airo AI Builder Tutorial: Build a Side-Hustle Website from Scratch",
+          "url": "https://www.youtube.com/watch?v=iAUctKfJfxM",
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/iAUctKfJfxM/hq720.jpg"
+        },
+        {
+          "title": "Watch This BEFORE Opening A Webull Account",
+          "url": "https://www.youtube.com/watch?v=2d66VB-mvZw",
+          "views": 2600,
+          "thumb": "https://i.ytimg.com/vi/2d66VB-mvZw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-11"
     },
     {
       "email": "contact@btcsessions.ca",
@@ -50431,7 +50476,29 @@
       "location": "Canada",
       "name": "Kirk",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-smbreportwithkirklapointe.jpg",
+      "reels": [
+        {
+          "title": "The Day Lisa LaFlamme & Rod Black Covered 9/11 Live",
+          "url": "https://www.youtube.com/watch?v=arCnW-1nw6k",
+          "views": 753,
+          "thumb": "https://i.ytimg.com/vi/arCnW-1nw6k/hq720.jpg"
+        },
+        {
+          "title": "What 14,000 km On The Camino Taught Him About Business",
+          "url": "https://www.youtube.com/watch?v=ZoDFEKZRAIU",
+          "views": 504,
+          "thumb": "https://i.ytimg.com/vi/ZoDFEKZRAIU/hq720.jpg"
+        },
+        {
+          "title": "The Real Problem With How Canada Talks (ft. Chief Aaron Pete)",
+          "url": "https://www.youtube.com/watch?v=QAcUDL7FyLk",
+          "views": 1600,
+          "thumb": "https://i.ytimg.com/vi/QAcUDL7FyLk/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "contact@sellingoptionsmakingmoney.com",

@@ -66909,7 +66909,30 @@
       "name": "Nekky",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 5945
+      "views": 5945,
+      "avatar": "assets/avatars/youtube-nekkynaturalremedies.jpg",
+      "reels": [
+        {
+          "title": "AT 50, I Drink This SUPER HEALTHY Green Juice for a Stronger, Healthier Life TRY IT & THANK ME LATER",
+          "url": "https://www.youtube.com/watch?v=nFiQo_jYXas",
+          "views": 456,
+          "thumb": "https://i.ytimg.com/vi/nFiQo_jYXas/hq720.jpg"
+        },
+        {
+          "title": "Me at 50 - 1 Drink This Healthy Juice for Glowing Skin, Better Eye Health & Healthy Living!",
+          "url": "https://www.youtube.com/watch?v=7jfuM2oxzPQ",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/7jfuM2oxzPQ/hq720.jpg"
+        },
+        {
+          "title": "My Simple Wellness Smoothie Bowl Routine for Healthy Living | Homemade Food",
+          "url": "https://www.youtube.com/watch?v=YEl0eJViY6I",
+          "views": 771,
+          "thumb": "https://i.ytimg.com/vi/YEl0eJViY6I/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-11"
     },
     {
       "email": "tonyruggia0@gmail.com",

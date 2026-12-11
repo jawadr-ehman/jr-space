@@ -2066,7 +2066,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 83600
+      "views": 83600,
+      "avatar": "assets/avatars/youtube-ryanshirley.jpg",
+      "reels": [
+        {
+          "title": "Top 10 Places To Visit In Costa Rica - Travel Guide",
+          "url": "https://www.youtube.com/watch?v=xovTMGZrd1c",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/xovTMGZrd1c/hq720.jpg"
+        },
+        {
+          "title": "Top 10 Places To Visit in The UAE - Travel Guide",
+          "url": "https://www.youtube.com/watch?v=wDZiQH0noB4",
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/wDZiQH0noB4/hq720.jpg"
+        },
+        {
+          "title": "Top 10 Places To Visit in Serbia - Travel Guide",
+          "url": "https://www.youtube.com/watch?v=fDAKsLk3GGs",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/fDAKsLk3GGs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-trektrendy.jpg",
@@ -13404,7 +13427,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 137400
+      "views": 137400,
+      "reels": [
+        {
+          "title": "Unboxing Apple's New (RED) Collection! ALL 5 DEVICES",
+          "url": "https://www.youtube.com/watch?v=Mv8CgYDza5Y",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/Mv8CgYDza5Y/hq720.jpg"
+        },
+        {
+          "title": "Never Pay For AI Again? ASUS ProArt P14 with NVIDIA RTX Spark",
+          "url": "https://www.youtube.com/watch?v=4NgKHjjNVZ8",
+          "views": 103000,
+          "thumb": "https://i.ytimg.com/vi/4NgKHjjNVZ8/hq720.jpg"
+        },
+        {
+          "title": "Setting Up Apple HomeView! Customization, Features & First Impressions",
+          "url": "https://www.youtube.com/watch?v=0-FlefzCIOE",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/0-FlefzCIOE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-venworx.jpg",
@@ -28224,25 +28269,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/4aqAM0A44j4/hqdefault.jpg",
-          "title": "Samsung Galaxy Tab S12 Plus Review: 144Hz, But Is It Worth It? #samsung #samsunggalaxy #tabletreview",
-          "url": "https://www.youtube.com/watch?v=4aqAM0A44j4",
-          "views": 1100
+          "title": "OPPO K14 Plus: The Perfect All-Rounder? Full Review #oppok14plus #oppo #phonereview #bestphone",
+          "url": "https://www.youtube.com/watch?v=J7JqWIKhNv0",
+          "views": 414,
+          "thumb": "https://i.ytimg.com/vi/J7JqWIKhNv0/hq720_custom_2.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/naaTene4ptM/hqdefault.jpg",
-          "title": "Google Pixel 11 Review | Don't Buy Before Watching This! #googlepixel11  #pixel11 #googlephone",
-          "url": "https://www.youtube.com/watch?v=naaTene4ptM",
-          "views": 2800
+          "title": "Don't Buy the Vivo X500 Pro Untill You Watch This! #vivox500pro #vivox500series #phonereview",
+          "url": "https://www.youtube.com/watch?v=FdGF1EAKAug",
+          "views": 5400,
+          "thumb": "https://i.ytimg.com/vi/FdGF1EAKAug/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eLa41w9y2es/hqdefault.jpg",
-          "title": "OPPO K14 Plus: 8000mAh Battery, 144Hz AMOLED Display & More",
-          "url": "https://www.youtube.com/watch?v=eLa41w9y2es",
-          "views": 134000
+          "title": "Expectation vs Reality: Dad Said Focus on Studies. He Focused on Himself! | Galaxy S26 FE",
+          "url": "https://www.youtube.com/watch?v=5-qsoS8uqTY",
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/5-qsoS8uqTY/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-10",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-gadgetgig.jpg",
@@ -31465,14 +31512,16 @@
       "avatar": "assets/avatars/tiktok-sugarspiceddreams.jpg",
       "bio": "mostly baking",
       "email": "sugarspiceddreams.contact@gmail.com",
-      "followers": 854700,
+      "followers": 890465,
       "handle": "@sugarspiceddreams",
-      "likes": 96200000,
+      "likes": 99838941,
       "link": "https://www.tiktok.com/@sugarspiceddreams",
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 39000000
+      "views": 39000000,
+      "name": "🤍🧁🎀",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-furryhousefinds.jpg",
@@ -31516,15 +31565,16 @@
     {
       "avatar": "assets/avatars/tiktok-tailbitpets.jpg",
       "bio": "Official Home of Rufus & TailBitPets. Original creator of the viral nervous dog videos!",
-      "followers": 856600,
+      "followers": 856314,
       "handle": "@tailbitpets",
-      "likes": 44700000,
+      "likes": 44825415,
       "link": "https://www.tiktok.com/@tailbitpets",
       "name": "TailBitPets",
       "niche": "Pets",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 31600000
+      "views": 31600000,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-nickthrowsafit.jpg",
@@ -36995,7 +37045,8 @@
       "name": "McDonald's",
       "niche": "food & beverage",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-pewdiepie.jpg",
@@ -37045,7 +37096,8 @@
       "name": "HuffPost",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-ddlovato.jpg",
@@ -42070,26 +42122,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/N86IOd6nYvo/hqdefault.jpg",
           "title": "The 100 Year Hunt For Dark Matter Has Found Something…",
           "url": "https://www.youtube.com/watch?v=N86IOd6nYvo",
-          "views": 261000
+          "views": 262000,
+          "thumb": "https://i.ytimg.com/vi/N86IOd6nYvo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/OBIpIiZHf5w/hqdefault.jpg",
           "title": "3 Physics Paradoxes That Feel Like a Glitch in Reality",
           "url": "https://www.youtube.com/watch?v=OBIpIiZHf5w",
-          "views": 536000
+          "views": 537000,
+          "thumb": "https://i.ytimg.com/vi/OBIpIiZHf5w/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/cvTHBXyXM2I/hqdefault.jpg",
           "title": "The Controversy Behind AI Solving A Million Dollar Math Problem",
           "url": "https://www.youtube.com/watch?v=cvTHBXyXM2I",
-          "views": 783000
+          "views": 784000,
+          "thumb": "https://i.ytimg.com/vi/cvTHBXyXM2I/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 91776840
+      "views": 91776840,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-lookingglassuniverse.jpg",
@@ -56264,7 +56317,8 @@
       "name": "Hugging Face",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-laurashin.jpg",
@@ -61290,7 +61344,8 @@
       "link": "https://www.twitch.tv/lachlan",
       "name": "Lachlan",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "followers": 8659993,
@@ -73350,13 +73405,15 @@
     {
       "avatar": "assets/avatars/tiktok-riley.hemson.jpg",
       "bio": "UNREAL SCENES ™🍸 📍 AU",
-      "followers": 856300,
+      "followers": 856852,
       "handle": "@riley.hemson",
-      "likes": 83600000,
+      "likes": 84112102,
       "link": "https://www.tiktok.com/@riley.hemson",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Rileyj",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-riotravelers.jpg",
@@ -73729,7 +73786,7 @@
       "email": "Lgqueenhomedecor@gmail.com",
       "followers": 854000,
       "handle": "@LGQUEENHomeDecor",
-      "last_post": "14h ago",
+      "last_post": "2026-12-10",
       "link": "https://www.youtube.com/@LGQUEENHomeDecor",
       "location": "United States",
       "name": "LGQUEEN Home Decor",
@@ -73737,26 +73794,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/aYdsR75ESOQ/hqdefault.jpg",
+          "title": "I Turned THIS ROOM Into a CHRISTMAS WONDERLAND! Christmas Market Makeover & Restock",
+          "url": "https://www.youtube.com/watch?v=WSdQlgVKvZg",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/WSdQlgVKvZg/hq720.jpg"
+        },
+        {
           "title": "🎄 THE ULTIMATE CHRISTMAS DECORATE WITH ME | Christmas Home Tour 2026 🌟",
           "url": "https://www.youtube.com/watch?v=aYdsR75ESOQ",
-          "views": 40000
+          "views": 142000,
+          "thumb": "https://i.ytimg.com/vi/aYdsR75ESOQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ymSLzCT1bcQ/hqdefault.jpg",
           "title": "CHRISTMAS BEDROOM DECORATE WITH ME 2026 | Hacks I Use to Make Rooms Look EXPENSIVE",
           "url": "https://www.youtube.com/watch?v=ymSLzCT1bcQ",
-          "views": 76000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/ORdLTD0v0nE/hqdefault.jpg",
-          "title": "WELCOME TO MY HOLIDAY KITCHEN! Christmas Makeover & Organization 🎄",
-          "url": "https://www.youtube.com/watch?v=ORdLTD0v0nE",
-          "views": 177000
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/ymSLzCT1bcQ/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 102735205
+      "views": 102735205,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-lifebymikeg.jpg",
@@ -76702,14 +76760,15 @@
       "avatar": "assets/avatars/tiktok-danakowalski.jpg",
       "bio": "I make videos that feel like your inner monologue  📍PA  💌Danakowalski9963@gmail.com",
       "email": "Danakowalski9963@gmail.com",
-      "followers": 860300,
+      "followers": 859976,
       "handle": "@danakowalski",
-      "likes": 37400000,
+      "likes": 37395856,
       "link": "https://www.tiktok.com/@danakowalski",
       "name": "Dana Kowalski",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-madylamb.jpg",
@@ -84024,25 +84083,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/letpVYv8iaA/hqdefault.jpg",
           "title": "They Were All Warned",
-          "url": "https://www.youtube.com/watch?v=letpVYv8iaA"
+          "url": "https://www.youtube.com/watch?v=letpVYv8iaA",
+          "views": 133000,
+          "thumb": "https://i.ytimg.com/vi/letpVYv8iaA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/hpVL9dRIgAc/hqdefault.jpg",
           "title": "SSSniperwolf doesn't shower",
           "url": "https://www.youtube.com/watch?v=hpVL9dRIgAc",
-          "views": 327000
+          "views": 327000,
+          "thumb": "https://i.ytimg.com/vi/hpVL9dRIgAc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/UtLaTZ97oxk/hqdefault.jpg",
           "title": "When SSSniperwolf loses, this happens | Narcissism explained",
           "url": "https://www.youtube.com/watch?v=UtLaTZ97oxk",
-          "views": 854000
+          "views": 854000,
+          "thumb": "https://i.ytimg.com/vi/UtLaTZ97oxk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 51613305
+      "views": 51613305,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-penguinz0.jpg",
@@ -97993,26 +98054,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/vdBGrNHvxVI/hqdefault.jpg",
           "title": "Final Fantasy Resonance Review",
           "url": "https://www.youtube.com/watch?v=vdBGrNHvxVI",
-          "views": 490000
+          "views": 498000,
+          "thumb": "https://i.ytimg.com/vi/vdBGrNHvxVI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/iKTUNw_Co24/hqdefault.jpg",
           "title": "Not the Final Fantasy Review You Expected",
           "url": "https://www.youtube.com/watch?v=iKTUNw_Co24",
-          "views": 188000
+          "views": 188000,
+          "thumb": "https://i.ytimg.com/vi/iKTUNw_Co24/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/GcjsJ_1R6xw/hqdefault.jpg",
           "title": "Defender of the Crown: The Legend Returns - ProJared",
           "url": "https://www.youtube.com/watch?v=GcjsJ_1R6xw",
-          "views": 114000
+          "views": 114000,
+          "thumb": "https://i.ytimg.com/vi/GcjsJ_1R6xw/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 238265880
+      "views": 238265880,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-peanutbuttergamer.jpg",

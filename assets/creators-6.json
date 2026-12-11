@@ -58545,13 +58545,15 @@
     },
     {
       "bio": "My Social Media Agency\nU&Me",
-      "followers": 856600,
+      "followers": 847377,
       "handle": "@laibaarishofficial",
-      "likes": 32600000,
+      "likes": 32796883,
       "link": "https://www.tiktok.com/@laibaarishofficial",
       "name": "Laiba",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-laibaarishofficial.jpg",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/82f7c85d2bbff0f867509a0ded6add8b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=21431a45&x-expires=1794348000&x-signature=Mw8P3aqpFuOs%2BIiB8mccptY95Vc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
