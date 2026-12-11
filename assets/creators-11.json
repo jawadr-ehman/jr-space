@@ -1926,7 +1926,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 148100
+      "views": 148100,
+      "avatar": "assets/avatars/youtube-truckhouselife.jpg",
+      "reels": [
+        {
+          "title": "Buying a NEW Ford Truck For an Ambitious New Build",
+          "url": "https://www.youtube.com/watch?v=C0NxhXhPFAU",
+          "views": 123000,
+          "thumb": "https://i.ytimg.com/vi/C0NxhXhPFAU/hq720.jpg"
+        },
+        {
+          "title": "The NEW Truck House Build BEGINS - Building a Truck Camper to Survive Arctic Winter Camping in -60°F",
+          "url": "https://www.youtube.com/watch?v=fZKEbDku50E",
+          "views": 356000,
+          "thumb": "https://i.ytimg.com/vi/fZKEbDku50E/hq720.jpg"
+        },
+        {
+          "title": "Building My Girlfriend Her DREAM Truck Camper - A NEW Truck House!",
+          "url": "https://www.youtube.com/watch?v=c_-YtCgP2Zw",
+          "views": 247000,
+          "thumb": "https://i.ytimg.com/vi/c_-YtCgP2Zw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-taoutdoors.jpg",
@@ -13701,7 +13724,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 111700
+      "views": 111700,
+      "reels": [
+        {
+          "title": "The FASTEST Gaming PC You Can Build! 😯",
+          "url": "https://www.youtube.com/watch?v=Rxvbib82GK8",
+          "views": 3800,
+          "thumb": "https://i.ytimg.com/vi/Rxvbib82GK8/hq720.jpg"
+        },
+        {
+          "title": "The PERFECT 4K Gaming PC Build 2027!",
+          "url": "https://www.youtube.com/watch?v=w9qwP6Q_tuI",
+          "views": 52000,
+          "thumb": "https://i.ytimg.com/vi/w9qwP6Q_tuI/hq720.jpg"
+        },
+        {
+          "title": "The ULTIMATE PC Gaming Experience - RTX 5090 & RGB MiniLED!",
+          "url": "https://www.youtube.com/watch?v=CpU1DzXmyP8",
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/CpU1DzXmyP8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-kxngwtf.jpg",
@@ -16575,15 +16620,16 @@
       "avatar": "assets/avatars/tiktok-rootedinspice.jpg",
       "bio": "have you eaten?, nyc",
       "email": "chaheti@sixteenth.com",
-      "followers": 806100,
+      "followers": 805595,
       "handle": "@rootedinspice",
-      "likes": 24000000,
+      "likes": 24019594,
       "link": "https://www.tiktok.com/@rootedinspice",
       "location": "New York City",
       "name": "rootedinspice",
       "niche": "Desi food / Cooking",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-thomas_straker.jpg",
@@ -17156,7 +17202,7 @@
       "niche": "Variety Gaming",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-wirtual.jpg",
@@ -18631,14 +18677,15 @@
     {
       "avatar": "assets/avatars/tiktok-the_vintage_journal.jpg",
       "bio": "Sharing my love of art, thrifting, & our home. ✨Create✨Inspire✨Encourage✨",
-      "followers": 791700,
+      "followers": 791173,
       "handle": "@the_vintage_journal",
-      "likes": 12300000,
+      "likes": 12312498,
       "link": "https://www.tiktok.com/@the_vintage_journal",
       "name": "The Vintage Journal",
       "niche": "DIY/crafts",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-mattsteffanina.jpg",
@@ -23561,7 +23608,8 @@
       "name": "Brian Stelter",
       "niche": "Media journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-taylorlorenz.jpg",
@@ -23665,7 +23713,8 @@
       "name": "Andreas Antonopoulos",
       "niche": "Bitcoin, crypto education",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-lopp.jpg",
@@ -29876,7 +29925,8 @@
       "name": "otplol_",
       "niche": "League of Legends",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-marlon.jpg",
@@ -31976,25 +32026,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/IKeC75MuzVc/hqdefault.jpg",
-          "title": "MY FIRST TIME PLAYING GTA 6 !!! 🤯",
-          "url": "https://www.youtube.com/watch?v=IKeC75MuzVc",
-          "views": 12000
+          "title": "TESTING YOUR CROSSHAIRS !!! (never again...💀)",
+          "url": "https://www.youtube.com/watch?v=UaR504KN0mI",
+          "views": 6200,
+          "thumb": "https://i.ytimg.com/vi/UaR504KN0mI/hq720_custom_1.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ek55qXSXfP4/hqdefault.jpg",
-          "title": "KEYBOARD MOUSE UNBOXING 2",
-          "url": "https://www.youtube.com/watch?v=ek55qXSXfP4",
-          "views": 177000
+          "title": "THE WORST VALORANT ACE EVER !!! reacting to your clips",
+          "url": "https://www.youtube.com/watch?v=a4ysn9jxeZw",
+          "views": 138000,
+          "thumb": "https://i.ytimg.com/vi/a4ysn9jxeZw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/KalMdZj9mts/hqdefault.jpg",
-          "title": "We take on EVERY Valorant RANK from IRON to RADIANT! 💀 with @RojinFuziahVLR",
-          "url": "https://www.youtube.com/watch?v=KalMdZj9mts",
-          "views": 137000
+          "title": "TESTING THE NEW PRIME 3.0 SKINS !!! (my new favorite skin! )",
+          "url": "https://www.youtube.com/watch?v=tp-VswNhHys",
+          "views": 63000,
+          "thumb": "https://i.ytimg.com/vi/tp-VswNhHys/hq720_custom_2.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "rayakuzaa@gmail.com",
+      "last_post": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-amarokhal.jpg",
@@ -35618,25 +35671,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/nJmeyYbnLyo/hqdefault.jpg",
+          "title": "My Mushroom Oyakodon(Japanese Food) is Easy",
+          "url": "https://www.youtube.com/watch?v=UCcZC9szMNk",
+          "views": 78000,
+          "thumb": "https://i.ytimg.com/vi/UCcZC9szMNk/hq720.jpg"
+        },
+        {
+          "title": "BEST SCENT TRAINED Mushroom Dog +Mushroom Pizza",
+          "url": "https://www.youtube.com/watch?v=g2ta0A4Dohc",
+          "views": 100000,
+          "thumb": "https://i.ytimg.com/vi/g2ta0A4Dohc/hq720.jpg"
+        },
+        {
           "title": "Remote Beach Camp Catch and Cook on Swedish Candle",
           "url": "https://www.youtube.com/watch?v=nJmeyYbnLyo",
-          "views": 123000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/_ncDEOxdgys/hqdefault.jpg",
-          "title": "The Only Time We'll Catch This Fish Here",
-          "url": "https://www.youtube.com/watch?v=_ncDEOxdgys",
-          "views": 162000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/kxaGCvgdQ0Y/hqdefault.jpg",
-          "title": "First Bluefin on My Small Boat",
-          "url": "https://www.youtube.com/watch?v=kxaGCvgdQ0Y",
-          "views": 157000
+          "views": 154000,
+          "thumb": "https://i.ytimg.com/vi/nJmeyYbnLyo/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-10",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-mynameisandong.jpg",
@@ -38797,32 +38852,34 @@
       "avatar": "assets/avatars/youtube-dutchtravelmaniac.jpg",
       "followers": 793000,
       "handle": "@DutchTravelManiac",
-      "last_post": "2026-11-26",
+      "last_post": "2026-12-11",
       "link": "https://www.youtube.com/@DutchTravelManiac",
       "name": "Dutch Travel Maniac",
       "niche": "Travel",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/O_eIgrIRNZw/hqdefault.jpg",
+          "title": "I Walked Into Sofia’s Most Feared District — And This Happened 🇧🇬",
+          "url": "https://www.youtube.com/watch?v=87dCqmzEsjg",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/87dCqmzEsjg/hq720.jpg"
+        },
+        {
+          "title": "The Dark Reality of America’s Most Infamous Street | Kensington 🇺🇸",
+          "url": "https://www.youtube.com/watch?v=_BZmekd3xjk",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/_BZmekd3xjk/hq720.jpg"
+        },
+        {
           "title": "The Reality of Europe’s Borders 🇪🇺🇪🇸",
           "url": "https://www.youtube.com/watch?v=O_eIgrIRNZw",
-          "views": 1000000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/i6xOVUjAqHc/hqdefault.jpg",
-          "title": "\"Albania is not for sale\" | Tirana Protest 2026 🇦🇱",
-          "url": "https://www.youtube.com/watch?v=i6xOVUjAqHc",
-          "views": 267000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/BT_Gw_ICgzQ/hqdefault.jpg",
-          "title": "The Most Proud Nation in Europe? Inside Poland's Independence Day 🇵🇱",
-          "url": "https://www.youtube.com/watch?v=BT_Gw_ICgzQ",
-          "views": 1800000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/O_eIgrIRNZw/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "Sponsor@dutchtravelmaniac.com",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-zoefonthemove.jpg",
@@ -45780,32 +45837,33 @@
       "avatar": "assets/avatars/youtube-techaltar.jpg",
       "followers": 806000,
       "handle": "@TechAltar",
-      "last_post": "4d ago",
+      "last_post": "2026-12-11",
       "link": "https://www.youtube.com/@TechAltar",
       "name": "TechAltar",
       "niche": "Tech",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/p2LkGhfDkZ0/hqdefault.jpg",
+          "title": "Memory prices just started dropping for real",
+          "url": "https://www.youtube.com/watch?v=ZoSwlxvhJMU",
+          "views": 261000,
+          "thumb": "https://i.ytimg.com/vi/ZoSwlxvhJMU/hq720.jpg"
+        },
+        {
           "title": "Tokyo: maybe 90s technology is good enough",
           "url": "https://www.youtube.com/watch?v=p2LkGhfDkZ0",
-          "views": 269000
+          "views": 367000,
+          "thumb": "https://i.ytimg.com/vi/p2LkGhfDkZ0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/3X6bc2QgISI/hqdefault.jpg",
           "title": "Europe's Palantir clone is here. I saw it.",
           "url": "https://www.youtube.com/watch?v=3X6bc2QgISI",
-          "views": 150000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/1m19pKMxfqs/hqdefault.jpg",
-          "title": "The most unhinged tech CEO ever",
-          "url": "https://www.youtube.com/watch?v=1m19pKMxfqs",
-          "views": 122000
+          "views": 203000,
+          "thumb": "https://i.ytimg.com/vi/3X6bc2QgISI/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-davidbennettpiano.jpg",
@@ -79192,7 +79250,8 @@
       "name": "New York Yankees",
       "niche": "Baseball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-dodgers.jpg",
@@ -80130,15 +80189,16 @@
     {
       "avatar": "assets/avatars/tiktok-veganewunder.jpg",
       "bio": "📖 Mein neues Kochbuch „Iss doch vegan!“\n👇 Jetzt vorbestellen!",
-      "followers": 791100,
+      "followers": 791502,
       "handle": "@veganewunder",
-      "likes": 27600000,
+      "likes": 27660744,
       "link": "https://www.tiktok.com/@veganewunder",
       "location": "Germany",
       "name": "Chris Washington",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-dasha.jpg",
@@ -82505,7 +82565,8 @@
       "name": "Animal Planet",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-history.jpg",
@@ -82538,7 +82599,7 @@
       "niche": "Tennis",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-usopen.jpg",
@@ -82550,7 +82611,7 @@
       "niche": "Tennis",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-australianopen.jpg",
@@ -85944,7 +86005,8 @@
       "name": "Zedd",
       "niche": "Music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-diplo.jpg",
@@ -85976,7 +86038,8 @@
       "name": "Lorde",
       "niche": "Music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-charlieputh.jpg",
@@ -90124,14 +90187,15 @@
     },
     {
       "avatar": "assets/avatars/tiktok-alexisren.jpg",
-      "followers": 796600,
+      "followers": 797562,
       "handle": "@alexisren",
-      "likes": 13600000,
+      "likes": 13659051,
       "link": "https://www.tiktok.com/@alexisren",
       "name": "Alexisren",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-tammyhembrow.jpg",
@@ -103960,7 +104024,8 @@
       "name": "PRXf0rsakeN",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-jingggxd.jpg",

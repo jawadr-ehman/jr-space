@@ -1285,7 +1285,9 @@
       "location": "Germany",
       "name": "HKCM",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hkcm.jpg",
+      "updated": "2026-12-11"
     },
     {
       "email": "steve@mywifequitherjob.co",
@@ -1734,7 +1736,9 @@
       "location": "France",
       "name": "MrDreamax",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mrdreamax.jpg",
+      "updated": "2026-12-11"
     },
     {
       "email": "contact.loicbourget@gmail.com",

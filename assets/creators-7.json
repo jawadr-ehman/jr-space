@@ -67989,7 +67989,30 @@
       "name": "Ceddo",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 152250
+      "views": 152250,
+      "avatar": "assets/avatars/youtube-ceddo.jpg",
+      "reels": [
+        {
+          "title": "I BOUGHT A HOUSE!🏡 (and still have to finish building it)",
+          "url": "https://www.youtube.com/watch?v=bVc1bhbrn68",
+          "views": 100000,
+          "thumb": "https://i.ytimg.com/vi/bVc1bhbrn68/hq720.jpg"
+        },
+        {
+          "title": "Is the $1,300 LUXURY CRANE in AMSTERDAM worth it? 🏗️",
+          "url": "https://www.youtube.com/watch?v=T1c2Gflod1I",
+          "views": 103000,
+          "thumb": "https://i.ytimg.com/vi/T1c2Gflod1I/hq720.jpg"
+        },
+        {
+          "title": "Croatian Sweets V5",
+          "url": "https://www.youtube.com/watch?v=mmGFJIv4rxc",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/mmGFJIv4rxc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-11"
     },
     {
       "email": "support@samiwunder.com",

@@ -14976,7 +14976,30 @@
       "name": "Dennis",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-virtualbacon.jpg",
+      "reels": [
+        {
+          "title": "Is MicroStrategy a Good Short?",
+          "url": "https://www.youtube.com/watch?v=yHsgH0jYzLU",
+          "views": 257,
+          "thumb": "https://i.ytimg.com/vi/yHsgH0jYzLU/hq720.jpg"
+        },
+        {
+          "title": "Why I Held Bitcoin All the Way Down to 40K",
+          "url": "https://www.youtube.com/watch?v=UED9g4d6ENk",
+          "views": 9800,
+          "thumb": "https://i.ytimg.com/vi/UED9g4d6ENk/hq720.jpg"
+        },
+        {
+          "title": "Why I Want to Short Pepe",
+          "url": "https://www.youtube.com/watch?v=4RFcrOpyLUY",
+          "views": 4500,
+          "thumb": "https://i.ytimg.com/vi/4RFcrOpyLUY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "email": "info@excrypto.ai",
@@ -19360,7 +19383,30 @@
       "name": "Hoang",
       "niche": "Solar Panel Price",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-great_inventions.jpg",
+      "reels": [
+        {
+          "title": "Stop Everything! Turn Old Ring Magnets into This – You'll Be SHOCKED!",
+          "url": "https://www.youtube.com/watch?v=IaP5eGUUijU",
+          "views": 459,
+          "thumb": "https://i.ytimg.com/vi/IaP5eGUUijU/hq720.jpg"
+        },
+        {
+          "title": "Stop Everything and Take This From Your Old Fan Motor! You'll Be SHOCKED",
+          "url": "https://www.youtube.com/watch?v=Fh8wPL3snWQ",
+          "views": 1500,
+          "thumb": "https://i.ytimg.com/vi/Fh8wPL3snWQ/hq720.jpg"
+        },
+        {
+          "title": "Don’t Scrap That Washing Machine Motor! Look What It Can Do!",
+          "url": "https://www.youtube.com/watch?v=MTwd4dL48jI",
+          "views": 2200,
+          "thumb": "https://i.ytimg.com/vi/MTwd4dL48jI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "email": "diysolarpowerfunray@gmail.com",
@@ -30236,7 +30282,9 @@
       "location": "United States",
       "name": "Scott",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-scottyujan.jpg",
+      "updated": "2026-12-11"
     },
     {
       "email": "supersonexinvesting@gmail.com",
@@ -39886,7 +39934,29 @@
       "name": "Buddy",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Cars"
+      "niche": "Cars",
+      "avatar": "assets/avatars/youtube-buddysdiy.jpg",
+      "reels": [
+        {
+          "title": "How To Flip Cars | FULL PROCESS | [21]",
+          "url": "https://www.youtube.com/watch?v=IrSYyvSoGhQ",
+          "views": 421000,
+          "thumb": "https://i.ytimg.com/vi/IrSYyvSoGhQ/hq720.jpg"
+        },
+        {
+          "title": "How To Flip Cars | FULL PROCESS [20]",
+          "url": "https://www.youtube.com/watch?v=dGzgEiWJ9hk",
+          "views": 599000,
+          "thumb": "https://i.ytimg.com/vi/dGzgEiWJ9hk/hq720.jpg"
+        },
+        {
+          "title": "How To Flip Cars | FULL PROCESS| [19]",
+          "url": "https://www.youtube.com/watch?v=IIiNfJF1AY8",
+          "views": 573000,
+          "thumb": "https://i.ytimg.com/vi/IIiNfJF1AY8/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "hustlealgorithm@gmail.com",
