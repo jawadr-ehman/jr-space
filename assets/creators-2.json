@@ -10439,7 +10439,14 @@
       "link": "https://www.instagram.com/una_flor_cubana",
       "name": "Flor",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@una_flor_cubana"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "bashirudin1989@gmail.com",

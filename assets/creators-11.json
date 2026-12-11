@@ -2949,7 +2949,30 @@
       "name": "Wargeh Bushcraft",
       "niche": "Traveling",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-wargehbushcraft.jpg",
+      "reels": [
+        {
+          "title": "I Turned a Rock Shelter into a Cozy Camp in the High Mountains | 2 Nights with My Dog",
+          "url": "https://www.youtube.com/watch?v=WaWCoRHzPPU",
+          "views": 565000,
+          "thumb": "https://i.ytimg.com/vi/WaWCoRHzPPU/hq720.jpg"
+        },
+        {
+          "title": "I Heard a Bear Cub Calling Near Our Camp… | 3 Days in the Wild",
+          "url": "https://www.youtube.com/watch?v=GnxM6J7hPXk",
+          "views": 103000,
+          "thumb": "https://i.ytimg.com/vi/GnxM6J7hPXk/hq720.jpg"
+        },
+        {
+          "title": "3 Days in the High Mountains with My Dog | Battling Strong Winds",
+          "url": "https://www.youtube.com/watch?v=pUa5loOU3B8",
+          "views": 181000,
+          "thumb": "https://i.ytimg.com/vi/pUa5loOU3B8/hqdefault.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-clayhayeshunter.jpg",
@@ -8598,8 +8621,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26",
-      "views": 180000
+      "updated": "2026-12-11",
+      "views": 180000,
+      "avatar": "assets/avatars/youtube-matttalktech.jpg",
+      "reels": [
+        {
+          "title": "Apple's New M6 MacBook Air OLED Plan: Every LEAK You Need to Know!",
+          "url": "https://www.youtube.com/watch?v=oy0MEKI35RU",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/oy0MEKI35RU/hq720_custom_2.jpg"
+        },
+        {
+          "title": "iPhone Duo 2 LEAKS & Thoughts... I CAN'T Believe Apple Might Do THIS Again!",
+          "url": "https://www.youtube.com/watch?v=_EuhRDW2zi0",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/_EuhRDW2zi0/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Anker's NEW FLAGSHIP Store Is INSANE! Look What's INSIDE...",
+          "url": "https://www.youtube.com/watch?v=EcPzVL0OtU4",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/EcPzVL0OtU4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11"
     },
     {
       "er": "3.30%",
@@ -30414,7 +30459,8 @@
       "name": "OpenAI",
       "niche": "AI/tech",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-bellapoarch.jpg",
@@ -63085,7 +63131,13 @@
       "niche": "Technology",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-11",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@GoogleDeepMind"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/x-neiltyson.jpg",
@@ -63700,7 +63752,9 @@
       "name": "supertf",
       "niche": "Deadlock",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "DOMINANT FORCE OF NATURE BUSINESS: supertf@loaded.gg",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-canezerraa.jpg",
@@ -71031,25 +71085,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/gBEl1_ZP8mo/hqdefault.jpg",
-          "title": "Stiff and Tight? Try This 9-Minute All Standing Stretch",
-          "url": "https://www.youtube.com/watch?v=gBEl1_ZP8mo"
+          "title": "5-Minute Metabolic Warm Up Wake Up Your Body & Get Moving!",
+          "url": "https://www.youtube.com/watch?v=EmT7AfSNeBU",
+          "thumb": "https://i.ytimg.com/vi/EmT7AfSNeBU/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ZwpVOMPSCyY/hqdefault.jpg",
-          "title": "Legion Pulse Stim-Free Review: Is This Caffeine-Free Pre-Workout Worth It for Women Over 40?",
-          "url": "https://www.youtube.com/watch?v=ZwpVOMPSCyY",
-          "views": 1800
+          "title": "20 Minute Full Body Workout to Build Bone Strength",
+          "url": "https://www.youtube.com/watch?v=fV5Xk9JsOp0",
+          "thumb": "https://i.ytimg.com/vi/fV5Xk9JsOp0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/nbTTLpCmF04/hqdefault.jpg",
-          "title": "Low Impact Cardio Workout for Bone Health",
-          "url": "https://www.youtube.com/watch?v=nbTTLpCmF04",
-          "views": 3200
+          "title": "10-Minute Morning Mobility Routine for Adults Over 40 feat Yoga-Go",
+          "url": "https://www.youtube.com/watch?v=Sbr3EiCTnb8",
+          "views": 5800,
+          "thumb": "https://i.ytimg.com/vi/Sbr3EiCTnb8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 94462711
+      "views": 94462711,
+      "last_post": "2026-12-08",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-danalinnbailey.jpg",
@@ -71629,7 +71684,8 @@
       "name": "Nikof",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-bagontr01.jpg",
@@ -87245,33 +87301,34 @@
       "email": "bigjoelwork@gmail.com",
       "followers": 825000,
       "handle": "@BigJoel",
-      "last_post": "1mo ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@BigJoel",
       "name": "Big Joel",
       "niche": "Video Essay",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/9RcrnvMK7p8/hqdefault.jpg",
+          "title": "The Daily Wire Doesn't Understand Its Own Propaganda",
+          "url": "https://www.youtube.com/watch?v=2BVDfHnM6-k",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/2BVDfHnM6-k/hq720.jpg"
+        },
+        {
           "title": "The Heat Death of Jubilee",
           "url": "https://www.youtube.com/watch?v=9RcrnvMK7p8",
-          "views": 1600000
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/9RcrnvMK7p8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/HqG2xN-M8C8/hqdefault.jpg",
           "title": "Netflix Avatar May Actually Be the Worst Show",
           "url": "https://www.youtube.com/watch?v=HqG2xN-M8C8",
-          "views": 1300000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/Smu4mMKE0tg/hqdefault.jpg",
-          "title": "Racist Kids",
-          "url": "https://www.youtube.com/watch?v=Smu4mMKE0tg",
-          "views": 1100000
+          "views": 1300000,
+          "thumb": "https://i.ytimg.com/vi/HqG2xN-M8C8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 130663261
+      "views": 130663261,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-wendigoon.jpg",
@@ -88763,7 +88820,8 @@
       "name": "gratis150ml",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-touchpadwarrior.jpg",
@@ -103997,7 +104055,8 @@
       "name": "Mews",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-kasix.jpg",
@@ -104008,7 +104067,8 @@
       "name": "Kasix",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-fugu_fps.jpg",
@@ -108017,7 +108077,8 @@
       "name": "mooda",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-letshugotv.jpg",

@@ -79168,7 +79168,29 @@
       "location": "United Kingdom",
       "niche": "Tech",
       "last_post": "2026-12-03",
-      "views": 73500
+      "views": 73500,
+      "avatar": "assets/avatars/youtube-techpro04.jpg",
+      "reels": [
+        {
+          "title": "What Can CapCut Do in ChatGPT? | AI Video Editor with Just Prompts!",
+          "url": "https://www.youtube.com/watch?v=vLrLw_aArtc",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/vLrLw_aArtc/hq720.jpg"
+        },
+        {
+          "title": "I Created a Cinematic AI Movie Using Media.io! | AI Story Generator",
+          "url": "https://www.youtube.com/watch?v=q2Zfg3l9mbM",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/q2Zfg3l9mbM/hq720.jpg"
+        },
+        {
+          "title": "I Created a Complete Black Friday Campaign With ONE Product Photo | CapCut",
+          "url": "https://www.youtube.com/watch?v=YhcMBQCYGjY",
+          "views": 394000,
+          "thumb": "https://i.ytimg.com/vi/YhcMBQCYGjY/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "contactdigitalassets@gmail.com",
@@ -82558,12 +82580,34 @@
     },
     {
       "followers": 828000,
-      "handle": "@greggottfried_coach",
-      "link": "https://youtube.com/@greggottfried",
+      "handle": "@greggottfried",
+      "link": "https://www.youtube.com/@greggottfried",
       "location": "United States",
       "name": "Greg Gottfried",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-greggottfried.jpg",
+      "reels": [
+        {
+          "title": "Book Bolt Tutorial For Beginners (Updated 2026)",
+          "url": "https://www.youtube.com/watch?v=7wqzOYARywI",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/7wqzOYARywI/hq720.jpg"
+        },
+        {
+          "title": "How I Built 10 Streams Of Income In My 20's",
+          "url": "https://www.youtube.com/watch?v=egILyXhaLhM",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/egILyXhaLhM/hq720.jpg"
+        },
+        {
+          "title": "Top 10 Amazon Influencer Beginner Mistakes to AVOID",
+          "url": "https://www.youtube.com/watch?v=uL0rGqDkdyY",
+          "views": 7900,
+          "thumb": "https://i.ytimg.com/vi/uL0rGqDkdyY/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "email": "kandarapusasikumar@gmail.com",

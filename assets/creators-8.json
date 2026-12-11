@@ -53919,15 +53919,17 @@
     {
       "bio": "WIFE AND MAMA\n\nsharing light ✨\n\nchloeandfamcollab@gmail.com",
       "email": "chloeandfamcollab@gmail.com",
-      "followers": 828400,
+      "followers": 826353,
       "handle": "@chloeandfam",
-      "likes": 37900000,
+      "likes": 38310828,
       "link": "https://www.tiktok.com/@chloeandfam",
       "location": "United States",
       "name": "chloeandfam",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-chloeandfam.jpg",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/0473db27dd2fc62761d02c22ddc40b4a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=f5f358fa&x-expires=1794340800&x-signature=jkbNSZ9ND9p3lmKb7Hkx3CBuFTw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -59508,28 +59510,38 @@
     {
       "bio": "📩 laflordecubainfluencer@gmail.com\n\n🚀 De creadora a empresaria digital\n\n🎓 Aprende en @el_metodo_flor\n\n🍑 Mi crema @PeachByFlor\n\n🥇 Dios primero",
       "email": "laflordecubainfluencer@gmail.com",
-      "followers": 828000,
+      "followers": 832171,
       "handle": "@una_flor_cubana",
-      "likes": 12100000,
+      "likes": 13823070,
       "link": "https://www.tiktok.com/@una_flor_cubana",
       "location": "United States",
       "name": "Flor Danay Hernández",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-una_flor_cubana.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@una_flor_cubana"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "bio": "Management: Turfmusicent1@gmail.com ||\n\nBookings: BookingBusySignal@gmail.com",
       "email": "turfmusicent1@gmail.com",
-      "followers": 820900,
+      "followers": 193325,
       "handle": "@busysignal_turf",
-      "likes": 1100000,
+      "likes": 1194682,
       "link": "https://www.tiktok.com/@busysignal_turf",
       "location": "United States",
       "name": "BUSY SIGNAL",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-busysignal_turf.jpg",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-raineemery.jpg",
@@ -60923,13 +60935,15 @@
     {
       "bio": "📍HTX independent artist\n\ntallglassofjessmgmt@gmail.com",
       "email": "tallglassofjessmgmt@gmail.com",
-      "followers": 823200,
+      "followers": 910843,
       "handle": "@tallglassofjess",
-      "likes": 26000000,
+      "likes": 26593842,
       "link": "https://tiktok.com/@tallglassofjess",
       "name": "Jess♒️",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-tallglassofjess.jpg",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/7942c6978e00043fc5929344b0072d36~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8af5fa25&x-expires=1794344400&x-signature=92G3M1nfUVNx6Fh3Y1DKmzgZQDY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -87030,8 +87044,14 @@
       "reels": [],
       "sponsored": "",
       "status": "unverified",
-      "updated": "2026-11-13",
-      "views": ""
+      "updated": "2026-12-11",
+      "views": "",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@allieglines"
+        }
+      ]
     },
     {
       "avatar": "",
