@@ -10757,7 +10757,8 @@
       "name": "Sebastian Raschka",
       "niche": "Machine learning",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-wesbos.jpg",
@@ -10768,7 +10769,8 @@
       "name": "Wes Bos",
       "niche": "teacher",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "Canada"
     },
     {
       "avatar": "assets/avatars/x-rick_stein.jpg",
@@ -10791,7 +10793,8 @@
       "name": "Theo Browne",
       "niche": "Web development",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-simonw.jpg",
@@ -15730,7 +15733,9 @@
       "niche": "AI",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "email": "greg@gregbrockman.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-raoulgmi.jpg",
@@ -17018,7 +17023,8 @@
       "name": "Shawn Wang",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "swyx@swyx.io"
     },
     {
       "avatar": "assets/avatars/x-thesamparr.jpg",
@@ -17166,7 +17172,9 @@
       "name": "Kunal Kushwaha",
       "niche": "DevOps, open source",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "kunal@wemakedevs.org",
+      "location": "United Kingdom"
     },
     {
       "bio": "Sales trainer and founder of Sales DNA (Braun Training); cold email, prospecting, and buyer psychology.",
@@ -19010,7 +19018,8 @@
       "niche": "AI",
       "platform": "X",
       "status": "unverified",
-      "views": 106400
+      "views": 106400,
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-tobi.jpg",
@@ -19024,7 +19033,8 @@
       "niche": "Tech",
       "platform": "X",
       "status": "unverified",
-      "views": 67900
+      "views": 67900,
+      "location": "Canada"
     },
     {
       "avatar": "assets/avatars/x-cathiedwood.jpg",
@@ -23332,7 +23342,9 @@
       "niche": "Technology, startups, AI",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "email": "patrick@collison.ie",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-rauchg.jpg",
@@ -23344,7 +23356,8 @@
       "niche": "Web development, AI, dev tools",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-polina_marinova.jpg",
@@ -23551,7 +23564,8 @@
       "name": "Jeff Dean",
       "niche": "AI research",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-demishassabis.jpg",
@@ -23564,7 +23578,8 @@
       "niche": "AI research",
       "platform": "X",
       "status": "unverified",
-      "views": 269100
+      "views": 269100,
+      "location": "United Kingdom"
     },
     {
       "avatar": "assets/avatars/x-aantonop.jpg",
@@ -26033,7 +26048,8 @@
       "niche": "technology",
       "platform": "X",
       "status": "unverified",
-      "views": 104000
+      "views": 104000,
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-swiftonsecurity.jpg",
@@ -26054,7 +26070,8 @@
       "name": "Michael Paulson",
       "niche": "programming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-gergelyorosz.jpg",
@@ -26096,7 +26113,8 @@
       "name": "Marcus Hutchins",
       "niche": "cybersecurity",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United Kingdom"
     },
     {
       "avatar": "assets/avatars/x-goodside.jpg",
@@ -26127,7 +26145,9 @@
       "name": "Noam Brown",
       "niche": "technology",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "noam@openai.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-chipro.jpg",
@@ -29285,7 +29305,8 @@
       "name": "Jim Fan",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-michellelewin.jpg",
@@ -32703,7 +32724,8 @@
       "name": "Jeremy Howard",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "Australia"
     },
     {
       "avatar": "assets/avatars/x-emollick.jpg",
@@ -32723,7 +32745,8 @@
       "name": "Santiago Valdarrama",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-heykahn.jpg",
@@ -35994,7 +36017,8 @@
       "niche": "AI",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-clementdelangue.jpg",
@@ -36005,7 +36029,8 @@
       "name": "Clem Delangue",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-officiallogank.jpg",
@@ -36016,7 +36041,8 @@
       "name": "Logan Kilpatrick",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-alexalbert__.jpg",
@@ -36027,7 +36053,8 @@
       "name": "Alex Albert",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-rowancheung.jpg",
@@ -36166,7 +36193,8 @@
       "name": "Amjad Masad",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-eladgil.jpg",
@@ -39303,7 +39331,8 @@
       "name": "Harrison Chase",
       "niche": "AI agents, LangChain",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-jessfraz.jpg",
@@ -39343,7 +39372,9 @@
       "name": "Nathan Lambert",
       "niche": "Open language models, reinforcement learning",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "nathan@natolambert.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-jerryjliu0.jpg",
@@ -39353,7 +39384,8 @@
       "name": "Jerry Liu",
       "niche": "LlamaIndex, retrieval-augmented generation",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-hamelhusain.jpg",
@@ -39363,7 +39395,8 @@
       "name": "Hamel Husain",
       "niche": "LLM evaluation",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-copyconstruct.jpg",
@@ -43288,7 +43321,8 @@
       "name": "Ryan Peterman",
       "niche": "Software engineering, careers",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Creates educational content about data engineering and analytics infrastructure; known as Seattle Data Guy.",
@@ -43298,7 +43332,8 @@
       "name": "Benjamin Rogojan",
       "niche": "Data engineering",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Writes about machine learning engineering, AI agents and LLM architectures.",
@@ -43308,7 +43343,8 @@
       "name": "Damien Benveniste",
       "niche": "AI/ML engineering",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Hosts The Ravit Show, interviewing professionals working in data engineering, analytics and AI.",
@@ -43348,7 +43384,8 @@
       "name": "Sahn Lam",
       "niche": "System design",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Creates content about coding, system design and software engineering careers.",
@@ -43378,7 +43415,8 @@
       "name": "Adrian Cantrill",
       "niche": "AWS architecture",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "Australia"
     },
     {
       "bio": "Teaches developers how to build and deploy AI applications; covers LLM pipelines, AI agents and RAG systems.",
@@ -43408,7 +43446,8 @@
       "name": "Joe Reis",
       "niche": "Data engineering",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Associated with DAIR.AI; shares AI research papers and explains emerging LLM techniques.",
@@ -43428,7 +43467,8 @@
       "name": "Chad Sanderson",
       "niche": "Data contracts",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Known for The Bug Hunter's Methodology; covers offensive security and penetration testing.",
@@ -43508,7 +43548,9 @@
       "name": "Michael Levan",
       "niche": "Kubernetes, cloud",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "michael.levan@clouddev.engineering",
+      "location": "United States"
     },
     {
       "bio": "Specializes in LLM evaluations and improving the reliability of AI applications.",
@@ -43528,7 +43570,8 @@
       "name": "Patrick Collins",
       "niche": "Solidity, Web3 security",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Digital creator and social media strategist; dissects the mechanics of B2B social.",
@@ -46963,7 +47006,8 @@
       "name": "Simon Willison",
       "niche": "AI, LLM Tooling",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United Kingdom"
     },
     {
       "bio": "Teaches software development, coding skills, and AI-assisted engineering. His background includes Parsity, and his content explores software engineering careers and using AI tools in development workflows.",
@@ -46973,7 +47017,8 @@
       "name": "Brian Jenney",
       "niche": "Software Engineering, Coding",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Shares content about cloud engineering, DevOps, and developer advocacy. His experience includes Twilio, and he discusses cloud-native technologies, developer education, and technical community building.",
@@ -46983,7 +47028,8 @@
       "name": "Rishab Kumar",
       "niche": "Cloud, Developer Relations",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "Canada"
     },
     {
       "bio": "Works in cybersecurity and has experience with companies including Hadrian. He discusses application security, security technologies, and how AI is changing the tools and methods security teams use.",
@@ -47003,7 +47049,8 @@
       "name": "Nader Dabit",
       "niche": "AI, Developer Relations",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "A growth engineer and product builder with 15 years of experience in accelerating revenue. Founder and CEO of Goodie AI, one of the first platforms built for answer engine optimization measurement.",
@@ -66528,7 +66575,8 @@
       "name": "dharmesh",
       "niche": "Tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-nwischoff.jpg",
@@ -71296,7 +71344,9 @@
       "name": "Patrick McKenzie",
       "niche": "Tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "patrick@kalzumeus.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-thephysicsgirl.jpg",
@@ -85351,7 +85401,9 @@
       "name": "Scott Hanselman",
       "niche": "software engineering",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "scott@hanselman.com",
+      "location": "United States"
     },
     {
       "bio": "Software engineer, educator and author; founder of Kent C. Dodds Tech LLC",
@@ -85361,7 +85413,8 @@
       "name": "Kent C. Dodds",
       "niche": "software engineering",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Engineering executive at Google; author and speaker on web engineering",
@@ -85584,7 +85637,8 @@
       "name": "Michael Primeason",
       "niche": "software engineering",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States"
     },
     {
       "bio": "Software engineer at Anthropic; founder of Block Party; early engineer at Pinterest and Quora",
