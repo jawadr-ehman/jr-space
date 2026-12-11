@@ -17308,7 +17308,9 @@
       "name": "Shubham Saboo",
       "niche": "AI agents, LLMs",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "updated": "2026-12-12"
     },
     {
       "bio": "Founder and CEO of Acquire.com, a startup acquisition marketplace; serial entrepreneur.",
@@ -32776,7 +32778,10 @@
       "name": "Troy Hunt",
       "niche": "Cybersecurity",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "troy@troyhunt.com",
+      "location": "Australia",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-cassidoo.jpg",
@@ -32858,7 +32863,9 @@
       "name": "Mckay Wrigley",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-tldrnewsletter.jpg",
@@ -36160,7 +36167,10 @@
       "name": "Matt Shumer",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "sponsor@somethingbig.ai",
+      "location": "United States",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-minchoi.jpg",
@@ -43462,7 +43472,9 @@
       "name": "Alexandre Zajac",
       "niche": "Coding, system design",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "updated": "2026-12-12"
     },
     {
       "bio": "Associated with ByteByteGo; explains system design, databases, caching and distributed systems.",
@@ -43546,7 +43558,10 @@
       "name": "Elvis Saravia",
       "niche": "LLMs, AI research",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "elvissaravia@dair.ai",
+      "location": "United Kingdom",
+      "updated": "2026-12-12"
     },
     {
       "bio": "Focuses on data contracts and improving data reliability across engineering teams.",
@@ -43577,7 +43592,10 @@
       "name": "Marcus Hutchins",
       "niche": "Malware research",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "admin@malwaretech.com",
+      "location": "United States",
+      "updated": "2026-12-12"
     },
     {
       "bio": "Writes the Engineering Leadership newsletter; covers engineering management and career progression.",
@@ -64060,7 +64078,10 @@
       "name": "Stanislav Beliaev",
       "niche": "AI / EdTech",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "stasbelyaev96@gmail.com",
+      "location": "United States",
+      "updated": "2026-12-12"
     },
     {
       "bio": "B2B Events & H.I (Human Intelligence) powered marketing (Synnc)",
@@ -66564,7 +66585,8 @@
       "niche": "Tech",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-petermallouk.jpg",
