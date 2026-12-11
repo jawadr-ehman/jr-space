@@ -10579,7 +10579,30 @@
       "location": "United States",
       "name": "Two Cents",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-twocentspbs.jpg",
+      "reels": [
+        {
+          "title": "Are Credit Card Rewards Worth It?",
+          "url": "https://www.youtube.com/watch?v=JrlWxZCTomw",
+          "views": 151000,
+          "thumb": "https://i.ytimg.com/vi/JrlWxZCTomw/hq720.jpg"
+        },
+        {
+          "title": "Who Actually Invented Your Favorite Traditions?",
+          "url": "https://www.youtube.com/watch?v=xoWjeM5ltv8",
+          "views": 110000,
+          "thumb": "https://i.ytimg.com/vi/xoWjeM5ltv8/hqdefault.jpg"
+        },
+        {
+          "title": "How Being Single Makes You Poor!",
+          "url": "https://www.youtube.com/watch?v=rewsNWT8aiw",
+          "views": 171000,
+          "thumb": "https://i.ytimg.com/vi/rewsNWT8aiw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-20",
+      "updated": "2026-12-11"
     },
     {
       "email": "contactus@ourrichjourney.com",

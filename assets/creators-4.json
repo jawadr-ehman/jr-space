@@ -19902,7 +19902,14 @@
       "link": "https://www.instagram.com/thekoreanvegan/",
       "name": "Joanne Molinaro",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheKoreanVegan"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "followers": 0,

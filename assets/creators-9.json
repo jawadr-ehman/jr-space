@@ -40777,7 +40777,30 @@
       "name": "Daniel",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Business"
+      "niche": "Business",
+      "avatar": "assets/avatars/youtube-myfounderstory.jpg",
+      "reels": [
+        {
+          "title": "Daisy Fuentes: Every Star Said No To Licensing Their Name. I Said Yes",
+          "url": "https://www.youtube.com/watch?v=VzBJNkdu8tU",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/VzBJNkdu8tU/hq720.jpg"
+        },
+        {
+          "title": "John Morgan: The Biggest Lie Billionaires Tell Themselves",
+          "url": "https://www.youtube.com/watch?v=SwitUqzgqlo",
+          "views": 52000,
+          "thumb": "https://i.ytimg.com/vi/SwitUqzgqlo/hq720.jpg"
+        },
+        {
+          "title": "He Raised Marvel's $600M When No One Believed. Now He's Betting on AI | Ryan Kavanaugh",
+          "url": "https://www.youtube.com/watch?v=xGLomeXVZ4A",
+          "views": 101000,
+          "thumb": "https://i.ytimg.com/vi/xGLomeXVZ4A/hq720_custom_2.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-11"
     },
     {
       "email": "gds@gdswealth.com",

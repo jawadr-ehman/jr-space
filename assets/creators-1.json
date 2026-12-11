@@ -6994,11 +6994,11 @@
         {
           "title": "Drive Around Earth In Lamborghini, Keep It!",
           "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
-          "views": 134000000,
+          "views": 135000000,
           "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg"
         },
         {
-          "title": "$250,000 Hunger Games In Real Life",
+          "title": "Last Person Standing Wins $250,000",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
           "views": 119000000,
           "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720_custom_2.jpg"
@@ -14127,7 +14127,14 @@
       "location": "United Kingdom",
       "name": "Obi Vincent",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@obi_vincent"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "bio": "Insta - Merksofficial\nSnap - Merksofficial",

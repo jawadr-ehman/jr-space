@@ -16356,7 +16356,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 55400
+      "views": 55400,
+      "reels": [
+        {
+          "title": "Flying to Guangzhou, China for the First Time! 🇨🇳",
+          "url": "https://www.youtube.com/watch?v=ftsMDS3Pf_I",
+          "views": 92000,
+          "thumb": "https://i.ytimg.com/vi/ftsMDS3Pf_I/hq720.jpg"
+        },
+        {
+          "title": "Buying EVERYTHING I Don't Need in Mexico 🇲🇽 Guadalajara Mercado San Juan de Dios",
+          "url": "https://www.youtube.com/watch?v=IBOjxYzelRQ",
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/IBOjxYzelRQ/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I Slept Inside a GIANT Tequila Barrel in Mexico 🇲🇽",
+          "url": "https://www.youtube.com/watch?v=8fi-jA3Td5o",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/8fi-jA3Td5o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-craiglou.jpg",
@@ -26531,7 +26553,11 @@
       "link": "https://www.twitch.tv/mira",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Destream Ambassador | for business inquiries mira.twitch@gmail.com",
+      "name": "mira",
+      "email": "mira.twitch@gmail.com",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-ekatze007.jpg",
@@ -26541,7 +26567,8 @@
       "link": "https://www.twitch.tv/ekatze007",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-by_owl.jpg",
@@ -32862,7 +32889,8 @@
       "name": "Arthur Hayes",
       "niche": "Crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-scottmelker.jpg",
@@ -57294,7 +57322,8 @@
       "name": "Andy Cooks",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-ranveer.brar.jpg",
@@ -60962,7 +60991,8 @@
       "name": "Jacksepticeye",
       "niche": "Gaming",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/threads-marthastewart.jpg",
@@ -80889,7 +80919,7 @@
       "bio": "Welcome to my channel! On this channel, you will find mostly let's play content from Hermitcraft! This channel is my main YouTube.  I will occasionally upload stuff other than let's play content.  This channel is family-friendly.\n\n\nI am not looking for any type of thumbnail designers or editors.  Any business contacts of this nature will be blocked.",
       "followers": 817000,
       "handle": "@ijevin",
-      "last_post": "23h ago",
+      "last_post": "2026-12-10",
       "link": "https://www.youtube.com/@ijevin",
       "location": "United States",
       "name": "iJevin",
@@ -80897,26 +80927,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/tFLS7OhMzwI/hqdefault.jpg",
+          "title": "17 THINGS MISSING FROM MINECRAFT!",
+          "url": "https://www.youtube.com/watch?v=fbrdzpmz7_4",
+          "views": 6900,
+          "thumb": "https://i.ytimg.com/vi/fbrdzpmz7_4/hq720_custom_3.jpg"
+        },
+        {
+          "title": "C-TEAM PRANKED US..AGAIN!!! | Hermitcraft 11 - Ep 49 | Minecraft Let's Play",
+          "url": "https://www.youtube.com/watch?v=VtSvoAO85Vw",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/VtSvoAO85Vw/hq720_custom_1.jpg"
+        },
+        {
           "title": "WELCOME TO FOREVER! | Minecraft Let's Play | Episode 1",
           "url": "https://www.youtube.com/watch?v=tFLS7OhMzwI",
-          "views": 14000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/FaZFsGCUYlM/hqdefault.jpg",
-          "title": "THIS MEANS WAR. | Hermitcraft 11 - Ep 48 | Minecraft Let's Play",
-          "url": "https://www.youtube.com/watch?v=FaZFsGCUYlM",
-          "views": 54000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/HOCYyAVkLRU/hqdefault.jpg",
-          "title": "TEAM DYSFUNCTION & NEW SHOP! | Hermitcraft 11 - Ep 47 | Minecraft Let's Play",
-          "url": "https://www.youtube.com/watch?v=HOCYyAVkLRU",
-          "views": 23000
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/tFLS7OhMzwI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 153747331
+      "views": 153747331,
+      "updated": "2026-12-11"
     },
     {
       "also_on": [
@@ -84922,7 +84953,8 @@
       "name": "Padma Lakshmi",
       "niche": "Food",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-altonbrown.jpg",
@@ -93444,7 +93476,13 @@
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-11",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheKoreanVegan"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-fitgreenmind.jpg",
