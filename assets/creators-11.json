@@ -2270,7 +2270,30 @@
       "niche": "writer",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 159900
+      "views": 159900,
+      "avatar": "assets/avatars/youtube-cheaprvliving.jpg",
+      "reels": [
+        {
+          "title": "1250 Watts of Solar on a CAR!!! The Most Incredible Solar Setup Bob Has Ever Seen.",
+          "url": "https://www.youtube.com/watch?v=K2fEDTX2KKU",
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/K2fEDTX2KKU/hqdefault_custom_2.jpg"
+        },
+        {
+          "title": "Is This the Ultimate Diesel Heater for VanLife?",
+          "url": "https://www.youtube.com/watch?v=ottixYzjOMc",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/ottixYzjOMc/hq720.jpg"
+        },
+        {
+          "title": "Living in a TESLA Full Time?! Bob Takes a Look Inside. | CheapRVliving Classic",
+          "url": "https://www.youtube.com/watch?v=HcGQUKrBrlQ",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/HcGQUKrBrlQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-11"
     },
     {
       "email": "ecastee@hotmail.com",
@@ -20022,7 +20045,29 @@
       "name": "AI Pilot",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "I Turned Ordinary Footage Into a Cinematic Winter Movie Using Filmora! ❄️",
+          "url": "https://www.youtube.com/watch?v=WtChWEsX93U",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/WtChWEsX93U/hq720.jpg"
+        },
+        {
+          "title": "Built a Full App on My Phone in 2 Minutes With AI! 🤯 | CodeFlying Tutorial",
+          "url": "https://www.youtube.com/watch?v=0nJ4BAd4QNs",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/0nJ4BAd4QNs/hq720.jpg"
+        },
+        {
+          "title": "MGX AI Tutorial: Build a Full App From One Prompt (No Coding!)",
+          "url": "https://www.youtube.com/watch?v=dIG3sxy5h3o",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/dIG3sxy5h3o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-howiaipodcast.jpg",
@@ -21953,14 +21998,18 @@
     },
     {
       "avatar": "assets/avatars/tiktok-dermatologysurgeon.jpg",
-      "followers": 864900,
+      "followers": 879741,
       "handle": "@dermatologysurgeon",
       "link": "https://www.tiktok.com/@dermatologysurgeon",
       "location": "United States",
       "name": "Dr. Neera",
       "niche": "Beauty, skincare",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Harvard-trained dermatologist & Mohs micrographic surgeon drneeranathan@gmail.com",
+      "email": "drneeranathan@gmail.com",
+      "likes": 29126386,
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-loafluvrr.jpg",
@@ -60031,7 +60080,13 @@
       "niche": "Just Chatting",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-11",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@BotezLive"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/twitch-nmplol.jpg",
@@ -77689,7 +77744,8 @@
       "name": "Steven Pinker",
       "niche": "Psychology, Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/x-robertgreene.jpg",
@@ -77714,7 +77770,13 @@
       "niche": "Psychology, Books",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-11",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@JordanBPeterson"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/x-cmdr_hadfield.jpg",
@@ -105424,14 +105486,15 @@
     },
     {
       "avatar": "assets/avatars/tiktok-naomiosaka.jpg",
-      "followers": 866000,
+      "followers": 871320,
       "handle": "@naomiosaka",
-      "likes": 16100000,
+      "likes": 16170119,
       "link": "https://www.tiktok.com/@naomiosaka",
       "name": "Naomi Osaka",
       "niche": "Sports",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/tiktok-khanacademy.jpg",
@@ -107754,7 +107817,8 @@
       "name": "itsRyanHiga",
       "niche": "Deadlock",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/twitch-mooda.jpg",

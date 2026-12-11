@@ -6503,7 +6503,14 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 7217756
+      "views": 7217756,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@SpaceX"
+        }
+      ],
+      "updated": "2026-12-11"
     },
     {
       "followers": 4500000,
@@ -6977,7 +6984,7 @@
       "email": "chucky@mrbeastbusiness.com",
       "followers": 525000000,
       "handle": "@mrbeast",
-      "last_post": "2026-11-28",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@mrbeast",
       "location": "Greenville, North Carolina, United States",
       "name": "MrBeast",
@@ -6991,7 +6998,7 @@
           "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg"
         },
         {
-          "title": "$250,000 Hunger Games In Real Life",
+          "title": "Last Person Standing Wins $250,000",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
           "views": 119000000,
           "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720_custom_2.jpg"
@@ -7000,12 +7007,12 @@
           "title": "Beat Professional Athlete, Win $100,000",
           "url": "https://www.youtube.com/watch?v=_c2e1NcI3Sc",
           "views": 110000000,
-          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_3.jpg"
+          "thumb": "https://i.ytimg.com/vi/_c2e1NcI3Sc/hq720_custom_1.jpg"
         }
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "views": 178500000
     },
     {
