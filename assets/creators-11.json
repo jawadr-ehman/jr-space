@@ -10773,6 +10773,7 @@
     {
       "avatar": "assets/avatars/x-fchollet.jpg",
       "bio": "Creator of Keras; deep learning researcher focused on intelligence, reasoning and evaluating AI systems.",
+      "email": "francois.chollet@gmail.com",
       "followers": 757922,
       "handle": "@fchollet",
       "link": "https://x.com/fchollet",
@@ -10796,26 +10797,28 @@
     {
       "avatar": "assets/avatars/x-rasbt.jpg",
       "bio": "Machine learning researcher and author of Build a Large Language Model (From Scratch); writes about LLMs and deep learning.",
+      "email": "mail@sebastianraschka.com",
       "followers": 534515,
       "handle": "@rasbt",
       "link": "https://x.com/rasbt",
+      "location": "United States",
       "name": "Sebastian Raschka",
       "niche": "Machine learning",
       "platform": "X",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-wesbos.jpg",
       "bio": "Teaches JavaScript, React and CSS; co-host of the Syntax podcast.",
+      "email": "hey@wesbos.com",
       "followers": 446659,
       "handle": "@wesbos",
       "link": "https://x.com/wesbos",
+      "location": "Canada",
       "name": "Wes Bos",
       "niche": "teacher",
       "platform": "X",
-      "status": "unverified",
-      "location": "Canada"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-rick_stein.jpg",
@@ -11793,6 +11796,7 @@
     {
       "avatar": "assets/avatars/x-ylecun.jpg",
       "bio": "Founder and Chair of AMI Labs, Professor at NYU",
+      "email": "yann.lecun@nyu.edu",
       "followers": 1372838,
       "handle": "@ylecun",
       "last_post": "2026-11-23",
@@ -17037,6 +17041,7 @@
     {
       "avatar": "assets/avatars/x-dvassallo.jpg",
       "bio": "Former AWS engineer; founder of Small Bets.",
+      "email": "daniel@hey.com",
       "followers": 206279,
       "handle": "@dvassallo",
       "link": "https://x.com/dvassallo",
@@ -19054,17 +19059,18 @@
     {
       "avatar": "assets/avatars/x-mitchellh.jpg",
       "bio": "Co-founder of @Superlogical. Creator of Ghostty. Prev founded @HashiCorp, created Vagrant, Terraform, Vault, and others.",
+      "email": "m@mitchellh.com",
       "er": 1.62,
       "followers": 244948,
       "handle": "@mitchellh",
       "last_post": "2026-11-26",
       "link": "https://x.com/mitchellh",
+      "location": "United States",
       "name": "Mitchell Hashimoto",
       "niche": "AI",
       "platform": "X",
       "status": "unverified",
-      "views": 106400,
-      "location": "United States"
+      "views": 106400
     },
     {
       "avatar": "assets/avatars/x-tobi.jpg",
@@ -26109,14 +26115,15 @@
     },
     {
       "avatar": "assets/avatars/x-theprimeagen.jpg",
+      "email": "the.primeagen@gmail.com",
       "followers": 394592,
       "handle": "@ThePrimeagen",
       "link": "https://x.com/ThePrimeagen",
+      "location": "United States",
       "name": "Michael Paulson",
       "niche": "programming",
       "platform": "X",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-gergelyorosz.jpg",
@@ -26152,14 +26159,15 @@
     },
     {
       "avatar": "assets/avatars/x-malwaretechblog.jpg",
+      "email": "business@malwaretech.com",
       "followers": 279619,
       "handle": "@MalwareTechBlog",
       "link": "https://x.com/MalwareTechBlog",
+      "location": "United Kingdom",
       "name": "Marcus Hutchins",
       "niche": "cybersecurity",
       "platform": "X",
-      "status": "unverified",
-      "location": "United Kingdom"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-goodside.jpg",
@@ -29344,14 +29352,15 @@
     {
       "avatar": "assets/avatars/x-drjimfan.jpg",
       "bio": "NVIDIA Director of Robotics; robotics and embodied AI.",
+      "email": "linxif@nvidia.com",
       "followers": 601000,
       "handle": "@DrJimFan",
       "link": "https://x.com/DrJimFan",
+      "location": "United States",
       "name": "Jim Fan",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-michellelewin.jpg",
@@ -36093,14 +36102,15 @@
     {
       "avatar": "assets/avatars/x-alexalbert__.jpg",
       "bio": "Research at Anthropic. Claude updates and how people use them.",
+      "email": "alexcalbert4@gmail.com",
       "followers": 153000,
       "handle": "@alexalbert__",
       "link": "https://x.com/alexalbert__",
+      "location": "United States",
       "name": "Alex Albert",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-rowancheung.jpg",
@@ -36233,14 +36243,15 @@
     {
       "avatar": "assets/avatars/x-amasad.jpg",
       "bio": "Replit CEO. AI coding agents and building software with AI.",
+      "email": "amjad.masad@gmail.com",
       "followers": 500000,
       "handle": "@amasad",
       "link": "https://x.com/amasad",
+      "location": "United States",
       "name": "Amjad Masad",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-eladgil.jpg",
@@ -39371,14 +39382,15 @@
     },
     {
       "avatar": "assets/avatars/x-hwchase17.jpg",
+      "email": "hw.chase.17@gmail.com",
       "followers": 138295,
       "handle": "@hwchase17",
       "link": "https://x.com/hwchase17",
+      "location": "United States",
       "name": "Harrison Chase",
       "niche": "AI agents, LangChain",
       "platform": "X",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "avatar": "assets/avatars/x-jessfraz.jpg",
@@ -43372,25 +43384,27 @@
     },
     {
       "bio": "Creates educational content about data engineering and analytics infrastructure; known as Seattle Data Guy.",
+      "email": "research@theseattledataguy.com",
       "followers": 188493,
       "handle": "@Benjaminrogojan",
       "link": "https://www.linkedin.com/in/Benjaminrogojan",
+      "location": "United States",
       "name": "Benjamin Rogojan",
       "niche": "Data engineering",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "bio": "Writes about machine learning engineering, AI agents and LLM architectures.",
+      "email": "damienb@theaiedge.io",
       "followers": 173595,
       "handle": "@damienbenveniste",
       "link": "https://www.linkedin.com/in/damienbenveniste",
+      "location": "United States",
       "name": "Damien Benveniste",
       "niche": "AI/ML engineering",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "bio": "Hosts The Ravit Show, interviewing professionals working in data engineering, analytics and AI.",
@@ -43424,14 +43438,15 @@
     },
     {
       "bio": "Associated with ByteByteGo; explains system design, databases, caching and distributed systems.",
+      "email": "hi@bytebytego.com",
       "followers": 155063,
       "handle": "@sahnlam",
       "link": "https://www.linkedin.com/in/sahnlam",
+      "location": "United States",
       "name": "Sahn Lam",
       "niche": "System design",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "bio": "Creates content about coding, system design and software engineering careers.",
@@ -47057,25 +47072,27 @@
     },
     {
       "bio": "Teaches software development, coding skills, and AI-assisted engineering. His background includes Parsity, and his content explores software engineering careers and using AI tools in development workflows.",
+      "email": "brian@parsity.io",
       "followers": 39418,
       "handle": "@brianjenney",
       "link": "https://www.linkedin.com/in/brianjenney",
+      "location": "United States",
       "name": "Brian Jenney",
       "niche": "Software Engineering, Coding",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "bio": "Shares content about cloud engineering, DevOps, and developer advocacy. His experience includes Twilio, and he discusses cloud-native technologies, developer education, and technical community building.",
+      "email": "rishabkumar7@gmail.com",
       "followers": 23694,
       "handle": "@rishabkumar7",
       "link": "https://www.linkedin.com/in/rishabkumar7",
+      "location": "Canada",
       "name": "Rishab Kumar",
       "niche": "Cloud, Developer Relations",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "Canada"
+      "status": "unverified"
     },
     {
       "bio": "Works in cybersecurity and has experience with companies including Hadrian. He discusses application security, security technologies, and how AI is changing the tools and methods security teams use.",
@@ -53840,6 +53857,7 @@
     },
     {
       "bio": "Author of System Design Interview; co-founder of ByteByteGo",
+      "email": "hi@bytebytego.com",
       "followers": 1022476,
       "handle": "@alexxubyte",
       "link": "https://www.linkedin.com/in/alexxubyte",
@@ -85463,14 +85481,15 @@
     },
     {
       "bio": "Software engineer, educator and author; founder of Kent C. Dodds Tech LLC",
+      "email": "me@kentcdodds.com",
       "followers": 15000,
       "handle": "@kentcdodds",
       "link": "https://www.linkedin.com/in/kentcdodds",
+      "location": "United States",
       "name": "Kent C. Dodds",
       "niche": "software engineering",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "bio": "Engineering executive at Google; author and speaker on web engineering",
@@ -85687,14 +85706,15 @@
     },
     {
       "bio": "Software engineer and creator known as theprimeagen; ex-Netflix",
+      "email": "Michael.B.Paulson@gmail.com",
       "followers": 43000,
       "handle": "@theprimeagen",
       "link": "https://www.linkedin.com/in/theprimeagen",
+      "location": "United States",
       "name": "Michael Primeason",
       "niche": "software engineering",
       "platform": "LinkedIn",
-      "status": "unverified",
-      "location": "United States"
+      "status": "unverified"
     },
     {
       "bio": "Software engineer at Anthropic; founder of Block Party; early engineer at Pinterest and Quora",
