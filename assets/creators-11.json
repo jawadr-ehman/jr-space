@@ -7308,7 +7308,9 @@
       "location": "Canada",
       "niche": "Coding",
       "last_post": "2026-12-06",
-      "views": 71000
+      "views": 71000,
+      "followers": 170000,
+      "updated": "2026-12-11"
     },
     {
       "handle": "@ourowndevices1",
@@ -12573,8 +12575,10 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-11-30",
-      "views": 133659309
+      "updated": "2026-12-11",
+      "views": 133659309,
+      "email": "help@thecodingtrain.com",
+      "location": "United States"
     },
     {
       "also_on": [
@@ -16766,7 +16770,8 @@
       ],
       "status": "unverified",
       "views": 81053187,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11",
+      "email": "info@academindnetwork.com"
     },
     {
       "avatar": "assets/avatars/youtube-netninja.jpg",
@@ -16800,8 +16805,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-01",
-      "views": 219502148
+      "updated": "2026-12-11",
+      "views": 219502148,
+      "email": "licensing@netninja.dev"
     },
     {
       "avatar": "assets/avatars/youtube-jomatech.jpg",
@@ -17458,7 +17464,9 @@
       "name": "Bijan Bowen",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "bijan@bijanbowen.com",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-aicodeking.jpg",
@@ -20557,7 +20565,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-11",
+      "email": "admin@statquest.org"
     },
     {
       "avatar": "assets/avatars/youtube-excelisfun.jpg",
@@ -25054,7 +25063,10 @@
         }
       ],
       "status": "unverified",
-      "views": 5828996
+      "views": 5828996,
+      "email": "enquiry.conaticus@gmail.com",
+      "location": "United Kingdom",
+      "updated": "2026-12-11"
     },
     {
       "avatar": "assets/avatars/youtube-andreaskayy.jpg",
@@ -72708,7 +72720,9 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-11",
+      "name": "Google Antigravity",
+      "email": "support@google.com"
     },
     {
       "avatar": "assets/avatars/youtube-growproduct.jpg",
