@@ -1438,7 +1438,36 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 594000
+      "views": 594000,
+      "avatar": "assets/avatars/youtube-smarthomesolver.jpg",
+      "reels": [
+        {
+          "title": "15 Cool Smart Home Devices that are WORTH IT!",
+          "url": "https://www.youtube.com/watch?v=C5wS3t_6uQE",
+          "views": 304000,
+          "thumb": "https://i.ytimg.com/vi/C5wS3t_6uQE/hq720.jpg"
+        },
+        {
+          "title": "This is WAY more complicated than it needs to be…",
+          "url": "https://www.youtube.com/watch?v=REeoaauxiwY",
+          "views": 75000,
+          "thumb": "https://i.ytimg.com/vi/REeoaauxiwY/hq720.jpg"
+        },
+        {
+          "title": "Apple HomeView vs My Home Assistant Dashboard!",
+          "url": "https://www.youtube.com/watch?v=S1eqgLsogp8",
+          "views": 162000,
+          "thumb": "https://i.ytimg.com/vi/S1eqgLsogp8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-21",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@smarthomesolver"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "email": "graves_tech@aol.com",
@@ -20786,7 +20815,29 @@
       "name": "FILM CRUX",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Mindblowing New Tools for Filmmakers",
+          "url": "https://www.youtube.com/watch?v=Z7hmXj8PxA4",
+          "views": 1300000,
+          "thumb": "https://i.ytimg.com/vi/Z7hmXj8PxA4/hq720.jpg"
+        },
+        {
+          "title": "Kling AI 4.0 Tutorial | How to Make Cinematic AI Videos",
+          "url": "https://www.youtube.com/watch?v=PzOH1v5GaW0",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/PzOH1v5GaW0/hq720.jpg"
+        },
+        {
+          "title": "13 Unique AI Filmmaking Hacks Using Genspark",
+          "url": "https://www.youtube.com/watch?v=mPSQ-LNCdtg",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/mPSQ-LNCdtg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-21",
+      "updated": "2026-12-12"
     },
     {
       "also_on": [
@@ -26837,7 +26888,10 @@
       "link": "https://www.twitch.tv/gaechkatm",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Я люблю Майнкрафт и доту, и пытаюсь разобраться что такое твич Привет !:)",
+      "name": "GAECHKATM",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-cincinbear.jpg",
@@ -36548,7 +36602,8 @@
       "name": "Elad Gil",
       "niche": "startups",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-tim_cook.jpg",
@@ -45111,7 +45166,14 @@
       "name": "Smart Home Solver",
       "niche": "Tech",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@smarthomesolver"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "followers": 850200,
@@ -47843,7 +47905,8 @@
       "name": "theScore",
       "niche": "sports",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-ballislife.jpg",
@@ -55940,25 +56003,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/UnXbg0DJAvs/hqdefault.jpg",
+          "title": "You've Been Lied To About The Double-Slit Experiment",
+          "url": "https://www.youtube.com/watch?v=Knvbgm6NhCk",
+          "views": 794000,
+          "thumb": "https://i.ytimg.com/vi/Knvbgm6NhCk/hq720.jpg"
+        },
+        {
           "title": "5 Ways You Misunderstand Quantum Physics",
           "url": "https://www.youtube.com/watch?v=UnXbg0DJAvs",
-          "views": 202000
+          "views": 220000,
+          "thumb": "https://i.ytimg.com/vi/UnXbg0DJAvs/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Sc93pJH7Zu0/hqdefault.jpg",
           "title": "Photons Are Weirder Than You Think",
           "url": "https://www.youtube.com/watch?v=Sc93pJH7Zu0",
-          "views": 354000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/cWEMgYBYWSM/hqdefault.jpg",
-          "title": "The 90% of the Universe You CAN'T See (Compilation)",
-          "url": "https://www.youtube.com/watch?v=cWEMgYBYWSM",
-          "views": 62000
+          "views": 372000,
+          "thumb": "https://i.ytimg.com/vi/Sc93pJH7Zu0/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-07",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-nileblue.jpg",
@@ -61215,7 +61280,8 @@
       "name": "Allrecipes",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-barstoolsports.jpg",
@@ -61350,7 +61416,8 @@
       "name": "Patagonia",
       "niche": "Outdoors",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-rei.jpg",
@@ -61841,7 +61908,8 @@
       "link": "https://www.twitch.tv/niko",
       "name": "NiKo",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-lachlan.jpg",
@@ -65663,14 +65731,15 @@
     },
     {
       "avatar": "assets/avatars/tiktok-whatchugotforme.jpg",
-      "followers": 736100,
+      "followers": 736338,
       "handle": "@whatchugotforme",
-      "likes": 7800000,
+      "likes": 7825643,
       "link": "https://www.tiktok.com/@whatchugotforme",
       "name": "Sarah Cooper",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/tiktok-laurenspencersmith.jpg",
@@ -66170,32 +66239,33 @@
       "avatar": "assets/avatars/youtube-homerepairtutor.jpg",
       "followers": 733000,
       "handle": "@HomeRepairTutor",
-      "last_post": "10d ago",
+      "last_post": "2026-12-07",
       "link": "https://www.youtube.com/@HomeRepairTutor",
       "name": "Home Repair Tutor",
       "niche": "DIY",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/YdnkeCVJsPc/hqdefault.jpg",
+          "title": "How to Caulk Around a Bathtub WITHOUT Tape",
+          "url": "https://www.youtube.com/watch?v=ybpkGTJ_Lzo",
+          "views": 4400,
+          "thumb": "https://i.ytimg.com/vi/ybpkGTJ_Lzo/hq720.jpg"
+        },
+        {
           "title": "Bathroom Drain Pipe Repair Tips (Save $500)",
           "url": "https://www.youtube.com/watch?v=YdnkeCVJsPc",
-          "views": 4700
+          "views": 5400,
+          "thumb": "https://i.ytimg.com/vi/YdnkeCVJsPc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/U6rmQAcqZVw/hqdefault.jpg",
           "title": "The Secret to Installing a Schluter KERDI DRAIN Correctly",
           "url": "https://www.youtube.com/watch?v=U6rmQAcqZVw",
-          "views": 4800
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/y_-_aVHTSA0/hqdefault.jpg",
-          "title": "Shower Subfloor Removal and Replacement Tips",
-          "url": "https://www.youtube.com/watch?v=y_-_aVHTSA0",
-          "views": 4200
+          "views": 5900,
+          "thumb": "https://i.ytimg.com/vi/U6rmQAcqZVw/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "also_on": [
@@ -78379,7 +78449,8 @@
       "name": "Robert Greene",
       "niche": "Books, Strategy, Power",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-jordanbpeterson.jpg",
@@ -104370,7 +104441,8 @@
       "name": "frttt",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-shiphtur.jpg",

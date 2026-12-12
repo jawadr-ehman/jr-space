@@ -54000,18 +54000,19 @@
       "updated": "2026-12-12"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/9dea7881aeca496e13488a38c9d48046~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=bb68e2db&x-expires=1794344400&x-signature=yiD097Szvb5pMwJxDnHtEML8mhI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-mosesandzippora.jpg",
       "bio": "Bits n pieces of our Jewish Hasidic Life🥰\nmosesandzippora@slogansocial.com",
       "email": "mosesandzippora.collabs@gmail.com",
-      "followers": 740400,
+      "followers": 759859,
       "handle": "@mosesandzippora",
-      "likes": 30100000,
+      "likes": 30204948,
       "link": "https://www.tiktok.com/@mosesandzippora",
       "location": "United States",
       "name": "Moses & Zippora",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/5cf43896ea9abe64df9742db3347345e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9728b429&x-expires=1794362400&x-signature=aAMm5B9OMrPuhAaKdhoLRxAR5XI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -60646,20 +60647,20 @@
       "updated": "2026-12-12"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/cca627d9ede0b205202d83a5a3f59915~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ff4b3beb&x-expires=1794344400&x-signature=DLbtDg1uAOyoP8WLhg%2BVRGQzteM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-karate.jewels.jpg",
       "bio": "Martial artist 🥋 Stunt actress 🎬",
       "email": "karate.jewels@gmail.com",
-      "followers": 734400,
+      "followers": 124933,
       "gender": "female",
       "handle": "@karate.jewels",
-      "likes": 4000000,
+      "likes": 3974653,
       "link": "https://www.tiktok.com/@karate.jewels",
       "location": "United States",
       "name": "Jewelianna Ramos-Ortiz",
       "niche": "Lifestyle",
       "platform": "TikTok",
       "status": "verified_pass",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/48ea11d473ae3ecd912e296fcce39f56~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=581b54f9&x-expires=1794344400&x-signature=ciVQNpnMd0at1uxbzejsLUqksnI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -61421,7 +61422,13 @@
       "name": "Dalyce",
       "platform": "TikTok",
       "status": "verified_pass",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@fit__momof7"
+        }
+      ]
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/e4694b34c60c222869be976c43f7caf4~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=229ccb84&x-expires=1794362400&x-signature=ELkLVwBAVno2SaEzcaX26P2GNiU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -98934,7 +98941,7 @@
       "views": 15640
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-fightmasteryoga.jpg",
       "bio": "If you want to feel better in your body this is the channel for you. Because when you practice yoga you feel better!\n\nDon't worry if you're not flexible or can't do the poses perfectly. The motto of Fightmaster Yoga is 'It's not about the pose'. You don't have to be perfect.\n\nAll you have to do is show up. When you make the decision to take care of yourself, all sorts of amazing things begin to happen. You have more energy. You become more patient. Your outlook on life becomes more positive. And all of these changes you will experience in this yoga journey will begin to affect those around you in ways you never dreamed possible.\n\nThis practice can bring a loving, positive energy that will spread throughout your world. And as you deepen your yoga practice you will have the opportunity to meet many like minded souls like yourself who are also laying down their mat and doing the work.\n\nConsider subscribing to this channel and become a part of making this world shine with more light!",
       "email": "",
       "er": "",
@@ -98950,10 +98957,29 @@
       "name": "Fightmaster Yoga",
       "niche": "yoga",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "Day 30 - Power Yoga | Rest & Rise",
+          "url": "https://www.youtube.com/watch?v=O168ILwrK98",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/O168ILwrK98/hq720.jpg"
+        },
+        {
+          "title": "Day 29 - Yoga Slow Flow | Rest & Rise",
+          "url": "https://www.youtube.com/watch?v=e0CnQsCjxyI",
+          "views": 8500,
+          "thumb": "https://i.ytimg.com/vi/e0CnQsCjxyI/hq720.jpg"
+        },
+        {
+          "title": "Day 28 - Meditation | Rest & Rise",
+          "url": "https://www.youtube.com/watch?v=MCibMLmSeno",
+          "views": 3500,
+          "thumb": "https://i.ytimg.com/vi/MCibMLmSeno/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-23",
+      "updated": "2026-12-12",
       "views": 9600
     },
     {

@@ -2639,7 +2639,30 @@
       "location": "United States",
       "name": "Mark Moss",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-1markmoss.jpg",
+      "reels": [
+        {
+          "title": "I Told 150,000 People to Borrow Against Bitcoin. Here's What's Next",
+          "url": "https://www.youtube.com/watch?v=dNgCEH77quw",
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/dNgCEH77quw/hq720.jpg"
+        },
+        {
+          "title": "In 29 Minutes, You'll Understand Generational Wealth",
+          "url": "https://www.youtube.com/watch?v=aSEqgf5YXxU",
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/aSEqgf5YXxU/hq720_custom_2.jpg"
+        },
+        {
+          "title": "The NSA Never Named Bitcoin. So Why Did It Get Hit First?",
+          "url": "https://www.youtube.com/watch?v=aYvMStYi5MY",
+          "views": 385000,
+          "thumb": "https://i.ytimg.com/vi/aYvMStYi5MY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "email": "josiahgstewart15@gmail.com",
@@ -26158,7 +26181,9 @@
       "name": "Hales",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-whatthehales.jpg",
+      "updated": "2026-12-12"
     },
     {
       "email": "omareltakrori@gmail.com",
@@ -61206,7 +61231,30 @@
       "location": "United States",
       "name": "Jun",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-jun_yuh.jpg",
+      "reels": [
+        {
+          "title": "I'm Begging You To Create Content Like This in 2027 (Storytelling)",
+          "url": "https://www.youtube.com/watch?v=tUJgaUXyCfs",
+          "views": 90000,
+          "thumb": "https://i.ytimg.com/vi/tUJgaUXyCfs/hq720.jpg"
+        },
+        {
+          "title": "How To Speak Disgustingly Well On Camera",
+          "url": "https://www.youtube.com/watch?v=f6vlu52tUOY",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/f6vlu52tUOY/hq720.jpg"
+        },
+        {
+          "title": "The Simple Cheat Code To Infinite Content Ideas",
+          "url": "https://www.youtube.com/watch?v=fKuyJHgsQ5s",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/fKuyJHgsQ5s/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-28",
+      "updated": "2026-12-12"
     },
     {
       "email": "eric@celadorastudios.com",
@@ -83251,7 +83299,30 @@
       "name": "officiallvic",
       "niche": "stock market",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "officiallvic.tv@gmail.com",
+      "avatar": "assets/avatars/youtube-officiallvicc.jpg",
+      "reels": [
+        {
+          "title": "When Skipping School Turns Deadly!!",
+          "url": "https://www.youtube.com/watch?v=3MmzmqvzTl0",
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/3MmzmqvzTl0/hqdefault.jpg"
+        },
+        {
+          "title": "When You Explore Abandoned Buildings!!",
+          "url": "https://www.youtube.com/watch?v=6byzqGgTE2w",
+          "views": 334000,
+          "thumb": "https://i.ytimg.com/vi/6byzqGgTE2w/hqdefault.jpg"
+        },
+        {
+          "title": "When Karen Meets Karma!!",
+          "url": "https://www.youtube.com/watch?v=i6pWuSPmU3Y",
+          "views": 357000,
+          "thumb": "https://i.ytimg.com/vi/i6pWuSPmU3Y/hqdefault.jpg"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "followers": 210000,

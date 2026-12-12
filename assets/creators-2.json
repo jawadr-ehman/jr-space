@@ -6223,7 +6223,14 @@
       "location": "United States",
       "name": "Dalyce Radtke",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@fit__momof7"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "email": "cheri@cherischultz.com",
