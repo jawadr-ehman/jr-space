@@ -80,7 +80,30 @@
       "location": "United States",
       "name": "Richard",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-richardfain.jpg",
+      "reels": [
+        {
+          "title": "GET READY: STOCKS ARE GOING TO GET CRUSHED TODAY",
+          "url": "https://www.youtube.com/watch?v=4Ffm4LrPmdk",
+          "views": 6600,
+          "thumb": "https://i.ytimg.com/vi/4Ffm4LrPmdk/hq720.jpg"
+        },
+        {
+          "title": "The FED Just Caused Americans To Lose a Lot of Money",
+          "url": "https://www.youtube.com/watch?v=ehm0tgzc9jQ",
+          "views": 9500,
+          "thumb": "https://i.ytimg.com/vi/ehm0tgzc9jQ/hq720.jpg"
+        },
+        {
+          "title": "Oh CRAP",
+          "url": "https://www.youtube.com/watch?v=ZkeC-b5hAXQ",
+          "views": 7000,
+          "thumb": "https://i.ytimg.com/vi/ZkeC-b5hAXQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "email": "media@ryanpineda.com",
@@ -3415,7 +3438,30 @@
       "location": "France",
       "name": "Hasheur",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hasheur.jpg",
+      "reels": [
+        {
+          "title": "Cryptography: A Status Update",
+          "url": "https://www.youtube.com/watch?v=loo8h6xPAU0",
+          "views": 315000,
+          "thumb": "https://i.ytimg.com/vi/loo8h6xPAU0/hq720.jpg"
+        },
+        {
+          "title": "ENDLESS Drop, what I'm watching",
+          "url": "https://www.youtube.com/watch?v=BPJmpl_4750",
+          "views": 335000,
+          "thumb": "https://i.ytimg.com/vi/BPJmpl_4750/hq720.jpg"
+        },
+        {
+          "title": "AI solves a 25-year-old NSA mystery",
+          "url": "https://www.youtube.com/watch?v=1txLblJp0B0",
+          "views": 260000,
+          "thumb": "https://i.ytimg.com/vi/1txLblJp0B0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-12"
     },
     {
       "email": "ib@bybit.com",
@@ -11191,7 +11237,29 @@
       "name": "DOMINYKAS Team",
       "niche": "Business Coach",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-domzeglaitis.jpg",
+      "reels": [
+        {
+          "title": "notifications are RUINING your life.",
+          "url": "https://www.youtube.com/watch?v=FHWbKNPmkQY",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/FHWbKNPmkQY/hq720.jpg"
+        },
+        {
+          "title": "Stop caring so much...",
+          "url": "https://www.youtube.com/watch?v=6sFzNerEmEQ",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/6sFzNerEmEQ/hq720.jpg"
+        },
+        {
+          "title": "We Made 114K in 30 Days With TikTok Organic!",
+          "url": "https://www.youtube.com/watch?v=vy9MgANa2yA",
+          "views": 7000,
+          "thumb": "https://i.ytimg.com/vi/vy9MgANa2yA/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "email": "scott@scottdclary.com",
@@ -59602,7 +59670,30 @@
       "name": "Onur",
       "niche": "Türkiye",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-spunkram.jpg",
+      "reels": [
+        {
+          "title": "AI IS RUINING US TOO... 🥲 (Creating a Turkish YouTuber with AI)",
+          "url": "https://www.youtube.com/watch?v=cflO8DO29VU",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/cflO8DO29VU/hq720_custom_2.jpg"
+        },
+        {
+          "title": "THE PROGRAM THAT EDITS BETTER THAN AI... 😜 (Spunkram Library Updated!)",
+          "url": "https://www.youtube.com/watch?v=der7N5SHVDQ",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/der7N5SHVDQ/hqdefault.jpg"
+        },
+        {
+          "title": "HOW I BUILT A DISCOUNT BOT? 🔥 (Finding Cheap Products with AI)",
+          "url": "https://www.youtube.com/watch?v=L9SWkebljUo",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/L9SWkebljUo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "email": "cleo.creator@gmail.com",
@@ -80292,7 +80383,30 @@
       "location": "United states",
       "name": "Colin",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-colinandsamir.jpg",
+      "reels": [
+        {
+          "title": "How the Try Guys Survived their Biggest Scandal",
+          "url": "https://www.youtube.com/watch?v=nsHR8mtFp2c",
+          "views": 546000,
+          "thumb": "https://i.ytimg.com/vi/nsHR8mtFp2c/hq720.jpg"
+        },
+        {
+          "title": "Making Content for Yourself vs the Algorithm",
+          "url": "https://www.youtube.com/watch?v=IeNjttIZtzo",
+          "views": 133000,
+          "thumb": "https://i.ytimg.com/vi/IeNjttIZtzo/hq720.jpg"
+        },
+        {
+          "title": "The New King of Podcasts",
+          "url": "https://www.youtube.com/watch?v=seWlwD8-5hg",
+          "views": 939000,
+          "thumb": "https://i.ytimg.com/vi/seWlwD8-5hg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-12"
     },
     {
       "email": "alexsuzuki.info@gmail.com",

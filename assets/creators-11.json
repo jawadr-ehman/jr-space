@@ -35012,14 +35012,15 @@
     {
       "avatar": "assets/avatars/tiktok-chloe_t.jpg",
       "bio": "I make people sweat #chloetingchallenge # and @ me so I can react to ur funnies",
-      "followers": 776600,
+      "followers": 775759,
       "handle": "@chloe_t",
-      "likes": 1700000,
+      "likes": 1703517,
       "link": "https://www.tiktok.com/@chloe_t",
       "name": "Chloe Ting",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/tiktok-adricaarballo.jpg",
@@ -40092,7 +40093,9 @@
       "name": "GassyMexican",
       "niche": "IRL",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Twitch Ambassador, and OG content creator in the gaming space for well over a decade. Max uses a variety of tools in his arsenal of talents to try and entertain those who watch! If you're new here, stick around! Perhaps you'll crack a smile or two....",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-badboyhalo.jpg",
@@ -43299,7 +43302,9 @@
       "name": "Ponce",
       "niche": "Lycans",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Nous sommes de très jolies fleurs dans un même bouquet.",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-tobiasfate.jpg",
@@ -63771,7 +63776,9 @@
       "name": "HutchMF",
       "niche": "ROB RUN",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Bryce Hutchinson Better Known As HutchMF. For Business Inquiries. Email-hutch@loaded.gg",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-shadowkekw.jpg",
@@ -63795,7 +63802,9 @@
       "name": "nooreax",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "nooreax@ciberdime.com",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-jokerdtv.jpg",
@@ -70979,26 +70988,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/ZEkuGzk_imk/hqdefault.jpg",
-          "title": "Punjabi Sikh Marriage in a Gurudwara | EP - 41 I Keralam To Ladakh I",
-          "url": "https://www.youtube.com/watch?v=ZEkuGzk_imk",
-          "views": 310000
+          "title": "Zil 131 & Stallion Camping & Off Road | EP - 49 | Keralam To Ladakh |",
+          "url": "https://www.youtube.com/watch?v=grSXeqSmWmg",
+          "views": 350000,
+          "thumb": "https://i.ytimg.com/vi/grSXeqSmWmg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/lbWzlhvkhE4/hqdefault.jpg",
-          "title": "Sikh community Haldi Celebration in Punjab | EP - 40 I Keralam To Ladakh I",
-          "url": "https://www.youtube.com/watch?v=lbWzlhvkhE4",
-          "views": 300000
+          "title": "6x6 Zil 131 Breakdown in Madhya Pradesh | EP - 48 | Keralam To Ladakh |",
+          "url": "https://www.youtube.com/watch?v=eRR-4EDXkE0",
+          "views": 339000,
+          "thumb": "https://i.ytimg.com/vi/eRR-4EDXkE0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/PZ9sc6ELqrk/hqdefault.jpg",
-          "title": "Organic Jaggery making in Punjab | EP - 39 I Keralam To Ladakh I",
-          "url": "https://www.youtube.com/watch?v=PZ9sc6ELqrk",
-          "views": 362000
+          "title": "Breakfast with Zil & Stallion in Madhya Pradesh | EP - 47 | Keralam To Ladakh |",
+          "url": "https://www.youtube.com/watch?v=66OzEVwkb-c",
+          "views": 325000,
+          "thumb": "https://i.ytimg.com/vi/66OzEVwkb-c/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 524806687
+      "views": 524806687,
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-champagnechaos.jpg",
@@ -86181,7 +86192,8 @@
       "name": "Earvin \"Magic\" Johnson",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-naomiosaka.jpg",
@@ -88389,7 +88401,8 @@
       "name": "Stephanie Ruhle",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-lawrence.jpg",
@@ -104136,7 +104149,9 @@
       "name": "jingggxd",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Professional VALORANT player for -",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-coreano.jpg",

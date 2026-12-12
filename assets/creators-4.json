@@ -13513,7 +13513,14 @@
       "link": "https://www.instagram.com/joewoofficial",
       "name": "JoeWo",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@JoeWo"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "followers": 0,
