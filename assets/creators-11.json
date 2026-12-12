@@ -20951,7 +20951,29 @@
       "name": "DeepLearningAI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Adapting Web Applications for AI Agents",
+          "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/P63uTynf5kA/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Full Course: AI Coding Workflows From Cloud to Local",
+          "url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hq720.jpg"
+        },
+        {
+          "title": "Tabular Foundation Models for Data Science Agents",
+          "url": "https://www.youtube.com/watch?v=0NbLVdCZHF0",
+          "views": 7900,
+          "thumb": "https://i.ytimg.com/vi/0NbLVdCZHF0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-mattkloskowski.jpg",
@@ -26791,7 +26813,10 @@
       "link": "https://www.twitch.tv/by_owl",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "i can't sleep",
+      "name": "by_Owl",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-sharishaxd.jpg",
@@ -26801,7 +26826,8 @@
       "link": "https://www.twitch.tv/sharishaxd",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-gaechkatm.jpg",
@@ -29972,7 +29998,8 @@
       "name": "DizzyKitten",
       "niche": "ASMR",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-igumdrop.jpg",
@@ -42583,7 +42610,7 @@
       "email": "calebcurry@kernelmanagement.com",
       "followers": 749000,
       "handle": "@codebreakthrough",
-      "last_post": "2026-11-27",
+      "last_post": "2026-12-11",
       "link": "https://www.youtube.com/@codebreakthrough",
       "location": "United States",
       "name": "Caleb Curry",
@@ -42591,26 +42618,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/d2dFJvf2HCU/hqdefault.jpg",
-          "title": "System Design Full Course - Learn Queues, Workers, Databases, Serverless Functions, Webhooks",
-          "url": "https://www.youtube.com/watch?v=d2dFJvf2HCU",
-          "views": 31000
+          "title": "Deploy Software like a Senior Engineer - Containers, CICD, DNS, IaC, Secrets, Git Worktrees",
+          "url": "https://www.youtube.com/watch?v=QnC5M0OphOc",
+          "views": 9900,
+          "thumb": "https://i.ytimg.com/vi/QnC5M0OphOc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/aHb_2jCapuE/hqdefault.jpg",
-          "title": "SQL Full Course for Beginners - Learn SQL from Scratch (1 HOUR!)",
-          "url": "https://www.youtube.com/watch?v=aHb_2jCapuE",
-          "views": 16000
+          "title": "Advanced SQL Full Course - Database Patterns Beyond the Basics",
+          "url": "https://www.youtube.com/watch?v=UtNminNN5VQ",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/UtNminNN5VQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/KusGrz5nLQQ/hqdefault.jpg",
-          "title": "Database Design Full Course - How to Design a Relational Database (1.5 Hours!)",
-          "url": "https://www.youtube.com/watch?v=KusGrz5nLQQ",
-          "views": 43000
+          "title": "AI made code cheap... Here's what you should do next",
+          "url": "https://www.youtube.com/watch?v=pFD-njnTbRs",
+          "views": 60000,
+          "thumb": "https://i.ytimg.com/vi/pFD-njnTbRs/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 64858224
+      "views": 64858224,
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-itsrosehan.jpg",
@@ -45617,15 +45645,16 @@
       "avatar": "assets/avatars/tiktok-kristinacors.jpg",
       "bio": "Travel Creator - I teach people how to travel free. Travel hacks & itineraries",
       "email": "cornielkbc@gmail.com",
-      "followers": 744600,
+      "followers": 744309,
       "handle": "@kristinacors",
-      "likes": 19900000,
+      "likes": 19867355,
       "link": "https://www.tiktok.com/@kristinacors",
       "location": "New York, USA",
       "name": "Kristina Cors",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/tiktok-sina.makeup.jpg",
@@ -46101,26 +46130,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/7JeZk_J7_h4/hqdefault.jpg",
           "title": "The Foods You Were Told to Avoid (But Should Be Eating)",
           "url": "https://www.youtube.com/watch?v=7JeZk_J7_h4",
-          "views": 158000
+          "views": 185000,
+          "thumb": "https://i.ytimg.com/vi/7JeZk_J7_h4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/IKdShZ2CDe4/hqdefault.jpg",
           "title": "Why You Should Eat Blueberries Every Day As You Age",
           "url": "https://www.youtube.com/watch?v=IKdShZ2CDe4",
-          "views": 137000
+          "views": 140000,
+          "thumb": "https://i.ytimg.com/vi/IKdShZ2CDe4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/3NiQF9_Vxi8/hqdefault.jpg",
           "title": "Meditation Does Far More Than Reduce Stress | Dr. Richard Davidson",
           "url": "https://www.youtube.com/watch?v=3NiQF9_Vxi8",
-          "views": 184000
+          "views": 189000,
+          "thumb": "https://i.ytimg.com/vi/3NiQF9_Vxi8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-langfocus.jpg",
@@ -57608,7 +57637,8 @@
       "name": "Ranveer Brar",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-overthefirecooking.jpg",
@@ -58333,7 +58363,29 @@
       "name": "Ethan Mercer",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Black Friday Advertising: AI Video Editor Stress Test with CC Agent | Dreamina × CapCut PC",
+          "url": "https://www.youtube.com/watch?v=TUFsdscXWFo",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/TUFsdscXWFo/hq720.jpg"
+        },
+        {
+          "title": "Klap vs OpusClip vs Vizard: Which AI Clipping Tool Is BEST in 2026?",
+          "url": "https://www.youtube.com/watch?v=sgS2PMLta9A",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/sgS2PMLta9A/hq720.jpg"
+        },
+        {
+          "title": "Klap vs OpusClip vs Vizard vs Submagic: Best AI Clipping Tool in 2026?",
+          "url": "https://www.youtube.com/watch?v=mXCt0Wj5n98",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/mXCt0Wj5n98/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-mr_omix.jpg",
@@ -79409,7 +79461,8 @@
       "name": "Dallas Cowboys",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-patriots.jpg",
@@ -79419,7 +79472,8 @@
       "name": "New England Patriots",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-packers.jpg",
@@ -82835,7 +82889,7 @@
       "niche": "Tennis",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-copaamerica.jpg",
@@ -88441,7 +88495,7 @@
       "bio": "My name is Simon and I make videos to improve your climate literacy. \n\nIn particular I focus on the physical Earth system, and how the atmosphere, climate, and climate change intersects with our lives. Sometimes I even try to be funny.\n\nSince completing my PhD in atmospheric physics at the University of Exeter, this has been my full time job. I also stream on Twitch, host the How To Make A Science Video podcast, and wrote a book!",
       "followers": 753000,
       "handle": "@SimonClark",
-      "last_post": "14h ago",
+      "last_post": "2026-12-04",
       "link": "https://www.youtube.com/@SimonClark",
       "location": "United Kingdom",
       "name": "Simon Clark",
@@ -88449,26 +88503,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/gMZ6jYS5F2M/hqdefault.jpg",
           "title": "Why whales are getting stuck in traffic",
           "url": "https://www.youtube.com/watch?v=gMZ6jYS5F2M",
-          "views": 21000
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/gMZ6jYS5F2M/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/dJa5zjQtFpI/hqdefault.jpg",
           "title": "I posted about climate on Truth Social for 30 days",
           "url": "https://www.youtube.com/watch?v=dJa5zjQtFpI",
-          "views": 891000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/dJa5zjQtFpI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/MG0Jw3h98x8/hqdefault.jpg",
           "title": "Why this country is making Shell nervous",
           "url": "https://www.youtube.com/watch?v=MG0Jw3h98x8",
-          "views": 201000
+          "views": 205000,
+          "thumb": "https://i.ytimg.com/vi/MG0Jw3h98x8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 119313008
+      "views": 119313008,
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-trashtheory.jpg",
@@ -95016,7 +95071,8 @@
           "views": 171340
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-berniesanders.jpg",
@@ -98478,7 +98534,7 @@
       "bio": "Over 30 years celebrating the best of games in print and online. Our YouTube channel features never-before-seen videos with exclusive details from the video games on our monthly magazine covers, new gameplay from upcoming releases, video game reviews, retrospectives, guides, and in-depth developer interviews.\n\nWe publish several videos per week – subscribe and enable notifications so you don't miss them!",
       "followers": 749000,
       "handle": "@GameInformer",
-      "last_post": "4h ago",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@GameInformer",
       "location": "United States",
       "name": "Game Informer",
@@ -98486,26 +98542,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/DS4C77OllIo/hqdefault.jpg",
-          "title": "Warhammer 40K Dawn of War IV Gets Everything Right | The Game Informer Show",
+          "title": "Dropout's Vic Michaelis Talks Games And Improv | The Game Informer Show",
+          "url": "https://www.youtube.com/watch?v=5TFyds8_n-M",
+          "views": 5700,
+          "thumb": "https://i.ytimg.com/vi/5TFyds8_n-M/hq720.jpg"
+        },
+        {
+          "title": "Dawn of War IV Is A Brutal And Fun RTS Revival | The Game Informer Show",
           "url": "https://www.youtube.com/watch?v=DS4C77OllIo",
-          "views": 1800
+          "views": 7400,
+          "thumb": "https://i.ytimg.com/vi/DS4C77OllIo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/3_NCufA4WA0/hqdefault.jpg",
-          "title": "How Rayman’s Legend Got Retold | The Game Informer Show",
+          "title": "What Is Rayman? Plus GTA 6 and TGAs Trivia | The Game Informer Show",
           "url": "https://www.youtube.com/watch?v=3_NCufA4WA0",
-          "views": 7300
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/aj3PE3p92-s/hqdefault.jpg",
-          "title": "Grand Theft Auto VI is the First Game of its Kind | Podcast",
-          "url": "https://www.youtube.com/watch?v=aj3PE3p92-s",
-          "views": 14000
+          "views": 7700,
+          "thumb": "https://i.ytimg.com/vi/3_NCufA4WA0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 286510785
+      "views": 286510785,
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-kindafunnygames.jpg",
