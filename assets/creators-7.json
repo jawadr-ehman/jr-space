@@ -44950,7 +44950,14 @@
       "location": "United States",
       "name": "Grace Walk Farm",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@gracewalkfarm"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/mfcWSJmVdrsQBvHoWc6eTTGWot0qUSpzUqk8XacnWO_ZtlGZyK0-k5KytY-pqeqLkGnoKgTE2g=s900-c-k-c0x00ffffff-no-rj",
@@ -47410,7 +47417,14 @@
       "location": "United States",
       "name": "Grace Walk Farm",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Gracewalkfarm"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "email": "info@katydidhill.com",
@@ -49181,28 +49195,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "title": "Growing an oak tree from an acorn - Day 1 to Day 365",
-          "url": "https://www.youtube.com/watch?v=BaR_vBTuGa8",
-          "views": 651000
+          "title": "I moved into an old barn and documented the next year of my life...",
+          "url": "https://www.youtube.com/watch?v=f86_xER9yK8",
+          "views": 272000,
+          "thumb": "https://i.ytimg.com/vi/f86_xER9yK8/hq720.jpg"
         },
         {
-          "title": "Harvesting 200kg of Honey - from beehive to farmers market - the full process",
-          "url": "https://www.youtube.com/watch?v=sXjzAA9esPM",
-          "views": 642000
+          "title": "How is HONEY made? - 1 whole year of Beekeeping",
+          "url": "https://www.youtube.com/watch?v=kkpLDR-kYvk",
+          "views": 146000,
+          "thumb": "https://i.ytimg.com/vi/kkpLDR-kYvk/hq720.jpg"
         },
         {
-          "title": "I Moved to the Countryside and Built a Garden - 1 Year Later",
-          "url": "https://www.youtube.com/watch?v=agYJ0g5ibGY",
-          "views": 692000
-        },
-        {
-          "title": "Why is honey so expensive?",
-          "url": "https://www.youtube.com/watch?v=167RLvPb6_8",
-          "views": 278000
+          "title": "How are Knives made? - From START to FINISH",
+          "url": "https://www.youtube.com/watch?v=K_MDHZYCB54",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/K_MDHZYCB54/hq720.jpg"
         }
       ],
       "status": "verified_pass",
-      "views": 407000
+      "views": 407000,
+      "last_post": "2026-11-29",
+      "updated": "2026-12-13"
     },
     {
       "email": "info@coralstorybeauty.com",

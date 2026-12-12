@@ -1391,7 +1391,9 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 275400
+      "views": 275400,
+      "avatar": "assets/avatars/youtube-chigztech.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "howtomen@gmail.com",
@@ -3114,7 +3116,30 @@
       "name": "Botanik Bushcraft Survival",
       "niche": "Traveling",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-botanik6140.jpg",
+      "reels": [
+        {
+          "title": "Building a cozy, secret shelter inside a 100-year-old oak stump for winter survival — Bushcraft",
+          "url": "https://www.youtube.com/watch?v=JJWKcPA6IXM",
+          "views": 1400000,
+          "thumb": "https://i.ytimg.com/vi/JJWKcPA6IXM/hq720.jpg"
+        },
+        {
+          "title": "Building a Cozy Cabin Using 100 Coffee Bags | Bushcraft & Survival",
+          "url": "https://www.youtube.com/watch?v=844pVI-sB6o",
+          "views": 739000,
+          "thumb": "https://i.ytimg.com/vi/844pVI-sB6o/hq720.jpg"
+        },
+        {
+          "title": "Building a Crazy Elevated Log Shelter with a Heated Bed Deep in the Forest | Bushcraft Shelter",
+          "url": "https://www.youtube.com/watch?v=ZmBCiuGYPcw",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/ZmBCiuGYPcw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-realcoolvision.jpg",
@@ -7751,7 +7776,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 435000
+      "views": 435000,
+      "avatar": "assets/avatars/youtube-thrillseekervr.jpg",
+      "reels": [
+        {
+          "title": "The Steam Frame 60 Days Later",
+          "url": "https://www.youtube.com/watch?v=426flZXd9w8",
+          "views": 426000,
+          "thumb": "https://i.ytimg.com/vi/426flZXd9w8/hq720.jpg"
+        },
+        {
+          "title": "Meta VR Glasses: First Impressions",
+          "url": "https://www.youtube.com/watch?v=RYIXcxlGNn0",
+          "views": 778000,
+          "thumb": "https://i.ytimg.com/vi/RYIXcxlGNn0/hq720.jpg"
+        },
+        {
+          "title": "THE STEAM FRAME: The Good, The Bad and the Ugly",
+          "url": "https://www.youtube.com/watch?v=q8qpzOk6eHM",
+          "views": 832000,
+          "thumb": "https://i.ytimg.com/vi/q8qpzOk6eHM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29",
+      "updated": "2026-12-13"
     },
     {
       "email": "partners@craterhq.com",
@@ -12956,7 +13004,8 @@
       "name": "Codie Sanchez",
       "niche": "business buying",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-gregisenberg.jpg",
@@ -12979,7 +13028,8 @@
       "name": "Trung Phan",
       "niche": "business and tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-thedankoe.jpg",
@@ -13772,7 +13822,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 129200
+      "views": 129200,
+      "reels": [
+        {
+          "title": "Why Buying a Tesla Cybercab Feels Like a Scam",
+          "url": "https://www.youtube.com/watch?v=62S1-vaH4wQ",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/62S1-vaH4wQ/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I Opened Apple’s Entire (RED) Collection. Here's the Catch.",
+          "url": "https://www.youtube.com/watch?v=iDBDX4px_VU",
+          "views": 34000,
+          "thumb": "https://i.ytimg.com/vi/iDBDX4px_VU/hq720.jpg"
+        },
+        {
+          "title": "XREAL Aura Makes VR Headsets Feel Like a First Draft.",
+          "url": "https://www.youtube.com/watch?v=h15gvKXVgo0",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/h15gvKXVgo0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-jamesleeshin.jpg",
@@ -20954,7 +21026,28 @@
       "name": "Excel Campus",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "7 NEW Excel Features That Will Blow Your Mind 🤯",
+          "url": "https://www.youtube.com/watch?v=zrOhWUW_uOc",
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/zrOhWUW_uOc/hq720.jpg"
+        },
+        {
+          "title": "We’ve Been Waiting 19 YEARS For This Excel Feature",
+          "url": "https://www.youtube.com/watch?v=jd53V2T7yVc",
+          "views": 204000,
+          "thumb": "https://i.ytimg.com/vi/jd53V2T7yVc/hq720.jpg"
+        },
+        {
+          "title": "I Created 200+ Excel Files with AI (Here’s What I Learned)",
+          "url": "https://www.youtube.com/watch?v=6J8m6dxLsfo",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/6J8m6dxLsfo/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-codingentrepreneurs.jpg",
@@ -22275,12 +22368,16 @@
     },
     {
       "avatar": "assets/avatars/tiktok-duchu_tz.jpg",
-      "followers": 727200,
+      "followers": 835317,
       "handle": "@duchu_tz",
       "link": "https://www.tiktok.com/@duchu_tz",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Proffesional dancer |creator Stuntman |🥋🥷",
+      "name": "duchu_tz",
+      "likes": 4251013,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-mr.goodvibesonly.jpg",
@@ -27000,7 +27097,9 @@
       "link": "https://www.twitch.tv/chefstrobel",
       "niche": "Cooking",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "chefstrobel",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-the8bitdrummer.jpg",
@@ -36422,7 +36521,8 @@
       "niche": "AI",
       "platform": "X",
       "status": "unverified",
-      "location": "United States"
+      "location": "United States",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-officiallogank.jpg",
@@ -38562,14 +38662,15 @@
       "avatar": "assets/avatars/tiktok-e.milyjanee.jpg",
       "bio": "Y2K streetwear and fashion. PR and collabs: enquiries.emilyjane@gmail.com",
       "email": "enquiries.emilyjane@gmail.com",
-      "followers": 725800,
+      "followers": 724846,
       "handle": "@e.milyjanee",
-      "likes": 42500000,
+      "likes": 42587116,
       "link": "https://www.tiktok.com/@e.milyjanee",
       "name": "Emily Jane",
       "niche": "Fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-stylingwithkenzie.jpg",
@@ -40366,7 +40467,9 @@
       "name": "Demon1",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "2023 Valorant Champions MVP & ASUS Ambassador & PRO Val for ?",
+      "updated": "2026-12-13"
     },
     {
       "bio": "SEO data scientist; writes the Growth Memo newsletter; formerly Shopify, G2 and Atlassian.",
@@ -40714,7 +40817,8 @@
       "name": "Patton Oswalt",
       "niche": "comedy",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-mattadlard.jpg",
@@ -57813,7 +57917,8 @@
       "name": "Joe Wicks",
       "niche": "Fitness",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-alexia_clark.jpg",
@@ -64811,7 +64916,8 @@
       "name": "Vevo",
       "niche": "Music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-wimbledon.jpg",
@@ -68634,7 +68740,30 @@
       "name": "Cameron Hamilton",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hangingwiththehamiltons.jpg",
+      "reels": [
+        {
+          "title": "Actress Marsai Martin on Love, Her Soft Life & What People Get Wrong | Pull Up",
+          "url": "https://www.youtube.com/watch?v=NYPOtJ6ksyI",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/NYPOtJ6ksyI/hq720.jpg"
+        },
+        {
+          "title": "Pour Minds’ Lex P & Drea Nicole on Getting to the Money Without Losing the Friendship | PULL UP",
+          "url": "https://www.youtube.com/watch?v=0W9GtO8tp9I",
+          "views": 80000,
+          "thumb": "https://i.ytimg.com/vi/0W9GtO8tp9I/hq720.jpg"
+        },
+        {
+          "title": "RHOA Cynthia Bailey on Choosing the Bag Over Reality TV Drama | PULL UP",
+          "url": "https://www.youtube.com/watch?v=JsWP10iqum8",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/JsWP10iqum8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-13"
     },
     {
       "followers": 689000,
@@ -76837,25 +76966,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Ztd5lNzYXiE/hqdefault.jpg",
           "title": "They Lied To Us About Melodic Minor",
-          "url": "https://www.youtube.com/watch?v=Ztd5lNzYXiE"
+          "url": "https://www.youtube.com/watch?v=Ztd5lNzYXiE",
+          "views": 127000,
+          "thumb": "https://i.ytimg.com/vi/Ztd5lNzYXiE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/tezgdZTKlwU/hqdefault.jpg",
           "title": "How Borrowed Chords Work In Minor Keys [Modal Mixture]",
           "url": "https://www.youtube.com/watch?v=tezgdZTKlwU",
-          "views": 65000
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/tezgdZTKlwU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Z-VjDxckkg8/hqdefault.jpg",
           "title": "Recreating The Impossible Rhythm Illusion In \"The Odyssey\" Soundtrack",
           "url": "https://www.youtube.com/watch?v=Z-VjDxckkg8",
-          "views": 1700000
+          "views": 1700000,
+          "thumb": "https://i.ytimg.com/vi/Z-VjDxckkg8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 56146291
+      "views": 56146291,
+      "avatar": "assets/avatars/youtube-signalsmusicstudio.jpg",
+      "updated": "2026-12-13"
     },
     {
       "followers": 67235574,
@@ -81268,7 +81400,7 @@
       "bio": "My name is ReNDoG and I am proud member of the Hermitcraft Server!",
       "followers": 720000,
       "handle": "@rendog",
-      "last_post": "4h ago",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@rendog",
       "location": "United Kingdom",
       "name": "rendog",
@@ -81276,26 +81408,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/umfBJvDJuDE/hqdefault.jpg",
+          "title": "BATTLE OF THE BENCH PRESS! | Final Life SMP | Ep 07",
+          "url": "https://www.youtube.com/watch?v=RiWvjFdMyuM",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/RiWvjFdMyuM/hq720.jpg"
+        },
+        {
+          "title": "FEED THE BEASTFAN! | Final Life SMP | Ep 06",
+          "url": "https://www.youtube.com/watch?v=vZPBmLTqWJE",
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/vZPBmLTqWJE/hq720.jpg"
+        },
+        {
           "title": "Trees and Derplings for Trillium! | HermitCraft 11 | Ep 29",
           "url": "https://www.youtube.com/watch?v=umfBJvDJuDE",
-          "views": 1700
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/H20fefFFEJA/hqdefault.jpg",
-          "title": "I SUMMONED CUBFAN!!! | Final Life SMP | Ep 05",
-          "url": "https://www.youtube.com/watch?v=H20fefFFEJA",
-          "views": 205000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/d9QKMTGbVDQ/hqdefault.jpg",
-          "title": "The C-Team fights back! | HermitCraft 11 | Ep 28",
-          "url": "https://www.youtube.com/watch?v=d9QKMTGbVDQ",
-          "views": 29000
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/umfBJvDJuDE/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 98130938
+      "views": 98130938,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-stressmonster101.jpg",
@@ -90614,26 +90747,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/sf2MjuePK-k/hqdefault.jpg",
-          "title": "The Last Time TV Made a Band ",
+          "title": "The Last Time TV Made a Band",
           "url": "https://www.youtube.com/watch?v=sf2MjuePK-k",
-          "views": 362000
+          "views": 423000,
+          "thumb": "https://i.ytimg.com/vi/sf2MjuePK-k/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/CqsCGF7qPq4/hqdefault.jpg",
           "title": "When you have three #1 albums with zero hits",
           "url": "https://www.youtube.com/watch?v=CqsCGF7qPq4",
-          "views": 126000
+          "views": 126000,
+          "thumb": "https://i.ytimg.com/vi/CqsCGF7qPq4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/t8q6EuQSXRk/hqdefault.jpg",
           "title": "Does The Dare sound too much like LCD Soundsystem?",
           "url": "https://www.youtube.com/watch?v=t8q6EuQSXRk",
-          "views": 147000
+          "views": 147000,
+          "thumb": "https://i.ytimg.com/vi/t8q6EuQSXRk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 78291646
+      "views": 78291646,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-thomasflight.jpg",
@@ -104453,7 +104587,8 @@
       "name": "Shiphtur",
       "niche": "MapleStory",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-zacknani.jpg",
@@ -105110,7 +105245,8 @@
       "name": "San Antonio Spurs",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-timberwolves.jpg",

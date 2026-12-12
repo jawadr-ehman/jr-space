@@ -2672,7 +2672,30 @@
       "location": "United States",
       "name": "Jooviers Gems",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-jooviersgems.jpg",
+      "reels": [
+        {
+          "title": "How To Find Support and Resistance Zones That Actually Work",
+          "url": "https://www.youtube.com/watch?v=giarA_jcHDY",
+          "views": 7800,
+          "thumb": "https://i.ytimg.com/vi/giarA_jcHDY/hq720_custom_3.jpg"
+        },
+        {
+          "title": "I made $14,300 in ONE trade (Full Breakdown)",
+          "url": "https://www.youtube.com/watch?v=GXODBtY19Zo",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/GXODBtY19Zo/hq720.jpg"
+        },
+        {
+          "title": "I Finally Reveal My Most Effective Scalping Strategy",
+          "url": "https://www.youtube.com/watch?v=5P8eKOIB7O8",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/5P8eKOIB7O8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "ericbowie@smartmoneybro.com",
@@ -3159,7 +3182,30 @@
       "location": "United States",
       "name": "Let's Talk Money! with Joseph Hogue, CFA",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-josephhogue.jpg",
+      "reels": [
+        {
+          "title": "5 Stocks I'm Buying Now with Explosive Return Potential",
+          "url": "https://www.youtube.com/watch?v=hHfRmmHuGyg",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/hHfRmmHuGyg/hq720.jpg"
+        },
+        {
+          "title": "The Next 5 Weeks Will Make Millionaires",
+          "url": "https://www.youtube.com/watch?v=vN_BQtriM-Q",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/vN_BQtriM-Q/hq720.jpg"
+        },
+        {
+          "title": "BUY HEAVY! These 7 Stocks Will Make Millionaires in 2027",
+          "url": "https://www.youtube.com/watch?v=un8tQD4HKKE",
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/un8tQD4HKKE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-13"
     },
     {
       "email": "gabe@gabebult.com",
@@ -32922,7 +32968,9 @@
       "location": "United States",
       "name": "99Bitcoins",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-99bitcoins.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "contactdatadash@gmail.com",
@@ -38531,9 +38579,31 @@
       "name": "Lewis",
       "platform": "YouTube",
       "status": "unverified",
-      "last_post": "2026-12-08",
+      "last_post": "2026-12-09",
       "views": 163040,
-      "niche": "Coding"
+      "niche": "Coding",
+      "avatar": "assets/avatars/youtube-codingwithlewis.jpg",
+      "reels": [
+        {
+          "title": "How Fast Can You Parse 1 Terabyte of JSON?",
+          "url": "https://www.youtube.com/watch?v=lZwEsLGBbOw",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/lZwEsLGBbOw/hq720.jpg"
+        },
+        {
+          "title": "DHH: The Most Controversial Developer Alive",
+          "url": "https://www.youtube.com/watch?v=OVh2T6j4AiQ",
+          "views": 143000,
+          "thumb": "https://i.ytimg.com/vi/OVh2T6j4AiQ/hq720.jpg"
+        },
+        {
+          "title": "I Overengineered a Cure for My ADHD",
+          "url": "https://www.youtube.com/watch?v=abzbtEcxXSA",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/abzbtEcxXSA/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "email": "helpmedevvon@gmail.com",
@@ -42716,7 +42786,30 @@
       "name": "Zerodha",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Finance"
+      "niche": "Finance",
+      "avatar": "assets/avatars/youtube-zero1byzerodha.jpg",
+      "reels": [
+        {
+          "title": "Once You Hit This Number in India, Everything changes",
+          "url": "https://www.youtube.com/watch?v=BU-KWrGd7hY",
+          "views": 483000,
+          "thumb": "https://i.ytimg.com/vi/BU-KWrGd7hY/hq720.jpg"
+        },
+        {
+          "title": "Ep 3 - How to pick Mutual funds?",
+          "url": "https://www.youtube.com/watch?v=_LKImUF17os",
+          "views": 233000,
+          "thumb": "https://i.ytimg.com/vi/_LKImUF17os/hq720.jpg"
+        },
+        {
+          "title": "Ep 1 - Why should we invest?",
+          "url": "https://www.youtube.com/watch?v=lGmnYJuOVRM",
+          "views": 126000,
+          "thumb": "https://i.ytimg.com/vi/lGmnYJuOVRM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "info@repairsrule.com",
@@ -47053,7 +47146,29 @@
       "name": "Steffen",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Business"
+      "niche": "Business",
+      "avatar": "assets/avatars/youtube-steffenmiroextended.jpg",
+      "reels": [
+        {
+          "title": "How I Made $27,875 With a Faceless AI YouTube Channel [FULL BREAKDOWN]",
+          "url": "https://www.youtube.com/watch?v=m5_Dpg4g9A4",
+          "views": 382,
+          "thumb": "https://i.ytimg.com/vi/m5_Dpg4g9A4/hq720.jpg"
+        },
+        {
+          "title": "The Exact Strategy I Used to Monetize 5 AI Channels in 10 Days",
+          "url": "https://www.youtube.com/watch?v=0fe5XCQy1Vc",
+          "views": 277,
+          "thumb": "https://i.ytimg.com/vi/0fe5XCQy1Vc/hq720.jpg"
+        },
+        {
+          "title": "How I Got This Faceless AI YouTube Channel Monetized in 7 Days",
+          "url": "https://www.youtube.com/watch?v=WFqX6Je8VeI",
+          "views": 217,
+          "thumb": "https://i.ytimg.com/vi/WFqX6Je8VeI/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "email": "hormozi.business@gmail.com",
@@ -47715,7 +47830,30 @@
       "name": "Aaron",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Car Detailing"
+      "niche": "Car Detailing",
+      "avatar": "assets/avatars/youtube-autoclean.jpg",
+      "reels": [
+        {
+          "title": "How to Get Booked Out With Ceramic Coatings",
+          "url": "https://www.youtube.com/watch?v=iOP6xnD5cbw",
+          "views": 1300,
+          "thumb": "https://i.ytimg.com/vi/iOP6xnD5cbw/hq720.jpg"
+        },
+        {
+          "title": "How to Start a Car Detailing Business in 2027 ($0 to $10K/Month)",
+          "url": "https://www.youtube.com/watch?v=Nc1hwOYP9XI",
+          "views": 4500,
+          "thumb": "https://i.ytimg.com/vi/Nc1hwOYP9XI/hq720.jpg"
+        },
+        {
+          "title": "How Much to Charge for Car Detailing (2026 Price List)",
+          "url": "https://www.youtube.com/watch?v=aK_dr-6nE4g",
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/aK_dr-6nE4g/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-13"
     },
     {
       "email": "bebossman74@gmail.com",
@@ -54031,7 +54169,30 @@
       "location": "United States",
       "name": "Noel",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-noelphilips.jpg",
+      "reels": [
+        {
+          "title": "12 HOURS Across The Sahara to a Town Being Buried Alive",
+          "url": "https://www.youtube.com/watch?v=SFxbc_--kAQ",
+          "views": 97000,
+          "thumb": "https://i.ytimg.com/vi/SFxbc_--kAQ/hq720.jpg"
+        },
+        {
+          "title": "I Crossed The Sahara on Africa's Most Brutal Train",
+          "url": "https://www.youtube.com/watch?v=qF5rwJ7S2bE",
+          "views": 434000,
+          "thumb": "https://i.ytimg.com/vi/qF5rwJ7S2bE/hq720.jpg"
+        },
+        {
+          "title": "I Flew Africa's Filthiest Airline to Its Least-Visited Capital",
+          "url": "https://www.youtube.com/watch?v=FJFok3NZ2s8",
+          "views": 721000,
+          "thumb": "https://i.ytimg.com/vi/FJFok3NZ2s8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-13"
     },
     {
       "email": "liftoffandtravel@gmail.com",
@@ -55172,7 +55333,30 @@
       "location": "United States",
       "name": "Tyler",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-opticbigtymer.jpg",
+      "reels": [
+        {
+          "title": "I'm Starting Over...",
+          "url": "https://www.youtube.com/watch?v=8BIndwzUszE",
+          "views": 266000,
+          "thumb": "https://i.ytimg.com/vi/8BIndwzUszE/hq720.jpg"
+        },
+        {
+          "title": "You'll Find This Video When You're About to Break Through",
+          "url": "https://www.youtube.com/watch?v=CZX_sjE7_Jg",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/CZX_sjE7_Jg/hq720.jpg"
+        },
+        {
+          "title": "Give Me 7 Minutes and I'll Change Your Trading Forever",
+          "url": "https://www.youtube.com/watch?v=Vsh8N1TSDtg",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/Vsh8N1TSDtg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-15",
+      "updated": "2026-12-13"
     },
     {
       "email": "nationalsmartvestor@whitakerwealth.com",
@@ -60951,7 +61135,30 @@
       "location": "United States",
       "name": "Steven",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-stevenndukwu.jpg",
+      "reels": [
+        {
+          "title": "experiencing life in the richest city in China with 110 Billionaires",
+          "url": "https://www.youtube.com/watch?v=t5p13bQfCB0",
+          "views": 102000,
+          "thumb": "https://i.ytimg.com/vi/t5p13bQfCB0/hq720.jpg"
+        },
+        {
+          "title": "inside the life of Tanzania's Hadzabe tribe: Hunting to Survive",
+          "url": "https://www.youtube.com/watch?v=fw4jbj2uENs",
+          "views": 96000,
+          "thumb": "https://i.ytimg.com/vi/fw4jbj2uENs/hq720.jpg"
+        },
+        {
+          "title": "i bought a new home...what $180,000 buys you in lagos Nigeria",
+          "url": "https://www.youtube.com/watch?v=CeWzIPLzdQI",
+          "views": 565000,
+          "thumb": "https://i.ytimg.com/vi/CeWzIPLzdQI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "leoicianochannel@gmail.com",
