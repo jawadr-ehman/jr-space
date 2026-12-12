@@ -7642,7 +7642,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 109200
+      "views": 109200,
+      "avatar": "assets/avatars/youtube-theunlockr.jpg",
+      "reels": [
+        {
+          "title": "Which of TCL's New Tablets Should You Get?",
+          "url": "https://www.youtube.com/watch?v=jF0kyCC7_rQ",
+          "views": 6100,
+          "thumb": "https://i.ytimg.com/vi/jF0kyCC7_rQ/hq720_custom_2.jpg"
+        },
+        {
+          "title": "iPhone Duo: Is Apple Too Late?",
+          "url": "https://www.youtube.com/watch?v=mXfRMS4pvVA",
+          "views": 34000,
+          "thumb": "https://i.ytimg.com/vi/mXfRMS4pvVA/hq720.jpg"
+        },
+        {
+          "title": "What is WiFi 8? (& Why You Need It)",
+          "url": "https://www.youtube.com/watch?v=4BnumG8Mvns",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/4BnumG8Mvns/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-12"
     },
     {
       "email": "thrill@thrillseeker.media",
@@ -10492,13 +10515,34 @@
       "bio": "Expert-led fitness content designed to enhance performance, correct posture, and improve movement.",
       "followers": 789000,
       "handle": "@fitnesshappytime",
-      "last_post": "2026-11-23",
+      "last_post": "2026-12-11",
       "link": "https://www.youtube.com/@fitnesshappytime",
       "name": "Fitness Happy Time",
       "niche": "Fitness",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 445518322
+      "views": 445518322,
+      "reels": [
+        {
+          "title": "10 Minute Gentle Tai Chi Workout for Weight Loss, Strengthen Your Body & Boost Daily Energy",
+          "url": "https://www.youtube.com/watch?v=ToflPXPYYvk",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/ToflPXPYYvk/hq720.jpg"
+        },
+        {
+          "title": "30 Minute Full Body Tai Chi Workout for Weight Loss, Improve Flexibility & Boost Energy at Home",
+          "url": "https://www.youtube.com/watch?v=O63upi9syQ4",
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/O63upi9syQ4/hq720.jpg"
+        },
+        {
+          "title": "10 Minute Low Impact Tai Chi Workout to Burn Belly Fat, Strengthen Your Core & Improve Balance",
+          "url": "https://www.youtube.com/watch?v=voJSO7bor-Y",
+          "views": 4600,
+          "thumb": "https://i.ytimg.com/vi/voJSO7bor-Y/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-urbanvlogger86.jpg",
@@ -13440,7 +13484,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 141300,
-      "last_post": "2026-12-07"
+      "last_post": "2026-12-07",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-mr_matt_lee.jpg",
@@ -18090,7 +18135,29 @@
       "name": "AI Daniel",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "How to Create AI UGC Ads with PixVerse Canvas & Seedance 2.5",
+          "url": "https://www.youtube.com/watch?v=QoSztfteZzs",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/QoSztfteZzs/hq720.jpg"
+        },
+        {
+          "title": "Create Cinematic AI Videos with Kling 4.0 (Full Tutorial)",
+          "url": "https://www.youtube.com/watch?v=gdp8tRCQ_bc",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/gdp8tRCQ_bc/hq720.jpg"
+        },
+        {
+          "title": "Can One Person Build an AI Ad Studio and Make $300?",
+          "url": "https://www.youtube.com/watch?v=0Wwg2-45tLg",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/0Wwg2-45tLg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-techwithhamzaaa.jpg",
@@ -20218,7 +20285,29 @@
       "name": "Claude",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Keep exploring. Keep discovering. Keep thinking.",
+          "url": "https://www.youtube.com/watch?v=oYTDHC3gqug",
+          "views": 7400,
+          "thumb": "https://i.ytimg.com/vi/oYTDHC3gqug/hq720.jpg"
+        },
+        {
+          "title": "Claude Duet: Work has a new rhythm",
+          "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+          "views": 980000,
+          "thumb": "https://i.ytimg.com/vi/EGV79NQS7O0/hq720.jpg"
+        },
+        {
+          "title": "Claude Code Review, explained",
+          "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+          "views": 472000,
+          "thumb": "https://i.ytimg.com/vi/ghg9q7ptPtg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-aipilot2.jpg",
@@ -23527,7 +23616,8 @@
       "name": "Mark Manson",
       "niche": "Self-improvement, writing",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-chasejarvis.jpg",
@@ -29914,7 +30004,10 @@
       "name": "NoWay4u_Sir",
       "niche": "League of Legends",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Highelo League of Legends Content, schlechte Scherze und gemütliche Stimmung! | Businessemail : noway@ins.gg",
+      "email": "noway@ins.gg",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-otplol_.jpg",
@@ -36485,7 +36578,8 @@
       "name": "Dan Held",
       "niche": "crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "bio": "On-chain analyst. Bitcoin market analysis and on-chain metrics.",
@@ -43444,7 +43538,8 @@
       "name": "Hype",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "followers": 269418,
@@ -48808,7 +48903,7 @@
       "avatar": "assets/avatars/youtube-vancouvercarpenter.jpg",
       "followers": 786000,
       "handle": "@VancouverCarpenter",
-      "last_post": "2026-11-10",
+      "last_post": "2026-12-07",
       "link": "https://www.youtube.com/@VancouverCarpenter",
       "location": "Canada",
       "name": "Vancouver Carpenter",
@@ -48816,26 +48911,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/0028Z9Lr5r4/hqdefault.jpg",
+          "title": "Installing Fancy Pocket Door Frames and Doors",
+          "url": "https://www.youtube.com/watch?v=z7JTgIxb2vI",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/z7JTgIxb2vI/hq720_custom_3.jpg"
+        },
+        {
           "title": "The Best Interior Design I've Seen in a While!",
           "url": "https://www.youtube.com/watch?v=0028Z9Lr5r4",
-          "views": 110000
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/0028Z9Lr5r4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/NYVWYR_3x38/hqdefault.jpg",
           "title": "Why I Chose Construction Over YouTube",
           "url": "https://www.youtube.com/watch?v=NYVWYR_3x38",
-          "views": 517000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/NcgO12kdTVs/hqdefault.jpg",
-          "title": "A Day at My Current Job",
-          "url": "https://www.youtube.com/watch?v=NcgO12kdTVs",
-          "views": 65000
+          "views": 518000,
+          "thumb": "https://i.ytimg.com/vi/NYVWYR_3x38/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 207291655
+      "views": 207291655,
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-theenglishwoodworker.jpg",
@@ -77687,26 +77783,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/p1Cvyf6HcZk/hqdefault.jpg",
           "title": "a TOTALLY NORMAL Update Video!",
           "url": "https://www.youtube.com/watch?v=p1Cvyf6HcZk",
-          "views": 342000
+          "views": 342000,
+          "thumb": "https://i.ytimg.com/vi/p1Cvyf6HcZk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/CnGTz0zjiLA/hqdefault.jpg",
           "title": "BEST & WORST Nintendo Pinball Games - SpaceHamster",
           "url": "https://www.youtube.com/watch?v=CnGTz0zjiLA",
-          "views": 444000
+          "views": 444000,
+          "thumb": "https://i.ytimg.com/vi/CnGTz0zjiLA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/fXhdbrsWcl0/hqdefault.jpg",
           "title": "Super Smash Bros. Brawl MODS & GLITCHES! - SpaceHamster",
           "url": "https://www.youtube.com/watch?v=fXhdbrsWcl0",
-          "views": 603000
+          "views": 604000,
+          "thumb": "https://i.ytimg.com/vi/fXhdbrsWcl0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 144636426
+      "views": 144636426,
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-rationalityrules.jpg",
@@ -77992,26 +78089,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/F7be6Aicdo0/hqdefault.jpg",
           "title": "I Listened To 500 Songs To Prove A Point",
           "url": "https://www.youtube.com/watch?v=F7be6Aicdo0",
-          "views": 147000
+          "views": 148000,
+          "thumb": "https://i.ytimg.com/vi/F7be6Aicdo0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/X89bbQ_Gw0Y/hqdefault.jpg",
           "title": "Understanding Dancing Queen",
           "url": "https://www.youtube.com/watch?v=X89bbQ_Gw0Y",
-          "views": 73000
+          "views": 73000,
+          "thumb": "https://i.ytimg.com/vi/X89bbQ_Gw0Y/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/hnycvrMn3S0/hqdefault.jpg",
           "title": "How Two Princes Works",
           "url": "https://www.youtube.com/watch?v=hnycvrMn3S0",
-          "views": 58000
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/hnycvrMn3S0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 62903182
+      "views": 62903182,
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-walkthatbass.jpg",
@@ -81722,7 +81820,8 @@
       "name": "Eric Feigl-Ding",
       "niche": "Public health",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-ashishkjha.jpg",
@@ -91371,7 +91470,8 @@
       "name": "Edgar Wright",
       "niche": "Filmmaking",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-rianjohnson.jpg",

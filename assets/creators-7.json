@@ -41471,7 +41471,14 @@
       "location": "United States",
       "name": "California Gardening",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CaliforniaGardening"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "email": "cactulentas2022@gmail.com",
@@ -69558,16 +69565,17 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7315611399413301254~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=36e4dac5&x-expires=1794344400&x-signature=seDnfvcc4QAuz9nrniGUKy%2Fr%2Ffs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-dein_sprachcoach.jpg",
       "bio": "DEUTSCHLEHRERIN 👩🏻‍🏫 mit ❤️\n⬇️DEUTSCHKURSE⬇️\n\nImpressum:",
       "email": "support@dein-sprachcoach.de",
-      "followers": 788100,
+      "followers": 805228,
       "handle": "@dein_sprachcoach",
-      "likes": 12500000,
+      "likes": 12524007,
       "link": "https://tiktok.com/@dein_sprachcoach",
       "name": "Maria",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-12"
     },
     {
       "bio": "Alten- und Pflegeheime\nAmbulante Dienste \nTagespflege\nKurzzeitpflege",
