@@ -33219,7 +33219,9 @@
       "location": "France",
       "name": "Marc",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "Developer",
+      "updated": "2026-12-12"
     },
     {
       "email": "contact@aimethods.com",

@@ -41833,7 +41833,9 @@
         }
       ],
       "status": "unverified",
-      "views": 22967839
+      "views": 22967839,
+      "email": "business@onelonecoder.com",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-derekbanas.jpg",
@@ -55525,7 +55527,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-12",
+      "email": "press@cnet.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/youtube-thearmchairhistorian.jpg",
