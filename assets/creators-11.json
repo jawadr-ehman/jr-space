@@ -2077,7 +2077,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 246900
+      "views": 246900,
+      "avatar": "assets/avatars/youtube-sailingdoodles.jpg",
+      "reels": [
+        {
+          "title": "Thailand’s Secret Island Paradise – Only $35 a Night!",
+          "url": "https://www.youtube.com/watch?v=ufjN7A3qthU",
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/ufjN7A3qthU/hq720.jpg"
+        },
+        {
+          "title": "Paradise Lost: Exploring an Abandoned 5-Star Resort",
+          "url": "https://www.youtube.com/watch?v=9hSUG8PNppU",
+          "views": 216000,
+          "thumb": "https://i.ytimg.com/vi/9hSUG8PNppU/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Member's edition - We Swam With 3 Elephants in the Ocean!",
+          "url": "https://www.youtube.com/watch?v=KQYrtJAx5Kk",
+          "thumb": "https://i.ytimg.com/vi/KQYrtJAx5Kk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "email": "rshirleymedia@gmail.com",
@@ -2581,7 +2603,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 151900
+      "views": 151900,
+      "avatar": "assets/avatars/youtube-theoutdoorgearreview.jpg",
+      "reels": [
+        {
+          "title": "Why Storm Camping Is So Dangerous - Winter Snow Camp",
+          "url": "https://www.youtube.com/watch?v=JUJm_GTDsyk",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/JUJm_GTDsyk/hq720.jpg"
+        },
+        {
+          "title": "Finally - A Backpacking / Camping Pillow That Isn't Terrible - Teton Sports Pillow Review",
+          "url": "https://www.youtube.com/watch?v=gRafMBrvIGM",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/gRafMBrvIGM/hq720.jpg"
+        },
+        {
+          "title": "I Didn't Think A Company Would Do This - Wild Journey Spider Stove",
+          "url": "https://www.youtube.com/watch?v=KbkBEQip9ZY",
+          "views": 67000,
+          "thumb": "https://i.ytimg.com/vi/KbkBEQip9ZY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-woodsboundoutdoors.jpg",
@@ -10848,7 +10893,8 @@
       "name": "François Chollet",
       "niche": "computer scientist",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-morganhousel.jpg",
@@ -10859,7 +10905,8 @@
       "name": "Morgan Housel",
       "niche": "writer",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-rasbt.jpg",
@@ -11263,7 +11310,8 @@
       "name": "Codie Sanchez",
       "niche": "Business",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "followers": 1074442,
@@ -12890,7 +12938,8 @@
       "name": "Greg Isenberg",
       "niche": "AI startups",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-trungtphan.jpg",
@@ -13457,7 +13506,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 171500
+      "views": 171500,
+      "reels": [
+        {
+          "title": "Amazon's 25 inch tablets are UNHINGED.",
+          "url": "https://www.youtube.com/watch?v=3u4YZok15Ug",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/3u4YZok15Ug/hq720.jpg"
+        },
+        {
+          "title": "Walmart’s Gaming PC Is Cheaper Than Building One",
+          "url": "https://www.youtube.com/watch?v=J5F5kVJW3JU",
+          "views": 174000,
+          "thumb": "https://i.ytimg.com/vi/J5F5kVJW3JU/hq720.jpg"
+        },
+        {
+          "title": "TCL \"BUDGET\" tablets actually SURPRISED me",
+          "url": "https://www.youtube.com/watch?v=QbGoX91rFNs",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/QbGoX91rFNs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-properhonesttech.jpg",
@@ -25143,14 +25214,15 @@
       "avatar": "assets/avatars/tiktok-ezeekat.jpg",
       "bio": "Books and games. Science fiction, fantasy and LitRPG picks.",
       "email": "EzeekatContact@gmail.com",
-      "followers": 772200,
+      "followers": 772816,
       "handle": "@ezeekat",
-      "likes": 44400000,
+      "likes": 44485181,
       "link": "https://www.tiktok.com/@ezeekat",
       "name": "Jaysen",
       "niche": "books",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/tiktok-geenahreads.jpg",
@@ -36568,7 +36640,8 @@
       "name": "Roger Ver",
       "niche": "crypto",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-danheld.jpg",
@@ -37499,7 +37572,8 @@
       "name": "Good Morning America",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-todayshow.jpg",
@@ -41886,26 +41960,37 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/LazYwaT2yKw/hqdefault.jpg",
           "title": "AI Made a 3D Game Engine from a SINGLE PROMPT... but is it good?",
           "url": "https://www.youtube.com/watch?v=LazYwaT2yKw",
-          "views": 73000
+          "views": 97000,
+          "thumb": "https://i.ytimg.com/vi/LazYwaT2yKw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/blYT_ntbkBU/hqdefault.jpg",
           "title": "Can AI Make a Multiplayer Game?",
           "url": "https://www.youtube.com/watch?v=blYT_ntbkBU",
-          "views": 97000
+          "views": 102000,
+          "thumb": "https://i.ytimg.com/vi/blYT_ntbkBU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/R_uf5OfMGio/hqdefault.jpg",
           "title": "Can AI Make a Game Engine?",
           "url": "https://www.youtube.com/watch?v=R_uf5OfMGio",
-          "views": 507000
+          "views": 520000,
+          "thumb": "https://i.ytimg.com/vi/R_uf5OfMGio/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 96343341
+      "views": 96343341,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@thecherno"
+        },
+        {
+          "platform": "Twitch",
+          "handle": "@thecherno"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-ethanchlebowski.jpg",
@@ -46207,24 +46292,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/kKlu6A0DNF0/hqdefault.jpg",
           "title": "The Scientific Accuracy of Walking With Beasts - Episode 2: Whale Killer",
           "url": "https://www.youtube.com/watch?v=kKlu6A0DNF0",
-          "views": 296000
+          "views": 307000,
+          "thumb": "https://i.ytimg.com/vi/kKlu6A0DNF0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/p2NnOBFRf8w/hqdefault.jpg",
           "title": "The Scientific Accuracy of Walking With Beasts - Episode 1: New Dawn",
           "url": "https://www.youtube.com/watch?v=p2NnOBFRf8w",
-          "views": 471000
+          "views": 478000,
+          "thumb": "https://i.ytimg.com/vi/p2NnOBFRf8w/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/-fF5bcY6NlU/hqdefault.jpg",
           "title": "Why The Early Jurassic Oceans Were So Deadly",
-          "url": "https://www.youtube.com/watch?v=-fF5bcY6NlU"
+          "url": "https://www.youtube.com/watch?v=-fF5bcY6NlU",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/-fF5bcY6NlU/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-tierzoo.jpg",
@@ -47253,7 +47340,14 @@
       "name": "TheCherno",
       "niche": "Programming education",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheCherno"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "bio": "Works in developer relations and technical communication. She discusses AI, developer education, and ways technical companies can explain their products to developers through content and community engagement.",
@@ -71695,7 +71789,8 @@
       "name": "Ben Horowitz",
       "niche": "VC",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/x-alexhormozi.jpg",
@@ -72140,7 +72235,8 @@
       "name": "MitchJones",
       "niche": "Slots",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-pompevietv.jpg",
@@ -79238,7 +79334,8 @@
       "name": "Sevilla FC",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-valenciacf.jpg",
@@ -82172,7 +82269,8 @@
       "name": "Grubby",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-shobek.jpg",
@@ -86625,7 +86723,29 @@
       "name": "Microsoft Copilot",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Basic prompting: How to talk to Copilot",
+          "url": "https://www.youtube.com/watch?v=p9NNaAAI0TU",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/p9NNaAAI0TU/hq720.jpg"
+        },
+        {
+          "title": "Get help with your busywork | Copilot Cowork",
+          "url": "https://www.youtube.com/watch?v=sutAuNuwAEc",
+          "views": 4400,
+          "thumb": "https://i.ytimg.com/vi/sutAuNuwAEc/hq720.jpg"
+        },
+        {
+          "title": "How to access Copilot: find it in Word, Excel, PowerPoint, Outlook and more",
+          "url": "https://www.youtube.com/watch?v=34Zmlax1kIw",
+          "views": 3400,
+          "thumb": "https://i.ytimg.com/vi/34Zmlax1kIw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-ericnowoslawski.jpg",
@@ -87251,14 +87371,15 @@
       "avatar": "assets/avatars/tiktok-thewilldotcom.jpg",
       "bio": "Just jokes mostly\nbinge my account\n📩: willdotcom@outliersmgmt.com",
       "email": "willdotcom@outliersmgmt.com",
-      "followers": 771100,
+      "followers": 779929,
       "handle": "@thewilldotcom",
-      "likes": 71700000,
+      "likes": 72440759,
       "link": "https://www.tiktok.com/@thewilldotcom",
       "name": "Willdotcom",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/tiktok-kenzlikestolaugh.jpg",
@@ -97257,14 +97378,15 @@
     {
       "avatar": "assets/avatars/tiktok-katieaustin.jpg",
       "bio": "6x Sports Illustrated Swimsuit model💫\nWorkout & cook with me on the Katie Austin app!",
-      "followers": 764300,
+      "followers": 764100,
       "handle": "@katieaustin",
-      "likes": 16700000,
+      "likes": 16718456,
       "link": "https://www.tiktok.com/@katieaustin",
       "name": "Katie Austin",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "also_on": [
@@ -104130,7 +104252,8 @@
       "name": "nAts",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-prxf0rsaken.jpg",
@@ -104166,7 +104289,8 @@
       "name": "Coreano",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-prod.jpg",
@@ -104177,7 +104301,8 @@
       "name": "PROD",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/twitch-frttt.jpg",
@@ -104845,7 +104970,8 @@
       "name": "Philadelphia 76ers",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-spurs.jpg",
@@ -104946,7 +105072,8 @@
       "name": "Phoenix Suns",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/threads-nyrangers.jpg",

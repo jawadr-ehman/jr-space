@@ -22565,7 +22565,14 @@
       "name": "Jordan Belfort",
       "niche": "Corporate",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@wolfofwallst"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "followers": 741100,
@@ -33676,7 +33683,14 @@
       "link": "https://www.instagram.com/TheCherno",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TheCherno"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "followers": 0,

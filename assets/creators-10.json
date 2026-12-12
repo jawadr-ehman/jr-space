@@ -1664,7 +1664,9 @@
       "location": "United Kingdom",
       "name": "Python Programmer",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-gilesmcmullen.jpg",
+      "updated": "2026-12-12"
     },
     {
       "email": "ytsacademic@gmail.com",
@@ -2268,7 +2270,9 @@
       "location": "United States",
       "name": "Spawn Wave",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-spawnwave.jpg",
+      "updated": "2026-12-12"
     },
     {
       "email": "contacto@mentorify.com",
@@ -19029,12 +19033,23 @@
       "updated": "2026-12-09"
     },
     {
-      "followers": 768400,
+      "followers": 804173,
       "handle": "@hopesgroo",
       "link": "https://tiktok.com/@hopesgroo",
       "name": "Hope sgro",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "dfyne | aybl | youngla | HOPE email: hope.sgro@dulcedo.com",
+      "email": "hope.sgro@dulcedo.com",
+      "avatar": "assets/avatars/tiktok-hopesgroo.jpg",
+      "likes": 119555442,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@hopesgroo"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "followers": 644700,

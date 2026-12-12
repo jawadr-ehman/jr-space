@@ -2606,7 +2606,30 @@
       "location": "United States",
       "name": "ZipTrader",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ziptrader.jpg",
+      "reels": [
+        {
+          "title": "NANCY PELOSI WENT \"ALL-IN\" ON THIS STOCK!",
+          "url": "https://www.youtube.com/watch?v=RV_AiYPjiG0",
+          "views": 94000,
+          "thumb": "https://i.ytimg.com/vi/RV_AiYPjiG0/hq720.jpg"
+        },
+        {
+          "title": "This Is The Next BIG Opportunity?",
+          "url": "https://www.youtube.com/watch?v=8IYtlQlgADU",
+          "views": 96000,
+          "thumb": "https://i.ytimg.com/vi/8IYtlQlgADU/hq720.jpg"
+        },
+        {
+          "title": "ALL SPACEX HOLDERS, GET READY!",
+          "url": "https://www.youtube.com/watch?v=WNZ4aADk2ko",
+          "views": 128000,
+          "thumb": "https://i.ytimg.com/vi/WNZ4aADk2ko/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "email": "info@1markmoss.com",
@@ -14574,7 +14597,35 @@
       "name": "The Wolf of Wall Street",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-wolfofwallst.jpg",
+      "reels": [
+        {
+          "title": "The Wolf of Wall Street vs. an AI BDR",
+          "url": "https://www.youtube.com/watch?v=TK5tK4OZyoo",
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/TK5tK4OZyoo/hq720.jpg"
+        },
+        {
+          "title": "Jordan Belfort Joins Artisan as VP of Sales",
+          "url": "https://www.youtube.com/watch?v=uFE2yMz9D6k",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/uFE2yMz9D6k/hq720.jpg"
+        },
+        {
+          "title": "The Wolf of Wall Street’s Secret Sales Method (Revealed)",
+          "url": "https://www.youtube.com/watch?v=KQ6c9vceu7A",
+          "views": 1500000,
+          "thumb": "https://i.ytimg.com/vi/KQ6c9vceu7A/hq720.jpg"
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@wolfofwallst"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "email": "info@dent.global",
@@ -18947,7 +18998,30 @@
       "name": "Daniel",
       "niche": "Cloth Hual",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-imdanielsimmons.jpg",
+      "reels": [
+        {
+          "title": "NYC Diaries | Cozy fall days living in New York 🍂",
+          "url": "https://www.youtube.com/watch?v=i2JLo_-uAvk",
+          "views": 150000,
+          "thumb": "https://i.ytimg.com/vi/i2JLo_-uAvk/hq720.jpg"
+        },
+        {
+          "title": "My Fall Essentials 2026",
+          "url": "https://www.youtube.com/watch?v=hDkMSoPEz68",
+          "views": 253000,
+          "thumb": "https://i.ytimg.com/vi/hDkMSoPEz68/hq720.jpg"
+        },
+        {
+          "title": "NYC Diaries | Recent pickups, Vintage shopping & Getting a new tattoo!",
+          "url": "https://www.youtube.com/watch?v=lqDI_0JMmc0",
+          "views": 276000,
+          "thumb": "https://i.ytimg.com/vi/lqDI_0JMmc0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-12"
     },
     {
       "also_on": [
@@ -21817,7 +21891,29 @@
       "location": "United States",
       "name": "data-trader Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-datatraders.jpg",
+      "reels": [
+        {
+          "title": "The BEST Volume Profile Trading Guide You'll EVER FIND",
+          "url": "https://www.youtube.com/watch?v=Xa2fB097ajs",
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/Xa2fB097ajs/hq720.jpg"
+        },
+        {
+          "title": "Supply & Demand DOESN'T Work (Here's What Actually Does)",
+          "url": "https://www.youtube.com/watch?v=JBpm1pd1RF8",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/JBpm1pd1RF8/hq720.jpg"
+        },
+        {
+          "title": "The BEST Day Trading Strategy For Beginners in 2026 (Simple and Proven)",
+          "url": "https://www.youtube.com/watch?v=ExvoIqNglOk",
+          "views": 258000,
+          "thumb": "https://i.ytimg.com/vi/ExvoIqNglOk/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-12"
     },
     {
       "email": "angelo@profitplug.co",
@@ -30889,7 +30985,9 @@
       "location": "United States",
       "name": "ysjf Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mediastorm6801.jpg",
+      "updated": "2026-12-12"
     },
     {
       "email": "samouraidansant@gmail.com",
@@ -32715,7 +32813,9 @@
       "location": "United Arab Emirates",
       "name": "James",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-moneyzg.jpg",
+      "updated": "2026-12-12"
     },
     {
       "email": "jacobcrypobury@gmail.com",
@@ -32947,7 +33047,30 @@
       "location": "Canada",
       "name": "Dawid",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-dawiddoestechstuff.jpg",
+      "reels": [
+        {
+          "title": "Why Is This OLD Razer Blade SO EXPENSIVE?",
+          "url": "https://www.youtube.com/watch?v=h6S0N1GFeao",
+          "views": 296000,
+          "thumb": "https://i.ytimg.com/vi/h6S0N1GFeao/hq720.jpg"
+        },
+        {
+          "title": "Vertical Gaming Mouse Showdown: Cheap To Expensive",
+          "url": "https://www.youtube.com/watch?v=nL5V32tX8iM",
+          "views": 142000,
+          "thumb": "https://i.ytimg.com/vi/nL5V32tX8iM/hq720.jpg"
+        },
+        {
+          "title": "I Bought A Car From A Japanese Auction Site And It's Already Broken...",
+          "url": "https://www.youtube.com/watch?v=1RVSfp3MuPk",
+          "views": 180000,
+          "thumb": "https://i.ytimg.com/vi/1RVSfp3MuPk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-12"
     },
     {
       "email": "shopnation@influint.co",
@@ -38238,7 +38361,30 @@
       "name": "Siraj",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "AI"
+      "niche": "AI",
+      "avatar": "assets/avatars/youtube-sirajraval.jpg",
+      "reels": [
+        {
+          "title": "I Moved the AI Agent That Runs My Business to Bluehost for 7 Days",
+          "url": "https://www.youtube.com/watch?v=XlT_vUzgDDo",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/XlT_vUzgDDo/hq720.jpg"
+        },
+        {
+          "title": "I Directed an AI Cast With Fish Audio. 11 of 14 Notes Landed.",
+          "url": "https://www.youtube.com/watch?v=CMPn8JLswEc",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/CMPn8JLswEc/hq720.jpg"
+        },
+        {
+          "title": "I Let an AI Agent Reset Passwords. Then I Sent 5 Impostors.",
+          "url": "https://www.youtube.com/watch?v=jECTRXoLQV8",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/jECTRXoLQV8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-12"
     },
     {
       "email": "travis@travis.media",
