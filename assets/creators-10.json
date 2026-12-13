@@ -10979,7 +10979,32 @@
       "handle": "@walidtaha",
       "link": "https://youtube.com/@walidtaha",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Walid Taha",
+      "email": "ogwtedc@gmail.com",
+      "avatar": "assets/avatars/youtube-walidtaha.jpg",
+      "reels": [
+        {
+          "title": "What exactly is artificial intelligence? And how did it begin 70 years before ChatGPT? | AI 101 -...",
+          "url": "https://www.youtube.com/watch?v=XArJsDRBY94",
+          "views": 2900,
+          "thumb": "https://i.ytimg.com/vi/XArJsDRBY94/hq720_custom_3.jpg"
+        },
+        {
+          "title": "AI Ad Maker: AI tools that will change your ads | Dreamina × CapCut PC",
+          "url": "https://www.youtube.com/watch?v=cpui1_-TnKU",
+          "views": 2200,
+          "thumb": "https://i.ytimg.com/vi/cpui1_-TnKU/hq720.jpg"
+        },
+        {
+          "title": "How to Create a Professional AI Video | TopView",
+          "url": "https://www.youtube.com/watch?v=Ww3eIzzGibA",
+          "views": 2900,
+          "thumb": "https://i.ytimg.com/vi/Ww3eIzzGibA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-13"
     },
     {
       "followers": 27900,
@@ -18485,12 +18510,17 @@
       "updated": "2026-12-13"
     },
     {
-      "followers": 665900,
+      "followers": 679273,
       "handle": "@britini_dangelo",
       "link": "https://tiktok.com/@britini_dangelo",
       "name": "Britini D’Angelo",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "🦋Butterflies🦋 ♾️Autism Advocate 🔑Big Brother 23 ✉️ taryn@thehartsocial.com",
+      "email": "taryn@thehartsocial.com",
+      "avatar": "assets/avatars/tiktok-britini_dangelo.jpg",
+      "likes": 22457412,
+      "updated": "2026-12-13"
     },
     {
       "followers": 615500,

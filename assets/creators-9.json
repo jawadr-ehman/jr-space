@@ -14919,7 +14919,9 @@
       "name": "Liam",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-liamottley.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "nd@nehemiahdavis.com",
@@ -14941,7 +14943,9 @@
       "name": "Starter Story Team",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-starterstory.jpg",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-businessinsider.jpg",
@@ -34646,7 +34650,9 @@
       "location": "United States",
       "name": "beyondfacts5 Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-beyondfacts.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "homeoffinanceyt@gmail.com",
@@ -37941,9 +37947,31 @@
       "name": "Jason",
       "platform": "YouTube",
       "status": "unverified",
-      "last_post": "2026-11-17",
+      "last_post": "2026-12-12",
       "views": 60334,
-      "niche": "AI"
+      "niche": "AI",
+      "avatar": "assets/avatars/youtube-jwestdigital.jpg",
+      "reels": [
+        {
+          "title": "No Camera, No Crew: I Made a Product Ad in ChatGPT",
+          "url": "https://www.youtube.com/watch?v=FVpdQoWg13I",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/FVpdQoWg13I/hq720.jpg"
+        },
+        {
+          "title": "I Asked ChatGPT to Build This WordPress Website",
+          "url": "https://www.youtube.com/watch?v=-Z9HcU4mPAY",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/-Z9HcU4mPAY/hq720.jpg"
+        },
+        {
+          "title": "I Built a 22-Bot AI Team in 19 Days with Grok Bot",
+          "url": "https://www.youtube.com/watch?v=clxkKSJzxlQ",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/clxkKSJzxlQ/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "email": "dorukyalcinsoy@gmail.com",
@@ -43838,7 +43866,30 @@
       "name": "Randolph",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Pokemon"
+      "niche": "Pokemon",
+      "avatar": "assets/avatars/youtube-randolphpokemon.jpg",
+      "reels": [
+        {
+          "title": "Buying RARE GRAILS in America! | Pokémon Buyer POV at Houston Collect-a-Con",
+          "url": "https://www.youtube.com/watch?v=xdOedummyXQ",
+          "views": 131000,
+          "thumb": "https://i.ytimg.com/vi/xdOedummyXQ/hq720.jpg"
+        },
+        {
+          "title": "Unlimited Budget at America's Secret Pokémon Card Show!",
+          "url": "https://www.youtube.com/watch?v=MjtIPEd_65w",
+          "views": 98000,
+          "thumb": "https://i.ytimg.com/vi/MjtIPEd_65w/hq720.jpg"
+        },
+        {
+          "title": "Is This Pokémon's Best Promo Card Ever? (30th Celebration)",
+          "url": "https://www.youtube.com/watch?v=4EsptTJqeeI",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/4EsptTJqeeI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29",
+      "updated": "2026-12-13"
     },
     {
       "email": "shedflips@gmail.com",
@@ -47707,7 +47758,30 @@
       "name": "Tyson",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Real Estate"
+      "niche": "Real Estate",
+      "avatar": "assets/avatars/youtube-tyson_smith.jpg",
+      "reels": [
+        {
+          "title": "Calling Luxury Home Sellers LIVE ($1.8M Offer)",
+          "url": "https://www.youtube.com/watch?v=ehohdq7mDkM",
+          "views": 3200,
+          "thumb": "https://i.ytimg.com/vi/ehohdq7mDkM/hq720.jpg"
+        },
+        {
+          "title": "3 Steps To Close Your First Luxury Wholesale Deal // Tyson Smith & Matthew Tooker",
+          "url": "https://www.youtube.com/watch?v=5KY-XHzDSfA",
+          "views": 7900,
+          "thumb": "https://i.ytimg.com/vi/5KY-XHzDSfA/hq720.jpg"
+        },
+        {
+          "title": "The Fastest Path to Closing $100K+ Deals // Tyson Smith & Matthew Tooker",
+          "url": "https://www.youtube.com/watch?v=pGgfVhNvaec",
+          "views": 9500,
+          "thumb": "https://i.ytimg.com/vi/pGgfVhNvaec/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "alex@dealflipformula.com",
@@ -58489,7 +58563,30 @@
       "location": "United States",
       "name": "Matthew",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-matthewpeechwoodworking.jpg",
+      "reels": [
+        {
+          "title": "Easy DIY Wide Branch Spiral Christmas Tree!",
+          "url": "https://www.youtube.com/watch?v=G1C2nbjPjVc",
+          "views": 1000,
+          "thumb": "https://i.ytimg.com/vi/G1C2nbjPjVc/hq720.jpg"
+        },
+        {
+          "title": "5 More Holiday Woodworking Projects! - Make Money Woodworking/Smalls That Sell",
+          "url": "https://www.youtube.com/watch?v=_bYFdmMi0J8",
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/_bYFdmMi0J8/hq720.jpg"
+        },
+        {
+          "title": "From Just Fence Pickets into Easy Holiday Decor!",
+          "url": "https://www.youtube.com/watch?v=tugWNYh8iuY",
+          "views": 97000,
+          "thumb": "https://i.ytimg.com/vi/tugWNYh8iuY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-13"
     },
     {
       "email": "jerry@jerryabbottrealty.com",
@@ -60880,7 +60977,30 @@
       "location": "United States",
       "name": "Logan",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-sourceforge-net.jpg",
+      "reels": [
+        {
+          "title": "Leading Hybrid Cloud Infrastructure for SaaS: Servers.com | SourceForge Podcast, ep 159",
+          "url": "https://www.youtube.com/watch?v=JQwwac25njc",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/JQwwac25njc/hq720.jpg"
+        },
+        {
+          "title": "Top-Tier Sports Coaching Business Software: CoachIQ | SourceForge Podcast, ep 158",
+          "url": "https://www.youtube.com/watch?v=x94gI2v0NAE",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/x94gI2v0NAE/hq720.jpg"
+        },
+        {
+          "title": "The Top Choice for Investor Relations Websites: B2i Technologies | SourceForge Podcast, ep 157",
+          "url": "https://www.youtube.com/watch?v=L4ltBFLl8mQ",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/L4ltBFLl8mQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-13"
     },
     {
       "email": "aelaw326@gmail.com",
@@ -77829,7 +77949,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-29"
+      "updated": "2026-12-13",
+      "avatar": "assets/avatars/youtube-slidebean.jpg",
+      "reels": [
+        {
+          "title": "The brilliant scam of Lossless Audio",
+          "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA",
+          "views": 153000,
+          "thumb": "https://i.ytimg.com/vi/8v0KLsoBuxA/hq720.jpg"
+        },
+        {
+          "title": "I tested EVERY TV category ever made",
+          "url": "https://www.youtube.com/watch?v=CrEs2FukWyY",
+          "views": 347000,
+          "thumb": "https://i.ytimg.com/vi/CrEs2FukWyY/hq720_custom_3.jpg"
+        },
+        {
+          "title": "This TV setting is ruining your movies",
+          "url": "https://www.youtube.com/watch?v=Ki1QMLMkt0A",
+          "views": 632000,
+          "thumb": "https://i.ytimg.com/vi/Ki1QMLMkt0A/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07"
     },
     {
       "followers": 138000,

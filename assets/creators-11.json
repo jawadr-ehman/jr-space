@@ -705,7 +705,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 350000
+      "views": 350000,
+      "avatar": "assets/avatars/youtube-mikeobrienmedia.jpg",
+      "reels": [
+        {
+          "title": "I Tried The Apple HomeView for 1 Month... pros & cons",
+          "url": "https://www.youtube.com/watch?v=LHLL89ODxmk",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/LHLL89ODxmk/hq720.jpg"
+        },
+        {
+          "title": "Your Own 4K Home Cinema | LG CineBeam AI UST Projector",
+          "url": "https://www.youtube.com/watch?v=Uc9EZo9XWac",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/Uc9EZo9XWac/hq720.jpg"
+        },
+        {
+          "title": "I replaced my $2,500 MacBook with a $699 Windows Laptop for 7 days",
+          "url": "https://www.youtube.com/watch?v=72SGlkoGvlU",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/72SGlkoGvlU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "youtube@androidauthority.com",
@@ -15668,14 +15691,15 @@
       "avatar": "assets/avatars/tiktok-thetraveltauruss.jpg",
       "bio": "Group Trips & Affordable Luxury Travel Partnerships@thetraveltaurus.com",
       "email": "partnerships@thetraveltaurus.com",
-      "followers": 665300,
+      "followers": 664679,
       "handle": "@thetraveltauruss",
-      "likes": 13600000,
+      "likes": 13647225,
       "link": "https://www.tiktok.com/@thetraveltauruss",
       "name": "Alea S",
       "niche": "travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-brittany_broski.jpg",
@@ -19306,33 +19330,34 @@
       "bio": "At Dreaming Spanish, learn Spanish the way you learned your native language, namely, through immersion.",
       "followers": 663000,
       "handle": "@DreamingSpanish",
-      "last_post": "2026-11-27",
+      "last_post": "2026-12-13",
       "link": "https://www.youtube.com/@DreamingSpanish",
       "name": "Dreaming Spanish",
       "niche": "Language Learning",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/_wKvdorxXLY/hqdefault.jpg",
-          "title": "Oh do you now?",
-          "url": "https://www.youtube.com/watch?v=_wKvdorxXLY",
-          "views": 2023
+          "title": "Spanish Challenge: Can Japanese Speakers Understand Us?",
+          "url": "https://www.youtube.com/watch?v=dkWwaasJ97c",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/dkWwaasJ97c/hq720_custom_3.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/lvBQAgRQ7UU/hqdefault.jpg",
-          "title": "Together in Japan: Our Culture Shocks As Latin Americans!",
-          "url": "https://www.youtube.com/watch?v=lvBQAgRQ7UU",
-          "views": 23716
+          "title": "Colombian Girl Rents Japanese Boyfriend for a Day | Spanish Vlog",
+          "url": "https://www.youtube.com/watch?v=JVz_tJrDROE",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/JVz_tJrDROE/hqdefault_custom_1.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0-MsJ-vT3ec/hqdefault.jpg",
-          "title": "Things We Don't Spend Money On",
-          "url": "https://www.youtube.com/watch?v=0-MsJ-vT3ec",
-          "views": 16271
+          "title": "Fake It Till You Make It: Real or Myth?",
+          "url": "https://www.youtube.com/watch?v=ZCM2jgBtAEw",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/ZCM2jgBtAEw/hqdefault.jpg"
         }
       ],
       "status": "unverified",
-      "views": 41163471
+      "views": 41163471,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-butterflyspanish.jpg",
@@ -30316,7 +30341,9 @@
       "name": "Vinesauce",
       "niche": "Variety gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Variety streamer corruption speen guy. No strict schedule, but most days a week at around 9pm est. Expect full playthroughs, classic games, randomizers, trash, bizarre media and weird/forgotten games. More prerecorded videos are on my youtube. Melpert.",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-squeex.jpg",
@@ -39822,25 +39849,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/7EDaTVXOWq4/hqdefault.jpg",
           "title": "Come with me to South Korea 🇰🇷",
           "url": "https://www.youtube.com/watch?v=7EDaTVXOWq4",
-          "views": 7400
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/7EDaTVXOWq4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/gsRw1bHPVt8/hqdefault.jpg",
           "title": "CLEANING OUT MY GYM CLOSET...(decluttering + organising) 🛍️🦈",
           "url": "https://www.youtube.com/watch?v=gsRw1bHPVt8",
-          "views": 42000
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/gsRw1bHPVt8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/tJoDqxv1iX8/hqdefault.jpg",
           "title": "GUYS I'M INJURED | Life with my injury, gym + food",
           "url": "https://www.youtube.com/watch?v=tJoDqxv1iX8",
-          "views": 63000
+          "views": 66000,
+          "thumb": "https://i.ytimg.com/vi/tJoDqxv1iX8/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-sean_nalewanyj.jpg",
@@ -39878,32 +39906,34 @@
       "avatar": "assets/avatars/youtube-caseykellyfit.jpg",
       "followers": 658000,
       "handle": "@caseykellyfit",
-      "last_post": "2026-11-17",
+      "last_post": "2026-12-05",
       "link": "https://www.youtube.com/@caseykellyfit",
       "name": "Casey Kelly",
       "niche": "Fitness",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/tzEIZp4WCBk/hqdefault.jpg",
+          "title": "I Ate Whatever I Wanted for 30 Days",
+          "url": "https://www.youtube.com/watch?v=Kd0y5hAROgw",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/Kd0y5hAROgw/hq720.jpg"
+        },
+        {
           "title": "I Tested Every \"RAGEBAIT\" Fitness Recipe",
           "url": "https://www.youtube.com/watch?v=tzEIZp4WCBk",
-          "views": 610000
+          "views": 713000,
+          "thumb": "https://i.ytimg.com/vi/tzEIZp4WCBk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/_T5HJCGCQUY/hqdefault.jpg",
           "title": "Prisoner vs. Police Diet Swap",
           "url": "https://www.youtube.com/watch?v=_T5HJCGCQUY",
-          "views": 919000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/KG9wYZZ8RXY/hqdefault.jpg",
-          "title": "I Only Ate \"Protein Slop\", But 2x It Until Failure",
-          "url": "https://www.youtube.com/watch?v=KG9wYZZ8RXY",
-          "views": 1000000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/_T5HJCGCQUY/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "caseykellyfit@gmail.com",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-fitdodo.jpg",
@@ -43196,7 +43226,8 @@
       "name": "Peter Attia",
       "niche": "Health",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-litcapital.jpg",
@@ -45749,15 +45780,16 @@
       "avatar": "assets/avatars/tiktok-thehistorygossip.jpg",
       "bio": "The History Gossip - history stories and gossip",
       "email": "katiekennedy@hldtalent.com",
-      "followers": 657600,
+      "followers": 660088,
       "handle": "@thehistorygossip",
-      "likes": 19800000,
+      "likes": 19926916,
       "link": "https://www.tiktok.com/@thehistorygossip",
       "location": "Oxford, United Kingdom",
       "name": "Katie Kennedy",
       "niche": "Education",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-roy.kanyi.jpg",
@@ -46170,32 +46202,33 @@
       "avatar": "assets/avatars/youtube-stefanmilo.jpg",
       "followers": 660000,
       "handle": "@StefanMilo",
-      "last_post": "4d ago",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@StefanMilo",
       "name": "Stefan Milo",
       "niche": "History",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/FxrCigeDQKw/hqdefault.jpg",
           "title": "Why did it take us 300,000 years to get going?",
           "url": "https://www.youtube.com/watch?v=FxrCigeDQKw",
-          "views": 1600000
+          "views": 2900000,
+          "thumb": "https://i.ytimg.com/vi/FxrCigeDQKw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/y3ClFprE9pg/hqdefault.jpg",
           "title": "The Deep History Of The Great Plains",
           "url": "https://www.youtube.com/watch?v=y3ClFprE9pg",
-          "views": 462000
+          "views": 489000,
+          "thumb": "https://i.ytimg.com/vi/y3ClFprE9pg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/PW4Fk3gfczA/hqdefault.jpg",
           "title": "How can these caves solve the Bronze Age collapse?",
           "url": "https://www.youtube.com/watch?v=PW4Fk3gfczA",
-          "views": 478000
+          "views": 489000,
+          "thumb": "https://i.ytimg.com/vi/PW4Fk3gfczA/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-professordaveexplains.jpg",
@@ -56072,24 +56105,33 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/rCxeHaWRKm8/hqdefault.jpg",
-          "title": "The Universe Is Balanced on a Knife-Edge and Nobody Knows Why",
-          "url": "https://www.youtube.com/watch?v=rCxeHaWRKm8",
-          "views": 181000
+          "title": "The Strange New Dinosaur Found in a Fossil Shop",
+          "url": "https://www.youtube.com/watch?v=wCG6KvGG9vc",
+          "views": 89000,
+          "thumb": "https://i.ytimg.com/vi/wCG6KvGG9vc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/h5xhE0Nur_o/hqdefault.jpg",
-          "title": "This El Niño Could Permanently Change Our World",
-          "url": "https://www.youtube.com/watch?v=h5xhE0Nur_o"
+          "title": "Quantum Consciousness Is Not What You Think | Roger Penrose",
+          "url": "https://www.youtube.com/watch?v=js9Q337i6yI",
+          "views": 321000,
+          "thumb": "https://i.ytimg.com/vi/js9Q337i6yI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0Mbh0uhVTIU/hqdefault.jpg",
-          "title": "The “Next Einstein” Says Physics Is Due for a Reckoning | Sabrina Pasterski",
-          "url": "https://www.youtube.com/watch?v=0Mbh0uhVTIU",
-          "views": 414000
+          "title": "The Discovery That Rewrites the Fall of Neanderthals",
+          "url": "https://www.youtube.com/watch?v=xmBn3FweTQI",
+          "views": 361000,
+          "thumb": "https://i.ytimg.com/vi/xmBn3FweTQI/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-10",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@newscientist"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-iflscience.jpg",
@@ -64367,7 +64409,10 @@
       "name": "CastCrafter",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Bei CastCrafter gibt es täglich alles mögliche zu Minecraft und anderen Games! Egal ob Modpacks, Skyblock oder gutes Vanilla. Business: castcrafter@1fluss.tv",
+      "email": "castcrafter@1fluss.tv",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-feinberg.jpg",
@@ -64446,7 +64491,8 @@
       "name": "iskall85",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-clemquicourt.jpg",
@@ -86738,7 +86784,8 @@
       "name": "大坂なおみ🇭🇹🇯🇵",
       "niche": "Tennis",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-cocogauff.jpg",
@@ -89259,7 +89306,8 @@
       "name": "Yuval Noah Harari",
       "niche": "History",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-doriskgoodwin.jpg",
@@ -90986,7 +91034,7 @@
       "bio": "Pretty much the Terrence Malick of YouTube.\n\nAll videos directed by Patrick Willems\n\nSend any mail to:\n\nPatrick Willems\nP.O. Box 380333\nBrooklyn, NY 11238",
       "followers": 665000,
       "handle": "@PatrickHWillems",
-      "last_post": "2w ago",
+      "last_post": "2026-11-22",
       "link": "https://www.youtube.com/@PatrickHWillems",
       "location": "United States",
       "name": "Patrick (H) Willems",
@@ -90994,26 +91042,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/ErhwzAtpPPk/hqdefault.jpg",
           "title": "My Movie Is Coming To A Theater Near You",
           "url": "https://www.youtube.com/watch?v=ErhwzAtpPPk",
-          "views": 48000
+          "views": 50000,
+          "thumb": "https://i.ytimg.com/vi/ErhwzAtpPPk/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/f5iyzbgBTgA/hqdefault.jpg",
           "title": "How Did Interstellar Become Every Dude's Favorite Movie?",
           "url": "https://www.youtube.com/watch?v=f5iyzbgBTgA",
-          "views": 387000
+          "views": 404000,
+          "thumb": "https://i.ytimg.com/vi/f5iyzbgBTgA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/_t76HmE8ib4/hqdefault.jpg",
           "title": "Is This The Best Directed Movie Ever?",
           "url": "https://www.youtube.com/watch?v=_t76HmE8ib4",
-          "views": 626000
+          "views": 634000,
+          "thumb": "https://i.ytimg.com/vi/_t76HmE8ib4/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 84280609
+      "views": 84280609,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-theroyaloceanfilmsociety.jpg",
@@ -104973,7 +105022,8 @@
       "name": "paulanobre",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-yvonnie.jpg",
