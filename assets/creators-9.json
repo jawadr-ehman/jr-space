@@ -3215,7 +3215,30 @@
       "location": "United States",
       "name": "Gabe Bult",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-gabebult.jpg",
+      "reels": [
+        {
+          "title": "How to Retire in 7 Years Starting with $0 (Full Guide)",
+          "url": "https://www.youtube.com/watch?v=MiMTbPG2bpY",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/MiMTbPG2bpY/hq720.jpg"
+        },
+        {
+          "title": "8 Lessons From 7 Years of Minimalism",
+          "url": "https://www.youtube.com/watch?v=Q7j4iw0Zy-o",
+          "views": 90000,
+          "thumb": "https://i.ytimg.com/vi/Q7j4iw0Zy-o/hq720.jpg"
+        },
+        {
+          "title": "How to Escape the Prison of Financial Mediocrity",
+          "url": "https://www.youtube.com/watch?v=6L6T2eK01Ks",
+          "views": 111000,
+          "thumb": "https://i.ytimg.com/vi/6L6T2eK01Ks/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "contact@georgegammon.com",
@@ -4899,7 +4922,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-29"
+      "updated": "2026-12-13",
+      "avatar": "assets/avatars/youtube-mrreis7.jpg",
+      "reels": [
+        {
+          "title": "NEW Free Way To Make Money With GTA 6 & Whop Clipping With Claude AI",
+          "url": "https://www.youtube.com/watch?v=1bPp6nuZD-E",
+          "views": 5600,
+          "thumb": "https://i.ytimg.com/vi/1bPp6nuZD-E/hq720.jpg"
+        },
+        {
+          "title": "6 Ways To Earn Writing With AI (From Your Phone)",
+          "url": "https://www.youtube.com/watch?v=fLoz4yVUYcs",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/fLoz4yVUYcs/hq720.jpg"
+        },
+        {
+          "title": "5 Free Ways To Make Money With Google (From Your Phone)",
+          "url": "https://www.youtube.com/watch?v=3ExIpDwVroc",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/3ExIpDwVroc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03"
     },
     {
       "email": "alek@aleksheffield.com",
@@ -27563,7 +27608,9 @@
       "name": "Nick",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-reventureconsulting.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "tcarvobusiness@gmail.com",
@@ -51103,7 +51150,30 @@
       "name": "Emre",
       "niche": "Türkiye",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-emresirinileborsavefinans.jpg",
+      "reels": [
+        {
+          "title": "A MAJOR SHIFT BEGINS! BE READY | Emre ŞİRİN #stockmarket #gold #silver #dollar",
+          "url": "https://www.youtube.com/watch?v=VE7rYuz8HYU",
+          "views": 101000,
+          "thumb": "https://i.ytimg.com/vi/VE7rYuz8HYU/hq720.jpg"
+        },
+        {
+          "title": "CENTRAL BANK OF TURKEY AND ŞİMŞEK IN PANIC! THE END IS NEAR! FOREIGN INVESTORS ARE SELLING | Emre...",
+          "url": "https://www.youtube.com/watch?v=xsvwQHfxL-I",
+          "views": 87000,
+          "thumb": "https://i.ytimg.com/vi/xsvwQHfxL-I/hq720.jpg"
+        },
+        {
+          "title": "TIME IS UP, GET READY, DON'T FALL FOR THE TRAP! Emre ŞİRİN #stockmarket #gold #silver #btc",
+          "url": "https://www.youtube.com/watch?v=wxiCJ9CLbcU",
+          "views": 122000,
+          "thumb": "https://i.ytimg.com/vi/wxiCJ9CLbcU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "info@ritholtzwealth.com",
@@ -80506,7 +80576,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-13",
+      "avatar": "assets/avatars/youtube-tttechnology.jpg",
+      "reels": [
+        {
+          "title": "Samsung Galaxy S27 Ultra – It's Almost Here!",
+          "url": "https://www.youtube.com/watch?v=2yLfRhqFjGk",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/2yLfRhqFjGk/hq720.jpg"
+        },
+        {
+          "title": "Samsung Galaxy Z Fold 9 Ultra Concept Trailer 🔥",
+          "url": "https://www.youtube.com/watch?v=il8qJ3Ja0Pk",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/il8qJ3Ja0Pk/hq720.jpg"
+        },
+        {
+          "title": "iPhone 18e - Nobody Expected This!",
+          "url": "https://www.youtube.com/watch?v=iVbbNoA-TB8",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/iVbbNoA-TB8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12"
     },
     {
       "email": "rochellebe@agencycreativa.com",
