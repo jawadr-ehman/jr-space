@@ -61162,16 +61162,17 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/806303c43f5fe3752d1d5187247f2542~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ba275566&x-expires=1794344400&x-signature=WT9v5nNWFIixKUF5boyOs%2BeKuws%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-rabiariaz545.jpg",
       "bio": "rabbit ⚡️\n❤️ follow on insta itsrabiaofficial\n R I Z U ❤️♾️ \n    RR",
       "email": "rriaz3064@gmail.com",
-      "followers": 703500,
+      "followers": 689791,
       "handle": "@rabiariaz545",
-      "likes": 7900000,
+      "likes": 7855362,
       "link": "https://www.tiktok.com/@rabiariaz545",
       "name": "Rabia Riaz",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-13"
     },
     {
       "bio": "📍Melbourne,Australia 🇦🇺\nEmail: kaindal.amit26@gmail.com for promotions queries",
@@ -66325,7 +66326,14 @@
       "name": "MOE／Kimono Mom",
       "niche": "lifestyle",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@KimonoMom"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "followers": 2600000,

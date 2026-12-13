@@ -14468,7 +14468,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 131700
+      "views": 131700,
+      "reels": [
+        {
+          "title": "Do Abandoned Docks Actually Hold MORE Fish?",
+          "url": "https://www.youtube.com/watch?v=azYzDRjwP0I",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/azYzDRjwP0I/hq720_custom_2.jpg"
+        },
+        {
+          "title": "I Tested EVERY Bait at the Tackle Shop..",
+          "url": "https://www.youtube.com/watch?v=rBpzqYumg9o",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/rBpzqYumg9o/hq720_custom_3.jpg"
+        },
+        {
+          "title": "$500 Facebook Marketplace Pier Fishing Challenge",
+          "url": "https://www.youtube.com/watch?v=kQzg5rQaFGI",
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/kQzg5rQaFGI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-fishermanslife.jpg",
@@ -26360,26 +26382,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/5IRTWxQcj7I/hqdefault.jpg",
           "title": "You're Using TypeScript Wrong (7 Patterns to Avoid)",
           "url": "https://www.youtube.com/watch?v=5IRTWxQcj7I",
-          "views": 3400
+          "views": 3400,
+          "thumb": "https://i.ytimg.com/vi/5IRTWxQcj7I/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/96pARvK83CA/hqdefault.jpg",
           "title": "TypeScript Won... Because of AI (GitHub 2025)",
           "url": "https://www.youtube.com/watch?v=96pARvK83CA",
-          "views": 2100
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/96pARvK83CA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/u_PAKOJzib0/hqdefault.jpg",
           "title": "24 Years of Programming Languages: The Complete Evolution",
           "url": "https://www.youtube.com/watch?v=u_PAKOJzib0",
-          "views": 1700
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/u_PAKOJzib0/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 15972998
+      "views": 15972998,
+      "updated": "2026-12-13"
     },
     {
       "also_on": [
@@ -40949,7 +40972,8 @@
       "name": "iJustine",
       "niche": "tech",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-gothamchess.jpg",
@@ -43399,7 +43423,8 @@
       "name": "Jynxzi",
       "niche": "Gaming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "also_on": [
@@ -50732,7 +50757,8 @@
       "name": "Pikabooirl",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-tbjzl.jpg",
@@ -52201,14 +52227,15 @@
     {
       "avatar": "assets/avatars/tiktok-drdrayzday.jpg",
       "bio": "Board certified dermatologist, @Omnilux LED Scientific Advisory Board Member 🚫Not medical advice",
-      "followers": 704100,
+      "followers": 705438,
       "handle": "@drdrayzday",
-      "likes": 17200000,
+      "likes": 17274727,
       "link": "https://www.tiktok.com/@drdrayzday",
       "name": "Dr Dray | Dermatologist",
       "niche": "skincare",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-katiejanehughes.jpg",
@@ -67177,7 +67204,8 @@
       "name": "Harry Stebbings",
       "niche": "Tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-dharmesh.jpg",
@@ -71735,26 +71763,34 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/_iZ6xK6iiCY/hqdefault.jpg",
+          "title": "I Tried Every (2026) Home Gym Release. These Are The Best!",
+          "url": "https://www.youtube.com/watch?v=X2FKhfAZAps",
+          "views": 209000,
+          "thumb": "https://i.ytimg.com/vi/X2FKhfAZAps/hq720.jpg"
+        },
+        {
           "title": "The Question Every Home Gym Owner Is Asking",
           "url": "https://www.youtube.com/watch?v=_iZ6xK6iiCY",
-          "views": 48000
+          "views": 161000,
+          "thumb": "https://i.ytimg.com/vi/_iZ6xK6iiCY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/XGc2BdJ_qrM/hqdefault.jpg",
           "title": "The Home Gym Company On The Bleeding Edge Of Innovation!",
           "url": "https://www.youtube.com/watch?v=XGc2BdJ_qrM",
-          "views": 123000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/gTpR8dbnvWk/hqdefault.jpg",
-          "title": "The GTA 6 Home Gym is Sneakily Good!",
-          "url": "https://www.youtube.com/watch?v=gTpR8dbnvWk",
-          "views": 93000
+          "views": 138000,
+          "thumb": "https://i.ytimg.com/vi/XGc2BdJ_qrM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 191102239
+      "views": 191102239,
+      "last_post": "2026-12-10",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@garagegymreviews"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-mrbaldworkout.jpg",
@@ -76565,7 +76601,8 @@
       "name": "Booking.com",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-expedia.jpg",
@@ -76927,7 +76964,9 @@
       "name": "OMEGA",
       "niche": "Fashion",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/threads-omega.jpg",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-laugh.jpg",
@@ -78904,7 +78943,8 @@
       "name": "faxuty",
       "niche": "Fortnite",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-kaitlynrlive.jpg",
@@ -80825,15 +80865,16 @@
     {
       "avatar": "assets/avatars/tiktok-deadnosuke.jpg",
       "bio": "齊藤進之介 | 映画感想TikTokクリエイター\n新たな映画文化発信の形を考え、挑戦する人🏴‍☠️\n株式会社MEW Creators代表🎬📚🎨",
-      "followers": 703600,
+      "followers": 703401,
       "handle": "@deadnosuke",
-      "likes": 24900000,
+      "likes": 24899395,
       "link": "https://www.tiktok.com/@deadnosuke",
       "location": "Japan",
       "name": "しんのすけ🎬映画感想",
       "niche": "Entertainment",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-iamchriskabeya.jpg",
@@ -104599,7 +104640,8 @@
       "name": "zacknani",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-sakurashymko.jpg",
@@ -105307,7 +105349,8 @@
       "name": "Denver Nuggets",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-wsl.jpg",
@@ -108433,7 +108476,13 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-13",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@atptour"
+        }
+      ]
     },
     {
       "also_on": [

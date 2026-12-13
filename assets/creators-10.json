@@ -10722,7 +10722,30 @@
       "link": "https://youtube.com/@sunnylenarduzzi",
       "name": "17 hours",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-sunnylenarduzzi.jpg",
+      "reels": [
+        {
+          "title": "If I Had to Build a $1M Business From Scratch in 2027, I’d Do This",
+          "url": "https://www.youtube.com/watch?v=O2PUTH49bis",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/O2PUTH49bis/hq720.jpg"
+        },
+        {
+          "title": "The Smartest Way to Build a Business With YouTube in 2027",
+          "url": "https://www.youtube.com/watch?v=9FWTd2kmr1M",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/9FWTd2kmr1M/hq720.jpg"
+        },
+        {
+          "title": "These Are The New Rules Of Social Media For Business In 2027",
+          "url": "https://www.youtube.com/watch?v=wSO0F8Dovsk",
+          "views": 215000,
+          "thumb": "https://i.ytimg.com/vi/wSO0F8Dovsk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-13"
     },
     {
       "followers": 17600,
@@ -18388,12 +18411,17 @@
       "updated": "2026-12-12"
     },
     {
-      "followers": 708900,
+      "followers": 685643,
       "handle": "@_isabae_",
       "link": "https://tiktok.com/@_isabae_",
       "name": "Isabel Jones",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "📍 bay area, ca 🇰🇷🇺🇸 💌 isabaeisabel@gmail.com ↓ VIBE DANCE K-POP CLASS",
+      "email": "isabaeisabel@gmail.com",
+      "avatar": "assets/avatars/tiktok-_isabae_.jpg",
+      "likes": 26193501,
+      "updated": "2026-12-13"
     },
     {
       "followers": 673900,
