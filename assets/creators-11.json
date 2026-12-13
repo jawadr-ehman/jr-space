@@ -1129,7 +1129,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 136400
+      "views": 136400,
+      "avatar": "assets/avatars/youtube-dcrainmaker.jpg",
+      "reels": [
+        {
+          "title": "The Best Sports Tech Cyber Monday Deals!",
+          "url": "https://www.youtube.com/watch?v=s0qBRsVrlws",
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/s0qBRsVrlws/hq720.jpg"
+        },
+        {
+          "title": "COROS Vertix 4 In-Depth Review: Actually Worth It?",
+          "url": "https://www.youtube.com/watch?v=V6pPQNZp78Q",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/V6pPQNZp78Q/hq720.jpg"
+        },
+        {
+          "title": "Tacx Nera In-Depth Review: 21 Things You Need to Know!",
+          "url": "https://www.youtube.com/watch?v=IUR3ajU-Grw",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/IUR3ajU-Grw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-14"
     },
     {
       "email": "bradcolbow77@gmail.com",
@@ -16739,7 +16762,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 211100
+      "views": 211100,
+      "reels": [
+        {
+          "title": "Waking Up To Incredible Photography Conditions... Wow.",
+          "url": "https://www.youtube.com/watch?v=ojNLQcvXHd4",
+          "views": 125000,
+          "thumb": "https://i.ytimg.com/vi/ojNLQcvXHd4/hq720.jpg"
+        },
+        {
+          "title": "I Tried This Macro Photography Trick… Wow",
+          "url": "https://www.youtube.com/watch?v=878psbpMmlk",
+          "views": 119000,
+          "thumb": "https://i.ytimg.com/vi/878psbpMmlk/hq720.jpg"
+        },
+        {
+          "title": "Getting My Van Ready For Winter Adventures",
+          "url": "https://www.youtube.com/watch?v=cZeUIJ24qBs",
+          "views": 199000,
+          "thumb": "https://i.ytimg.com/vi/cZeUIJ24qBs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-bryanjamescruises.jpg",
@@ -19192,33 +19237,35 @@
       "bio": "This channel explores the history, monuments, and legacies of Ancient Greece and Rome. I'm Garrett Ryan. I have a PhD in Greek and Roman history.",
       "followers": 653000,
       "handle": "@toldinstone",
-      "last_post": "2026-11-27",
+      "last_post": "2026-12-09",
       "link": "https://www.youtube.com/@toldinstone",
       "name": "toldinstone",
       "niche": "Ancient History",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/MzvtvhUsJ50/hqdefault.jpg",
+          "title": "How the Romans made 200-ton columns",
+          "url": "https://www.youtube.com/watch?v=I6J3gY5NuOU",
+          "views": 269000,
+          "thumb": "https://i.ytimg.com/vi/I6J3gY5NuOU/hq720.jpg"
+        },
+        {
           "title": "The Rise and Fall of the Roman Forum",
           "url": "https://www.youtube.com/watch?v=MzvtvhUsJ50",
-          "views": 50535
+          "views": 212000,
+          "thumb": "https://i.ytimg.com/vi/MzvtvhUsJ50/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/fxutKQYP5IU/hqdefault.jpg",
           "title": "Three Forgotten Roman Celebrities",
           "url": "https://www.youtube.com/watch?v=fxutKQYP5IU",
-          "views": 135142
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/BDLC2xnwNZ8/hqdefault.jpg",
-          "title": "Diseases of the Roman Emperors",
-          "url": "https://www.youtube.com/watch?v=BDLC2xnwNZ8",
-          "views": 175618
+          "views": 145000,
+          "thumb": "https://i.ytimg.com/vi/fxutKQYP5IU/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 109177409
+      "views": 109177409,
+      "email": "toldinstone@gmail.com",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-epichistorytv.jpg",
@@ -25194,15 +25241,16 @@
     {
       "avatar": "assets/avatars/tiktok-astrokirsten.jpg",
       "bio": "Astrophysicist. Science Communicator. Professional Space Yapper.",
-      "followers": 649700,
+      "followers": 652801,
       "handle": "@astrokirsten",
-      "likes": 15000000,
+      "likes": 14995096,
       "link": "https://www.tiktok.com/@astrokirsten",
       "location": "Australia",
       "name": "Dr Kirsten Banks",
       "niche": "Astronomy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-cookingwithshereen.jpg",
@@ -25395,15 +25443,16 @@
     {
       "avatar": "assets/avatars/tiktok-theworldpursuit.jpg",
       "bio": "I travel, hike, snowboard, & sleep-that's it. Canadian Rockies.",
-      "followers": 653000,
+      "followers": 652414,
       "handle": "@theworldpursuit",
-      "likes": 33000000,
+      "likes": 33009779,
       "link": "https://www.tiktok.com/@theworldpursuit",
       "location": "Canada",
       "name": "Natasha Travels",
       "niche": "travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-kelseyinlondon.jpg",
@@ -37904,7 +37953,8 @@
       "name": "Variety",
       "niche": "entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-deadline.jpg",
@@ -43707,7 +43757,10 @@
       "name": "CYR",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "This. Is. Variety. Gaming. cyr@rightclick.gg",
+      "email": "cyr@rightclick.gg",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-ponce.jpg",
@@ -49996,7 +50049,7 @@
       "bio": "Hi 👋 I'm Anders and I worked professionally behind bars for 20 years. I've decided to combine my passion for making good drinks with my love of teaching, storytelling, and videography by creating this channel!\n\nMy hopes for this channel is to create an uplifting space for everyone to feel welcome and encouraged to try their own hand at making cocktails. My videos are meant to be light-hearted and fun, but also informative, so I hope you find them useful! If you have questions, drop a comment and I'll do my best to answer :) \n\nAlso, I have a mild obsession with Angostura bitters. If you are into bitters shots, you and I already have lots in common.\n\nSend stuff to:\nAnders Erickson\nPO Box 248\nBaileys Harbor, WI 54202",
       "followers": 653000,
       "handle": "@AndersErickson",
-      "last_post": "2026-11-28",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@AndersErickson",
       "location": "United States",
       "name": "Anders Erickson",
@@ -50004,26 +50057,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/B05ffMXcqcU/hqdefault.jpg",
-          "title": "This is Your Winter Negroni (The Right Hand)",
+          "title": "Easy Whiskey Cocktails to Survive the Holidays",
+          "url": "https://www.youtube.com/watch?v=C-ZY9hAZZtk",
+          "views": 189000,
+          "thumb": "https://i.ytimg.com/vi/C-ZY9hAZZtk/hq720.jpg"
+        },
+        {
+          "title": "I made Caribbean eggnog (Ponche de Crème)",
+          "url": "https://www.youtube.com/watch?v=_PYZd-sstE0",
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/_PYZd-sstE0/hq720.jpg"
+        },
+        {
+          "title": "Your Next Winter Rum Cocktail (The Right Hand)",
           "url": "https://www.youtube.com/watch?v=B05ffMXcqcU",
-          "views": 216000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/rziEGJ5xR7c/hqdefault.jpg",
-          "title": "5 Flask-Friendly Cocktails",
-          "url": "https://www.youtube.com/watch?v=rziEGJ5xR7c",
-          "views": 306000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/qlVWR9XDCXA/hqdefault.jpg",
-          "title": "Your Next Winter Cocktail (Rapscallion)",
-          "url": "https://www.youtube.com/watch?v=qlVWR9XDCXA",
-          "views": 185000
+          "views": 324000,
+          "thumb": "https://i.ytimg.com/vi/B05ffMXcqcU/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 77543669
+      "views": 77543669,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-sugargeekshow.jpg",
@@ -61172,7 +61226,8 @@
       "name": "Shanks_TTV",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-curry.jpg",
@@ -62155,7 +62210,8 @@
       "link": "https://www.twitch.tv/destiny",
       "name": "Destiny",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-caps.jpg",
@@ -65168,7 +65224,8 @@
       "name": "Paramount+",
       "niche": "Entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-max.jpg",
@@ -67168,32 +67225,33 @@
       "avatar": "assets/avatars/youtube-emkfit.jpg",
       "followers": 657000,
       "handle": "@emkfit",
-      "last_post": "4h ago",
+      "last_post": "2026-12-10",
       "link": "https://www.youtube.com/@emkfit",
       "name": "emkfit",
       "niche": "Fitness",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/hOT1mIK4Mq8/hqdefault.jpg",
-          "title": "HANUKKAH HIIT DANCE PARTY WORKOUT-23 MIN NO EQUIPMENT",
-          "url": "https://www.youtube.com/watch?v=hOT1mIK4Mq8",
-          "views": 1500
+          "title": "KAROL G HIPS AND ABS DANCE CARDIO WORKOUT-NO EQUIPMENT NO JUMPING!",
+          "url": "https://www.youtube.com/watch?v=2y-A-NrFjJQ",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/2y-A-NrFjJQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ZNolUHr42lc/hqdefault.jpg",
-          "title": "CHRISTMAS DANCE PARTY WORKOUT FOR KIDS AND PARENTS! Jojo Siwa, Descendants, and MORE!",
-          "url": "https://www.youtube.com/watch?v=ZNolUHr42lc",
-          "views": 2900
+          "title": "EMINEM KICKBOXING STYLE WORKOUT NO EQUIPMENT",
+          "url": "https://www.youtube.com/watch?v=vdBDpS85VLE",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/vdBDpS85VLE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/JZPi7sZvULU/hqdefault.jpg",
-          "title": "ITS TIME FOR HIITMAS 2026--SIGN UP INFO, WIN AN APPLE WATCH OR SHOPPING SPREE+ A BLACK FRIDAY LAUNCH",
-          "url": "https://www.youtube.com/watch?v=JZPi7sZvULU",
-          "views": 13000
+          "title": "CHRISTMAS DUMBBELLS AND DANCING FULL BODY WORKOUT --USE BETWEEN 1-5LB WEIGHTS",
+          "url": "https://www.youtube.com/watch?v=YM7WPmKiXkw",
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/YM7WPmKiXkw/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-travelwithak.jpg",
@@ -74389,14 +74447,15 @@
       "avatar": "assets/avatars/tiktok-riotravelers.jpg",
       "bio": "grace alone † 🏔travel bucket list adventures 📍USA based sarah@riotravelers.com",
       "email": "sarah@riotravelers.com",
-      "followers": 652000,
+      "followers": 651540,
       "handle": "@riotravelers",
-      "likes": 30900000,
+      "likes": 30852933,
       "link": "https://www.tiktok.com/@riotravelers",
       "name": "Trent + Sarah",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-sass_body.jpg",
@@ -75843,7 +75902,8 @@
       "name": "Daily Stoic",
       "niche": "Philosophy",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-billkristol.jpg",
@@ -79765,7 +79825,8 @@
       "name": "ATP Tour",
       "niche": "Tennis",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-wta.jpg",
@@ -81058,15 +81119,16 @@
     {
       "avatar": "assets/avatars/tiktok-iamchriskabeya.jpg",
       "bio": "Fashion, Grooming & Lifestyle",
-      "followers": 657500,
+      "followers": 657570,
       "handle": "@iamchriskabeya",
-      "likes": 11400000,
+      "likes": 11377305,
       "link": "https://www.tiktok.com/@iamchriskabeya",
       "location": "Canada",
       "name": "Chris Kabeya",
       "niche": "Fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-ladyyasmina1.jpg",
@@ -83213,7 +83275,8 @@
       "name": "ChatGPT",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-gemini.jpg",
@@ -84579,7 +84642,7 @@
       "bio": "Sometimes I write. Sometimes I edit. Sometimes I voice. Sometimes I sleep. \nCreator of Halo & Mass Effect... Years Later.",
       "followers": 651000,
       "handle": "@Raycevick",
-      "last_post": "11d ago",
+      "last_post": "2026-11-23",
       "link": "https://www.youtube.com/@Raycevick",
       "location": "Canada",
       "name": "Raycevick",
@@ -84587,26 +84650,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/ltus0x8S_cI/hqdefault.jpg",
           "title": "Far Cry's DLC is... Weird",
           "url": "https://www.youtube.com/watch?v=ltus0x8S_cI",
-          "views": 797000
+          "views": 851000,
+          "thumb": "https://i.ytimg.com/vi/ltus0x8S_cI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/I0BKiEXPqj0/hqdefault.jpg",
           "title": "Trying to Bring Back BURNOUT!",
           "url": "https://www.youtube.com/watch?v=I0BKiEXPqj0",
-          "views": 214000
+          "views": 215000,
+          "thumb": "https://i.ytimg.com/vi/I0BKiEXPqj0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/NQOqw45Hb5s/hqdefault.jpg",
           "title": "The John Wick Game Problem...",
           "url": "https://www.youtube.com/watch?v=NQOqw45Hb5s",
-          "views": 314000
+          "views": 316000,
+          "thumb": "https://i.ytimg.com/vi/NQOqw45Hb5s/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 75579274
+      "views": 75579274,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-hbomberguy.jpg",
@@ -101230,7 +101294,8 @@
       "name": "Sport Lisboa e Benfica",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-sportingcp.jpg",

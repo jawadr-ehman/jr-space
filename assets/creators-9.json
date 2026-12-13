@@ -23376,7 +23376,9 @@
       "name": "Ahrefs",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ahrefscom.jpg",
+      "updated": "2026-12-14"
     },
     {
       "email": "sampiliero@me.com",
@@ -26534,7 +26536,9 @@
       "name": "LuxAlgo",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-luxalgo.jpg",
+      "updated": "2026-12-14"
     },
     {
       "email": "novaera@grupogaia.com.br",
@@ -34640,7 +34644,9 @@
       "location": "United States",
       "name": "Patrick",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-patrickwieland.jpg",
+      "updated": "2026-12-14"
     },
     {
       "email": "beyondfacts5@gmail.com",
@@ -58972,7 +58978,30 @@
       "location": "United States",
       "name": "Sebastian",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-udacity.jpg",
+      "reels": [
+        {
+          "title": "Master’s in AI: How Your Work Experience Can Help You Graduate Faster",
+          "url": "https://www.youtube.com/watch?v=ErT3B90KoS8",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/ErT3B90KoS8/hq720.jpg"
+        },
+        {
+          "title": "What You’ll Build in the AI Marketer Nanodegree Program",
+          "url": "https://www.youtube.com/watch?v=718oMuurTto",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/718oMuurTto/hq720.jpg"
+        },
+        {
+          "title": "Generative Engine Optimization (GEO): Get Cited by ChatGPT & Gemini",
+          "url": "https://www.youtube.com/watch?v=fexepIhBvmc",
+          "views": 2300,
+          "thumb": "https://i.ytimg.com/vi/fexepIhBvmc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-23",
+      "updated": "2026-12-14"
     },
     {
       "email": "tenthcovenant@gmail.com",
