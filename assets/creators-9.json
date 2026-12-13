@@ -19108,7 +19108,29 @@
       "niche": "Cloth Hual",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-29"
+      "updated": "2026-12-13",
+      "avatar": "assets/avatars/youtube-treybryantstyle.jpg",
+      "reels": [
+        {
+          "title": "How To Dress Like Ralph Lauren On A Budget",
+          "url": "https://www.youtube.com/watch?v=5N4P2hfx8aI",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/5N4P2hfx8aI/hq720.jpg"
+        },
+        {
+          "title": "You're Wasting Money On Clothes. Here's Why",
+          "url": "https://www.youtube.com/watch?v=QRTTwNy6oOY",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/QRTTwNy6oOY/hq720.jpg"
+        },
+        {
+          "title": "Stop Wearing Boring Fall Outfits (10 Fits To Try)",
+          "url": "https://www.youtube.com/watch?v=0FWa7js7nvs",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/0FWa7js7nvs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29"
     },
     {
       "email": "brock@brockmcgoff.com",
@@ -63902,7 +63924,30 @@
       "location": "United States",
       "name": "Andy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-andyfrisella.jpg",
+      "reels": [
+        {
+          "title": "Israel Dumps Netanyahu, Communists Turn on Mamdani & Wisconsin Judge Tosses Voter Cases",
+          "url": "https://www.youtube.com/watch?v=h8ptSS21pKM",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/h8ptSS21pKM/hq720.jpg"
+        },
+        {
+          "title": "NYC's Tax the Rich Rally Has One Big Problem - Ep 1083 CTI",
+          "url": "https://www.youtube.com/watch?v=V2L7qoi5Ld0",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/V2L7qoi5Ld0/hq720.jpg"
+        },
+        {
+          "title": "Brooklyn Chef Killed on the Subway. Why Is Nobody Talking About It? - Ep 1082 CTI",
+          "url": "https://www.youtube.com/watch?v=YNiaycKi1zU",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/YNiaycKi1zU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-13"
     },
     {
       "email": "dd-info@deloitte.com",

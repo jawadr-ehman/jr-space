@@ -24577,7 +24577,14 @@
       "link": "https://www.instagram.com/mattwalshblog/",
       "name": "Matt Walsh",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@MattWalsh"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "followers": 0,

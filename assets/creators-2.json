@@ -65313,7 +65313,14 @@
       "link": "https://www.instagram.com/megsquats/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Megsquats"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "followers": 0,
