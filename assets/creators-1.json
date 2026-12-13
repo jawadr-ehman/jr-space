@@ -6994,7 +6994,7 @@
         {
           "title": "Drive Around Earth In Lamborghini, Keep It!",
           "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
-          "views": 138000000,
+          "views": 139000000,
           "thumb": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hq720.jpg"
         },
         {
@@ -27685,7 +27685,14 @@
       "link": "https://www.instagram.com/calisthenics.bypaulina/",
       "name": "Paulina",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@calisthenics.bypaulina"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "followers": 0,

@@ -2348,7 +2348,9 @@
       "location": "United States",
       "name": "Hunter Williams",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hunterwilliamsyt.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "teamblau@unitedtalent.com",
@@ -10622,7 +10624,30 @@
       "location": "United States",
       "name": "Our Rich Journey",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ourrichjourney.jpg",
+      "reels": [
+        {
+          "title": "🚨 Stock Market Crashing Again! 5 Signs We've Hit Bottom. TIME TO BUY?",
+          "url": "https://www.youtube.com/watch?v=50kX9bG07WI",
+          "views": 39000,
+          "thumb": "https://i.ytimg.com/vi/50kX9bG07WI/hq720.jpg"
+        },
+        {
+          "title": "Why I Left Portugal for Africa | My Incredible Senegal Experience 🇸🇳",
+          "url": "https://www.youtube.com/watch?v=wpOUKeC1ZWA",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/wpOUKeC1ZWA/hq720.jpg"
+        },
+        {
+          "title": "We're Americans Renovating a Portugal Lake House! Today We Renovated the Kitchen (Start to Finish!)",
+          "url": "https://www.youtube.com/watch?v=k5s-v7DI3c0",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/k5s-v7DI3c0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-13"
     },
     {
       "email": "dave@heythere.tv",
@@ -11106,7 +11131,32 @@
       "handle": "@sarafinance",
       "link": "https://youtube.com/@sarafinance",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Sara Finance",
+      "email": "sarafinanceteam@gmail.com",
+      "avatar": "assets/avatars/youtube-sarafinance.jpg",
+      "reels": [
+        {
+          "title": "5 Best Digital Products to Sell in 2027 (How I Earn $83K/Month)",
+          "url": "https://www.youtube.com/watch?v=6HwPNcEK7XE",
+          "views": 73000,
+          "thumb": "https://i.ytimg.com/vi/6HwPNcEK7XE/hq720.jpg"
+        },
+        {
+          "title": "How I Earn $29K/Month Selling Digital Products on Threads (Full Breakdown)",
+          "url": "https://www.youtube.com/watch?v=62WdjcYl7lY",
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/62WdjcYl7lY/hq720.jpg"
+        },
+        {
+          "title": "How I Earned $1M Selling Digital Products in 8 Months (Full Breakdown)",
+          "url": "https://www.youtube.com/watch?v=VcKbvfMgujs",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/VcKbvfMgujs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-15",
+      "updated": "2026-12-13"
     },
     {
       "followers": 72600,

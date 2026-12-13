@@ -22229,7 +22229,9 @@
       "location": "United States",
       "name": "Ellio",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-elliotrades_official.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "marketing@tavex.pl",
@@ -24915,7 +24917,9 @@
       "name": "LARRY",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-stockupwithlarryjones.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "info@betterwealth.com",
@@ -28265,7 +28269,9 @@
       "name": "Leon",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-leonjhendrix.jpg",
+      "updated": "2026-12-13"
     },
     {
       "email": "yarimiuniversity@gmail.com",
@@ -38440,9 +38446,31 @@
       "name": "Forrest",
       "platform": "YouTube",
       "status": "unverified",
-      "last_post": "2026-12-04",
+      "last_post": "2026-12-05",
       "views": 184800,
-      "niche": "Coding"
+      "niche": "Coding",
+      "avatar": "assets/avatars/youtube-fknight.jpg",
+      "reels": [
+        {
+          "title": "So Laravel is a Rust Framework Now... and a Go Framework",
+          "url": "https://www.youtube.com/watch?v=tDfEZff90GE",
+          "views": 103000,
+          "thumb": "https://i.ytimg.com/vi/tDfEZff90GE/hq720.jpg"
+        },
+        {
+          "title": "Why Git Is Breaking at AI Companies",
+          "url": "https://www.youtube.com/watch?v=a4WCxwK3VRo",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/a4WCxwK3VRo/hq720.jpg"
+        },
+        {
+          "title": "I Was Wrong About Rust...",
+          "url": "https://www.youtube.com/watch?v=ZsF_zibQwP8",
+          "views": 201000,
+          "thumb": "https://i.ytimg.com/vi/ZsF_zibQwP8/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "email": "adil@creativeroom.co",

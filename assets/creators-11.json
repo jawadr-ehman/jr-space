@@ -14553,7 +14553,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 42300
+      "views": 42300,
+      "reels": [
+        {
+          "title": "Night Hunting with Tracer Ammo!",
+          "url": "https://www.youtube.com/watch?v=CCuAkkUdWtg",
+          "views": 270000,
+          "thumb": "https://i.ytimg.com/vi/CCuAkkUdWtg/hq720.jpg"
+        },
+        {
+          "title": "I Hunted with .72 Caliber Air Rifle!",
+          "url": "https://www.youtube.com/watch?v=diWbRFhUNC8",
+          "views": 497000,
+          "thumb": "https://i.ytimg.com/vi/diWbRFhUNC8/hq720.jpg"
+        },
+        {
+          "title": "$25 vs $2,500 Crossbow Hunting!",
+          "url": "https://www.youtube.com/watch?v=eW4Ni-64fAE",
+          "views": 835000,
+          "thumb": "https://i.ytimg.com/vi/eW4Ni-64fAE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-saif_binna.jpg",
@@ -16514,7 +16536,8 @@
       "name": "Highsnobiety",
       "niche": "Fashion",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "followers": 44080978,
@@ -21097,7 +21120,29 @@
       "name": "Luke Barousse",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Claude Code for Beginners: Full Tutorial",
+          "url": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hq720.jpg"
+        },
+        {
+          "title": "Claude Data Tutorial: Build a Dashboard Fast",
+          "url": "https://www.youtube.com/watch?v=wO6udNSG_Ic",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/wO6udNSG_Ic/hq720.jpg"
+        },
+        {
+          "title": "dbt for Data Analytics & Engineering - Full Course with 2 Projects",
+          "url": "https://www.youtube.com/watch?v=1Bf049kXV2g",
+          "views": 75000,
+          "thumb": "https://i.ytimg.com/vi/1Bf049kXV2g/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-juliamccoy.jpg",
@@ -21275,7 +21320,29 @@
       "name": "The AI Guys",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Is AI Moving Too Fast for People to Trust It?",
+          "url": "https://www.youtube.com/watch?v=0RJgkawWchA",
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/0RJgkawWchA/hq720.jpg"
+        },
+        {
+          "title": "Our Boldest AI Predictions for the Next 12 Months",
+          "url": "https://www.youtube.com/watch?v=8qBOrkVWUOc",
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/8qBOrkVWUOc/hq720.jpg"
+        },
+        {
+          "title": "Why Businesses Are Pulling Back on AI Tools",
+          "url": "https://www.youtube.com/watch?v=9a8_xdwwyRY",
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/9a8_xdwwyRY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-29",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-simpletivity.jpg",
@@ -23459,7 +23526,7 @@
       "avatar": "assets/avatars/youtube-thinkingbasketball.jpg",
       "followers": 684000,
       "handle": "@ThinkingBasketball",
-      "last_post": "2026-11-21",
+      "last_post": "2026-12-02",
       "link": "https://www.youtube.com/@ThinkingBasketball",
       "location": "United States",
       "name": "Thinking Basketball",
@@ -23467,26 +23534,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/tPMzffc6ZSU/hqdefault.jpg",
+          "title": "One change made Wemby historically dominant",
+          "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+          "views": 359000,
+          "thumb": "https://i.ytimg.com/vi/5sIdNENRCsE/hq720.jpg"
+        },
+        {
+          "title": "Cooper Flagg's defensive future",
+          "url": "https://www.youtube.com/watch?v=hA_fBFQ-zsI",
+          "thumb": "https://i.ytimg.com/vi/hA_fBFQ-zsI/hq720.jpg"
+        },
+        {
           "title": "Cooper Flagg reminds me of Julius Erving",
           "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
-          "views": 282955
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/yvNpoXd3sRc/hqdefault.jpg",
-          "title": "The NBA tightened its rules…and it’s glorious",
-          "url": "https://www.youtube.com/watch?v=yvNpoXd3sRc",
-          "views": 1699086
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/y1vIgYsO9Uw/hqdefault.jpg",
-          "title": "The Heat offense is built for Giannis",
-          "url": "https://www.youtube.com/watch?v=y1vIgYsO9Uw",
-          "views": 313680
+          "views": 313000,
+          "thumb": "https://i.ytimg.com/vi/tPMzffc6ZSU/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 125364803
+      "views": 125364803,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-secretbasesbn.jpg",
@@ -25820,7 +25887,7 @@
       "bio": "This is “What about it!?” Your #1 address for Space News!\n\nMy name is Felix, and this is WAI! All about Space & Science, we condense the most important Space Topics down every week so that you don't miss a thing! Join us in following the second Space Race! Let's dive right in!\n\nBecome a Patron: https://wai.to/Patreon\nPick up some merch: https://wai.to/shop\nGet a Tesla: https://wai.to/Tesla\nJoin me on Facebook: https://wai.to/Facebook\nFollow me on X & Instagram: https://wai.to/Instagram\nVisit the Website: www.whataboutit.space\n\nAnd don't forget to click that subscribe button! ;)",
       "followers": 681000,
       "handle": "@Whataboutit",
-      "last_post": "2026-11-29",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@Whataboutit",
       "location": "United States",
       "name": "What about it!?",
@@ -25828,26 +25895,26 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/VG3TBKr6E_k/hqdefault.jpg",
-          "title": "Where SpaceX Starship Critics Were Actually Right",
-          "url": "https://www.youtube.com/watch?v=VG3TBKr6E_k",
-          "views": 315000
+          "title": "Can SpaceX Launch Fast Enough to Refuel Starship?",
+          "url": "https://www.youtube.com/watch?v=qS_LEEecnlo",
+          "views": 249000,
+          "thumb": "https://i.ytimg.com/vi/qS_LEEecnlo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/a_mhjccA5iQ/hqdefault.jpg",
-          "title": "SpaceX’s Starship - 15 Billion Dollars To Lose It All!",
-          "url": "https://www.youtube.com/watch?v=a_mhjccA5iQ",
-          "views": 693000
+          "title": "Superheavy Booster Laydown - Elliot's 3D Updates (2026-12-10)",
+          "url": "https://www.youtube.com/watch?v=6vzArC7m7yM",
+          "thumb": "https://i.ytimg.com/vi/6vzArC7m7yM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/23ulTUL7_9A/hqdefault.jpg",
-          "title": "Musk Just Revealed Starship V4, and It Changes Everything",
-          "url": "https://www.youtube.com/watch?v=23ulTUL7_9A",
-          "views": 1200000
+          "title": "SpaceX Reveals Its Starship Transport! Florida Starship Is Coming Sooner Than You Think!",
+          "url": "https://www.youtube.com/watch?v=XtKUB-E6lvo",
+          "views": 569000,
+          "thumb": "https://i.ytimg.com/vi/XtKUB-E6lvo/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 321341556
+      "views": 321341556,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-kpassionate.jpg",
@@ -31010,7 +31077,8 @@
       "name": "CBS News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-nbcnews.jpg",
@@ -37827,7 +37895,8 @@
       "name": "Hollywood Reporter",
       "niche": "entertainment",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-rollingstone.jpg",
@@ -39713,25 +39782,32 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/_1KIkypflYg/hqdefault.jpg",
           "title": "Training with the Strongest Woman in the Gym!",
           "url": "https://www.youtube.com/watch?v=_1KIkypflYg",
-          "views": 16000
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/_1KIkypflYg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/9dI8kO90vb0/hqdefault.jpg",
           "title": "GYMSHARK BLACK FRIDAY SALE 2025 | Up to 60% OFF Everything | Try On Haul 🦈✨",
           "url": "https://www.youtube.com/watch?v=9dI8kO90vb0",
-          "views": 14000
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/9dI8kO90vb0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/AtZqHKox4lg/hqdefault.jpg",
           "title": "Gymshark Flew Me to *LONDON* for My First Lift Event | LIFT:LONDON 🇬🇧✨",
           "url": "https://www.youtube.com/watch?v=AtZqHKox4lg",
-          "views": 48000
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/AtZqHKox4lg/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@calisthenics.bypaulina"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-lilyylifts.jpg",
@@ -52401,14 +52477,15 @@
     {
       "avatar": "assets/avatars/tiktok-thequeenrosychin.jpg",
       "bio": "👇🏼 info&collab 👇🏼",
-      "followers": 679300,
+      "followers": 689799,
       "handle": "@thequeenrosychin",
-      "likes": 12300000,
+      "likes": 12533451,
       "link": "https://www.tiktok.com/@thequeenrosychin",
       "name": "Rosy Chin",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-vernahungrybanana.jpg",
@@ -52842,25 +52919,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/rlQRpD3fS-I/hqdefault.jpg",
           "title": "We Stayed at Mexico’s HIGHEST RATED All-Inclusive Resort! - Atelier Playa Mujeres",
           "url": "https://www.youtube.com/watch?v=rlQRpD3fS-I",
-          "views": 1500
+          "views": 234000,
+          "thumb": "https://i.ytimg.com/vi/rlQRpD3fS-I/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wu_zReLIV24/hqdefault.jpg",
           "title": "We Actually SLEPT in Our Texas House for the FIRST TIME!! 😍",
           "url": "https://www.youtube.com/watch?v=wu_zReLIV24",
-          "views": 138000
+          "views": 150000,
+          "thumb": "https://i.ytimg.com/vi/wu_zReLIV24/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/r1yo8pGlKDg/hqdefault.jpg",
           "title": "Our Texas House is TRANSFORMING!! 😲 We’re SO CLOSE To Moving In!",
           "url": "https://www.youtube.com/watch?v=r1yo8pGlKDg",
-          "views": 124000
+          "views": 126000,
+          "thumb": "https://i.ytimg.com/vi/r1yo8pGlKDg/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-02",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-dream.jpg",
@@ -61514,7 +61593,8 @@
       "name": "Ina Garten",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-jacksepticeye.jpg",
@@ -68808,7 +68888,31 @@
       "name": "AIGenix",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "aigenix4@Gmail.com",
+      "avatar": "assets/avatars/youtube-ai_genix4.jpg",
+      "reels": [
+        {
+          "title": "CapCut AI for Black Friday Marketing, Create Stunning Product Ads with AI",
+          "url": "https://www.youtube.com/watch?v=5KDDlDhQLow",
+          "views": 206000,
+          "thumb": "https://i.ytimg.com/vi/5KDDlDhQLow/hq720.jpg"
+        },
+        {
+          "title": "This AI Video Generator Turns Ideas Into Cinematic Videos",
+          "url": "https://www.youtube.com/watch?v=mab7N0eRey8",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/mab7N0eRey8/hq720.jpg"
+        },
+        {
+          "title": "How to Use Kling 4.0 for AI Filmmaking | OiiOii AI 3D Previs",
+          "url": "https://www.youtube.com/watch?v=zFXNmxfBBMc",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/zFXNmxfBBMc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-22",
+      "updated": "2026-12-13"
     },
     {
       "email": "cryptoastronaut00@gmail.com",
@@ -71676,26 +71780,33 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/t2esopAR0KA/hqdefault.jpg",
           "title": "CLOSING DOWN BARBELL BRIGADE",
           "url": "https://www.youtube.com/watch?v=t2esopAR0KA",
-          "views": 51000
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/t2esopAR0KA/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/7NtkzkygYyE/hqdefault.jpg",
           "title": "WHAT DO YOU THINK WILL TAKE FOR POWERLIFTING TO BECOME MORE MAINSTREAM ft. JAMARR ROYSTER!",
           "url": "https://www.youtube.com/watch?v=7NtkzkygYyE",
-          "views": 4900
+          "views": 4900,
+          "thumb": "https://i.ytimg.com/vi/7NtkzkygYyE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0-F1Xxl9wsY/hqdefault.jpg",
           "title": "DO YOUR PARENTS SUPPORT YOUR FITNESS CAREER? FT. JENNA",
           "url": "https://www.youtube.com/watch?v=0-F1Xxl9wsY",
-          "views": 7500
+          "views": 7500,
+          "thumb": "https://i.ytimg.com/vi/0-F1Xxl9wsY/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 122362883
+      "views": 122362883,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@barbellbrigade"
+        }
+      ],
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-carolinejordan.jpg",
@@ -73152,7 +73263,8 @@
       "link": "https://www.threads.net/@wendys",
       "name": "Wendy’s",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-pizzahut.jpg",
@@ -75706,7 +75818,8 @@
       "name": "Tom Nichols",
       "niche": "Politics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/x-beeple.jpg",
@@ -80835,15 +80948,16 @@
     {
       "avatar": "assets/avatars/tiktok-zeewhatidid.jpg",
       "bio": "🎬 YAPPER🎤\n@zeewhereigo \nFull interviews in link!👇",
-      "followers": 681900,
+      "followers": 683788,
       "handle": "@zeewhatidid",
-      "likes": 32900000,
+      "likes": 33096721,
       "link": "https://www.tiktok.com/@zeewhatidid",
       "location": "United Kingdom",
       "name": "Zainab",
       "niche": "Entertainment",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/tiktok-juliansewell.jpg",
@@ -83111,7 +83225,8 @@
       "name": "Undertaker",
       "niche": "Wrestling",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/threads-rolandgarros.jpg",
@@ -87918,7 +88033,7 @@
       "bio": "Pop song reviews and musical retrospectives of musicians across myriad genres.",
       "followers": 681000,
       "handle": "@ToddInTheShadows",
-      "last_post": "11d ago",
+      "last_post": "2026-11-29",
       "link": "https://www.youtube.com/@ToddInTheShadows",
       "location": "United States",
       "name": "Todd in the Shadows",
@@ -87926,26 +88041,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/bQegn49eDEQ/hqdefault.jpg",
           "title": "POP SONG REVIEW: \"Housewife\" by Tate McRae",
           "url": "https://www.youtube.com/watch?v=bQegn49eDEQ",
-          "views": 656000
+          "views": 765000,
+          "thumb": "https://i.ytimg.com/vi/bQegn49eDEQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wgqXhV3PncU/hqdefault.jpg",
           "title": "ONE HIT WONDERLAND: \"Makin' It\" by David Naughton",
           "url": "https://www.youtube.com/watch?v=wgqXhV3PncU",
-          "views": 397000
+          "views": 404000,
+          "thumb": "https://i.ytimg.com/vi/wgqXhV3PncU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/FAsuonMTJp8/hqdefault.jpg",
           "title": "PODCAST: Please put the VMAs out of its misery",
           "url": "https://www.youtube.com/watch?v=FAsuonMTJp8",
-          "views": 218000
+          "views": 221000,
+          "thumb": "https://i.ytimg.com/vi/FAsuonMTJp8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 226482932
+      "views": 226482932,
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-micthesnare.jpg",
@@ -100287,7 +100403,8 @@
       "name": "Swifty",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/twitch-chocotaco.jpg",
