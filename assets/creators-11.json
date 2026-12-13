@@ -8402,7 +8402,9 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 123100
+      "views": 123100,
+      "location": "United States",
+      "updated": "2026-12-13"
     },
     {
       "email": "danny@programmergrind.com",
@@ -32320,7 +32322,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-13",
+      "email": "rejectconvenience@use.startmail.com"
     },
     {
       "avatar": "assets/avatars/youtube-britec09.jpg",
@@ -69765,7 +69768,9 @@
       "name": "DistroTube",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "United States",
+      "updated": "2026-12-13"
     },
     {
       "email": "Techify166@Gmail.Com",
@@ -70056,7 +70061,10 @@
       "name": "General Musings with Kevin Powell",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "support@kevinpowell.co",
+      "location": "Canada",
+      "updated": "2026-12-13"
     },
     {
       "email": "Nenad@Nenadjanovic.com",

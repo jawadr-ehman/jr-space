@@ -34188,7 +34188,9 @@
       "location": "United States",
       "name": "hellointerview Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-13"
     },
     {
       "email": "marzooq@trailblazermktg.com",
@@ -34257,7 +34259,9 @@
       "location": "United States",
       "name": "2guystek Team",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "niche": "Cybersecurity",
+      "updated": "2026-12-13"
     },
     {
       "email": "daniel@mrdbourke.com",
@@ -36959,7 +36963,10 @@
       "link": "https://youtube.com/@tailscale",
       "name": "Tailscale",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "location": "Canada",
+      "niche": "AI & Cybersecurity",
+      "updated": "2026-12-13"
     },
     {
       "email": "simon@scrapes.ai",
