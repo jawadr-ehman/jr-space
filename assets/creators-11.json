@@ -1838,7 +1838,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 226700
+      "views": 226700,
+      "avatar": "assets/avatars/youtube-ryantwomeyy.jpg",
+      "reels": [
+        {
+          "title": "I Camped on the Street in New York In My Van",
+          "url": "https://www.youtube.com/watch?v=i9QlWgcvCFs",
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/i9QlWgcvCFs/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Im Driving to Every State In America, Solo",
+          "url": "https://www.youtube.com/watch?v=-C9-Ja8wcDU",
+          "views": 198000,
+          "thumb": "https://i.ytimg.com/vi/-C9-Ja8wcDU/hq720.jpg"
+        },
+        {
+          "title": "I Spent 24 Hours in Americas Most Hated State",
+          "url": "https://www.youtube.com/watch?v=gQrU14qXwyE",
+          "views": 344000,
+          "thumb": "https://i.ytimg.com/vi/gQrU14qXwyE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-14"
     },
     {
       "email": "thetrekplanner@thestation.io",
@@ -13824,7 +13847,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 201000
+      "views": 201000,
+      "reels": [
+        {
+          "title": "Have Smart Toilets Gone Too Far?! HOROW X70 Review",
+          "url": "https://www.youtube.com/watch?v=bT4AocUCk7c",
+          "views": 121000,
+          "thumb": "https://i.ytimg.com/vi/bT4AocUCk7c/hq720.jpg"
+        },
+        {
+          "title": "STOP WASTING MONEY! Samsung Galaxy Z Fold 8 vs iPhone Duo",
+          "url": "https://www.youtube.com/watch?v=d_uIe9cWhdc",
+          "views": 122000,
+          "thumb": "https://i.ytimg.com/vi/d_uIe9cWhdc/hq720.jpg"
+        },
+        {
+          "title": "75” of QD-Mini LED — Is the TCL QM64L Worth It?",
+          "url": "https://www.youtube.com/watch?v=dDLvbDwoyKM",
+          "views": 146000,
+          "thumb": "https://i.ytimg.com/vi/dDLvbDwoyKM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-gadgetmatch.jpg",
@@ -14184,7 +14229,8 @@
       "niche": "Cybersecurity",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 164800
+      "views": 164800,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-chromeunboxed.jpg",
@@ -23321,7 +23367,7 @@
       "avatar": "assets/avatars/youtube-8bitmusictheory.jpg",
       "followers": 602000,
       "handle": "@8bitMusicTheory",
-      "last_post": "2026-11-18",
+      "last_post": "2026-11-23",
       "link": "https://www.youtube.com/@8bitMusicTheory",
       "location": "Canada",
       "name": "8-bit Music Theory",
@@ -23329,26 +23375,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/7UZg9rEH_4c/hqdefault.jpg",
           "title": "This Harmonic Trick Sounds Sick",
           "url": "https://www.youtube.com/watch?v=7UZg9rEH_4c",
-          "views": 132988
+          "views": 150000,
+          "thumb": "https://i.ytimg.com/vi/7UZg9rEH_4c/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/gV0oqgCW-kY/hqdefault.jpg",
           "title": "Clair Obscur's First Boss Theme Is The Right Shade of Minor",
           "url": "https://www.youtube.com/watch?v=gV0oqgCW-kY",
-          "views": 131003
+          "views": 134000,
+          "thumb": "https://i.ytimg.com/vi/gV0oqgCW-kY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/jjEfeDhsItg/hqdefault.jpg",
           "title": "Why Does the Fire Emblem Theme Sound Like a National Anthem?",
           "url": "https://www.youtube.com/watch?v=jjEfeDhsItg",
-          "views": 197504
+          "views": 198000,
+          "thumb": "https://i.ytimg.com/vi/jjEfeDhsItg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 47085355
+      "views": 47085355,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-nahresol.jpg",
@@ -26410,7 +26457,7 @@
       "email": "fiveminuteguides@gmail.com",
       "followers": 601000,
       "handle": "@Drachinifel",
-      "last_post": "2026-11-30",
+      "last_post": "2026-12-13",
       "link": "https://www.youtube.com/@Drachinifel",
       "location": "United Kingdom",
       "name": "Drachinifel",
@@ -26418,26 +26465,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Z1kt6t1J2UY/hqdefault.jpg",
-          "title": "The Drydock - Episode 430 (Part 2)",
-          "url": "https://www.youtube.com/watch?v=Z1kt6t1J2UY",
-          "views": 5100
+          "title": "The Drydock - Episode 432",
+          "url": "https://www.youtube.com/watch?v=utEn8W5HUG0",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/utEn8W5HUG0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eGkAh2i-hc0/hqdefault.jpg",
-          "title": "The Drydock - Episode 430 (Part 1)",
-          "url": "https://www.youtube.com/watch?v=eGkAh2i-hc0",
-          "views": 11000
+          "title": "USS Arizona (BB-39) - Guide 523",
+          "url": "https://www.youtube.com/watch?v=nELaCTYo2G0",
+          "views": 141000,
+          "thumb": "https://i.ytimg.com/vi/nELaCTYo2G0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/AcGl34B-7kI/hqdefault.jpg",
-          "title": "Medieval Galleons - Guide 521",
-          "url": "https://www.youtube.com/watch?v=AcGl34B-7kI",
-          "views": 78000
+          "title": "Admiral Yamamoto - New Information and a New Biography",
+          "url": "https://www.youtube.com/watch?v=rqoavDMJAFg",
+          "views": 115000,
+          "thumb": "https://i.ytimg.com/vi/rqoavDMJAFg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 335332363
+      "views": 335332363,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-atunsheifilms.jpg",
@@ -29425,22 +29473,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/LPaEZgFPri0/hqdefault.jpg",
-          "title": "In-Depth Guide to Gravy",
-          "url": "https://www.youtube.com/watch?v=LPaEZgFPri0"
+          "title": "Do Biscotti Really Need Butter?",
+          "url": "https://www.youtube.com/watch?v=MaIwxNDouoE",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/MaIwxNDouoE/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wLLchj7zaBA/hqdefault.jpg",
-          "title": "Shepherd's Pie, but Better (Make Ahead Thanksgiving)",
-          "url": "https://www.youtube.com/watch?v=wLLchj7zaBA"
+          "title": "Pomelo: How to Take It Apart Without Waste",
+          "url": "https://www.youtube.com/watch?v=PSjpHIzUPN8",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/PSjpHIzUPN8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Vo3HSG_NJ_Q/hqdefault.jpg",
-          "title": "Make-Ahead Mashed Potatoes with Buttery Onions",
-          "url": "https://www.youtube.com/watch?v=Vo3HSG_NJ_Q"
+          "title": "Apple Galette: Easier, Crispier, More Caramelized",
+          "url": "https://www.youtube.com/watch?v=_SM95BNmMHM",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/_SM95BNmMHM/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-11",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-rainbowplantlife.jpg",
@@ -30118,7 +30171,8 @@
       "name": "Jim Fan",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-michellelewin.jpg",
@@ -30253,7 +30307,8 @@
       "name": "Brian Feroldi",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-thebudgetnista.jpg",
@@ -36919,7 +36974,8 @@
       "name": "Rowan Cheung",
       "niche": "AI news",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-mattshumer_.jpg",
@@ -54905,7 +54961,8 @@
       "name": "TSA",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-oceansprayinc.jpg",
@@ -58233,7 +58290,8 @@
       "name": "Derek Wolf",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-nigellalawson.jpg",
@@ -62030,7 +62088,8 @@
       "name": "Apartment Therapy",
       "niche": "Home",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-arstechnica.jpg",
@@ -67624,7 +67683,8 @@
       "niche": "Tech",
       "platform": "X",
       "status": "unverified",
-      "location": "United States"
+      "location": "United States",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-nwischoff.jpg",
@@ -68828,7 +68888,8 @@
       "name": "pepsi",
       "niche": "Beverages",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-underarmour.jpg",
@@ -71464,26 +71525,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Oztf5eWyuEg/hqdefault.jpg",
           "title": "POV: you're my guest for Christmas Eve dinner (Prime Rib Oscar style)",
           "url": "https://www.youtube.com/watch?v=Oztf5eWyuEg",
-          "views": 7100
+          "views": 7600,
+          "thumb": "https://i.ytimg.com/vi/Oztf5eWyuEg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/hMocYkItRb0/hqdefault.jpg",
           "title": "Japanese curry always hits different",
           "url": "https://www.youtube.com/watch?v=hMocYkItRb0",
-          "views": 3700
+          "views": 3900,
+          "thumb": "https://i.ytimg.com/vi/hMocYkItRb0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/D8AqBI8GXow/hqdefault.jpg",
           "title": "Hot dogs from around the world",
           "url": "https://www.youtube.com/watch?v=D8AqBI8GXow",
-          "views": 2200
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/D8AqBI8GXow/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 186000269
+      "views": 186000269,
+      "updated": "2026-12-14"
     },
     {
       "also_on": [
@@ -87213,7 +87275,8 @@
       "name": "rae",
       "niche": "Gaming",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-sykkuno.jpg",
@@ -105834,7 +105897,8 @@
       "name": "Toronto Raptors",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-sixers.jpg",

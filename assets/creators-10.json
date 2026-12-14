@@ -1527,7 +1527,30 @@
       "location": "United States",
       "name": "SoftRevz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-softrevz.jpg",
+      "reels": [
+        {
+          "title": "Create Cinematic AI Videos with Kling 4.0 + ChatGPT",
+          "url": "https://www.youtube.com/watch?v=TxvY-0Drn28",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/TxvY-0Drn28/hq720.jpg"
+        },
+        {
+          "title": "Seedance 2.5 AI Video Generator – 30 Second Videos in One Take!",
+          "url": "https://www.youtube.com/watch?v=X6hafn0_1NY",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/X6hafn0_1NY/hq720.jpg"
+        },
+        {
+          "title": "Kling AI 4.0 Is INSANE! Create Hollywood-Level AI Videos",
+          "url": "https://www.youtube.com/watch?v=DgMFRI7IDrw",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/DgMFRI7IDrw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-14"
     },
     {
       "email": "hello@fortelabs.com",
@@ -4025,7 +4048,29 @@
       "link": "https://youtube.com/@chris.stocks",
       "name": "Chris Stocks",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-chris.stocks.jpg",
+      "reels": [
+        {
+          "title": "I Investigated The Sport Taking Over F1",
+          "url": "https://www.youtube.com/watch?v=M50AUsg5kxc",
+          "views": 806,
+          "thumb": "https://i.ytimg.com/vi/M50AUsg5kxc/hq720.jpg"
+        },
+        {
+          "title": "Learning how to drive in Morocco",
+          "url": "https://www.youtube.com/watch?v=HvcPKyZR0uk",
+          "views": 305,
+          "thumb": "https://i.ytimg.com/vi/HvcPKyZR0uk/hq720.jpg"
+        },
+        {
+          "title": "Meeting Max Verstappen | RBR F1 Livery Launch Event",
+          "url": "https://www.youtube.com/watch?v=PW6d-RpnT9Y",
+          "views": 659,
+          "thumb": "https://i.ytimg.com/vi/PW6d-RpnT9Y/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "followers": 538000,

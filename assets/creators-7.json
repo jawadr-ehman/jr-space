@@ -49033,7 +49033,29 @@
       "name": "Learn Your Land",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 115100
+      "views": 115100,
+      "reels": [
+        {
+          "title": "We Blamed Deer for Lyme Disease. A 30-Year Study Found Something Else",
+          "url": "https://www.youtube.com/watch?v=cQVajgCzje4",
+          "views": 188000,
+          "thumb": "https://i.ytimg.com/vi/cQVajgCzje4/hq720.jpg"
+        },
+        {
+          "title": "The Hidden Reason Oaks Are Struggling in Eastern Forests",
+          "url": "https://www.youtube.com/watch?v=aAzrqFCEwBQ",
+          "views": 307000,
+          "thumb": "https://i.ytimg.com/vi/aAzrqFCEwBQ/hq720.jpg"
+        },
+        {
+          "title": "They Released 4 Million Insects to Save This Tree. Was It a Mistake?",
+          "url": "https://www.youtube.com/watch?v=aVLGCPhT9JI",
+          "views": 84000,
+          "thumb": "https://i.ytimg.com/vi/aVLGCPhT9JI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-14"
     },
     {
       "bio": "Adventures in Mushroom Research, Cultivation, and Foraging",
@@ -71297,16 +71319,23 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/fa01a5fdd3ce352135b90f9d435defa4~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=cfe2e406&x-expires=1794344400&x-signature=AnE6GxPYYq%2Fv8Fs03hiEoSvXc4s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-edda.elisa.jpg",
       "bio": "More Code: Edda/ Teveo Code: Eddax10 \nZu meinem COACHING ⬇️\n-\nmail: edda@bettr-agency.de",
       "email": "edda@bettr-agency.de",
-      "followers": 600000,
+      "followers": 662310,
       "handle": "@edda.elisa",
-      "likes": 34600000,
+      "likes": 34994721,
       "link": "https://tiktok.com/@edda.elisa",
       "name": "Edda",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@edda.elisa"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "bio": "✨ sharing nourish inspo & healthy momlife\n\n💌: yanabuchmeier@gmail.com",

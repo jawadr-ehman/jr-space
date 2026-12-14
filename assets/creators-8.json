@@ -12274,7 +12274,14 @@
       "name": "Edda",
       "niche": "Dentist",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@edda.elisa"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "followers": 1000000,
@@ -51391,18 +51398,19 @@
       "updated": "2026-12-14"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1322d0290f39b334f799acf10219d2d1~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=599b4f2a&x-expires=1794344400&x-signature=rSxrgZGlwiRam55iWCuaDZe3AmE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-discoverwithkarmel.jpg",
       "bio": "USA Brand Collaborations & PR : karmel.ugc@gmail.com\n\nMy backup account is \nLets.be.honest888",
       "email": "karmel.ugc@gmail.com",
-      "followers": 599800,
+      "followers": 630627,
       "handle": "@discoverwithkarmel",
-      "likes": 13800000,
+      "likes": 14158555,
       "link": "https://www.tiktok.com/@discoverwithkarmel",
       "location": "United States",
       "name": "Karmel | life style + Beauty |",
       "niche": "GRWM",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/c1c5a551946ee2d686d4849151f99269~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=23475f56&x-expires=1794344400&x-signature=dc%2BhySDj8If8KGYqMS9Gl%2BDwkrc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -55646,32 +55654,34 @@
       "updated": "2026-12-14"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/5aced7f69875ca9d689b81423e208224~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8fe49392&x-expires=1794344400&x-signature=Fxei8mMzUJbuKqRw85luarcGLTw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-watchkittyshrink.jpg",
       "bio": "CEO of Appalachian accent PO Box 1346 Pikeville Ky 41502. Click for cookbook 👇",
       "email": "watchkittyshrink@gmail.com",
-      "followers": 600800,
+      "followers": 612564,
       "handle": "@watchkittyshrink",
-      "likes": 21400000,
+      "likes": 21723115,
       "link": "https://www.tiktok.com/@watchkittyshrink",
       "location": "United States",
       "name": "WatchKittyShrink",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-14"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1e093d13f81994e04aaebb38da747a88~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7657cf40&x-expires=1794344400&x-signature=9MbJ%2FrIXvUTrVuu7DBSEEE18niE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-christinrachelle.jpg",
       "bio": "My Beautiful Life + Helping Women Own Theirs \n12 years of Selling Houston 🤍🔑 🏠\nBroker®️ & CEO of Christin Rachelle Group\nBeware of Fake Profiles\n346-500-7914",
       "email": "christinrachelle@gmail.com",
-      "followers": 600600,
+      "followers": 630895,
       "handle": "@christinrachelle",
-      "likes": 7700000,
+      "likes": 8222696,
       "link": "https://www.tiktok.com/@christinrachelle",
       "location": "United States",
       "name": "Christin Rachelle",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1e520ca7db64bff51d6dd4470cbe73da~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aa581879&x-expires=1794344400&x-signature=Gi9kR3KX4Ihkuf92Qhdwa4zOF3U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -92911,7 +92921,7 @@
       "followers": 604000,
       "handle": "@yogashaktiglobal",
       "hashtags": [],
-      "last_post": "",
+      "last_post": "2026-12-13",
       "likes": "",
       "link": "https://www.youtube.com/@yogashaktiglobal",
       "location": "United Arab Emirates",
@@ -92919,10 +92929,29 @@
       "name": "YOGA SHAKTI",
       "niche": "yoga",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "GAS, BLOATING & INDIGESTION? Try These 5-Minute Yoga Practices! 🌿 | Day 4 of GUT RESET CHALLENGE",
+          "url": "https://www.youtube.com/watch?v=CPlOwLVu_Ps",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/CPlOwLVu_Ps/hq720.jpg"
+        },
+        {
+          "title": "Constipation & Stomach Problems? Get Natural Relief | Day 3 of GUT RESET CHALLENGE",
+          "url": "https://www.youtube.com/watch?v=jqdtQvqvZkg",
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/jqdtQvqvZkg/hq720.jpg"
+        },
+        {
+          "title": "Gas and Constipation Gone: Do This Simple Mudra Daily | Day 2 of your GUT RESET CHALLENGE",
+          "url": "https://www.youtube.com/watch?v=cc1DAV3uB5o",
+          "views": 3600,
+          "thumb": "https://i.ytimg.com/vi/cc1DAV3uB5o/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-19",
+      "updated": "2026-12-14",
       "views": 1811
     },
     {
@@ -94918,7 +94947,7 @@
       "views": ""
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/threads-food52.jpg",
       "bio": "",
       "email": "",
       "er": "",
@@ -94937,7 +94966,7 @@
       "reels": [],
       "sponsored": null,
       "status": "unverified",
-      "updated": "2026-11-20",
+      "updated": "2026-12-14",
       "views": ""
     },
     {
