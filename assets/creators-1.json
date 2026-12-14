@@ -30491,7 +30491,14 @@
       "link": "https://www.instagram.com/danalinnbailey/",
       "name": "Knucks",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@DanaLinnBailey"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "wecare@thegoodfitness.com",

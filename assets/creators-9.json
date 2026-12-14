@@ -18962,7 +18962,30 @@
       "name": "Chris",
       "niche": "Financial Services",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-chrisharrisoncars.jpg",
+      "reels": [
+        {
+          "title": "Chris Harris on Cars: Li Auto L9, the game changer",
+          "url": "https://www.youtube.com/watch?v=USI-Pi71sOE",
+          "views": 949000,
+          "thumb": "https://i.ytimg.com/vi/USI-Pi71sOE/hq720.jpg"
+        },
+        {
+          "title": "Chris Harris on Cars: Ravage A110 driven",
+          "url": "https://www.youtube.com/watch?v=ExOYzwdaF0Q",
+          "views": 536000,
+          "thumb": "https://i.ytimg.com/vi/ExOYzwdaF0Q/hq720.jpg"
+        },
+        {
+          "title": "Chris Harris on Cars: Ferrari 12C Manuale on road!",
+          "url": "https://www.youtube.com/watch?v=y72VrfbUytk",
+          "views": 218000,
+          "thumb": "https://i.ytimg.com/vi/y72VrfbUytk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-14"
     },
     {
       "email": "camkirkham@saulderson.com",
@@ -24803,7 +24826,9 @@
       "name": "Anthony",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-anthonypompliano.jpg",
+      "updated": "2026-12-14"
     },
     {
       "email": "michaelcowan@lighthouseagents.com",
@@ -34527,7 +34552,9 @@
       "location": "United States",
       "name": "Benjamin",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-benjjjaamiinn.jpg",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-coffeezilla.jpg",
@@ -38892,7 +38919,30 @@
       "name": "GEN",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Finance"
+      "niche": "Finance",
+      "avatar": "assets/avatars/youtube-gen.jpg",
+      "reels": [
+        {
+          "title": "Why Every Small Business Is Addicted to AI Slop",
+          "url": "https://www.youtube.com/watch?v=OMa0UMVV7aw",
+          "views": 412000,
+          "thumb": "https://i.ytimg.com/vi/OMa0UMVV7aw/hq720.jpg"
+        },
+        {
+          "title": "If the Economy is F*cked, Why are Adults Gambling on Toys?",
+          "url": "https://www.youtube.com/watch?v=WJa369_g3V4",
+          "views": 146000,
+          "thumb": "https://i.ytimg.com/vi/WJa369_g3V4/hq720_custom_2.jpg"
+        },
+        {
+          "title": "WTF Is Happening To The Job Market?",
+          "url": "https://www.youtube.com/watch?v=4NdR2NFYEvs",
+          "views": 338000,
+          "thumb": "https://i.ytimg.com/vi/4NdR2NFYEvs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-14"
     },
     {
       "email": "tomtalksmoney@2104social.com",
@@ -46346,7 +46396,30 @@
       "name": "Jawn",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Fashion"
+      "niche": "Fashion",
+      "avatar": "assets/avatars/youtube-okayyjojo.jpg",
+      "reels": [
+        {
+          "title": "The Secret Behind Making $26,482 In 14 Days With My Clothing Brand",
+          "url": "https://www.youtube.com/watch?v=yqXOpBmL8Yo",
+          "views": 413,
+          "thumb": "https://i.ytimg.com/vi/yqXOpBmL8Yo/hq720.jpg"
+        },
+        {
+          "title": "Coaching My Student How To Scale His Clothing Brand (Live Call + $12,826)",
+          "url": "https://www.youtube.com/watch?v=CcXfCJYetRc",
+          "views": 495,
+          "thumb": "https://i.ytimg.com/vi/CcXfCJYetRc/hq720.jpg"
+        },
+        {
+          "title": "The NEW Q4 \"Ecosystem\" Ads Funnel (Scaling A Clothing Brand With Meta Ads + Live Call)",
+          "url": "https://www.youtube.com/watch?v=H89S4uDvgX0",
+          "views": 1400,
+          "thumb": "https://i.ytimg.com/vi/H89S4uDvgX0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-14"
     },
     {
       "email": "info@colossus.com",
@@ -46969,7 +47042,29 @@
       "name": "Frugal Millionaire",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Finance"
+      "niche": "Finance",
+      "avatar": "assets/avatars/youtube-frugalmillionaires.jpg",
+      "reels": [
+        {
+          "title": "@FrugalMillionaires All-In on These 7 Stocks for 2026",
+          "url": "https://www.youtube.com/watch?v=nVoV1ftXIoE",
+          "views": 128,
+          "thumb": "https://i.ytimg.com/vi/nVoV1ftXIoE/hq720.jpg"
+        },
+        {
+          "title": "@FrugalMillionaires Road to $500K: Every Move, Mistake & Hard Decision…No Excuses Just Execution",
+          "url": "https://www.youtube.com/watch?v=MFQZnDxzRfs",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/MFQZnDxzRfs/hq720.jpg"
+        },
+        {
+          "title": "Hard Truths with @frugalmillionaires",
+          "url": "https://www.youtube.com/watch?v=OdiGqNqp68Q",
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/OdiGqNqp68Q/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "tim.schucker@gmail.com",
@@ -59154,7 +59249,30 @@
       "location": "United States",
       "name": "Cathie",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-arkinvest2015.jpg",
+      "reels": [
+        {
+          "title": "Tesla And SpaceX Called Off The Merger Talks | The Brainstorm 161",
+          "url": "https://www.youtube.com/watch?v=cekwygfQHCE",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/cekwygfQHCE/hq720.jpg"
+        },
+        {
+          "title": "The Bitcoin Bottom: What Cathie Wood Is Watching | In The Know",
+          "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
+          "views": 197000,
+          "thumb": "https://i.ytimg.com/vi/6qamBMfMLTA/hq720.jpg"
+        },
+        {
+          "title": "Still Think Driverless Trucks Are Years Away?",
+          "url": "https://www.youtube.com/watch?v=wI0fYAkj698",
+          "views": 7600,
+          "thumb": "https://i.ytimg.com/vi/wI0fYAkj698/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-14"
     },
     {
       "email": "info@firstround.com",
@@ -60657,7 +60775,29 @@
       "location": "United States",
       "name": "Patric",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-patcc.jpg",
+      "reels": [
+        {
+          "title": "I Played Mario Kart on Stage With a Jazz Band",
+          "url": "https://www.youtube.com/watch?v=kjOiTfM7Ldo",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/kjOiTfM7Ldo/hq720.jpg"
+        },
+        {
+          "title": "Investigating The Suspicious Rise of Christian Rap",
+          "url": "https://www.youtube.com/watch?v=Sr1hzGoMYRw",
+          "views": 375000,
+          "thumb": "https://i.ytimg.com/vi/Sr1hzGoMYRw/hq720.jpg"
+        },
+        {
+          "title": "SONG WARS IN THE STUDIO! Kwe vs. 7x",
+          "url": "https://www.youtube.com/watch?v=3GxsZ3X67Xk",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/3GxsZ3X67Xk/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-clarkkegley.jpg",
@@ -64828,7 +64968,30 @@
       "location": "United States",
       "name": "Lawrence",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thelawrencemackey.jpg",
+      "reels": [
+        {
+          "title": "Jeff Horn: The Man Who Shocked the World by Beating Manny Pacquiao",
+          "url": "https://www.youtube.com/watch?v=TlVHY7kpjvY",
+          "views": 501,
+          "thumb": "https://i.ytimg.com/vi/TlVHY7kpjvY/hq720.jpg"
+        },
+        {
+          "title": "Business Strategy 2027: Revenue Growth, Profitability, AI & Smarter Execution",
+          "url": "https://www.youtube.com/watch?v=36GRDiE8dyo",
+          "views": 357,
+          "thumb": "https://i.ytimg.com/vi/36GRDiE8dyo/hq720.jpg"
+        },
+        {
+          "title": "Australian Property: What’s Next for Prices, CGT & Negative Gearing?",
+          "url": "https://www.youtube.com/watch?v=iJNyAP9TxnA",
+          "views": 727,
+          "thumb": "https://i.ytimg.com/vi/iJNyAP9TxnA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-14"
     },
     {
       "email": "amc@axelmolist.com",
@@ -73946,7 +74109,29 @@
       "name": "Roberto",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Business"
+      "niche": "Business",
+      "avatar": "assets/avatars/youtube-robertoblake.jpg",
+      "reels": [
+        {
+          "title": "SOCIAL MEDIA IS OVER (Why Every Creator Needs a Personal Brand)",
+          "url": "https://www.youtube.com/watch?v=NcH-ZZ9h5io",
+          "views": 9200,
+          "thumb": "https://i.ytimg.com/vi/NcH-ZZ9h5io/hq720.jpg"
+        },
+        {
+          "title": "YouTube Employees Reveal 2027 Updates (Dynamic Thumbnails and Video A/B Testing)",
+          "url": "https://www.youtube.com/watch?v=Fz3_3zpOBXA",
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/Fz3_3zpOBXA/hq720.jpg"
+        },
+        {
+          "title": "🚨 YouTube Just Changed How it Counts Views...",
+          "url": "https://www.youtube.com/watch?v=701d9Xj1WMM",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/701d9Xj1WMM/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "info@decimaonline.com",
@@ -80374,7 +80559,30 @@
       "link": "https://youtube.com/@techybroco",
       "name": "TechyBro",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-techybroco.jpg",
+      "reels": [
+        {
+          "title": "2. AI Turns Images Into 3D Models You Can Actually 3D Print! ( Hi3D Review )",
+          "url": "https://www.youtube.com/watch?v=1OzRtQqm3eM",
+          "views": 6300,
+          "thumb": "https://i.ytimg.com/vi/1OzRtQqm3eM/hq720.jpg"
+        },
+        {
+          "title": "Suno V6 Is INSANE! Create Music with Simple Prompts & AI Editing 🔥",
+          "url": "https://www.youtube.com/watch?v=FvFed0DVQXs",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/FvFed0DVQXs/hq720.jpg"
+        },
+        {
+          "title": "Hyper 3D Rodan Gen 2.5: Split Any 3D Model Into Clean Parts With AI!",
+          "url": "https://www.youtube.com/watch?v=oAX58TbiMnc",
+          "views": 8400,
+          "thumb": "https://i.ytimg.com/vi/oAX58TbiMnc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-14"
     },
     {
       "email": "techtips170@gmail.com",
@@ -80789,7 +80997,30 @@
       "location": "United Kingdom",
       "name": "thediyguy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thediyguy1.jpg",
+      "reels": [
+        {
+          "title": "I Transformed This Kitchen With Just a Splashback!",
+          "url": "https://www.youtube.com/watch?v=KxKiDTXrcMY",
+          "views": 153000,
+          "thumb": "https://i.ytimg.com/vi/KxKiDTXrcMY/hq720.jpg"
+        },
+        {
+          "title": "I Visited the World's Only Parkside Shop ... Are the Tools Any Good?",
+          "url": "https://www.youtube.com/watch?v=cs__vzppyqI",
+          "views": 428000,
+          "thumb": "https://i.ytimg.com/vi/cs__vzppyqI/hq720.jpg"
+        },
+        {
+          "title": "Can You Lay a Block Driveway Yourself and Save Thousands?",
+          "url": "https://www.youtube.com/watch?v=fM_vJd6cubY",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/fM_vJd6cubY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-14"
     },
     {
       "email": "hi@mergedroid.com",

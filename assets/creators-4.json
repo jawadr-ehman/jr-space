@@ -25160,7 +25160,14 @@
       "link": "https://www.instagram.com/nathan_florence/",
       "name": "Nathan Florence",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@nathanflorence"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "followers": 0,

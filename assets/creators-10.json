@@ -1830,7 +1830,9 @@
       "location": "Germany",
       "name": "Tradeciety.com",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tradeciety.jpg",
+      "updated": "2026-12-14"
     },
     {
       "email": "legal@tjr-trades.com",
@@ -2157,7 +2159,9 @@
       "location": "Canada",
       "name": "SpectreSoundStudios",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-spectresoundstudios.jpg",
+      "updated": "2026-12-14"
     },
     {
       "followers": 4180,
@@ -2250,7 +2254,9 @@
       "location": "United States",
       "name": "ClayTrader",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-claytrader.jpg",
+      "updated": "2026-12-14"
     },
     {
       "email": "edgar.techsource@gmail.com",
@@ -19163,12 +19169,16 @@
       "updated": "2026-12-12"
     },
     {
-      "followers": 644700,
+      "followers": 675029,
       "handle": "@katiebecknell",
       "link": "https://tiktok.com/@katiebecknell",
       "name": "Katie",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "aybl | oner active (code BECKNELL) founder of @Kake Active ↓ get 1 month FREE 1:1 coaching ↓",
+      "avatar": "assets/avatars/tiktok-katiebecknell.jpg",
+      "likes": 33724623,
+      "updated": "2026-12-14"
     },
     {
       "followers": 557300,
