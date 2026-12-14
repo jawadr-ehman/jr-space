@@ -2751,7 +2751,30 @@
       "location": "United States",
       "name": "eric bowie",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-smartmoneybro.jpg",
+      "reels": [
+        {
+          "title": "The 2027 Money Reset: Where to Put Your Money",
+          "url": "https://www.youtube.com/watch?v=KphhNlaoYiM",
+          "views": 272000,
+          "thumb": "https://i.ytimg.com/vi/KphhNlaoYiM/hq720.jpg"
+        },
+        {
+          "title": "I'm 56. Here Are 5 Things I No Longer Care About",
+          "url": "https://www.youtube.com/watch?v=hQy9VlTafnI",
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/hQy9VlTafnI/hq720.jpg"
+        },
+        {
+          "title": "5 Money Rules You Should Stop Following",
+          "url": "https://www.youtube.com/watch?v=-QKo4kBNTX4",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/-QKo4kBNTX4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "info@calltoleap.com",
@@ -22163,7 +22186,30 @@
       "location": "United States",
       "name": "MIKE",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mike-vidan.jpg",
+      "reels": [
+        {
+          "title": "7 Smart Businesses To Start in 2027 (That AI Can’t Replace)",
+          "url": "https://www.youtube.com/watch?v=pETi4A7psYk",
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/pETi4A7psYk/hq720.jpg"
+        },
+        {
+          "title": "The 12 Easiest Businesses You Can Start for under $1000 (Ranked Easiest to Hardest)",
+          "url": "https://www.youtube.com/watch?v=c9a2GKWFJCE",
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/c9a2GKWFJCE/hq720.jpg"
+        },
+        {
+          "title": "5 Boring Things That Will Grow Your Service Business",
+          "url": "https://www.youtube.com/watch?v=JcCvmZIGDu8",
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/JcCvmZIGDu8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-15"
     },
     {
       "also_on": [
@@ -25903,7 +25949,9 @@
       "platform": "YouTube",
       "status": "unverified",
       "last_post": "2026-11-24",
-      "views": 548500
+      "views": 548500,
+      "avatar": "assets/avatars/youtube-danieltitchener.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "media@goldrepublic.com",
@@ -31193,7 +31241,9 @@
       "location": "India",
       "name": "Umar",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-umartazkeer.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "a@investorsboardroom.com",
@@ -31755,7 +31805,9 @@
       "location": "Germany",
       "name": "Torben",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-torbenplatzer.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "finemetals71@gmail.com",
@@ -32218,7 +32270,9 @@
       "location": "Ireland",
       "name": "Rob",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-rob.boliver.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "contato@dolarame.com.br",
@@ -33465,7 +33519,9 @@
       "location": "United States",
       "name": "James",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-investanswers.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "chris@techjobberpod.com",
@@ -39455,7 +39511,30 @@
       "name": "Martenson",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Finance"
+      "niche": "Finance",
+      "avatar": "assets/avatars/youtube-peakprosperity.jpg",
+      "reels": [
+        {
+          "title": "George Noble: The Biggest Bubble in History Is Bursting",
+          "url": "https://www.youtube.com/watch?v=NEm4oXmqd8w",
+          "views": 39000,
+          "thumb": "https://i.ytimg.com/vi/NEm4oXmqd8w/hq720_custom_3.jpg"
+        },
+        {
+          "title": "The Principal Financial Group And Australia Cyber Attacks",
+          "url": "https://www.youtube.com/watch?v=4237pusqJz0",
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/4237pusqJz0/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Silver's Getting Out While It Can",
+          "url": "https://www.youtube.com/watch?v=P5_mg6_f9kk",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/P5_mg6_f9kk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "admin@rethinkingthedollar.com",
@@ -55679,7 +55758,30 @@
       "location": "United States",
       "name": "Ninja",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-economicninja.jpg",
+      "reels": [
+        {
+          "title": "The $625B Principal Retirement Crisis Now Hits Black And Decker",
+          "url": "https://www.youtube.com/watch?v=yqM42b6MPPE",
+          "views": 9200,
+          "thumb": "https://i.ytimg.com/vi/yqM42b6MPPE/hq720.jpg"
+        },
+        {
+          "title": "Big Banks Like Chase And Bank Of America Are Now Umder Pressure",
+          "url": "https://www.youtube.com/watch?v=b6jtUaL6o9o",
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/b6jtUaL6o9o/hq720.jpg"
+        },
+        {
+          "title": "I found a way to buy real estate for pennies on the dollar",
+          "url": "https://www.youtube.com/watch?v=XOMVnWMi1R4",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/XOMVnWMi1R4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "ismalvinmgt@gmail.com",
@@ -58472,7 +58574,29 @@
       "location": "United States",
       "name": "Kira",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-kiratv1.jpg",
+      "reels": [
+        {
+          "title": "The Kidnapping of A Crypto Millionaire",
+          "url": "https://www.youtube.com/watch?v=fdiBGndo_ck",
+          "views": 57000,
+          "thumb": "https://i.ytimg.com/vi/fdiBGndo_ck/hq720.jpg"
+        },
+        {
+          "title": "A Deepfake Video Call Just Stole $25,000,000 From a Real Company",
+          "url": "https://www.youtube.com/watch?v=EyYGWUk1l-M",
+          "views": 56000,
+          "thumb": "https://i.ytimg.com/vi/EyYGWUk1l-M/hq720.jpg"
+        },
+        {
+          "title": "The Unexpected Good(And Crazy) Deeds of 4Chan",
+          "url": "https://www.youtube.com/watch?v=u_NQoKAHSlA",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/u_NQoKAHSlA/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-marcelloascani.jpg",
@@ -75587,9 +75711,31 @@
       "name": "AppleTrack",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26",
+      "updated": "2026-12-15",
       "views": 90000,
-      "niche": "Tech"
+      "niche": "Tech",
+      "avatar": "assets/avatars/youtube-appletrack.jpg",
+      "reels": [
+        {
+          "title": "Apple is changing. FAST.",
+          "url": "https://www.youtube.com/watch?v=HHegIH4YqUI",
+          "views": 436000,
+          "thumb": "https://i.ytimg.com/vi/HHegIH4YqUI/hq720.jpg"
+        },
+        {
+          "title": "Apple NEEDS to make smart glasses",
+          "url": "https://www.youtube.com/watch?v=ySWzmBn4z9I",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/ySWzmBn4z9I/hq720.jpg"
+        },
+        {
+          "title": "iPhone XX Early Leaks & Rumors! 20th Anniversary Edition!",
+          "url": "https://www.youtube.com/watch?v=FCPI8YD1Bkk",
+          "views": 646000,
+          "thumb": "https://i.ytimg.com/vi/FCPI8YD1Bkk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11"
     },
     {
       "email": "andrewclaretech@gmail.com",
@@ -78276,7 +78422,31 @@
       "handle": "@howtosimpletech",
       "link": "https://youtube.com/@howtosimpletech",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "How To Simple Tech",
+      "avatar": "assets/avatars/youtube-howtosimpletech.jpg",
+      "reels": [
+        {
+          "title": "LG UltraGear Monitor Stand Won't Come Off? Why It Sticks and the Straight-Pull Fix (27GP850)",
+          "url": "https://www.youtube.com/watch?v=Kvbat3MBLEw",
+          "views": 1,
+          "thumb": "https://i.ytimg.com/vi/Kvbat3MBLEw/hq720.jpg"
+        },
+        {
+          "title": "Wyze Video Doorbell v2 Chime Not Working: Causes and Fixes",
+          "url": "https://www.youtube.com/watch?v=X8zFQDDQefs",
+          "views": 2,
+          "thumb": "https://i.ytimg.com/vi/X8zFQDDQefs/hq720.jpg"
+        },
+        {
+          "title": "Silentnight Electric Blanket Cold? Why It Stops Heating and How to Prevent It (BK0043)",
+          "url": "https://www.youtube.com/watch?v=ij_dSLYCakQ",
+          "views": 3,
+          "thumb": "https://i.ytimg.com/vi/ij_dSLYCakQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "followers": 2200,

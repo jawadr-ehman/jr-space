@@ -7303,7 +7303,30 @@
       "link": "https://youtube.com/@jcrodriguezco",
       "name": "JC Rodriguez",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "jc@thefrugalrich.com",
+      "avatar": "assets/avatars/youtube-jcrodriguezco.jpg",
+      "reels": [
+        {
+          "title": "Asking QUIET Millionaires How They Got Rich! (Boston)",
+          "url": "https://www.youtube.com/watch?v=9ImtlT3qZ0U",
+          "views": 7700,
+          "thumb": "https://i.ytimg.com/vi/9ImtlT3qZ0U/hq720.jpg"
+        },
+        {
+          "title": "WNBA Players Reveal Their BIGGEST Investments",
+          "url": "https://www.youtube.com/watch?v=wg-iM_7xOz4",
+          "views": 758,
+          "thumb": "https://i.ytimg.com/vi/wg-iM_7xOz4/hq720.jpg"
+        },
+        {
+          "title": "Medical Students Tell Us How Much Debt They Have",
+          "url": "https://www.youtube.com/watch?v=N-ETcSQO4eQ",
+          "views": 793000,
+          "thumb": "https://i.ytimg.com/vi/N-ETcSQO4eQ/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "followers": 492000,

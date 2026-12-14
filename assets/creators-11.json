@@ -11187,7 +11187,14 @@
       "niche": "Web development",
       "platform": "X",
       "status": "unverified",
-      "location": "United States"
+      "location": "United States",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@theo"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-simonw.jpg",
@@ -14179,7 +14186,8 @@
       "name": "Kxng",
       "niche": "Tech",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-retrogamecorps.jpg",
@@ -18162,7 +18170,18 @@
       "name": "Theo - t3․gg",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@theo"
+        },
+        {
+          "platform": "LinkedIn",
+          "handle": "@t3gg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-universeofaiz.jpg",
@@ -18186,7 +18205,29 @@
       "name": "AI Revolution",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "OpenAI's AI Just Created Math That Humans Can't Understand... And It WORKS",
+          "url": "https://www.youtube.com/watch?v=lHpkLmgezHo",
+          "views": 110000,
+          "thumb": "https://i.ytimg.com/vi/lHpkLmgezHo/hq720.jpg"
+        },
+        {
+          "title": "GPT-6.3 Just Dropped And It Broke The Internet (Beat Claude 7-2)",
+          "url": "https://www.youtube.com/watch?v=G1P9hoH2CZI",
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/G1P9hoH2CZI/hq720.jpg"
+        },
+        {
+          "title": "Anthropic's New MODEL-7 Has No Known Limits Anymore (Superhuman By 2028)",
+          "url": "https://www.youtube.com/watch?v=BhbA6oBS8m4",
+          "views": 158000,
+          "thumb": "https://i.ytimg.com/vi/BhbA6oBS8m4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-tristen_obrien.jpg",
@@ -20390,13 +20431,13 @@
         {
           "title": "What I Got Right and Wrong About AI This Year",
           "url": "https://www.youtube.com/watch?v=aFtdz7ZrzCI",
-          "views": 6700,
-          "thumb": "https://i.ytimg.com/vi/aFtdz7ZrzCI/hqdefault_custom_3.jpg"
+          "views": 6900,
+          "thumb": "https://i.ytimg.com/vi/aFtdz7ZrzCI/hqdefault_custom_2.jpg"
         },
         {
           "title": "The Nationalization of AI",
           "url": "https://www.youtube.com/watch?v=-Tc0BbYePl8",
-          "views": 7500,
+          "views": 7600,
           "thumb": "https://i.ytimg.com/vi/-Tc0BbYePl8/hqdefault_custom_2.jpg"
         },
         {
@@ -20406,8 +20447,8 @@
           "thumb": "https://i.ytimg.com/vi/aDG1bHODSIg/hqdefault.jpg"
         }
       ],
-      "last_post": "2026-12-13",
-      "updated": "2026-12-14"
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-briancasel.jpg",
@@ -24702,7 +24743,8 @@
       "name": "Lazvell",
       "niche": "fps",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-ohnepixel.jpg",
@@ -34925,7 +34967,8 @@
       "name": "Cosmopolitan",
       "niche": "Fashion",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-people.jpg",
@@ -70350,7 +70393,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-15",
+      "avatar": "assets/avatars/youtube-ai_scope1.jpg",
+      "reels": [
+        {
+          "title": "I turned a simple image into an impressive AI video with RunningHub AI",
+          "url": "https://www.youtube.com/watch?v=DtsjCAeO7QY",
+          "views": 6200,
+          "thumb": "https://i.ytimg.com/vi/DtsjCAeO7QY/hq720.jpg"
+        },
+        {
+          "title": "How to Create Viral AI Fruit Stories (Full AI Tutorial)",
+          "url": "https://www.youtube.com/watch?v=7Rz2k5PMU_Y",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/7Rz2k5PMU_Y/hq720.jpg"
+        },
+        {
+          "title": "CapCut ChatGPT Plugin: How to Make AI Videos with Prompts",
+          "url": "https://www.youtube.com/watch?v=GJH_zh5IJnI",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/GJH_zh5IJnI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12"
     },
     {
       "email": "farzad@reprezent.wtf",
@@ -80433,7 +80498,8 @@
       "name": "Pittsburgh Steelers",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-chiefs.jpg",
@@ -82750,7 +82816,8 @@
       "name": "Nikole Hannah-Jones",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-jelani9.jpg",
@@ -85811,7 +85878,7 @@
       "bio": "ANTI-CLANKER AKTION",
       "followers": 579000,
       "handle": "@Jreg",
-      "last_post": "3w ago",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@Jreg",
       "location": "Canada",
       "name": "JREG",
@@ -85819,26 +85886,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/P5vxexIgH9o/hqdefault.jpg",
+          "title": "Dual-Classing Mental Illness",
+          "url": "https://www.youtube.com/watch?v=WaLBEYOtzhQ",
+          "views": 205000,
+          "thumb": "https://i.ytimg.com/vi/WaLBEYOtzhQ/hqdefault.jpg"
+        },
+        {
           "title": "Can The AI Apocalypse Just Happen Already",
           "url": "https://www.youtube.com/watch?v=P5vxexIgH9o",
-          "views": 200000
+          "views": 216000,
+          "thumb": "https://i.ytimg.com/vi/P5vxexIgH9o/hqdefault.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/KTiUb8MRNCQ/hqdefault.jpg",
           "title": "It's really very simple,",
           "url": "https://www.youtube.com/watch?v=KTiUb8MRNCQ",
-          "views": 123000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/077T3kgT5EY/hqdefault.jpg",
-          "title": "We Just Created The AI Torture Nexus. Here's The Code.",
-          "url": "https://www.youtube.com/watch?v=077T3kgT5EY",
-          "views": 385000
+          "views": 130000,
+          "thumb": "https://i.ytimg.com/vi/KTiUb8MRNCQ/hqdefault.jpg"
         }
       ],
       "status": "unverified",
-      "views": 151336693
+      "views": 151336693,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-videogamedunkey.jpg",
@@ -89493,7 +89561,7 @@
       "bio": "Chronicling the stories of pop and rock music since 2017",
       "followers": 575000,
       "handle": "@TrashTheory",
-      "last_post": "12d ago",
+      "last_post": "2026-11-24",
       "link": "https://www.youtube.com/@TrashTheory",
       "location": "United Kingdom",
       "name": "Trash Theory",
@@ -89501,26 +89569,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Dop60l8PEqI/hqdefault.jpg",
           "title": "Golden Brown & The Most Hated Band In UK Punk | New British Canon",
           "url": "https://www.youtube.com/watch?v=Dop60l8PEqI",
-          "views": 404000
+          "views": 492000,
+          "thumb": "https://i.ytimg.com/vi/Dop60l8PEqI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/r4jfwzw1drw/hqdefault.jpg",
           "title": "Born Slippy (Nuxx): The B-Side That Defined The 90s | New British Canon",
           "url": "https://www.youtube.com/watch?v=r4jfwzw1drw",
-          "views": 315000
+          "views": 332000,
+          "thumb": "https://i.ytimg.com/vi/r4jfwzw1drw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/k4QeCs7uygk/hqdefault.jpg",
           "title": "The 7 Songs To Blame For Butt Rock",
           "url": "https://www.youtube.com/watch?v=k4QeCs7uygk",
-          "views": 583000
+          "views": 599000,
+          "thumb": "https://i.ytimg.com/vi/k4QeCs7uygk/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 70213747
+      "views": 70213747,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-alivelshi.jpg",
@@ -100948,7 +101017,8 @@
       "name": "ilrossopiubelloditwitch",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-fubgun.jpg",
@@ -106059,7 +106129,8 @@
       "name": "Charlotte Hornets",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-cavs.jpg",
