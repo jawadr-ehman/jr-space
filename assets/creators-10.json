@@ -9372,7 +9372,29 @@
       "link": "https://youtube.com/@stuffyouactuallyneed826",
       "name": "Stuff You Actually Need",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-stuffyouactuallyneed826.jpg",
+      "reels": [
+        {
+          "title": "Are Robot Vacuum and Mops Worth It? Testing the new Dreame X50 Ultra Complete.",
+          "url": "https://www.youtube.com/watch?v=syBX6DtBFOA",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/syBX6DtBFOA/hq720.jpg"
+        },
+        {
+          "title": "Testing THE new Skullcandy Method. (The Price is 🤯)",
+          "url": "https://www.youtube.com/watch?v=_erYzlUb34U",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/_erYzlUb34U/hq720.jpg"
+        },
+        {
+          "title": "Testing the New Eufy E18 ROBOT Lawnmower. (Worth it??)",
+          "url": "https://www.youtube.com/watch?v=RaaywR-RKu0",
+          "views": 4800,
+          "thumb": "https://i.ytimg.com/vi/RaaywR-RKu0/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "followers": 229000,
@@ -18530,12 +18552,17 @@
       "updated": "2026-12-13"
     },
     {
-      "followers": 615500,
+      "followers": 603555,
       "handle": "@coachcartermichael",
       "link": "https://tiktok.com/@coachcartermichael",
       "name": "Carter Michael",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Only Account! IG:coachcartermichael Biz: coolaid992@gmail.com Cameo👇🏽",
+      "email": "coolaid992@gmail.com",
+      "avatar": "assets/avatars/tiktok-coachcartermichael.jpg",
+      "likes": 19867240,
+      "updated": "2026-12-14"
     },
     {
       "followers": 597300,

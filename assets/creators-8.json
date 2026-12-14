@@ -40041,13 +40041,15 @@
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=db66943f&x-expires=1794344400&x-signature=Z6YSJFesNyPYuB935VpA6EPlxgQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
-      "followers": 608200,
+      "followers": 4,
       "handle": "@katharinaxamalia",
       "link": "https://tiktok.com/@katharinaxamalia",
       "name": "katharinaxamalia",
       "niche": "Dentist",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "likes": 0,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/cd8b612552e8206123df2fb983da0aba~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5d46a2b8&x-expires=1794535200&x-signature=o0%2FUZht28qj2T%2F7LCAWcSyDFGAg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -55629,18 +55631,19 @@
       "updated": "2026-12-14"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/e92f79ad32633b56dc672eaaecf9bab3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=747ce086&x-expires=1794344400&x-signature=se7PaHn2YEQENBMMNJlnpaHcY1I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-_geidyo.jpg",
       "bio": "Cocina|Limpieza|Outfits\nGUERRERO 🌵 ATL 🏙️\n📧 ortunogeidy16@gmail.com",
       "email": "ortunogeidy16@gmail.com",
-      "followers": 614100,
+      "followers": 611959,
       "handle": "@_geidyo",
-      "likes": 18000000,
+      "likes": 18049650,
       "link": "https://www.tiktok.com/@_geidyo",
       "location": "United States",
       "name": "GEIDY 💖👸🎀",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/5aced7f69875ca9d689b81423e208224~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8fe49392&x-expires=1794344400&x-signature=Fxei8mMzUJbuKqRw85luarcGLTw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -91556,7 +91559,7 @@
       "views": 15550
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-brettlarkinyoga.jpg",
       "bio": "🙏 Subscribe to turn your chaos into calm with chakras, kundalini & hatha/vinyasa classes. Perfect for 'the Kundalini curious,' women, and those who believe yoga is about MORE than just the poses. Want to nerd out all things yoga with me? Listen to my Uplifted Yoga Podcast and explore the links below. ✨Uplifted Membership https://www.brettlarkin.com/uplifted/ 🌸Instagram https://www.instagram.com/larkinyogatv/ 🧘Online Yoga Teacher Training & Continuing Ed https://www.brettlarkin.com/online-yoga-teacher-training/",
       "email": "",
       "er": "",
@@ -91564,7 +91567,7 @@
       "followers": 613000,
       "handle": "@brettlarkinyoga",
       "hashtags": [],
-      "last_post": "",
+      "last_post": "2026-12-13",
       "likes": "",
       "link": "https://www.youtube.com/@brettlarkinyoga",
       "location": "US",
@@ -91572,10 +91575,29 @@
       "name": "BrettLarkinYoga",
       "niche": "yoga",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "Increase Flexibility to Touch Your Toes | 3 Easy Yoga Stretches for the Back of Your Legs",
+          "url": "https://www.youtube.com/watch?v=bsUvdGj5IBE",
+          "views": 2800,
+          "thumb": "https://i.ytimg.com/vi/bsUvdGj5IBE/hq720_custom_2.jpg"
+        },
+        {
+          "title": "5 Min Yoga for More Flexibility | Easy Yoga | Give Tight Hips & Lower Back Some Love 🫶",
+          "url": "https://www.youtube.com/watch?v=XQDxRVW8iXA",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/XQDxRVW8iXA/hq720.jpg"
+        },
+        {
+          "title": "5 Min Yoga for More Energy | Easy Warrior Flow to Wake Up Your Body",
+          "url": "https://www.youtube.com/watch?v=CH7vZtQX2ks",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/CH7vZtQX2ks/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-16",
+      "updated": "2026-12-14",
       "views": 7300
     },
     {
@@ -97302,7 +97324,7 @@
       "views": 2018
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-manflowyoga.jpg",
       "bio": "Hello and welcome to Man Flow Yoga! This is fitness-centric yoga workouts & programs, designed for men. If you're a guy in your 40s, 50s, or 60s, and you're struggling to find a yoga class that works for your flexibility levels, yoga experience, and current fitness levels, then this might be exactly what you're looking for. I created Man Flow Yoga to help make yoga more accessible to men. - Poses & modifications that work for typical male flexibility levels - Yoga programs to solve pain, stiffness and discomfort at the source - Workouts to build muscle, boost recovery, increase flexibility, and improve balance - Routines for posture, energy, sleep, stress relief, anxiety & depression, and more. Try out a workout for yourself, and see if it's a good fit for you! See you on the next video :-) Dean",
       "email": "help@manflowyoga.com",
       "er": "",
@@ -97310,7 +97332,7 @@
       "followers": 608000,
       "handle": "@manflowyoga",
       "hashtags": [],
-      "last_post": "",
+      "last_post": "2026-12-06",
       "likes": "",
       "link": "https://www.youtube.com/@manflowyoga",
       "location": "United States",
@@ -97318,11 +97340,36 @@
       "name": "Man Flow Yoga",
       "niche": "yoga",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "Yoga for Men: Ease Hip & Shoulder Pain (After 40)",
+          "url": "https://www.youtube.com/watch?v=zyzGbEZ21gc",
+          "views": 5600,
+          "thumb": "https://i.ytimg.com/vi/zyzGbEZ21gc/hq720.jpg"
+        },
+        {
+          "title": "LAST LONGER: Pelvic Floor Yoga",
+          "url": "https://www.youtube.com/watch?v=WYzWhF8cYPY",
+          "views": 7700,
+          "thumb": "https://i.ytimg.com/vi/WYzWhF8cYPY/hq720.jpg"
+        },
+        {
+          "title": "Fix Your Neck & Shoulder Pain (No Flexibility Required)",
+          "url": "https://www.youtube.com/watch?v=Jhxcv3kS3ck",
+          "views": 6900,
+          "thumb": "https://i.ytimg.com/vi/Jhxcv3kS3ck/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-22",
-      "views": 7500
+      "updated": "2026-12-14",
+      "views": 7500,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@manflowyoga"
+        }
+      ]
     },
     {
       "avatar": "",
@@ -102122,16 +102169,16 @@
       "views": null
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/tiktok-noturbasicmama.jpg",
       "bio": "chaos coordinator, mum of 5, food lover familyaccount - @Not Your Basic Family Reno account - @Notyourbasicreno Email - notyourbasicmama@outlook.com",
       "email": "notyourbasicmama@outlook.com",
       "er": "",
       "fail_reason": "",
-      "followers": 613500,
+      "followers": 613826,
       "handle": "@noturbasicmama",
       "hashtags": [],
       "last_post": "",
-      "likes": "",
+      "likes": 65022778,
       "link": "https://www.tiktok.com/@noturbasicmama",
       "location": "United Kingdom",
       "muslim_evidence": "",
@@ -102141,7 +102188,7 @@
       "reels": [],
       "sponsored": null,
       "status": "unverified",
-      "updated": "2026-11-25",
+      "updated": "2026-12-14",
       "views": null
     },
     {

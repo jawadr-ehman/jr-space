@@ -13659,7 +13659,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 564900
+      "views": 564900,
+      "reels": [
+        {
+          "title": "iPhone 20 Pro",
+          "url": "https://www.youtube.com/watch?v=jei3690P23M",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/jei3690P23M/hq720.jpg"
+        },
+        {
+          "title": "iPhone Air 2 | Less phone. More iPhone.",
+          "url": "https://www.youtube.com/watch?v=v_dZSsorPYQ",
+          "views": 472000,
+          "thumb": "https://i.ytimg.com/vi/v_dZSsorPYQ/hq720.jpg"
+        },
+        {
+          "title": "The only iPhone Duo review you need.",
+          "url": "https://www.youtube.com/watch?v=xEwMuwdXiJw",
+          "views": 454000,
+          "thumb": "https://i.ytimg.com/vi/xEwMuwdXiJw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-theprofessorgadget.jpg",
@@ -17473,7 +17495,8 @@
       "name": "Chris Williamson",
       "niche": "podcast",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-stevenbartlett.jpg",
@@ -24541,7 +24564,8 @@
       "name": "GOFNS",
       "niche": "fps",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-lazvell.jpg",
@@ -30182,7 +30206,8 @@
       "name": "Michael J. Huddleston",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-nouriel.jpg",
@@ -30375,7 +30400,8 @@
       "name": "The Points Guy",
       "niche": "travel",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-geoffkeighley.jpg",
@@ -32314,14 +32340,16 @@
     {
       "avatar": "assets/avatars/tiktok-aflavorfulbite.jpg",
       "bio": "food & recipes",
-      "followers": 615000,
+      "followers": 619542,
       "handle": "@aflavorfulbite",
-      "likes": 50300000,
+      "likes": 51491237,
       "link": "https://www.tiktok.com/@aflavorfulbite",
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 45800000
+      "views": 45800000,
+      "name": "aflavorfulbite",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-badbatchbaking.jpg",
@@ -36998,7 +37026,8 @@
       "name": "Robert Scoble",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-amasad.jpg",
@@ -50240,7 +50269,7 @@
       "bio": "Sweet and savory recipes tested by experts and backed by science!",
       "followers": 611000,
       "handle": "@SugarGeekShow",
-      "last_post": "2026-11-23",
+      "last_post": "2026-12-13",
       "link": "https://www.youtube.com/@SugarGeekShow",
       "location": "United States",
       "name": "Sugar Geek Show",
@@ -50248,26 +50277,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Ec4HSHDS39c/hqdefault.jpg",
+          "title": "2 Kitchen Tools I Can't Live Without (and My Molasses Mistake)",
+          "url": "https://www.youtube.com/watch?v=yFVHSTDOXsM",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/yFVHSTDOXsM/hq720.jpg"
+        },
+        {
+          "title": "Would you cut into this Bulbasaur cake?",
+          "url": "https://www.youtube.com/watch?v=YmMvxTDnFXY",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/YmMvxTDnFXY/hq720.jpg"
+        },
+        {
           "title": "I Turned This Painting Into a Cake",
           "url": "https://www.youtube.com/watch?v=Ec4HSHDS39c",
-          "views": 2600
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/RvQxQku2t6I/hqdefault.jpg",
-          "title": "I Made a Pirate Ship Cake With Cannons That Actually Fire",
-          "url": "https://www.youtube.com/watch?v=RvQxQku2t6I",
-          "views": 3100
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/r98F0ji9Ebo/hqdefault.jpg",
-          "title": "I made a GIANT raptor cake!",
-          "url": "https://www.youtube.com/watch?v=r98F0ji9Ebo",
-          "views": 1100
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/Ec4HSHDS39c/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 134733150
+      "views": 134733150,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-ladyckitchen.jpg",
@@ -52585,14 +52615,15 @@
       "avatar": "assets/avatars/tiktok-charinecheungg.jpg",
       "bio": "skin, beauty & wellness that make sense charine@evmglobal.co",
       "email": "charine@evmglobal.co",
-      "followers": 616800,
+      "followers": 617776,
       "handle": "@charinecheungg",
-      "likes": 26300000,
+      "likes": 26447323,
       "link": "https://www.tiktok.com/@charinecheungg",
       "name": "Charine Cheung",
       "niche": "skincare",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-alex_destreza.jpg",
@@ -54818,7 +54849,8 @@
       "name": "Vex King",
       "niche": "Mindset",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-tjpower.jpg",
@@ -54983,7 +55015,8 @@
       "name": "Jillian Turecki",
       "niche": "Relationships",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-drscottlyons.jpg",
@@ -75334,7 +75367,7 @@
       "email": "Shannon@TheDailyDIYer.com",
       "followers": 618000,
       "handle": "@TheDailyDIYer",
-      "last_post": "3d ago",
+      "last_post": "2026-12-13",
       "link": "https://www.youtube.com/@TheDailyDIYer",
       "location": "United States",
       "name": "The Daily DIYer",
@@ -75342,26 +75375,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/B_1D1z3MZuA/hqdefault.jpg",
-          "title": "🎄Grab $1 CHRISTMAS MUGS from Dollar Tree for these NEW GENIUS DIYs & HACKS to try in 2026!",
+          "title": "🎄GENIUS Holiday Gifts in Minutes & UNDER $5.00!✨ Dollar Tree DIYs & HACKS on a budget 2026",
+          "url": "https://www.youtube.com/watch?v=JSWYBB9-tpQ",
+          "views": 27000,
+          "thumb": "https://i.ytimg.com/vi/JSWYBB9-tpQ/hq720.jpg"
+        },
+        {
+          "title": "✨INSTANT Luxury✨Dollar Tree Christmas HACKS & Pottery Barn DIY Dupes that will SAVE you BIG TIME",
+          "url": "https://www.youtube.com/watch?v=yKsPWBSn_BQ",
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/yKsPWBSn_BQ/hq720.jpg"
+        },
+        {
+          "title": "🎄Grab $1 MUGS from Dollar Tree for these NEW GENIUS CHRISTMAS DIYs & HACKS to try in 2026!",
           "url": "https://www.youtube.com/watch?v=B_1D1z3MZuA",
-          "views": 57000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/STNl6jNNaes/hqdefault.jpg",
-          "title": "✨INSTANT Luxury✨Dollar Tree Christmas HACKS & Williams Sonoma DIY Dupes that will SAVE you BIG TIME",
-          "url": "https://www.youtube.com/watch?v=STNl6jNNaes",
-          "views": 78000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/yE4809rBnDo/hqdefault.jpg",
-          "title": "🎄Grab $1 CHRISTMAS LIGHTS from Dollar Tree for these NEW GENIUS DIYs & HACKS to try in 2026!",
-          "url": "https://www.youtube.com/watch?v=yE4809rBnDo",
-          "views": 133000
+          "views": 81000,
+          "thumb": "https://i.ytimg.com/vi/B_1D1z3MZuA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 81352544
+      "views": 81352544,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-timleffel.jpg",
@@ -75848,7 +75882,8 @@
       "name": "Anne Applebaum",
       "niche": "History",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-kasparov63.jpg",
@@ -83655,7 +83690,8 @@
       "name": "Chelsea FC Women",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "followers": 263485,
