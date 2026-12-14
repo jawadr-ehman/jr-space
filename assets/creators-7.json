@@ -48686,7 +48686,28 @@
       "name": "Natural Health Resources",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 16380
+      "views": 16380,
+      "reels": [
+        {
+          "title": "30 Prime Day Deals to Buy for MASSIVE Savings!!!",
+          "url": "https://www.youtube.com/watch?v=B4bf9pXGUhE",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/B4bf9pXGUhE/hq720.jpg"
+        },
+        {
+          "title": "You’re Missing This Powerful Skin Vitamin: Moringa Mask for Anti-Aging Skincare",
+          "url": "https://www.youtube.com/watch?v=a2EvYcLp2qg",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/a2EvYcLp2qg/hq720.jpg"
+        },
+        {
+          "title": "The Sneaky Signs of Inflammation You’re Ignoring",
+          "url": "https://www.youtube.com/watch?v=rReYJeJAbCs",
+          "views": 3400,
+          "thumb": "https://i.ytimg.com/vi/rReYJeJAbCs/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "bio": "Discover simple, educational videos about hidden health warning signs, nutrition, and natural remedies. We cover heart, liver, kidney, blood sugar, brain, di...",

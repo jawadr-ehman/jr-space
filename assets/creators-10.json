@@ -2088,7 +2088,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "AI Developer",
-      "updated": "2026-12-12"
+      "updated": "2026-12-14",
+      "avatar": "assets/avatars/youtube-flutterdev.jpg"
     },
     {
       "email": "wassim@elest.io",

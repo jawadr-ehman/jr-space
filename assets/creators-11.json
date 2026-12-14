@@ -1235,7 +1235,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 94200
+      "views": 94200,
+      "avatar": "assets/avatars/youtube-stevedoes.jpg",
+      "reels": [
+        {
+          "title": "My Favorite Amazon Home Tech Deals - Cyber Monday 2026",
+          "url": "https://www.youtube.com/watch?v=OSHu5DAX9YM",
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/OSHu5DAX9YM/hq720.jpg"
+        },
+        {
+          "title": "Best Earbuds of 2026 - My Top Picks!",
+          "url": "https://www.youtube.com/watch?v=htVYnq8rz_8",
+          "views": 147000,
+          "thumb": "https://i.ytimg.com/vi/htVYnq8rz_8/hq720.jpg"
+        },
+        {
+          "title": "Anker SOLIX S2000 vs S5000 vs E10: Which Backup Power Fits Your Home?",
+          "url": "https://www.youtube.com/watch?v=cboB99n5DXo",
+          "views": 116000,
+          "thumb": "https://i.ytimg.com/vi/cboB99n5DXo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-30",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-etaprime.jpg",
@@ -12464,7 +12487,8 @@
       "link": "https://www.threads.net/@techcrunch",
       "name": "TechCrunch",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-wired.jpg",
@@ -13694,7 +13718,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 141200
+      "views": 141200,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-christitustech.jpg",
@@ -19631,7 +19656,8 @@
       "name": "Spencer Owen",
       "niche": "Football",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-sajsadiqcricket.jpg",
@@ -32254,16 +32280,17 @@
       "avatar": "assets/avatars/tiktok-vickyy.and.jennyy.jpg",
       "bio": "Just two sisters who love food!",
       "email": "vickyandjenny2@gmail.com",
-      "followers": 618800,
+      "followers": 753250,
       "handle": "@vickyy.and.jennyy",
-      "likes": 21600000,
+      "likes": 25949435,
       "link": "https://www.tiktok.com/@vickyy.and.jennyy",
       "location": "California",
       "name": "vickyy and jennyy",
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 60803984
+      "views": 60803984,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-iramsfoodstory.jpg",
@@ -34073,7 +34100,13 @@
       "niche": "Art",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-14",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@bobross_thejoyofpainting"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/twitch-gmhikaru.jpg",
@@ -38007,7 +38040,8 @@
       "name": "Sky News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-itvnews.jpg",
@@ -43643,7 +43677,8 @@
       "name": "FINNEAS",
       "niche": "Music",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "also_on": [
@@ -47260,7 +47295,8 @@
       "name": "Mark Minervini",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-jessefelder.jpg",
@@ -49381,14 +49417,15 @@
       "avatar": "assets/avatars/tiktok-yogirl_rin.jpg",
       "bio": "Can't sit still. rin_rudd on IG",
       "email": "influencers@optimalmanagement.us",
-      "followers": 618900,
+      "followers": 618348,
       "handle": "@yogirl_rin",
-      "likes": 59300000,
+      "likes": 59306231,
       "link": "https://www.tiktok.com/@yogirl_rin",
       "name": "Rin :)",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-livecopse.jpg",
@@ -62336,7 +62373,8 @@
       "link": "https://www.twitch.tv/caps",
       "name": "Caps",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-niko.jpg",
@@ -69154,7 +69192,30 @@
       "name": "Crypto Jazzi",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-crypto_jazzi.jpg",
+      "reels": [
+        {
+          "title": "CapCut Seed Audio 1.5 Is INSANE! AI Voiceovers, Music & Sound Effects",
+          "url": "https://www.youtube.com/watch?v=so2XlUxJw-A",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/so2XlUxJw-A/hq720.jpg"
+        },
+        {
+          "title": "I Made a GTA-Style Game Trailer Using ChatGPT Video Editing + CapCut! (Full Tutorial)",
+          "url": "https://www.youtube.com/watch?v=nebonjIx__U",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/nebonjIx__U/hq720.jpg"
+        },
+        {
+          "title": "BC Ranking Game Platform Overview | Everything You Should Know",
+          "url": "https://www.youtube.com/watch?v=uPMJPxLrRZE",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/uPMJPxLrRZE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-14"
     },
     {
       "followers": 471000,
@@ -70041,7 +70102,30 @@
       "name": "Joshua Fluke",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-joshuafluke1.jpg",
+      "reels": [
+        {
+          "title": "GTA 6 IS MAKING LINKEDIN LOSE ITS MIND",
+          "url": "https://www.youtube.com/watch?v=l5I4Rux_rug",
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/l5I4Rux_rug/hq720_custom_3.jpg"
+        },
+        {
+          "title": "CEO AI PSYCHOSIS HAS REACHED CRITICAL MASS!",
+          "url": "https://www.youtube.com/watch?v=Om3gyUiUsMs",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/Om3gyUiUsMs/hq720.jpg"
+        },
+        {
+          "title": "THE AI WORKPLACE DYSTOPIA IS ALREADY HERE",
+          "url": "https://www.youtube.com/watch?v=MlF7CAgpZ0Q",
+          "views": 182000,
+          "thumb": "https://i.ytimg.com/vi/MlF7CAgpZ0Q/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-14"
     },
     {
       "followers": 595000,
@@ -81135,14 +81219,15 @@
     {
       "avatar": "assets/avatars/tiktok-igobylu.jpg",
       "bio": "LU KALA on Spotify\n✨🎄Presave Christmas Magic🎄✨",
-      "followers": 624000,
+      "followers": 623773,
       "handle": "@igobylu",
-      "likes": 7300000,
+      "likes": 7367682,
       "link": "https://www.tiktok.com/@igobylu",
       "name": "LU KALA",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-aqeeelstar.jpg",
@@ -82796,7 +82881,8 @@
       "name": "Zeling",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-ksuper2.jpg",
@@ -84905,7 +84991,7 @@
       "bio": "(^з^)-☆",
       "followers": 628000,
       "handle": "@SarahZ",
-      "last_post": "2d ago",
+      "last_post": "2026-12-02",
       "link": "https://www.youtube.com/@SarahZ",
       "location": "Canada",
       "name": "Sarah Z",
@@ -84913,26 +84999,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/TqJt9uBRgck/hqdefault.jpg",
-          "title": "Everyone's Cheating At Chess - DIRECTOR'S CUT",
+          "title": "Everyone's Cheating At Chess (Allegedly)",
           "url": "https://www.youtube.com/watch?v=TqJt9uBRgck",
-          "views": 287000
+          "views": 520000,
+          "thumb": "https://i.ytimg.com/vi/TqJt9uBRgck/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/PH3U77KeT00/hqdefault.jpg",
           "title": "Illegal Online Hunger Games",
           "url": "https://www.youtube.com/watch?v=PH3U77KeT00",
-          "views": 455000
+          "views": 538000,
+          "thumb": "https://i.ytimg.com/vi/PH3U77KeT00/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/W8Nhvr1X8Kc/hqdefault.jpg",
           "title": "The Rise and Fall of Misery Memoirs",
           "url": "https://www.youtube.com/watch?v=W8Nhvr1X8Kc",
-          "views": 882000
+          "views": 905000,
+          "thumb": "https://i.ytimg.com/vi/W8Nhvr1X8Kc/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 64283113
+      "views": 64283113,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-jennynicholson.jpg",
@@ -89221,7 +89308,8 @@
       "name": "Ali Velshi",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-sruhle.jpg",
@@ -100738,7 +100826,10 @@
       "name": "Bajheera",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Multi Rank 1 Warrior & Natural Pro Bodybuilder 💪🏼😎👍🏼 Building our community around love for the #GAMESandGAINS & bringing positive energy while working toward our goals together!😁 Business Inquiries: Bajheera@sidequestmedia.com",
+      "email": "Bajheera@sidequestmedia.com",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-fahhkies.jpg",
