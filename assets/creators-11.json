@@ -9482,7 +9482,14 @@
       "name": "Josh Wright",
       "niche": "Webcomics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@joshhamwright"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "followers": 122464,
@@ -9492,7 +9499,9 @@
       "name": "Branka Istenič",
       "niche": "Webcomics",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "cuddlybatsworld@gmail.com",
+      "updated": "2026-12-14"
     },
     {
       "email": "reniestrychalski@gmail.com",
@@ -9893,7 +9902,9 @@
       "name": "Fran Krause",
       "niche": "Webcomics",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "info@deepdarkfears.com",
+      "updated": "2026-12-14"
     },
     {
       "email": "kieran@kytri.net",
@@ -10284,7 +10295,9 @@
       "name": "Pluvias",
       "niche": "Webcomics",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "pluvias@live.com",
+      "updated": "2026-12-14"
     },
     {
       "email": "ndtony1@gmail.com",
