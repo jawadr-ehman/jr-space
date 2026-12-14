@@ -8636,7 +8636,9 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 61500
+      "views": 61500,
+      "location": "United States",
+      "updated": "2026-12-14"
     },
     {
       "email": "DMOnTwitterOnly@gmail.com",
@@ -29168,7 +29170,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-12-14",
+      "email": "austin@overclockmedia.com"
     },
     {
       "also_on": [
@@ -36583,7 +36586,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-14",
+      "location": "Canada"
     },
     {
       "avatar": "assets/avatars/youtube-asapscience.jpg",
@@ -85442,8 +85446,10 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04",
-      "views": 14434815158
+      "updated": "2026-12-14",
+      "views": 14434815158,
+      "email": "matt@humanmg.com",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/youtube-someordinarygamers.jpg",
