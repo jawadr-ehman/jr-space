@@ -45122,6 +45122,10 @@
         {
           "handle": "@fascinatedbyfungi",
           "platform": "TikTok"
+        },
+        {
+          "platform": "YouTube",
+          "handle": "@FascinatedByFungi"
         }
       ],
       "email": "fascinatedbyfungi@gmail.com",
@@ -45132,7 +45136,7 @@
       "name": "Gordon Walker",
       "platform": "Instagram",
       "status": "verified_pass",
-      "updated": "2026-11-29"
+      "updated": "2026-12-14"
     },
     {
       "email": "visualarts@namyco.org",
@@ -45202,7 +45206,14 @@
       "location": "United States",
       "name": "Alia's Herbals",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@aliasherbals"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "bohemebotanika@gmail.com",
@@ -49847,6 +49858,10 @@
         {
           "handle": "@fascinatedbyfungi",
           "platform": "TikTok"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "@fascinatedbyfungi"
         }
       ],
       "avatar": "https://yt3.googleusercontent.com/sZkFckHXDYNPvvOobR_gnjh9nl-1-3w2Eq5ASV3FGGEf3uQQIknolvJ9PaAOF8ZiEOSOBesilFY=s900-c-k-c0x00ffffff-no-rj",
@@ -49859,7 +49874,7 @@
       "name": "Fascinated By Fungi",
       "platform": "YouTube",
       "status": "verified_pass",
-      "updated": "2026-11-29"
+      "updated": "2026-12-14"
     },
     {
       "bio": "Living Traditions Homestead is all about living a simple and sustainable way of life. We believe the world has gotten too “busy” and that people are missing ... [truncated in fetch]",
@@ -52322,7 +52337,13 @@
       "name": "Alia's Herbals",
       "platform": "TikTok",
       "status": "verified_pass",
-      "updated": "2026-12-10"
+      "updated": "2026-12-14",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@aliasherbals"
+        }
+      ]
     },
     {
       "bio": "Purveyor of the highest quality organically grown herbs & botanical goods 🌿",

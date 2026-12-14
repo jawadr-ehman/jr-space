@@ -12379,7 +12379,14 @@
       "link": "https://www.instagram.com/cono",
       "name": "CONO",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@cono"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "followers": 0,

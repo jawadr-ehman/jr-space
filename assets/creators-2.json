@@ -14487,7 +14487,14 @@
       "location": "United States",
       "name": "Katie",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@kayteejonesfit"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "hello@stephitnesscoach.com",

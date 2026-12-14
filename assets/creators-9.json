@@ -1392,7 +1392,30 @@
       "location": "United States",
       "name": "Social Proof",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-realsocialproof.jpg",
+      "reels": [
+        {
+          "title": "How to Make More Money in Your Business in 2027 | Finance Fridays",
+          "url": "https://www.youtube.com/watch?v=StXlCFavT0Y",
+          "views": 6900,
+          "thumb": "https://i.ytimg.com/vi/StXlCFavT0Y/hqdefault.jpg"
+        },
+        {
+          "title": "The Biggest AI Opportunity Most Entrepreneurs Are Missing",
+          "url": "https://www.youtube.com/watch?v=XZDKbV2pPvU",
+          "views": 8400,
+          "thumb": "https://i.ytimg.com/vi/XZDKbV2pPvU/hqdefault_custom_2.jpg"
+        },
+        {
+          "title": "The Biggest Mistake People Make With Their Savings | Finance Fridays",
+          "url": "https://www.youtube.com/watch?v=hxSOD_Y-0bw",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/hxSOD_Y-0bw/hqdefault.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-14"
     },
     {
       "email": "stefan@studioweb.com",
@@ -21571,7 +21594,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-29"
+      "updated": "2026-12-14",
+      "avatar": "assets/avatars/youtube-theecomking.jpg",
+      "reels": [
+        {
+          "title": "I Told Claude to Find $1K/Day Digital Products It Found One Doing $65,905/Mo",
+          "url": "https://www.youtube.com/watch?v=9mktzy8Bd-0",
+          "views": 8400,
+          "thumb": "https://i.ytimg.com/vi/9mktzy8Bd-0/hq720_custom_2.jpg"
+        },
+        {
+          "title": "I’m Leaking My Private Dropshipping Supplier for 2027 (It's Free!)",
+          "url": "https://www.youtube.com/watch?v=V6he_SCSAX0",
+          "views": 7200,
+          "thumb": "https://i.ytimg.com/vi/V6he_SCSAX0/hq720_custom_3.jpg"
+        },
+        {
+          "title": "How To Make AI UGC Ads For Any Product With Claude (Looks 100% Real Happy Wan)",
+          "url": "https://www.youtube.com/watch?v=_8jLjlK_-4Q",
+          "views": 7200,
+          "thumb": "https://i.ytimg.com/vi/_8jLjlK_-4Q/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13"
     },
     {
       "email": "team@joshuamayo.com",
@@ -28889,7 +28934,30 @@
       "name": "Mark",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-markjkohler.jpg",
+      "reels": [
+        {
+          "title": "Maximize Social Security and Cut Your Retirement Taxes",
+          "url": "https://www.youtube.com/watch?v=tv6_B1rmfR0",
+          "views": 3400,
+          "thumb": "https://i.ytimg.com/vi/tv6_B1rmfR0/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Own an LLC? This One Meeting Can Help Protect Your Assets and Save Taxes",
+          "url": "https://www.youtube.com/watch?v=pytFVWgYfRo",
+          "views": 2600,
+          "thumb": "https://i.ytimg.com/vi/pytFVWgYfRo/hq720.jpg"
+        },
+        {
+          "title": "The Rich Control Their Own Retirement. Here's How You Can Too",
+          "url": "https://www.youtube.com/watch?v=HNxJNTJCaXQ",
+          "views": 3600,
+          "thumb": "https://i.ytimg.com/vi/HNxJNTJCaXQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-14"
     },
     {
       "email": "info@therealmaxwell.com",
@@ -28943,7 +29011,30 @@
       "name": "Tommy",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tommybryson.jpg",
+      "reels": [
+        {
+          "title": "Why I'm Not Kicking My Kids Out at 18",
+          "url": "https://www.youtube.com/watch?v=gOOMnW0zBjQ",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/gOOMnW0zBjQ/hq720.jpg"
+        },
+        {
+          "title": "When Should You Move Out of Your Parents' House?",
+          "url": "https://www.youtube.com/watch?v=5nX5Z_tBG-o",
+          "views": 1100,
+          "thumb": "https://i.ytimg.com/vi/5nX5Z_tBG-o/hq720.jpg"
+        },
+        {
+          "title": "Why I Left Dominican Republic ( The Truth )",
+          "url": "https://www.youtube.com/watch?v=M63xIXXfduw",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/M63xIXXfduw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-23",
+      "updated": "2026-12-14"
     },
     {
       "email": "info@jamespropertyuniversity.io",
@@ -34959,7 +35050,15 @@
       "location": "United States",
       "name": "CONO",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-cono.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@cono"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "social@wpt.com",
@@ -37182,7 +37281,30 @@
       "name": "Atef",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "AI"
+      "niche": "AI",
+      "avatar": "assets/avatars/youtube-atefataya.jpg",
+      "reels": [
+        {
+          "title": "I Recorded a Real Call, Then Asked AI What We Decided",
+          "url": "https://www.youtube.com/watch?v=jGnDZNWiS7w",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/jGnDZNWiS7w/hq720.jpg"
+        },
+        {
+          "title": "I Tested an AI That Edits My Files. Here's What Actually Saved.",
+          "url": "https://www.youtube.com/watch?v=2xIgT1yXsTg",
+          "views": 369000,
+          "thumb": "https://i.ytimg.com/vi/2xIgT1yXsTg/hq720.jpg"
+        },
+        {
+          "title": "4 AI Agents Picked My Next Video. One Human Said No. (Teamily AI)",
+          "url": "https://www.youtube.com/watch?v=cJrmVssckVo",
+          "views": 265000,
+          "thumb": "https://i.ytimg.com/vi/cJrmVssckVo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-14"
     },
     {
       "email": "dave@centralbelfastapartments.com",
@@ -44197,7 +44319,30 @@
       "name": "Enrique",
       "platform": "YouTube",
       "status": "unverified",
-      "niche": "Sports"
+      "niche": "Sports",
+      "avatar": "assets/avatars/youtube-chicoblanco.jpg",
+      "reels": [
+        {
+          "title": "I Tried Finding NFL Jerseys at the WORST Thrift Stores",
+          "url": "https://www.youtube.com/watch?v=oPIRc87CFu4",
+          "views": 72000,
+          "thumb": "https://i.ytimg.com/vi/oPIRc87CFu4/hq720.jpg"
+        },
+        {
+          "title": "I Tested the WORST Reviews at Busch Stadium",
+          "url": "https://www.youtube.com/watch?v=9__Y8tTskm0",
+          "views": 7800,
+          "thumb": "https://i.ytimg.com/vi/9__Y8tTskm0/hq720.jpg"
+        },
+        {
+          "title": "I Tested the WORST Reviews of an OLD MLB Stadium",
+          "url": "https://www.youtube.com/watch?v=JPkXyqrtLm0",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/JPkXyqrtLm0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-16",
+      "updated": "2026-12-14"
     },
     {
       "email": "tdkcollects@gmail.com",
@@ -59228,8 +59373,30 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "Tech",
-      "last_post": "2026-12-01",
-      "views": 1123689
+      "last_post": "2026-12-11",
+      "views": 1123689,
+      "avatar": "assets/avatars/youtube-jakkuh_t.jpg",
+      "reels": [
+        {
+          "title": "I Bought the Cheapest John Deere Tractor From Auction",
+          "url": "https://www.youtube.com/watch?v=msbkKrVqhaw",
+          "views": 832000,
+          "thumb": "https://i.ytimg.com/vi/msbkKrVqhaw/hq720.jpg"
+        },
+        {
+          "title": "A Proper F-You to Sam Altman",
+          "url": "https://www.youtube.com/watch?v=347W0EMSBJs",
+          "views": 967000,
+          "thumb": "https://i.ytimg.com/vi/347W0EMSBJs/hq720.jpg"
+        },
+        {
+          "title": "I wish I did this sooner…",
+          "url": "https://www.youtube.com/watch?v=PadG-g_b39E",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/PadG-g_b39E/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "merlyns@packt.com",
@@ -81232,7 +81399,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-14",
+      "avatar": "assets/avatars/youtube-harkirat1.jpg",
+      "reels": [
+        {
+          "title": "I Let 3 AI Models Trade $1,000 Each. Here's What Happened",
+          "url": "https://www.youtube.com/watch?v=T5bkXntVTsE",
+          "views": 48000,
+          "thumb": "https://i.ytimg.com/vi/T5bkXntVTsE/hq720.jpg"
+        },
+        {
+          "title": "Watch me build an AI startup from scratch (and try to sell it)",
+          "url": "https://www.youtube.com/watch?v=-nw0zXxzdNM",
+          "views": 85000,
+          "thumb": "https://i.ytimg.com/vi/-nw0zXxzdNM/hq720.jpg"
+        },
+        {
+          "title": "I Trained an Open Source Model in 30 Minutes",
+          "url": "https://www.youtube.com/watch?v=b3rI9rCKaU0",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/b3rI9rCKaU0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10"
     },
     {
       "email": "hi@morningdownload.com",

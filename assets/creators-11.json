@@ -6246,7 +6246,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26"
+      "updated": "2026-12-14",
+      "avatar": "assets/avatars/youtube-pcbuilderchannel.jpg",
+      "reels": [
+        {
+          "title": "Holiday 2026 Gaming Deals 🛑 Gaming Monitors, GPUs, Gaming PC, Gaming Laptops & More",
+          "url": "https://www.youtube.com/watch?v=4s6QRoPkcM0",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/4s6QRoPkcM0/hq720.jpg"
+        },
+        {
+          "title": "Best Prebuilt Gaming PC 2026 Deals! 🚨1440p, 4k, & Budget 🚨 Best Gaming PC 2026",
+          "url": "https://www.youtube.com/watch?v=mLAD4NSNta8",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/mLAD4NSNta8/hq720.jpg"
+        },
+        {
+          "title": "Best Gaming PC Builds December 🛑 $1000 / $1500 / $2200 PC Build",
+          "url": "https://www.youtube.com/watch?v=D7ijiohoRnI",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/D7ijiohoRnI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12"
     },
     {
       "avatar": "assets/avatars/youtube-jayztwocents.jpg",
@@ -13102,7 +13124,8 @@
       "name": "Justin Welsh",
       "niche": "solopreneurship",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-dickiebush.jpg",
@@ -20355,13 +20378,36 @@
     {
       "email": "nlw@breakdown.network",
       "followers": 589000,
-      "handle": "@AIDailyBrie",
+      "handle": "@AIDailyBrief",
       "link": "https://www.youtube.com/@AIDailyBrief",
       "location": "United States",
       "name": "The AI Daily Brief: Artificial Intelligence News",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-aidailybrief.jpg",
+      "reels": [
+        {
+          "title": "What I Got Right and Wrong About AI This Year",
+          "url": "https://www.youtube.com/watch?v=aFtdz7ZrzCI",
+          "views": 6700,
+          "thumb": "https://i.ytimg.com/vi/aFtdz7ZrzCI/hqdefault_custom_3.jpg"
+        },
+        {
+          "title": "The Nationalization of AI",
+          "url": "https://www.youtube.com/watch?v=-Tc0BbYePl8",
+          "views": 7500,
+          "thumb": "https://i.ytimg.com/vi/-Tc0BbYePl8/hqdefault_custom_2.jpg"
+        },
+        {
+          "title": "Anthropic Just Solved All Math",
+          "url": "https://www.youtube.com/watch?v=aDG1bHODSIg",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/aDG1bHODSIg/hqdefault.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-briancasel.jpg",
@@ -20445,7 +20491,28 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-12-14",
+      "reels": [
+        {
+          "title": "ChatGPT Astra 6.3 is dangerous! | No more coding JOBS",
+          "url": "https://www.youtube.com/watch?v=opg9C7vrfnE",
+          "views": 7800,
+          "thumb": "https://i.ytimg.com/vi/opg9C7vrfnE/hq720.jpg"
+        },
+        {
+          "title": "21 Life-changing ways to use claude in 2027",
+          "url": "https://www.youtube.com/watch?v=QXR9avor6eI",
+          "views": 8900,
+          "thumb": "https://i.ytimg.com/vi/QXR9avor6eI/hq720.jpg"
+        },
+        {
+          "title": "Is Your Bank Account Safe From AI? What OpenAI & Anthropic Found",
+          "url": "https://www.youtube.com/watch?v=532X9UiG_94",
+          "views": 5000,
+          "thumb": "https://i.ytimg.com/vi/532X9UiG_94/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13"
     },
     {
       "avatar": "assets/avatars/youtube-ericmorrisondev.jpg",
@@ -24845,7 +24912,8 @@
       "name": "Goodreads",
       "niche": "Books",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-coldplay.jpg",
@@ -26143,7 +26211,7 @@
       "bio": "Hey hey! My name is Marcus House and I like space stuff. I hope to help you like space stuff too assuming you don't already. Eight years before I was born, Apollo 17 returned from the moon (1972). I sadly missed the most exciting adventure humans have ever experienced. We've seen no further manned missions outside Low Earth Orbit in my years until just recently with Artemis missions, but this is about to change much more with SpaceX and Blue Origin pushing us back into the new space race with NASA. There is just so much to be hugely excited about as we witness the future playing out in real time! Join us and be inspired by everything in space \"Made on Earth by Humans\"!",
       "followers": 591000,
       "handle": "@MarcusHouse",
-      "last_post": "2026-11-29",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@MarcusHouse",
       "location": "Australia",
       "name": "Marcus House",
@@ -26151,26 +26219,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/YAq8v5DldlQ/hqdefault.jpg",
+          "title": "Starship Flight 16 Delay Just Took a Surprising Turn!",
+          "url": "https://www.youtube.com/watch?v=iILU1i9YNYc",
+          "views": 600000,
+          "thumb": "https://i.ytimg.com/vi/iILU1i9YNYc/hq720.jpg"
+        },
+        {
+          "title": "SpaceX’s Next Starship Flight Could Set a Record!",
+          "url": "https://www.youtube.com/watch?v=2MzOpwO21oo",
+          "views": 587000,
+          "thumb": "https://i.ytimg.com/vi/2MzOpwO21oo/hq720.jpg"
+        },
+        {
           "title": "SpaceX’s Starship Is Hiding Some Clever Upgrades!",
           "url": "https://www.youtube.com/watch?v=YAq8v5DldlQ",
-          "views": 309000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/g8VCHeZLb1E/hqdefault.jpg",
-          "title": "New Details Emerge After Starship’s Historic Catch",
-          "url": "https://www.youtube.com/watch?v=g8VCHeZLb1E",
-          "views": 673000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/WYFmPq6X9mg/hqdefault.jpg",
-          "title": "SpaceX Just Caught Starship on Its FIRST Attempt!",
-          "url": "https://www.youtube.com/watch?v=WYFmPq6X9mg",
-          "views": 843000
+          "views": 428000,
+          "thumb": "https://i.ytimg.com/vi/YAq8v5DldlQ/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 169249098
+      "views": 169249098,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-whataboutit.jpg",
@@ -38051,7 +38120,8 @@
       "name": "Daily Mail",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-thesun.jpg",
@@ -58301,7 +58371,8 @@
       "name": "Nigella",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-albert_cancook.jpg",
@@ -70245,7 +70316,29 @@
       "name": "Hassan Habib",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-hassanhabib.jpg",
+      "reels": [
+        {
+          "title": "The First Rule of AI Solutions Architecture",
+          "url": "https://www.youtube.com/watch?v=YM_0z6Rjk_8",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/YM_0z6Rjk_8/hq720.jpg"
+        },
+        {
+          "title": "Beyond AI Agents: Is This the Future of Operating Systems?",
+          "url": "https://www.youtube.com/watch?v=nuVcR4IgsQo",
+          "views": 2300,
+          "thumb": "https://i.ytimg.com/vi/nuVcR4IgsQo/hq720.jpg"
+        },
+        {
+          "title": "Cordango: Define Your App Once, Generate the Code You Own",
+          "url": "https://www.youtube.com/watch?v=fJ7UoehAufk",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/fJ7UoehAufk/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "email": "contact@aiscope.media",
@@ -75828,7 +75921,7 @@
       "bio": "My mission is to help you learn jazz guitar and discover how to make music (that's the fun part!) \nI'll show you how it works and how you make it work for you!",
       "followers": 588000,
       "handle": "@JensLarsen",
-      "last_post": "Premieres 12/3/26, 10:00 AM",
+      "last_post": "2026-12-11",
       "link": "https://www.youtube.com/@JensLarsen",
       "location": "Netherlands",
       "name": "Jens Larsen",
@@ -75836,25 +75929,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/_9mWurzbZTM/hqdefault.jpg",
-          "title": "The ONLY 3 Jazz Scales You Need To Practice (& How They Apply To Chords)",
-          "url": "https://www.youtube.com/watch?v=_9mWurzbZTM"
+          "title": "Stop Learning Jazz Licks. Do What Grant Green Does",
+          "url": "https://www.youtube.com/watch?v=jlez5fEdJTQ",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/jlez5fEdJTQ/hq720_custom_2.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/RmSwoLpSfmg/hqdefault.jpg",
+          "title": "The ONLY 3 scales you need to learn 90% of jazz",
+          "url": "https://www.youtube.com/watch?v=_9mWurzbZTM",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/_9mWurzbZTM/hq720_custom_1.jpg"
+        },
+        {
           "title": "Why Almost Everyone Is Wasting Their Practice Time (Jazz Guitar)",
           "url": "https://www.youtube.com/watch?v=RmSwoLpSfmg",
-          "views": 37000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/Fl-7LMbNC7U/hqdefault.jpg",
-          "title": "Once You Play Jazz Chords Like THIS, Everything Sounds Better",
-          "url": "https://www.youtube.com/watch?v=Fl-7LMbNC7U",
-          "views": 48000
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/RmSwoLpSfmg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 89805203
+      "views": 89805203,
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-aimeenolte.jpg",
@@ -78084,7 +78179,14 @@
       "name": "Kayteejones_",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@kayteejones_"
+        }
+      ],
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-baumaniere.jpg",
@@ -79176,7 +79278,8 @@
       "name": "Michael Pollan",
       "niche": "Food, Science, Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-atul_gawande.jpg",
@@ -83222,7 +83325,9 @@
       "name": "Timmac",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Thanks for watching, appreciate you being here.",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-ussrkhal.jpg",
@@ -86038,7 +86143,8 @@
       "name": "Timothy Snyder",
       "niche": "History",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/x-maggienyt.jpg",
@@ -94502,14 +94608,15 @@
     },
     {
       "avatar": "assets/avatars/tiktok-emmachamberlain.jpg",
-      "followers": 588700,
+      "followers": 588803,
       "handle": "@emmachamberlain",
-      "likes": 1500000,
+      "likes": 1502941,
       "link": "https://www.tiktok.com/@emmachamberlain",
       "name": "emma chamberlain",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/tiktok-blogilates.jpg",
@@ -105477,7 +105584,8 @@
       "name": "yvonnie",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-zarbex_tv.jpg",
@@ -105972,7 +106080,8 @@
       "name": "Indiana Pacers",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-nuggets.jpg",
@@ -105993,7 +106102,8 @@
       "name": "World Surf League",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/threads-nwsl.jpg",
@@ -113700,7 +113810,8 @@
       "name": "Maximum",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/twitch-ltzonda.jpg",

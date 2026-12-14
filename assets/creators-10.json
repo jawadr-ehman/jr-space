@@ -623,7 +623,31 @@
       "link": "https://youtube.com/@the4thken",
       "name": "The4thKen",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "the4thkenllc@gmail.com",
+      "avatar": "assets/avatars/youtube-the4thken.jpg",
+      "reels": [
+        {
+          "title": "He said, \"Can you fix my Mcdonalds Hairline?\"",
+          "url": "https://www.youtube.com/watch?v=dtutL6da7t4",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/dtutL6da7t4/hqdefault.jpg"
+        },
+        {
+          "title": "This is called \"Neck Cheese\"",
+          "url": "https://www.youtube.com/watch?v=Id03nwBLBrY",
+          "views": 158000,
+          "thumb": "https://i.ytimg.com/vi/Id03nwBLBrY/hq720.jpg"
+        },
+        {
+          "title": "“Never in a MILLION YEARS Did I Think This Would Happen,” He Said",
+          "url": "https://www.youtube.com/watch?v=MsSNhN718pE",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/MsSNhN718pE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-14"
     },
     {
       "followers": 561000,
@@ -2445,8 +2469,30 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 57400,
-      "updated": "2026-11-26",
-      "niche": "Tech"
+      "updated": "2026-12-14",
+      "niche": "Tech",
+      "avatar": "assets/avatars/youtube-techtablets.jpg",
+      "reels": [
+        {
+          "title": "Khadas Mind Pro Review - Intel Core X7 358H With Arc B390 Mini PC",
+          "url": "https://www.youtube.com/watch?v=vgNOB1A4guQ",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/vgNOB1A4guQ/hq720.jpg"
+        },
+        {
+          "title": "iPhone 18 Pro Max Vs Oppo Find X10 Pro Max (New Camera Update) Camera Comparison",
+          "url": "https://www.youtube.com/watch?v=QdspPSPOHoM",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/QdspPSPOHoM/hq720.jpg"
+        },
+        {
+          "title": "LiberNovo Omni SE vs Omni Pro Comparison - Which Should You Buy?",
+          "url": "https://www.youtube.com/watch?v=G-JqEcgK-Hg",
+          "views": 68000,
+          "thumb": "https://i.ytimg.com/vi/G-JqEcgK-Hg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13"
     },
     {
       "email": "sethfowler@smallscreenmarketing.com",
@@ -18610,20 +18656,29 @@
       "updated": "2026-12-14"
     },
     {
-      "followers": 597300,
+      "followers": 589068,
       "handle": "@ja.lw",
       "link": "https://tiktok.com/@ja.lw",
       "name": "jamie",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "𓆏 𓍊𓋼 dance creative 𓍊𓋼",
+      "avatar": "assets/avatars/tiktok-ja.lw.jpg",
+      "likes": 36742143,
+      "updated": "2026-12-14"
     },
     {
-      "followers": 593600,
+      "followers": 581127,
       "handle": "@iamriarae",
       "link": "https://tiktok.com/@iamriarae",
       "name": "𝕽𝖎𝖆 𝕽𝖆𝖊 🇨🇺",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "✨ Artist | Choreographer | Dancer ✨ 📩 : Riaraemgmt@gmail.com",
+      "email": "Riaraemgmt@gmail.com",
+      "avatar": "assets/avatars/tiktok-iamriarae.jpg",
+      "likes": 11740849,
+      "updated": "2026-12-14"
     },
     {
       "followers": 530200,
@@ -19331,12 +19386,17 @@
       "updated": "2026-12-09"
     },
     {
-      "followers": 593500,
+      "followers": 604325,
       "handle": "@ieshathegr8",
       "link": "https://tiktok.com/@ieshathegr8",
       "name": "Iesha Gilchrist",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Elevating your life from hair to toe 💌Collab@ieshathegr8.com",
+      "email": "Collab@ieshathegr8.com",
+      "avatar": "assets/avatars/tiktok-ieshathegr8.jpg",
+      "likes": 10933406,
+      "updated": "2026-12-14"
     },
     {
       "followers": 7900,
