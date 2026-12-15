@@ -7864,7 +7864,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 134400
+      "views": 134400,
+      "avatar": "assets/avatars/youtube-unclejessy.jpg",
+      "reels": [
+        {
+          "title": "The BEST Budget 3D Printer for 2026!?",
+          "url": "https://www.youtube.com/watch?v=YWCzaHjBXSE",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/YWCzaHjBXSE/hq720_custom_2.jpg"
+        },
+        {
+          "title": "The Best Black Friday 3D Printing Deals for 2026",
+          "url": "https://www.youtube.com/watch?v=dwepGZ_ey18",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/dwepGZ_ey18/hq720.jpg"
+        },
+        {
+          "title": "Full Color 3D Printing! And It ACTUALLY Works! Flashforge CJ270",
+          "url": "https://www.youtube.com/watch?v=S-IA6v1O2KM",
+          "views": 216000,
+          "thumb": "https://i.ytimg.com/vi/S-IA6v1O2KM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-tld.jpg",
@@ -13911,7 +13934,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 133300
+      "views": 133300,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-techgeartalk.jpg",
@@ -19053,7 +19077,29 @@
       "name": "Higgsfield AI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "3 Insane Ways People Monetize AI Short Dramas",
+          "url": "https://www.youtube.com/watch?v=yDzqnHNQuXI",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/yDzqnHNQuXI/hq720.jpg"
+        },
+        {
+          "title": "I Built a Clothing Brand From Scratch Using Claude + Higgsfield",
+          "url": "https://www.youtube.com/watch?v=YnBVXy-RTaQ",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/YnBVXy-RTaQ/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)",
+          "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+          "views": 419000,
+          "thumb": "https://i.ytimg.com/vi/Lu8XtPFV2gw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-lume-channel.jpg",
@@ -26650,7 +26696,7 @@
       "bio": "I'm Andrew Rakich, a filmmaker with an interest in history. I always cite my sources.\n\nAtun-Shei Films is primarily viewer supported. If you enjoy my work, I hope you’ll consider joining my Patreon, giving me a one-time donation on Paypal, or buying merch from my online store.\n\nBuy or rent my films the Sudbury Devil and The Vampires of New Orleans at https://atunsheifilms.vhx.tv/ where 100% of the profits go to the filmmakers, and you also gain access to tons of fun special features.\n\nI don’t take corporate sponsorships. If you are an influencer manager, please don’t bother contacting me. All other business inquiries can reach me and my team using the contact form below.",
       "followers": 562000,
       "handle": "@AtunSheiFilms",
-      "last_post": "2026-11-02",
+      "last_post": "2026-12-15",
       "link": "https://www.youtube.com/@AtunSheiFilms",
       "location": "United States",
       "name": "Atun-Shei Films",
@@ -26658,26 +26704,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/oPM-p2c_Vv4/hqdefault.jpg",
+          "title": "The Messiest Little Twink Who Ever Lived",
+          "url": "https://www.youtube.com/watch?v=kVSP-urCm9c",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/kVSP-urCm9c/hq720.jpg"
+        },
+        {
           "title": "THE VAMPIRES OF NEW ORLEANS",
           "url": "https://www.youtube.com/watch?v=oPM-p2c_Vv4",
-          "views": 155000
+          "views": 164000,
+          "thumb": "https://i.ytimg.com/vi/oPM-p2c_Vv4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/mDhpvrnL4Bo/hqdefault.jpg",
           "title": "Into the Vampire's Lair | The Vampires of New Orleans | Now Streaming",
           "url": "https://www.youtube.com/watch?v=mDhpvrnL4Bo",
-          "views": 12000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/f7-5zs6yIkg/hqdefault.jpg",
-          "title": "Trapped on a Plantation Tour | The Vampires of New Orleans | Now Streaming",
-          "url": "https://www.youtube.com/watch?v=f7-5zs6yIkg",
-          "views": 40000
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/mDhpvrnL4Bo/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 100420777
+      "views": 100420777,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-townsends.jpg",
@@ -26791,7 +26838,7 @@
       "email": "contact@garyeats.com",
       "followers": 555000,
       "handle": "@GaryEats",
-      "last_post": "2026-11-28",
+      "last_post": "2026-12-14",
       "link": "https://www.youtube.com/@GaryEats",
       "location": "United Kingdom",
       "name": "Gary Eats",
@@ -26799,26 +26846,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/6q2V43T9uo0/hqdefault.jpg",
-          "title": "I Review Harrods Expensive Christmas Dinner! Luxury Rip-Off?",
-          "url": "https://www.youtube.com/watch?v=6q2V43T9uo0",
-          "views": 426000
+          "title": "I Review The UK's Most Expensive Christmas Buffet! WOW! ⭐",
+          "url": "https://www.youtube.com/watch?v=Z0dw3x4cVfc",
+          "views": 173000,
+          "thumb": "https://i.ytimg.com/vi/Z0dw3x4cVfc/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eAGHBtQM4FI/hqdefault.jpg",
-          "title": "I Review KFC's 'Christmas Dinner' - Terrible!",
-          "url": "https://www.youtube.com/watch?v=eAGHBtQM4FI",
-          "views": 545000
+          "title": "I Ordered Everything on Toby Carvery's Christmas Menu!",
+          "url": "https://www.youtube.com/watch?v=Ieo4yXVmK2k",
+          "views": 514000,
+          "thumb": "https://i.ytimg.com/vi/Ieo4yXVmK2k/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0qDsiL4YQt8/hqdefault.jpg",
-          "title": "I Found The UK's Best Fish And Chips In A Petrol Station! WOW!",
-          "url": "https://www.youtube.com/watch?v=0qDsiL4YQt8",
-          "views": 720000
+          "title": "The UK's Best Christmas Dinner! (A MUST VISIT ⭐⭐⭐)",
+          "url": "https://www.youtube.com/watch?v=8KhVf9WmOVI",
+          "views": 719000,
+          "thumb": "https://i.ytimg.com/vi/8KhVf9WmOVI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 187976054
+      "views": 187976054,
+      "updated": "2026-12-15"
     },
     {
       "also_on": [
@@ -39106,14 +39154,15 @@
       "avatar": "assets/avatars/tiktok-anninbeebo.jpg",
       "bio": "New page! Same old us. Collab: annibby202@outlook.com",
       "email": "annibby202@outlook.com",
-      "followers": 560800,
+      "followers": 592459,
       "handle": "@anninbeebo",
-      "likes": 14700000,
+      "likes": 15645259,
       "link": "https://www.tiktok.com/@anninbeebo",
       "name": "anninbeebo",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-travelrached.jpg",
@@ -51196,7 +51245,8 @@
       "name": "Metashi12",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-towelliee.jpg",
@@ -51405,7 +51455,9 @@
       "name": "UHN",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "I like to eat nerds rope.",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-dualviewyt.jpg",
@@ -64232,25 +64284,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/YKYqbhdYej8/hqdefault.jpg",
-          "title": "Nabil Anane’s DOMINANCE in the world of Muay Thai | ONE Weekly",
-          "url": "https://www.youtube.com/watch?v=YKYqbhdYej8",
-          "views": 1600
+          "title": "Ugly wins & great teams | NFL Week 14 Review | Inside The Huddle",
+          "url": "https://www.youtube.com/watch?v=aFWvotC2VMQ",
+          "views": 644,
+          "thumb": "https://i.ytimg.com/vi/aFWvotC2VMQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/4TtacZAna3U/hqdefault.jpg",
-          "title": "No Purdy, no problem! 📢 Fred Warner reacts as 49ers comeback stuns Seahawks",
-          "url": "https://www.youtube.com/watch?v=4TtacZAna3U",
-          "views": 1000
+          "title": "Has Brock Purdy already won the race for MVP? 🤔 NFL Overtime",
+          "url": "https://www.youtube.com/watch?v=gLQvHMBcQT4",
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/gLQvHMBcQT4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/8k2IqOzVloc/hqdefault.jpg",
-          "title": "Thanksgiving thrillers, the Rodgers saga and \"heated rivalries\" | Inside the Huddle",
-          "url": "https://www.youtube.com/watch?v=8k2IqOzVloc",
-          "views": 1000
+          "title": "NFL Week 14 PREVIEW! McDaniel, Minnesota and Mariah plus team make their picks | Inside the Huddle",
+          "url": "https://www.youtube.com/watch?v=fFP7C7l_BOU",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/fFP7C7l_BOU/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-olympics.jpg",
@@ -75056,14 +75110,15 @@
       "avatar": "assets/avatars/tiktok-milkydew.jpg",
       "bio": "nyc𓍯𓂃🍏 🥛glass of dewy skin⋆𐙚₊˚⊹ milkydew@sanin-corp.com",
       "email": "milkydew@sanin-corp.com",
-      "followers": 555200,
+      "followers": 561236,
       "handle": "@milkydew",
-      "likes": 52600000,
+      "likes": 53059562,
       "link": "https://www.tiktok.com/@milkydew",
       "name": "MilkyDew",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-chefjoesasto.jpg",
@@ -76403,7 +76458,8 @@
       "name": "Joseph E. Stiglitz",
       "niche": "Economics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-adam_tooze.jpg",
@@ -77445,7 +77501,8 @@
       "name": "Tripadvisor",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-bbcsport.jpg",
@@ -85538,26 +85595,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/-hMzQxrf7MI/hqdefault.jpg",
           "title": "Why Are We Hating on Nara Smith",
           "url": "https://www.youtube.com/watch?v=-hMzQxrf7MI",
-          "views": 71000
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/-hMzQxrf7MI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/oo02Y27FFZQ/hqdefault.jpg",
           "title": "I Took Kris Jenner's MasterClass for Influencers",
           "url": "https://www.youtube.com/watch?v=oo02Y27FFZQ",
-          "views": 43000
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/oo02Y27FFZQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/HFw_gx6nCiU/hqdefault.jpg",
           "title": "Post-Elon Twitter Is a Pipeline To Hell",
           "url": "https://www.youtube.com/watch?v=HFw_gx6nCiU",
-          "views": 359000
+          "views": 359000,
+          "thumb": "https://i.ytimg.com/vi/HFw_gx6nCiU/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 50390619
+      "views": 50390619,
+      "updated": "2026-12-15"
     },
     {
       "also_on": [
@@ -85891,26 +85949,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/BD2oumDaTGY/hqdefault.jpg",
           "title": "The Plot Holes Video",
           "url": "https://www.youtube.com/watch?v=BD2oumDaTGY",
-          "views": 1100000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/BD2oumDaTGY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/NokustxgZwQ/hqdefault.jpg",
           "title": "The Painful Tale of Farzar",
           "url": "https://www.youtube.com/watch?v=NokustxgZwQ",
-          "views": 1400000
+          "views": 1400000,
+          "thumb": "https://i.ytimg.com/vi/NokustxgZwQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Md75krfN3RI/hqdefault.jpg",
           "title": "The Painful Tale of Paradise PD",
           "url": "https://www.youtube.com/watch?v=Md75krfN3RI",
-          "views": 2000000
+          "views": 2000000,
+          "thumb": "https://i.ytimg.com/vi/Md75krfN3RI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 98223687
+      "views": 98223687,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-saberspark.jpg",
@@ -89716,7 +89775,8 @@
       "name": "Tyler Florence",
       "niche": "Food",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-rachaelray.jpg",
@@ -92033,33 +92093,34 @@
       "email": "manyatruenerd@gmail.com",
       "followers": 560000,
       "handle": "@ManyATrueNerd",
-      "last_post": "1d ago",
+      "last_post": "2026-12-14",
       "link": "https://www.youtube.com/@ManyATrueNerd",
       "name": "Many A True Nerd",
       "niche": "Gaming",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/IWYUofzxt6Q/hqdefault.jpg",
-          "title": "The Legend of Zelda: Ocarina of Time - Part 4 - Hold Your Horses",
-          "url": "https://www.youtube.com/watch?v=IWYUofzxt6Q",
-          "views": 20000
+          "title": "Fallout 4: FEVer Dreams - A Dream Come True",
+          "url": "https://www.youtube.com/watch?v=2q3akxe04Z8",
+          "views": 84000,
+          "thumb": "https://i.ytimg.com/vi/2q3akxe04Z8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Gl6txJDtsAg/hqdefault.jpg",
-          "title": "Rome 2: Total War - Part 2 - Why Won't You Die?",
-          "url": "https://www.youtube.com/watch?v=Gl6txJDtsAg",
-          "views": 62000
+          "title": "Queen's Domain - Shipwrecks, Tomb Raiding, And Coccinellidaephobia",
+          "url": "https://www.youtube.com/watch?v=Y5zgERHFvL0",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/Y5zgERHFvL0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/La_fDQXhjHo/hqdefault.jpg",
-          "title": "Fallout 3: The Worst Wanderer - Part 29 - With Friends Like These...",
-          "url": "https://www.youtube.com/watch?v=La_fDQXhjHo",
-          "views": 40000
+          "title": "Rome 2: Total War - Part 5 - Agents of Chaos",
+          "url": "https://www.youtube.com/watch?v=woYmgED7hEc",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/woYmgED7hEc/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 449572963
+      "views": 449572963,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-letmeexplainstudios.jpg",

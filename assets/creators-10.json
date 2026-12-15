@@ -237,7 +237,9 @@
       "name": "Wallstreet Trapper",
       "niche": "making online money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-wallstreettrapper.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "media@thetravelingtrader.com",
@@ -655,7 +657,30 @@
       "link": "https://youtube.com/@jorgefleitao",
       "name": "Jorge Fernando",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "dominic@fivemgmt.com",
+      "avatar": "assets/avatars/youtube-jorgefleitao.jpg",
+      "reels": [
+        {
+          "title": "Stop Trimming Your Beard Like This (11 Common Mistakes)",
+          "url": "https://www.youtube.com/watch?v=KnfagheeEAA",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/KnfagheeEAA/hq720.jpg"
+        },
+        {
+          "title": "5 things I use every day that are worth the money.",
+          "url": "https://www.youtube.com/watch?v=pD5FEfqwgTM",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/pD5FEfqwgTM/hq720.jpg"
+        },
+        {
+          "title": "Which Trimmer Is Actually Better for Your Beard? OneBlade vs. Beardscape (2026)",
+          "url": "https://www.youtube.com/watch?v=sISPlgxHCDw",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/sISPlgxHCDw/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "followers": 464000,

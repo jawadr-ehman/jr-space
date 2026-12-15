@@ -41818,17 +41818,18 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/7711813e6acef4d2c8cf04b5552c693f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=36457557&x-expires=1794344400&x-signature=%2BW7h6KB27rGHGm39lqm0rJOxAIs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-piaundhalloumi.jpg",
       "bio": "Hi ich bin Pia \n& das sind meine Lieblingsrezepte.\n💌: contact@piaundhalloumi.de",
       "email": "contact@piaundhalloumi.de",
-      "followers": 558300,
+      "followers": 576506,
       "handle": "@piaundhalloumi",
-      "likes": 16700000,
+      "likes": 16869666,
       "link": "https://tiktok.com/@piaundhalloumi",
       "name": "Pia",
       "niche": "Dentist",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-15"
     },
     {
       "bio": "Instagram: @ramiyaskitchen\n💌 ramiyaskitchen@outlook.com",
@@ -49117,7 +49118,37 @@
       "name": "Dr. med. Ulrich Selz",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 451700
+      "views": 451700,
+      "email": "presse@drselz-gmbh.com",
+      "avatar": "assets/avatars/youtube-drulrichselz.jpg",
+      "reels": [
+        {
+          "title": "Die BESTE Ernährung der Welt gegen verstopfte Gefäße!",
+          "url": "https://www.youtube.com/watch?v=5jIrMPGCfsw",
+          "views": 746000,
+          "thumb": "https://i.ytimg.com/vi/5jIrMPGCfsw/hq720_custom_2.jpg"
+        },
+        {
+          "title": "10 Frühwarnzeichen, dass Du MAGNESIUMMANGEL hast!",
+          "url": "https://www.youtube.com/watch?v=Xeb-9yAV1KA",
+          "views": 89000,
+          "thumb": "https://i.ytimg.com/vi/Xeb-9yAV1KA/hq720.jpg"
+        },
+        {
+          "title": "Die 10 SCHÄDLICHSTEN Dinge, die dein Gehirn ZERSTÖREN!",
+          "url": "https://www.youtube.com/watch?v=8DgKxKkuDTo",
+          "views": 115000,
+          "thumb": "https://i.ytimg.com/vi/8DgKxKkuDTo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@dr_ulrich_selz"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "bio": "Alle haben eine Meinung. Studio Q schaut auf die Fakten 📄. Wir bei Quarks gehen euren Fragen auf den Hintergrund!In unserem Presenterformat Studio Q ordnen ... [truncated in fetch]",
@@ -55287,18 +55318,19 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/ba9663ee3f7068b42bba1c45830597af~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5e2877a5&x-expires=1794344400&x-signature=dsrN3%2FMqQCpOabVs%2BqEgXLrRkC0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-kbthebrandllc.jpg",
       "bio": "Orlando, fl♓️\nInstagram: @KbTheBrandllc & @Sleeksentry\nKbthebrandllc@gmail.com",
       "email": "kbthebrandllc@gmail.com",
-      "followers": 557800,
+      "followers": 610559,
       "handle": "@kbthebrandllc",
-      "likes": 19700000,
+      "likes": 19973752,
       "link": "https://www.tiktok.com/@kbthebrandllc",
       "location": "United States",
       "name": "Sleek Sentry",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/ca3021b4557a747059ce9e9fa233c150~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5c3cd14c&x-expires=1794384000&x-signature=c%2FkS64fjwYuswPETUvlOVRKMGew%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",

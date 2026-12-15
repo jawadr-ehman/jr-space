@@ -37133,7 +37133,14 @@
       "location": "United States",
       "name": "Feral Foraging",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@FeralForaging"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "alanrockefeller@gmail.com",
@@ -41551,7 +41558,14 @@
       "location": "United States",
       "name": "Gary Pilarchik (TRG)",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@THERUSTEDGARDEN"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://scontent-dfw6-2.cdninstagram.com/v/t51.2885-19/272784851_651681449276758_3186479738150791722_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GNNdQhBWdUpps1ACACoqdWxwpjgsbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lhWYcdD2W-MQ7kNvwGxwxcC&_nc_oc=AdrG5ilSbGN6d_4BM-f0FxybZOdkIEgaaX46bI3mt-rWM2bKJfE0fIWAx5LwaIo6WPeIxw0hzl8YsLVH9mh2zrnT&_nc_zt=24&_nc_ht=scontent-dfw6-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQSFOyRgJvndOnT7wvA6EJIZBME4OCHw88dOq9s_1NNIEw&oe=6AF76EA0",
@@ -49763,7 +49777,38 @@
       "name": "Feral Foraging",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 242200
+      "views": 242200,
+      "reels": [
+        {
+          "title": "Why America's Most Medicinal Fruit is Not Sold in Stores",
+          "url": "https://www.youtube.com/watch?v=X4xnvmFj82k",
+          "views": 1400000,
+          "thumb": "https://i.ytimg.com/vi/X4xnvmFj82k/hq720.jpg"
+        },
+        {
+          "title": "It's Time to Rediscover America's Wild \"Fairy Potatoes\"",
+          "url": "https://www.youtube.com/watch?v=24OSYz-SG3g",
+          "views": 796000,
+          "thumb": "https://i.ytimg.com/vi/24OSYz-SG3g/hq720.jpg"
+        },
+        {
+          "title": "Why America's Native Wild Plums Are All Dying",
+          "url": "https://www.youtube.com/watch?v=2MIxE1OVsC8",
+          "views": 172000,
+          "thumb": "https://i.ytimg.com/vi/2MIxE1OVsC8/hq720.jpg"
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@feralforaging"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@feralforaging"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "bio": "A Low-Brow, Crass Approach to Plant Ecology & Evolution as muttered by a Misanthropic Chicago Italian. We study plants through the lens of ecology and evolu...",
@@ -51415,7 +51460,14 @@
       "location": "United States",
       "name": "Feral Foraging",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@FeralForaging"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "bio": "Foraging classes and events in the Great Lakes Region. www.willforageforfood.com",
@@ -68338,7 +68390,14 @@
       "link": "https://instagram.com/dr_ulrich_selz",
       "name": "Ulrich",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@drulrichselz"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "doc.maximilian@the3monkeys.de",

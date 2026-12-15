@@ -32670,7 +32670,14 @@
       "link": "https://www.instagram.com/vitruvian_physique/",
       "name": "Igor Opeshansky",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@VitruvianPhysique"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "followers": 0,
