@@ -33187,8 +33187,14 @@
       "niche": "tech",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-11-26",
-      "views": 412300
+      "updated": "2026-12-15",
+      "views": 412300,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ThePrimeagen"
+        }
+      ]
     },
     {
       "followers": 0,

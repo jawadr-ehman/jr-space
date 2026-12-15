@@ -879,7 +879,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 197000
+      "views": 197000,
+      "avatar": "assets/avatars/youtube-lukemiani.jpg",
+      "reels": [
+        {
+          "title": "The AI Oligarchy is Starting to Unravel",
+          "url": "https://www.youtube.com/watch?v=AaQ5sKPphTM",
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/AaQ5sKPphTM/hq720.jpg"
+        },
+        {
+          "title": "This IS NOT a typical Docking Station...",
+          "url": "https://www.youtube.com/watch?v=__QxYwLg6pg",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/__QxYwLg6pg/hq720.jpg"
+        },
+        {
+          "title": "Intel Macs have become INSANELY cheap...",
+          "url": "https://www.youtube.com/watch?v=X21IW0kHHC4",
+          "views": 542000,
+          "thumb": "https://i.ytimg.com/vi/X21IW0kHHC4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-15"
     },
     {
       "email": "UrAvgConsumer@gmail.com",
@@ -12604,7 +12627,8 @@
       "link": "https://www.threads.net/@lebron",
       "name": "LeBron James",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-verge.jpg",
@@ -15505,7 +15529,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 3200000
+      "views": 3200000,
+      "reels": [
+        {
+          "title": "30 Days Camping in Extreme Heavy Rain and Thunderstorm! - Heavy Rain Camping with My Dogs!",
+          "url": "https://www.youtube.com/watch?v=0CE3NQrJozY",
+          "views": 237000,
+          "thumb": "https://i.ytimg.com/vi/0CE3NQrJozY/hq720.jpg"
+        },
+        {
+          "title": "Hot Tent Camping in Heavy Rain and Storm! - Caught in Rainstorm With My Dogs!",
+          "url": "https://www.youtube.com/watch?v=C-qYNa6P1QU",
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/C-qYNa6P1QU/hq720.jpg"
+        },
+        {
+          "title": "Heavy Rain Camping with My Dogs 🌧️ Sleeping by the Warm Wood Stove",
+          "url": "https://www.youtube.com/watch?v=RPprinF88Dw",
+          "views": 668000,
+          "thumb": "https://i.ytimg.com/vi/RPprinF88Dw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-aaronevans97.jpg",
@@ -17061,7 +17107,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 310800
+      "views": 310800,
+      "reels": [
+        {
+          "title": "Day 50 of 365 Cruising on MSC World Asia",
+          "url": "https://www.youtube.com/watch?v=egomDGXq1G0",
+          "views": 132000,
+          "thumb": "https://i.ytimg.com/vi/egomDGXq1G0/hq720.jpg"
+        },
+        {
+          "title": "This is the Newest Cruise Ship in the World - MSC World Asia",
+          "url": "https://www.youtube.com/watch?v=EeQj0mjsMvs",
+          "views": 270000,
+          "thumb": "https://i.ytimg.com/vi/EeQj0mjsMvs/hq720.jpg"
+        },
+        {
+          "title": "Margaritaville at Sea Surprised Me",
+          "url": "https://www.youtube.com/watch?v=kVaDcNSvkmI",
+          "views": 139000,
+          "thumb": "https://i.ytimg.com/vi/kVaDcNSvkmI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-15"
     },
     {
       "followers": 117132,
@@ -17848,7 +17916,8 @@
       "name": "sips_",
       "niche": "Variety Gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-itsbenandkaren.jpg",
@@ -24533,7 +24602,8 @@
       "name": "Taylor Lorenz",
       "niche": "Technology journalism, internet culture",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-zeynep.jpg",
@@ -27121,7 +27191,14 @@
       "name": "Michael Paulson",
       "niche": "programming",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ThePrimeagen"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-gergelyorosz.jpg",
@@ -29129,15 +29206,16 @@
       "avatar": "assets/avatars/tiktok-olivia__makeup.jpg",
       "bio": "I draw on my eyelids sometimes. film, music, & makeup.",
       "email": "olivia.hernandez@dulcedo.com",
-      "followers": 548300,
+      "followers": 549967,
       "handle": "@olivia__makeup",
-      "likes": 22900000,
+      "likes": 23295092,
       "link": "https://www.tiktok.com/@olivia__makeup",
       "location": "United States",
       "name": "Olivia Hernandez",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-serenalakkiss.jpg",
@@ -42333,14 +42411,15 @@
     {
       "avatar": "assets/avatars/tiktok-nicofelich.jpg",
       "bio": "i just like running and making videos about running",
-      "followers": 549900,
+      "followers": 549670,
       "handle": "@nicofelich",
-      "likes": 44100000,
+      "likes": 44076296,
       "link": "https://www.tiktok.com/@nicofelich",
       "name": "Nico Felich",
       "niche": "Running",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-reelyglaze.jpg",
@@ -44232,7 +44311,10 @@
       "name": "sylvee",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Professional girl // sylvee@iso-ent.com",
+      "email": "sylvee@iso-ent.com",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-cyr.jpg",
@@ -47614,7 +47696,8 @@
       "name": "Eric Balchunas",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-jasonfurman.jpg",
@@ -51126,7 +51209,8 @@
       "name": "CYRILmp4",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-jltomy.jpg",
@@ -53079,14 +53163,15 @@
       "avatar": "assets/avatars/tiktok-vernahungrybanana.jpg",
       "bio": "I love telling stories via my travels and food Recipes on vernabanana.com 💌 hello@vernabanana.com",
       "email": "hello@vernabanana.com",
-      "followers": 543900,
+      "followers": 543695,
       "handle": "@vernahungrybanana",
-      "likes": 18900000,
+      "likes": 18940338,
       "link": "https://www.tiktok.com/@vernahungrybanana",
       "name": "Verna",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-rubimichael1.jpg",
@@ -57744,7 +57829,8 @@
       "name": "Carl Quintanilla",
       "niche": "Business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-saraeisen.jpg",
@@ -65703,7 +65789,8 @@
       "name": "Coca-Cola",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-lego.jpg",
@@ -81483,15 +81570,16 @@
       "avatar": "assets/avatars/tiktok-hudsonandemily.jpg",
       "bio": "🇺🇸 USA TRAVEL COUPLE VISITING EVERY COUNTRY\n🌍194/195\n✉️ hi@hudsonandemily.com",
       "email": "hi@hudsonandemily.com",
-      "followers": 547600,
+      "followers": 551275,
       "handle": "@hudsonandemily",
-      "likes": 17800000,
+      "likes": 17908676,
       "link": "https://www.tiktok.com/@hudsonandemily",
       "location": "United States",
       "name": "Hudson & Emily 🌍 Travel Vlogs",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-ibnhattuta.jpg",
@@ -100258,7 +100346,8 @@
           "views": 24069
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-nikkiglaser.jpg",
@@ -109789,7 +109878,8 @@
       "name": "tvandeR",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-skain.jpg",

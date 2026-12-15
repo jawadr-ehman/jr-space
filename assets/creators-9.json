@@ -3317,7 +3317,30 @@
       "location": "United States",
       "name": "George Gammon",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-georgegammon.jpg",
+      "reels": [
+        {
+          "title": "New Intel Reveals Nvidia Could Be Next...Here's Why",
+          "url": "https://www.youtube.com/watch?v=zVEtBHHrceA",
+          "views": 287000,
+          "thumb": "https://i.ytimg.com/vi/zVEtBHHrceA/hq720.jpg"
+        },
+        {
+          "title": "Amazon Just Released Shocking News...They Could Be The Canary In The Coal Mine",
+          "url": "https://www.youtube.com/watch?v=4bhQmjPh_rQ",
+          "views": 359000,
+          "thumb": "https://i.ytimg.com/vi/4bhQmjPh_rQ/hq720.jpg"
+        },
+        {
+          "title": "Michael Burry's New Warning Just Broke The Internet...Here's Why",
+          "url": "https://www.youtube.com/watch?v=aBTq7rjulKM",
+          "views": 293000,
+          "thumb": "https://i.ytimg.com/vi/aBTq7rjulKM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-15"
     },
     {
       "email": "michael@michaelbordenaro.com",
@@ -14861,7 +14884,9 @@
       "name": "Alex",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tickersymbolyou.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "rick@rickorford.com",
@@ -15032,7 +15057,9 @@
       "name": "Tom",
       "niche": "Making Online Money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tomnashtv.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "jose@josenajarro.com",
@@ -20062,7 +20089,29 @@
       "name": "Daniel",
       "niche": "Milk Product",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-daniellichanos.jpg",
+      "reels": [
+        {
+          "title": "We already love Zermatt. Is this another reason?",
+          "url": "https://www.youtube.com/watch?v=V4zxjy5Ukpg",
+          "views": 62000,
+          "thumb": "https://i.ytimg.com/vi/V4zxjy5Ukpg/hq720.jpg"
+        },
+        {
+          "title": "Can You Travel Dairy-Free? Our Latest Hotel Experience in Italy",
+          "url": "https://www.youtube.com/watch?v=9v4ZY61GPxw",
+          "views": 159000,
+          "thumb": "https://i.ytimg.com/vi/9v4ZY61GPxw/hq720.jpg"
+        },
+        {
+          "title": "We Warned Royal Caribbean About Our Allergy—They Did This Instead",
+          "url": "https://www.youtube.com/watch?v=0DZH8Rp4J1E",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/0DZH8Rp4J1E/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "hebudgets@gmail.com",
@@ -20524,7 +20573,9 @@
       "location": "Cyprus",
       "name": "Larsson",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ctolarsson.jpg",
+      "updated": "2026-12-15"
     },
     {
       "also_on": [
@@ -23255,7 +23306,29 @@
       "location": "Canada",
       "name": "Jensen",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-jensentung.jpg",
+      "reels": [
+        {
+          "title": "I Wore The AI Glasses CEOs Are Secretly Using For 30 Days | Even G2",
+          "url": "https://www.youtube.com/watch?v=ERjwxuIH8GM",
+          "views": 3600000,
+          "thumb": "https://i.ytimg.com/vi/ERjwxuIH8GM/hq720.jpg"
+        },
+        {
+          "title": "Easiest Way To Find Winning Products For Beginners In 2026",
+          "url": "https://www.youtube.com/watch?v=lsDlihWbg9I",
+          "views": 495000,
+          "thumb": "https://i.ytimg.com/vi/lsDlihWbg9I/hq720.jpg"
+        },
+        {
+          "title": "Easiest Way To Start Print On Demand From $0 In 2026",
+          "url": "https://www.youtube.com/watch?v=XFGOEaGokaU",
+          "views": 283000,
+          "thumb": "https://i.ytimg.com/vi/XFGOEaGokaU/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "thbusiness006@gmail.com",
@@ -23737,7 +23810,30 @@
       "location": "United States",
       "name": "sherman",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-lyfeaccounting.jpg",
+      "reels": [
+        {
+          "title": "How to Start a BOOKKEEPING BUSINESS for Beginners in 2027 (Full Guide)",
+          "url": "https://www.youtube.com/watch?v=CBcNy1RHUnk",
+          "views": 4200,
+          "thumb": "https://i.ytimg.com/vi/CBcNy1RHUnk/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Give Me 9 Minutes and I'll Show You How to Reduce Your Taxes",
+          "url": "https://www.youtube.com/watch?v=iDZN7Tm0Ang",
+          "views": 2800,
+          "thumb": "https://i.ytimg.com/vi/iDZN7Tm0Ang/hq720.jpg"
+        },
+        {
+          "title": "ACCOUNTANT EXPLAINS: Why The Rich Own Nothing",
+          "url": "https://www.youtube.com/watch?v=jbX8QMzGq44",
+          "views": 3300,
+          "thumb": "https://i.ytimg.com/vi/jbX8QMzGq44/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-17",
+      "updated": "2026-12-15"
     },
     {
       "email": "sabir@growthbysabir.com",
@@ -25559,7 +25655,9 @@
       "name": "Gerald",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-onlinehustletv.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "technsports.yt@gmail.com",
@@ -28085,7 +28183,9 @@
       "name": "Toby",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-tobymathis.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "thelegacyinvestingshow@gmail.com",
@@ -28096,7 +28196,9 @@
       "name": "thelegacyinvestingshow Team",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-legacyinvestingshow.jpg",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-theschoolofhardknocks.jpg",
@@ -34219,7 +34321,9 @@
       "location": "United States",
       "name": "Anthony",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mambafx.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "info@jackbloomfield.com.au",
@@ -55831,7 +55935,31 @@
       "location": "United States",
       "name": "Top Dead Center",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "JOBS@TOPDEADC.COM",
+      "avatar": "assets/avatars/youtube-topdeadc.jpg",
+      "reels": [
+        {
+          "title": "We Bought A Suspiciously Cheap Subaru Impreza - How Bad Is It?",
+          "url": "https://www.youtube.com/watch?v=L8odAOXGUbk",
+          "views": 570000,
+          "thumb": "https://i.ytimg.com/vi/L8odAOXGUbk/hq720.jpg"
+        },
+        {
+          "title": "We Bought a Car Without Using the Internet (£7500 Budget)",
+          "url": "https://www.youtube.com/watch?v=ODZoW7r1wXw",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/ODZoW7r1wXw/hq720.jpg"
+        },
+        {
+          "title": "I Secretly Bought A Ferrari Without Telling My Friends",
+          "url": "https://www.youtube.com/watch?v=PVmzoylyne8",
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/PVmzoylyne8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "chase@madmusic.band",
@@ -59732,7 +59860,29 @@
       "location": "United Kingdom",
       "name": "Rob",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-robmooredisruptors.jpg",
+      "reels": [
+        {
+          "title": "Meet the Man Taking on Britain’s Failing Fast Food Industry & Building Young Entrepreneurs",
+          "url": "https://www.youtube.com/watch?v=UsZEbzT7Fw8",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/UsZEbzT7Fw8/hq720.jpg"
+        },
+        {
+          "title": "10 Year Anniversary Exclusive: The Disruptors Watch Launch & The Best Investment Classes Revealed",
+          "url": "https://www.youtube.com/watch?v=oitqemnTvHE",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/oitqemnTvHE/hq720.jpg"
+        },
+        {
+          "title": "Grenade CEO Exposes BRUTAL Truth on Building Billion-Dollar Company | Al Barratt",
+          "url": "https://www.youtube.com/watch?v=8mVpxInf68Y",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/8mVpxInf68Y/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "olliemarchon@socialveins.in",
@@ -64272,7 +64422,30 @@
       "link": "https://youtube.com/@realchadpeterson",
       "location": "Chad",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "name": "Chad Peterson",
+      "avatar": "assets/avatars/youtube-realchadpeterson.jpg",
+      "reels": [
+        {
+          "title": "The Cellular Health Code: Hydration, Metabolism & the 88-Day Reset with John Jubilee",
+          "url": "https://www.youtube.com/watch?v=dAAFwhFrIV4",
+          "views": 1100,
+          "thumb": "https://i.ytimg.com/vi/dAAFwhFrIV4/hq720.jpg"
+        },
+        {
+          "title": "Own a Cash-Flowing Business Without Being Rich",
+          "url": "https://www.youtube.com/watch?v=JQsRO870_ZY",
+          "views": 95,
+          "thumb": "https://i.ytimg.com/vi/JQsRO870_ZY/hq720.jpg"
+        },
+        {
+          "title": "Got Fired? Here's the Opportunity Nobody Tells You About | The Real Chad Peterson",
+          "url": "https://www.youtube.com/watch?v=sE4f2bqJmp8",
+          "views": 41,
+          "thumb": "https://i.ytimg.com/vi/sE4f2bqJmp8/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "noahkettlebusiness@gmail.com",

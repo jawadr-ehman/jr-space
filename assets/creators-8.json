@@ -37002,14 +37002,16 @@
     },
     {
       "bio": "Das ist mein EINZIGES Profil!\nAuf Insta geht's mehr ab!\n🇩🇪🇹🇷🇷🇺",
-      "followers": 550700,
-      "handle": "@sciencecarehub",
-      "likes": 40600000,
-      "link": "https://tiktok.com/@metinlevindogru",
+      "followers": 575954,
+      "handle": "@metinlevindogru",
+      "likes": 40741681,
+      "link": "https://www.tiktok.com/@metinlevindogru",
       "name": "PflegerMetin",
       "niche": "Dentist",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-metinlevindogru.jpg",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-bavariamedic.jpg",
@@ -49420,7 +49422,29 @@
       "name": "Dr. med. Ulrich Bauhofer | ganzheitlich gesund",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 10080
+      "views": 10080,
+      "reels": [
+        {
+          "title": "Always tired despite getting enough sleep? Here is what is really behind it!",
+          "url": "https://www.youtube.com/watch?v=4CqRTUzhvMc",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/4CqRTUzhvMc/hq720.jpg"
+        },
+        {
+          "title": "New study: This is what happens when you take MAGNESIUM in the evening",
+          "url": "https://www.youtube.com/watch?v=gY_FN7qvvG4",
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/gY_FN7qvvG4/hq720.jpg"
+        },
+        {
+          "title": "Onion Superfood: This Is What Happens When You Eat Onions Daily",
+          "url": "https://www.youtube.com/watch?v=qPkc7XZy-Ig",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/qPkc7XZy-Ig/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "followers": 69400,
@@ -56506,45 +56530,55 @@
       "updated": "2026-12-02"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/561c129d3d793c7d50348c22c65d0e55~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e9228562&x-expires=1794344400&x-signature=6MRoVWX01wPedOdWRL6KLDjWpxg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-explorewithmia__.jpg",
       "bio": "📍san francisco\n💫 lifestyle & travel\n📧 explorewmia@gmail.com",
       "email": "explorewmia@gmail.com",
-      "followers": 545500,
+      "followers": 541750,
       "handle": "@explorewithmia__",
-      "likes": 25500000,
+      "likes": 25533904,
       "link": "https://www.tiktok.com/@explorewithmia__",
       "location": "United States",
       "name": "Explore with Mia",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-15"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/6ec96c8a540a7276e50f0ee87d4aaed8~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5fff73c3&x-expires=1794344400&x-signature=3v21GJWPiFUEeyPPzV3pqrePas8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-evelynfunes5.jpg",
       "bio": "Lifestyle Creator ✨ | Beauty | Fashion | Home \n@Evelyn Funes Vlogs \n📩 Colabs: evelyn17funez@gmail.com\n📍Orlando Fl",
       "email": "evelyn17funez@gmail.com",
-      "followers": 542800,
+      "followers": 599374,
       "handle": "@evelynfunes5",
-      "likes": 12600000,
+      "likes": 12683121,
       "link": "https://www.tiktok.com/@evelynfunes5",
       "location": "United States",
       "name": "Evelyn Funes🇭🇳",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-15"
     },
     {
       "bio": "lifestyle IG: akanemsko\nchess w grandmaster, streamer, model\n🇨🇳🇫🇮🇨🇦\nbusiness: akanemsko@gmail.com\nwatch me live ⬇️",
       "email": "akanemsko@gmail.com",
-      "followers": 539900,
+      "followers": 552294,
       "handle": "@akanemsko",
-      "likes": 25200000,
+      "likes": 25626045,
       "link": "https://www.tiktok.com/@akanemsko",
       "location": "United States",
       "name": "Nemo",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-akanemsko.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@akanemsko"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "bio": "Becoming the #1 Black Culture and Lifestyle influencer| LMSW| NYC|\nItsdwightthomas@gmail.com",
@@ -62904,28 +62938,30 @@
       "updated": "2026-12-15"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317448711703887877~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=51fa6c2b&x-expires=1794344400&x-signature=CqGKN%2BHgFFwXnrw2T0rmx8PuuxM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-lauraghiacy.jpg",
       "bio": "📍LA she/her 🏳️‍🌈\nPersonal Trainer + Health & Wellness Critic \nLooking for weight-loss tips? I’d go elsewhere.\nREMOTE COACHING ⬇️⬇️⬇️",
-      "followers": 550300,
+      "followers": 553789,
       "gender": "female",
       "handle": "@lauraghiacy",
-      "likes": 17400000,
+      "likes": 17486406,
       "link": "https://tiktok.com/@lauraghiacy",
       "name": "Laura Ghiacy",
       "platform": "TikTok",
       "status": "verified_pass",
-      "updated": "2026-12-10"
+      "updated": "2026-12-15"
     },
     {
       "bio": "25🩷 ATX\nall things lifestyle, wellness, & beauty\n💌shelby.marra@thedigitalbrandarchitects.com",
       "email": "shelby.marra@thedigitalbrandarchitects.com",
-      "followers": 539400,
+      "followers": 542104,
       "handle": "@monetzamoraa",
-      "likes": 18400000,
+      "likes": 19157336,
       "link": "https://tiktok.com/@monetzamoraa",
       "name": "monet",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-monetzamoraa.jpg",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/d9e6971300cae73e4a7ccac696416c5f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4760d738&x-expires=1794348000&x-signature=DivJVksLxHSTR5n0IQsUxBYna%2FY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -91535,7 +91571,7 @@
       "views": 247000
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-yogawithtim.jpg",
       "bio": "Welcome to the channel\nI post yoga videos that will help you to understand the movements and postures in yoga so that you can practice safely while at the same time giving you a great full body workout. I'm glad you're here. If you're new, dig what you see, and would like to do more yoga with me, please take a moment to subscribe: https://www.youtube.com/yogawithtim?sub_confirmation=1",
       "email": "",
       "er": "",
@@ -91543,7 +91579,7 @@
       "followers": 539000,
       "handle": "@yogawithtim",
       "hashtags": [],
-      "last_post": "",
+      "last_post": "2026-12-06",
       "likes": "",
       "link": "https://www.youtube.com/@yogawithtim",
       "location": "United States",
@@ -91551,10 +91587,29 @@
       "name": "Yoga With Tim",
       "niche": "yoga",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "40 Min Full Body Yoga Flow | All Levels Daily Yoga",
+          "url": "https://www.youtube.com/watch?v=l5SygkLFiLQ",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/l5SygkLFiLQ/hq720.jpg"
+        },
+        {
+          "title": "20 Min Full Body Yoga for Core Strength | Build Stability & Move Better",
+          "url": "https://www.youtube.com/watch?v=3HGLnC7KoxA",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/3HGLnC7KoxA/hq720.jpg"
+        },
+        {
+          "title": "40 Min Full Body Yoga Flow | Build Strength & Improve Flexibility",
+          "url": "https://www.youtube.com/watch?v=IoGD8wBke_M",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/IoGD8wBke_M/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-16",
+      "updated": "2026-12-15",
       "views": 43460
     },
     {

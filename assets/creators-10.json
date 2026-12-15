@@ -1199,7 +1199,9 @@
       "location": "France",
       "name": "MoneyRadar",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-moneyradar.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "learnpaytoearn@gmail.com",
