@@ -37002,9 +37002,9 @@
     },
     {
       "bio": "Das ist mein EINZIGES Profil!\nAuf Insta geht's mehr ab!\n🇩🇪🇹🇷🇷🇺",
-      "followers": 575954,
+      "followers": 575950,
       "handle": "@metinlevindogru",
-      "likes": 40741681,
+      "likes": 40741827,
       "link": "https://www.tiktok.com/@metinlevindogru",
       "name": "PflegerMetin",
       "niche": "Dentist",
@@ -56583,15 +56583,17 @@
     {
       "bio": "Becoming the #1 Black Culture and Lifestyle influencer| LMSW| NYC|\nItsdwightthomas@gmail.com",
       "email": "itsdwightthomas@gmail.com",
-      "followers": 537400,
+      "followers": 556243,
       "handle": "@itsdwightthomas",
-      "likes": 77100000,
+      "likes": 78015149,
       "link": "https://www.tiktok.com/@itsdwightthomas",
       "location": "United States",
       "name": "itsdwightthomas",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-itsdwightthomas.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "88mytiktok77@gmail.com",
@@ -102471,7 +102473,7 @@
       "views": 421700
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/youtube-movewithagnes.jpg",
       "bio": "",
       "email": "movewithagnes@gmail.com",
       "er": "",
@@ -102483,7 +102485,7 @@
         "#hormonalimbalance",
         "#yogaforhealing"
       ],
-      "last_post": "",
+      "last_post": "2026-12-15",
       "likes": "",
       "link": "https://www.youtube.com/@movewithagnes",
       "location": "Canada",
@@ -102491,10 +102493,29 @@
       "name": "Akshaya Agnes",
       "niche": "yoga",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "Yoga For Strength & Mobility | Full Body Stretch | Pregnancy Friendly",
+          "url": "https://www.youtube.com/watch?v=pIc-qzBsA_g",
+          "views": 64,
+          "thumb": "https://i.ytimg.com/vi/pIc-qzBsA_g/hq720.jpg"
+        },
+        {
+          "title": "Lean PCOS, Irregular Periods & Hormonal Imbalances | Part - 12 | Healing Breathwork & Meditation",
+          "url": "https://www.youtube.com/watch?v=OR1N_OO648U",
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/OR1N_OO648U/hq720.jpg"
+        },
+        {
+          "title": "30 min Pilates Abs and Core | Belly Fat Workout",
+          "url": "https://www.youtube.com/watch?v=3yDABWeIWp4",
+          "views": 79000,
+          "thumb": "https://i.ytimg.com/vi/3yDABWeIWp4/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-25",
+      "updated": "2026-12-15",
       "views": 76200
     },
     {

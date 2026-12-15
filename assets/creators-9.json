@@ -7271,7 +7271,30 @@
       "name": "Aurelius",
       "niche": "B2B Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-aureliustjin.jpg",
+      "reels": [
+        {
+          "title": "Stop Doing \"Comment-to-DM\" Wrong (Do This Instead)",
+          "url": "https://www.youtube.com/watch?v=CRsGWnwYsSs",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/CRsGWnwYsSs/hq720.jpg"
+        },
+        {
+          "title": "GoDaddy Airo AI Builder Review: I Built a Real App With No Code",
+          "url": "https://www.youtube.com/watch?v=PdIajqFeQXc",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/PdIajqFeQXc/hq720.jpg"
+        },
+        {
+          "title": "Claude + Instagram Edits Desktop: Let AI Edit Your Videos Automatically",
+          "url": "https://www.youtube.com/watch?v=a_uX34Cv4Oc",
+          "views": 9800,
+          "thumb": "https://i.ytimg.com/vi/a_uX34Cv4Oc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-15"
     },
     {
       "email": "team@productiveinsights.com",
@@ -21667,7 +21690,30 @@
       "location": "United States",
       "name": "Jerry",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-flippingmastery.jpg",
+      "reels": [
+        {
+          "title": "The Craziest $60,000 PROFIT Wholesale Deal I’ve Ever Done...",
+          "url": "https://www.youtube.com/watch?v=RQw0BHmdyBk",
+          "views": 4300,
+          "thumb": "https://i.ytimg.com/vi/RQw0BHmdyBk/hq720.jpg"
+        },
+        {
+          "title": "My Son's First House Flip Is OVER Budget! (part 2)",
+          "url": "https://www.youtube.com/watch?v=TupasK_7E6E",
+          "views": 4000,
+          "thumb": "https://i.ytimg.com/vi/TupasK_7E6E/hq720.jpg"
+        },
+        {
+          "title": "House Flippers Are Getting CRUSHED! (Profits Down 15%)",
+          "url": "https://www.youtube.com/watch?v=FRqVAE0K1us",
+          "views": 6600,
+          "thumb": "https://i.ytimg.com/vi/FRqVAE0K1us/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "support@myapp.property",
@@ -25354,7 +25400,9 @@
       "name": "Zach",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-renttoretirement.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "chris@investedagents.com",
@@ -32940,7 +32988,9 @@
       "location": "Cyprus",
       "name": "Ivan",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ivanontech.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "forexdini@gmail.com",
@@ -35869,7 +35919,8 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-28"
+      "updated": "2026-12-15",
+      "avatar": "assets/avatars/youtube-matthew_berman.jpg"
     },
     {
       "email": "advice@nerdwallet.com",
@@ -45071,7 +45122,30 @@
       "location": "United States",
       "name": "Matt",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-blindtobillionaire.jpg",
+      "reels": [
+        {
+          "title": "$2,400 + $3,000 Payment Including ALL Social Security Benefits",
+          "url": "https://www.youtube.com/watch?v=dsT0d6RnmNk",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/dsT0d6RnmNk/hq720.jpg"
+        },
+        {
+          "title": "2 Major SSDI Adjustments to Social Security Disability",
+          "url": "https://www.youtube.com/watch?v=ubrgPIOBkgc",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/ubrgPIOBkgc/hq720.jpg"
+        },
+        {
+          "title": "New Bill: No More Social Security Checks for These People",
+          "url": "https://www.youtube.com/watch?v=H0D-poWAIKk",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/H0D-poWAIKk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "jeff@sigpropertyventures.com",

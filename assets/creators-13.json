@@ -1974,7 +1974,14 @@
           "views": 3046,
           "thumb": "assets/reelthumbs/x-columbia-3.jpg"
         }
-      ]
+      ],
+      "also_on": [
+        {
+          "platform": "Threads",
+          "handle": "@columbia"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Cornell University",
@@ -14477,7 +14484,7 @@
           "title": "Area 51: From the 8 Ballers to Sam's Place Bar",
           "url": "https://www.youtube.com/watch?v=vtJ0r9q45Qo",
           "views": 55000,
-          "thumb": "https://i.ytimg.com/vi/vtJ0r9q45Qo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/vtJ0r9q45Qo/hq720.jpg"
         },
         {
           "title": "Russia's Plan to Protect their Bomber Fleet",
@@ -14489,11 +14496,12 @@
           "title": "One Russian Tank Storage Base is Filling Up Again - And With the Latest Tanks and AFVs",
           "url": "https://www.youtube.com/watch?v=0eOWMleP7vk",
           "views": 639000,
-          "thumb": "https://i.ytimg.com/vi/0eOWMleP7vk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/0eOWMleP7vk/hq720.jpg"
         }
       ],
-      "last_post": "2w ago",
-      "avatar": "assets/avatars/youtube-covertcabal.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-covertcabal.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Sub Brief",
@@ -20633,7 +20641,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "admin@cryptosrus.com",
-      "avatar": "assets/avatars/youtube-cryptosrus.jpg"
+      "avatar": "assets/avatars/youtube-cryptosrus.jpg",
+      "reels": [
+        {
+          "title": "They Crashed Bitcoin...",
+          "url": "https://www.youtube.com/watch?v=mfqLj8A2B1Y",
+          "views": 56000,
+          "thumb": "https://i.ytimg.com/vi/mfqLj8A2B1Y/hq720.jpg"
+        },
+        {
+          "title": "Bitcoin Faces Nvidia and Strategy Delisting Shock",
+          "url": "https://www.youtube.com/watch?v=EEEj-69bAfI",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/EEEj-69bAfI/hq720.jpg"
+        },
+        {
+          "title": "BLACK THURSDAY: Bitcoin and Stocks Crash! What Happens Next?",
+          "url": "https://www.youtube.com/watch?v=7V7PXHYvqng",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/7V7PXHYvqng/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-17",
+      "updated": "2026-12-15"
     },
     {
       "name": "Firecrawl",
@@ -20688,7 +20718,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "LegacyKillaHD@gmail.com",
-      "avatar": "assets/avatars/youtube-legacykillahd.jpg"
+      "avatar": "assets/avatars/youtube-legacykillahd.jpg",
+      "reels": [
+        {
+          "title": "The Game Awards 2026 Became a Humiliation Ritual...",
+          "url": "https://www.youtube.com/watch?v=i6KT9kCzB_c",
+          "views": 354000,
+          "thumb": "https://i.ytimg.com/vi/i6KT9kCzB_c/hq720.jpg"
+        },
+        {
+          "title": "Rockstar Goes DEFCON 1 Against Hackers as GTA 6's Future Leaks...",
+          "url": "https://www.youtube.com/watch?v=ecfw0UNEPYY",
+          "views": 127000,
+          "thumb": "https://i.ytimg.com/vi/ecfw0UNEPYY/hq720.jpg"
+        },
+        {
+          "title": "Bethesda Got Embarrassed, Now the Elder Scrolls 6 Devs Speak Out...",
+          "url": "https://www.youtube.com/watch?v=GtxNO5xG5GM",
+          "views": 850000,
+          "thumb": "https://i.ytimg.com/vi/GtxNO5xG5GM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-15"
     },
     {
       "name": "Mac84",
@@ -20731,7 +20783,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "Contact@lukebeasleyshow.com",
-      "avatar": "assets/avatars/youtube-lukebeasley.jpg"
+      "avatar": "assets/avatars/youtube-lukebeasley.jpg",
+      "reels": [
+        {
+          "title": "Republican CRIES on House Floor after BEING FIRED!",
+          "url": "https://www.youtube.com/watch?v=gpVB3SzytCw",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/gpVB3SzytCw/hq720.jpg"
+        },
+        {
+          "title": "OH SH*T: Netanyahu MELTS DOWN in Public as HIS WORLD COLLAPSES!",
+          "url": "https://www.youtube.com/watch?v=QFt2JlwrSHE",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/QFt2JlwrSHE/hq720.jpg"
+        },
+        {
+          "title": "OMG: Talarico VISIBLY P*SSES OFF Leavitt on National TV!",
+          "url": "https://www.youtube.com/watch?v=ldOhZdrSqUA",
+          "views": 243000,
+          "thumb": "https://i.ytimg.com/vi/ldOhZdrSqUA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "name": "CiferTech",
@@ -20939,7 +21013,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "allenpan@night.co",
-      "avatar": "assets/avatars/youtube-allenpan.jpg"
+      "avatar": "assets/avatars/youtube-allenpan.jpg",
+      "reels": [
+        {
+          "title": "I made the world's fastest Sword",
+          "url": "https://www.youtube.com/watch?v=ocTU40pyWp4",
+          "views": 5700000,
+          "thumb": "https://i.ytimg.com/vi/ocTU40pyWp4/hq720.jpg"
+        },
+        {
+          "title": "I built a glove that Explodes whatever it Punches",
+          "url": "https://www.youtube.com/watch?v=pFvK1-SQP9Q",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/pFvK1-SQP9Q/hq720.jpg"
+        },
+        {
+          "title": "giving chickens there tails back.",
+          "url": "https://www.youtube.com/watch?v=DfsPNZlRA_Y",
+          "views": 5500000,
+          "thumb": "https://i.ytimg.com/vi/DfsPNZlRA_Y/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-15"
     },
     {
       "name": "Project Farm",
@@ -20950,7 +21046,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "info@project-farm.com",
-      "avatar": "assets/avatars/youtube-projectfarm.jpg"
+      "avatar": "assets/avatars/youtube-projectfarm.jpg",
+      "reels": [
+        {
+          "title": "Finally! A Tumbler That Destroys the Stanley!",
+          "url": "https://www.youtube.com/watch?v=w0xWt64Sd08",
+          "views": 611000,
+          "thumb": "https://i.ytimg.com/vi/w0xWt64Sd08/hq720.jpg"
+        },
+        {
+          "title": "Best Turbo Fan I’ve Ever Tested! Not Even Close!",
+          "url": "https://www.youtube.com/watch?v=O4igHi6AYC0",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/O4igHi6AYC0/hq720.jpg"
+        },
+        {
+          "title": "This EDC Flashlight Makes Regular Flashlights Obsolete!",
+          "url": "https://www.youtube.com/watch?v=bfgOckDia7Y",
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/bfgOckDia7Y/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "name": "Garand Thumb",
@@ -20961,7 +21079,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "garandthumbactual@gmail.com",
-      "avatar": "assets/avatars/youtube-garandthumb.jpg"
+      "avatar": "assets/avatars/youtube-garandthumb.jpg",
+      "reels": [
+        {
+          "title": "This Is The Best Civilian Combat Rifle",
+          "url": "https://www.youtube.com/watch?v=W_RqEcf5TFc",
+          "views": 846000,
+          "thumb": "https://i.ytimg.com/vi/W_RqEcf5TFc/hq720.jpg"
+        },
+        {
+          "title": "This Special Operations Rifle is Replacing the SCAR-H",
+          "url": "https://www.youtube.com/watch?v=7TjgnShjvt0",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/7TjgnShjvt0/hq720.jpg"
+        },
+        {
+          "title": "Is This The Best Combat Rifle for Civil Collapse?",
+          "url": "https://www.youtube.com/watch?v=i9PJcsxxd2g",
+          "views": 1700000,
+          "thumb": "https://i.ytimg.com/vi/i9PJcsxxd2g/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "name": "DIY Solar Power with Will Prowse",
@@ -20972,7 +21112,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "williamprowsediysolar@gmail.com",
-      "avatar": "assets/avatars/youtube-willprowse.jpg"
+      "avatar": "assets/avatars/youtube-willprowse.jpg",
+      "reels": [
+        {
+          "title": "Tesla Powershare Requires the Grid. No Exceptions",
+          "url": "https://www.youtube.com/watch?v=4UPlCRl4QRQ",
+          "views": 200000,
+          "thumb": "https://i.ytimg.com/vi/4UPlCRl4QRQ/hq720.jpg"
+        },
+        {
+          "title": "Swollen Cells in a $12,000 American Battery: Fortress Power eVault Max",
+          "url": "https://www.youtube.com/watch?v=komkFokUdPo",
+          "views": 170000,
+          "thumb": "https://i.ytimg.com/vi/komkFokUdPo/hq720.jpg"
+        },
+        {
+          "title": "Stop Buying Solar Generators. Build This 10kW Hand Truck in One Day",
+          "url": "https://www.youtube.com/watch?v=f7Mxbc8p3es",
+          "views": 559000,
+          "thumb": "https://i.ytimg.com/vi/f7Mxbc8p3es/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-15"
     },
     {
       "name": "Adam Mockler",
@@ -20983,7 +21145,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "adammocklerteam@unitedtalent.com",
-      "avatar": "assets/avatars/youtube-adammockler.jpg"
+      "avatar": "assets/avatars/youtube-adammockler.jpg",
+      "reels": [
+        {
+          "title": "Watch Every Leader Confront Trump ON THIS!",
+          "url": "https://www.youtube.com/watch?v=6jyu7l-5ccU",
+          "views": 406000,
+          "thumb": "https://i.ytimg.com/vi/6jyu7l-5ccU/hq720.jpg"
+        },
+        {
+          "title": "Oh he just PISSED MAGA Off!!!",
+          "url": "https://www.youtube.com/watch?v=Xt8HLDWVrog",
+          "views": 396000,
+          "thumb": "https://i.ytimg.com/vi/Xt8HLDWVrog/hq720.jpg"
+        },
+        {
+          "title": "He's lost his damn mind...",
+          "url": "https://www.youtube.com/watch?v=HNN6Lr3WyqA",
+          "views": 606000,
+          "thumb": "https://i.ytimg.com/vi/HNN6Lr3WyqA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "name": "3kliksphilip",
@@ -20994,7 +21178,29 @@
       "location": "United Kingdom",
       "status": "unverified",
       "email": "3kliksphilip@gmail.com",
-      "avatar": "assets/avatars/youtube-3kliksphilip.jpg"
+      "avatar": "assets/avatars/youtube-3kliksphilip.jpg",
+      "reels": [
+        {
+          "title": "Be Careful What you name your Chicken",
+          "url": "https://www.youtube.com/watch?v=TsE3GV_UWXo",
+          "views": 119000,
+          "thumb": "https://i.ytimg.com/vi/TsE3GV_UWXo/hq720.jpg"
+        },
+        {
+          "title": "Is CS2 Dying?",
+          "url": "https://www.youtube.com/watch?v=pxpQoDsnzHs",
+          "views": 552000,
+          "thumb": "https://i.ytimg.com/vi/pxpQoDsnzHs/hq720.jpg"
+        },
+        {
+          "title": "Behind the scenes at Valve",
+          "url": "https://www.youtube.com/watch?v=asOyMHvymHw",
+          "views": 505000,
+          "thumb": "https://i.ytimg.com/vi/asOyMHvymHw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-15"
     },
     {
       "name": "Tim Pool",
@@ -21005,7 +21211,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "sponsorships@rumble.com",
-      "avatar": "assets/avatars/youtube-timcast.jpg"
+      "avatar": "assets/avatars/youtube-timcast.jpg",
+      "reels": [
+        {
+          "title": "AI Has Gone ROGUE",
+          "url": "https://www.youtube.com/watch?v=qhGvneKgsIU",
+          "views": 188000,
+          "thumb": "https://i.ytimg.com/vi/qhGvneKgsIU/hq720.jpg"
+        },
+        {
+          "title": "EXPLOSION At Nuclear Facility In Russia, Hybrid Warfare IS HERE",
+          "url": "https://www.youtube.com/watch?v=ykt3W06WeIg",
+          "views": 222000,
+          "thumb": "https://i.ytimg.com/vi/ykt3W06WeIg/hq720.jpg"
+        },
+        {
+          "title": "UK Secretly Warns \"THE EVENT\" Is Coming And NO ONE Is READY",
+          "url": "https://www.youtube.com/watch?v=oD9XVTIVtUU",
+          "views": 211000,
+          "thumb": "https://i.ytimg.com/vi/oD9XVTIVtUU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "name": "Canoopsy",
@@ -21035,7 +21263,30 @@
       "followers": 993000,
       "location": "Canada",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-justintse.jpg"
+      "avatar": "assets/avatars/youtube-justintse.jpg",
+      "email": "Justin@FeatureMedia.ca",
+      "reels": [
+        {
+          "title": "ASUS ExpertBook A7 - A Business Laptop You May Not Know About",
+          "url": "https://www.youtube.com/watch?v=ZhqIYfl-Jlo",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/ZhqIYfl-Jlo/hq720.jpg"
+        },
+        {
+          "title": "Tech Guide 2026 - Snapdragon Laptops, Foldable, Earbuds & Glasses!",
+          "url": "https://www.youtube.com/watch?v=4V1Vcq7ps3M",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/4V1Vcq7ps3M/hq720.jpg"
+        },
+        {
+          "title": "Ultimate UniFi Home Network Build -Full Rack, Network, Cameras & Storage Guide!",
+          "url": "https://www.youtube.com/watch?v=iRSbzuXZcTA",
+          "views": 122000,
+          "thumb": "https://i.ytimg.com/vi/iRSbzuXZcTA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-15"
     },
     {
       "name": "T. Folse Nuclear",
@@ -21045,7 +21296,29 @@
       "followers": 1610000,
       "location": "United States",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-tfolsenuclear.jpg"
+      "avatar": "assets/avatars/youtube-tfolsenuclear.jpg",
+      "reels": [
+        {
+          "title": "Nuclear Power Plant In Roblox Industrialist - Nuclear Engineer Reacts to Arielstar Full Version",
+          "url": "https://www.youtube.com/watch?v=9oPlVV5d4sA",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/9oPlVV5d4sA/hq720.jpg"
+        },
+        {
+          "title": "Why Reverse Engineering Red Bull is Hard - Nuclear Engineer Reacts to NileBlue",
+          "url": "https://www.youtube.com/watch?v=0HHSuJBvq10",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/0HHSuJBvq10/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Europe is Building an \"Impossible\" Fusion Reactor - Full Version - Nuclear Engineer Reacts",
+          "url": "https://www.youtube.com/watch?v=OqfvfW5Ykcw",
+          "views": 73000,
+          "thumb": "https://i.ytimg.com/vi/OqfvfW5Ykcw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "name": "Car Help Corner",
@@ -21066,7 +21339,29 @@
       "location": "Canada",
       "status": "unverified",
       "email": "info@dronebotworkshop.com",
-      "avatar": "assets/avatars/youtube-dronebotworkshop.jpg"
+      "avatar": "assets/avatars/youtube-dronebotworkshop.jpg",
+      "reels": [
+        {
+          "title": "The Secret to My Animated Diagrams (It's Free Software!)",
+          "url": "https://www.youtube.com/watch?v=_Jd0SsM3ryY",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/_Jd0SsM3ryY/hq720.jpg"
+        },
+        {
+          "title": "Build the Gemma Translator: No Internet Required",
+          "url": "https://www.youtube.com/watch?v=tyELRiuEG40",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/tyELRiuEG40/hq720.jpg"
+        },
+        {
+          "title": "PiZZa - Turn a Raspberry Pi Zero into a High-Performance Microcontroller",
+          "url": "https://www.youtube.com/watch?v=-P2dN1GSKz0",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/-P2dN1GSKz0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-15"
     },
     {
       "name": "Booredatwork.com",
@@ -21077,7 +21372,35 @@
       "location": "United States",
       "status": "unverified",
       "email": "etteh@booredatwork.com",
-      "avatar": "assets/avatars/youtube-booredatwork.jpg"
+      "avatar": "assets/avatars/youtube-booredatwork.jpg",
+      "reels": [
+        {
+          "title": "Samsung & Google Intelligent Eyewear Review: Google Nails AI Glasses!",
+          "url": "https://www.youtube.com/watch?v=w1pxOpdbqN8",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/w1pxOpdbqN8/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Motorola Signature 27 Review: Gaming, Camera & Battery",
+          "url": "https://www.youtube.com/watch?v=yB_2D4Xqxn0",
+          "views": 66000,
+          "thumb": "https://i.ytimg.com/vi/yB_2D4Xqxn0/hq720.jpg"
+        },
+        {
+          "title": "Motorola Signature 27 Unboxing: Motorola Goes Ultra-Premium",
+          "url": "https://www.youtube.com/watch?v=NF9demK0Sc4",
+          "views": 63000,
+          "thumb": "https://i.ytimg.com/vi/NF9demK0Sc4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@booredatwork"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "TechDaily",
@@ -21119,7 +21442,29 @@
       "followers": 723000,
       "location": "United States",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-jimmyispromo.jpg"
+      "avatar": "assets/avatars/youtube-jimmyispromo.jpg",
+      "reels": [
+        {
+          "title": "Samsung December Update and It's Details",
+          "url": "https://www.youtube.com/watch?v=RRY7eJBNB9Y",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/RRY7eJBNB9Y/hq720.jpg"
+        },
+        {
+          "title": "Samsung One UI 9.5 Beta 2 - Everything New & What We Don't See",
+          "url": "https://www.youtube.com/watch?v=A2Aq7nGuV_A",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/A2Aq7nGuV_A/hq720.jpg"
+        },
+        {
+          "title": "15 Best New Features of Samsung One UI 9.5 Beta",
+          "url": "https://www.youtube.com/watch?v=KHhqP88NjaE",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/KHhqP88NjaE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "name": "Ham Radio Crash Course",
@@ -21195,7 +21540,29 @@
       "location": "United Kingdom",
       "status": "unverified",
       "email": "info@truegeordie.com",
-      "avatar": "assets/avatars/youtube-truegeordie.jpg"
+      "avatar": "assets/avatars/youtube-truegeordie.jpg",
+      "reels": [
+        {
+          "title": "The David Jason Allegations | Russell Brand Appeals Conviction",
+          "url": "https://www.youtube.com/watch?v=YFMpTO0g9IU",
+          "views": 257000,
+          "thumb": "https://i.ytimg.com/vi/YFMpTO0g9IU/hq720.jpg"
+        },
+        {
+          "title": "The Huw Edwards Situation is SO Disturbing 😳",
+          "url": "https://www.youtube.com/watch?v=tFXXVQTlZ9A",
+          "views": 230000,
+          "thumb": "https://i.ytimg.com/vi/tFXXVQTlZ9A/hq720.jpg"
+        },
+        {
+          "title": "GTA 6 Goes WOKE? - Triggers Manosphere MELTDOWN!",
+          "url": "https://www.youtube.com/watch?v=I5hgyARZT0w",
+          "views": 261000,
+          "thumb": "https://i.ytimg.com/vi/I5hgyARZT0w/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-15"
     },
     {
       "name": "Dylan Page",
@@ -21206,7 +21573,35 @@
       "location": "United Kingdom",
       "status": "unverified",
       "email": "collabs@newsdaddy.co.uk",
-      "avatar": "assets/avatars/youtube-dylan.page..jpg"
+      "avatar": "assets/avatars/youtube-dylan.page..jpg",
+      "reels": [
+        {
+          "title": "Has MrBeast Finally Gone Too Far?",
+          "url": "https://www.youtube.com/watch?v=G5QXdGTiv_k",
+          "views": 566000,
+          "thumb": "https://i.ytimg.com/vi/G5QXdGTiv_k/hq720_custom_2.jpg"
+        },
+        {
+          "title": "I’m Genuinely Shocked Speed Did This…",
+          "url": "https://www.youtube.com/watch?v=YXNRCJo6Sa0",
+          "views": 534000,
+          "thumb": "https://i.ytimg.com/vi/YXNRCJo6Sa0/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Inside The Fastest Dying Country On Earth",
+          "url": "https://www.youtube.com/watch?v=j96gGtdQGpo",
+          "views": 1200000,
+          "thumb": "https://i.ytimg.com/vi/j96gGtdQGpo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@dylan.page"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Jan Slosar | Ogy",
@@ -21474,12 +21869,13 @@
       "handle": "@mcdonaldsuk",
       "link": "https://www.tiktok.com/@mcdonaldsuk",
       "platform": "TikTok",
-      "followers": 717500,
+      "followers": 717021,
       "niche": "Food",
       "status": "unverified",
-      "likes": 5400000,
+      "likes": 5421774,
       "bio": "helloooooooo? anyone home?",
-      "avatar": "assets/avatars/tiktok-mcdonaldsuk.jpg"
+      "avatar": "assets/avatars/tiktok-mcdonaldsuk.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Burger King UK",
@@ -21521,11 +21917,13 @@
       "handle": "@dog",
       "link": "https://www.tiktok.com/@dog",
       "platform": "TikTok",
-      "followers": 2000000,
+      "followers": 1961579,
       "niche": "Pets",
       "status": "unverified",
-      "likes": 63300000,
-      "bio": "We post the best dog videos 🐶\nfollow us on instagram @dog\ncute dog jewelry 👇🥺"
+      "likes": 63318197,
+      "bio": "We post the best dog videos 🐶\nfollow us on instagram @dog\ncute dog jewelry 👇🥺",
+      "avatar": "assets/avatars/tiktok-dog.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Viral Pet Videos",
@@ -21566,12 +21964,13 @@
       "handle": "@ryanair",
       "link": "https://www.tiktok.com/@ryanair",
       "platform": "TikTok",
-      "followers": 2900000,
+      "followers": 2941048,
       "niche": "Travel",
       "status": "unverified",
-      "likes": 69500000,
+      "likes": 69468734,
       "bio": "Catch flights, not feelings 💅\n\nOfficial: @Ryanair España 🇪🇸 @Ryanair Italia 🇮🇹 @Ryanair FR 🇫🇷🇲🇦",
-      "avatar": "assets/avatars/tiktok-ryanair.jpg"
+      "avatar": "assets/avatars/tiktok-ryanair.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "wizzair",
@@ -21673,12 +22072,13 @@
       "handle": "@xpeng",
       "link": "https://www.tiktok.com/@xpeng",
       "platform": "TikTok",
-      "followers": 600800,
+      "followers": 600788,
       "niche": "Automotive",
       "status": "unverified",
-      "likes": 2100000,
+      "likes": 2147168,
       "bio": "We build intelligently connected all-electric cars for a new generation",
-      "avatar": "assets/avatars/tiktok-xpeng.jpg"
+      "avatar": "assets/avatars/tiktok-xpeng.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "SEAT",
@@ -21926,23 +22326,24 @@
           "title": "ReDecking & Refurbishing an Old Utility Trailer - How To",
           "url": "https://www.youtube.com/watch?v=kIZ64r66e5M",
           "views": 31000,
-          "thumb": "https://i.ytimg.com/vi/kIZ64r66e5M/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/kIZ64r66e5M/hq720.jpg"
         },
         {
           "title": "How to Make a Santa Maria Adjustable FirePit Grill - NO WELDING Required",
           "url": "https://www.youtube.com/watch?v=gRrVJmimDbk",
           "views": 305000,
-          "thumb": "https://i.ytimg.com/vi/gRrVJmimDbk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/gRrVJmimDbk/hq720.jpg"
         },
         {
           "title": "Building a Mini Hay Barn & Project Updates",
           "url": "https://www.youtube.com/watch?v=ZpksTKbiqmo",
           "views": 10000,
-          "thumb": "https://i.ytimg.com/vi/ZpksTKbiqmo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ZpksTKbiqmo/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-homesteadonomics.jpg"
+      "avatar": "assets/avatars/youtube-homesteadonomics.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Stivers Homestead",
@@ -21995,23 +22396,24 @@
           "title": "Nikon’s Forgotten Portrait King? 105mm f/2.5 vs f/1.8 vs f/1.4E",
           "url": "https://www.youtube.com/watch?v=7rERGs7121c",
           "views": 42000,
-          "thumb": "https://i.ytimg.com/vi/7rERGs7121c/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/7rERGs7121c/hq720.jpg"
         },
         {
           "title": "19,653 RAW Files - Nikon Z70 Buffer Test",
           "url": "https://www.youtube.com/watch?v=qGaaDTNUAH0",
           "views": 26000,
-          "thumb": "https://i.ytimg.com/vi/qGaaDTNUAH0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/qGaaDTNUAH0/hq720.jpg"
         },
         {
           "title": "Nikon Z70 vs D500 vs Z8: Does It Live Up to the Legend?",
           "url": "https://www.youtube.com/watch?v=Hj96kdJNdK4",
           "views": 150000,
-          "thumb": "https://i.ytimg.com/vi/Hj96kdJNdK4/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Hj96kdJNdK4/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-mattgranger.jpg"
+      "last_post": "2026-12-11",
+      "avatar": "assets/avatars/youtube-mattgranger.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Nigel Danson",
@@ -22199,23 +22601,24 @@
           "title": "3 Tools That Saved Me Hours Editing Portraits",
           "url": "https://www.youtube.com/watch?v=fs3HxE-giwQ",
           "views": 11000,
-          "thumb": "https://i.ytimg.com/vi/fs3HxE-giwQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/fs3HxE-giwQ/hq720.jpg"
         },
         {
           "title": "Natural Light Portrait Photoshoot using Hasselblad X2D, Behind the Scenes",
           "url": "https://www.youtube.com/watch?v=OWAfjhM_bPI",
           "views": 23000,
-          "thumb": "https://i.ytimg.com/vi/OWAfjhM_bPI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/OWAfjhM_bPI/hq720.jpg"
         },
         {
           "title": "POV: How I Shot These Dreamy Portraits | Hasselblad X2D + 90V",
           "url": "https://www.youtube.com/watch?v=Zn7PcqwSsqg",
           "views": 24000,
-          "thumb": "https://i.ytimg.com/vi/Zn7PcqwSsqg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Zn7PcqwSsqg/hq720.jpg"
         }
       ],
       "last_post": "5mo ago",
-      "avatar": "assets/avatars/youtube-irenerudnyk.jpg"
+      "avatar": "assets/avatars/youtube-irenerudnyk.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Jessica Kobeissi",
@@ -22229,26 +22632,28 @@
       "views": 223574208,
       "reels": [
         {
-          "title": "Was This Bride's Viral Wedding Story All a Lie?",
+          "title": "Did This Bride Fake an Entire Wedding Horror Story for TikTok?",
           "url": "https://www.youtube.com/watch?v=acDd_hw7tMs",
           "views": 23000,
-          "thumb": "https://i.ytimg.com/vi/acDd_hw7tMs/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/acDd_hw7tMs/hq720_custom_1.jpg"
         },
         {
           "title": "This Bride's Photographer HATES Her…",
           "url": "https://www.youtube.com/watch?v=Uu1r42_ksqQ",
-          "views": 69000,
-          "thumb": "https://i.ytimg.com/vi/Uu1r42_ksqQ/hqdefault.jpg"
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/Uu1r42_ksqQ/hq720.jpg"
         },
         {
           "title": "1 Photo, 3 Edits Challenge",
           "url": "https://www.youtube.com/watch?v=hKAuHOryv3E",
           "views": 8500,
-          "thumb": "https://i.ytimg.com/vi/hKAuHOryv3E/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/hKAuHOryv3E/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-jessicakobeissi.jpg"
+      "last_post": "2026-12-12",
+      "avatar": "assets/avatars/youtube-jessicakobeissi.jpg",
+      "email": "sendjkphotos@yahoo.com",
+      "updated": "2026-12-15"
     },
     {
       "name": "Joe Edelman",
@@ -22300,23 +22705,24 @@
           "title": "12 NEW Non-AI Features Adobe Ignored! (Photoshop)",
           "url": "https://www.youtube.com/watch?v=YAcIP9T8KCw",
           "views": 149000,
-          "thumb": "https://i.ytimg.com/vi/YAcIP9T8KCw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/YAcIP9T8KCw/hq720.jpg"
         },
         {
           "title": "Can I Make GTA Posters without AI? (Photoshop Challenge)",
           "url": "https://www.youtube.com/watch?v=DTqlcVG0BKQ",
           "views": 101000,
-          "thumb": "https://i.ytimg.com/vi/DTqlcVG0BKQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/DTqlcVG0BKQ/hq720.jpg"
         },
         {
           "title": "Photoshop 2027: Top 21 New Features with Pros & Cons!",
           "url": "https://www.youtube.com/watch?v=2t8KKZ2pU4A",
-          "views": 502000,
-          "thumb": "https://i.ytimg.com/vi/2t8KKZ2pU4A/hqdefault.jpg"
+          "views": 503000,
+          "thumb": "https://i.ytimg.com/vi/2t8KKZ2pU4A/hq720.jpg"
         }
       ],
-      "last_post": "10d ago",
-      "avatar": "assets/avatars/youtube-piximperfect.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-piximperfect.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "PHLEARN",
@@ -22334,23 +22740,24 @@
           "title": "The Best Photoshop Curves Workflow to Protect Skin Tones (+ Free Presets)",
           "url": "https://www.youtube.com/watch?v=90u0GWWXpXE",
           "views": 7100,
-          "thumb": "https://i.ytimg.com/vi/90u0GWWXpXE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/90u0GWWXpXE/hq720.jpg"
         },
         {
           "title": "Lightroom's NEW Open Eyes: Are They Really Your Eyes?",
           "url": "https://www.youtube.com/watch?v=KQ9ZdeMBw70",
           "views": 21000,
-          "thumb": "https://i.ytimg.com/vi/KQ9ZdeMBw70/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/KQ9ZdeMBw70/hq720.jpg"
         },
         {
           "title": "Photoshop's New Relight Layer (Worth the Credits?)",
           "url": "https://www.youtube.com/watch?v=RzLwQbYOB9Y",
           "views": 37000,
-          "thumb": "https://i.ytimg.com/vi/RzLwQbYOB9Y/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/RzLwQbYOB9Y/hq720.jpg"
         }
       ],
       "last_post": "1mo ago",
-      "avatar": "assets/avatars/youtube-phlearn.jpg"
+      "avatar": "assets/avatars/youtube-phlearn.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "f64 Academy",
@@ -22469,24 +22876,25 @@
         {
           "title": "3 Ospreys Failed. One Beat the Storm.",
           "url": "https://www.youtube.com/watch?v=VOMMzoIpYAg",
-          "views": 96000,
-          "thumb": "https://i.ytimg.com/vi/VOMMzoIpYAg/hqdefault.jpg"
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/VOMMzoIpYAg/hqdefault_custom_1.jpg"
         },
         {
           "title": "I Filmed a Wild Iberian Lynx on My Phone",
           "url": "https://www.youtube.com/watch?v=dvA52E34DpM",
           "views": 6000,
-          "thumb": "https://i.ytimg.com/vi/dvA52E34DpM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/dvA52E34DpM/hq720.jpg"
         },
         {
           "title": "Sony A7R6 + 100-400mm: Better Than A Macro Lens?",
           "url": "https://www.youtube.com/watch?v=g4P86QiziJY",
-          "views": 7800,
-          "thumb": "https://i.ytimg.com/vi/g4P86QiziJY/hqdefault.jpg"
+          "views": 7900,
+          "thumb": "https://i.ytimg.com/vi/g4P86QiziJY/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-marksmithphotography.jpg"
+      "last_post": "2026-12-12",
+      "avatar": "assets/avatars/youtube-marksmithphotography.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Duade Paton",
@@ -22573,23 +22981,24 @@
           "title": "Chasing a 10-Year-Old Dream in My Own Forest",
           "url": "https://www.youtube.com/watch?v=sdsP4qum8Ro",
           "views": 151000,
-          "thumb": "https://i.ytimg.com/vi/sdsP4qum8Ro/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/sdsP4qum8Ro/hq720.jpg"
         },
         {
           "title": "I Waited All Winter for This — 4 Days Chasing Birds in Snow",
           "url": "https://www.youtube.com/watch?v=n4KQcJBZBTg",
-          "views": 156000,
-          "thumb": "https://i.ytimg.com/vi/n4KQcJBZBTg/hqdefault.jpg"
+          "views": 157000,
+          "thumb": "https://i.ytimg.com/vi/n4KQcJBZBTg/hq720.jpg"
         },
         {
           "title": "Today I got my Best Photos of Sanderlings",
           "url": "https://www.youtube.com/watch?v=NdA0QGvrdtw",
           "views": 75000,
-          "thumb": "https://i.ytimg.com/vi/NdA0QGvrdtw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/NdA0QGvrdtw/hq720.jpg"
         }
       ],
       "last_post": "3mo ago",
-      "avatar": "assets/avatars/youtube-mortenhilmer.jpg"
+      "avatar": "assets/avatars/youtube-mortenhilmer.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Espen Helland",
@@ -22691,7 +23100,9 @@
         }
       ],
       "last_post": "3y ago",
-      "avatar": "assets/avatars/youtube-digitalrevtv.jpg"
+      "avatar": "assets/avatars/youtube-digitalrevtv.jpg",
+      "email": "licensing@digitalrev.com",
+      "updated": "2026-12-15"
     },
     {
       "name": "SIMON EARDLEY and the WILDLIFE HOMESTEAD",
@@ -22810,23 +23221,24 @@
           "title": "Banned 90s Sourcebook Commercials! (ft. Brennan Lee Mulligan)",
           "url": "https://www.youtube.com/watch?v=8JPOgIEVOpM",
           "views": 377000,
-          "thumb": "https://i.ytimg.com/vi/8JPOgIEVOpM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/8JPOgIEVOpM/hq720.jpg"
         },
         {
           "title": "We're All Gonna Die | 4K Full Movie",
           "url": "https://www.youtube.com/watch?v=t6WQ3b6Dm2M",
           "views": 238000,
-          "thumb": "https://i.ytimg.com/vi/t6WQ3b6Dm2M/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/t6WQ3b6Dm2M/hq720.jpg"
         },
         {
           "title": "Chinese Takeout Menu",
           "url": "https://www.youtube.com/watch?v=ofkdTv39hyw",
           "views": 199000,
-          "thumb": "https://i.ytimg.com/vi/ofkdTv39hyw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ofkdTv39hyw/hq720.jpg"
         }
       ],
       "last_post": "4mo ago",
-      "avatar": "assets/avatars/youtube-rocketjump.jpg"
+      "avatar": "assets/avatars/youtube-rocketjump.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Atlético de Madrid",
@@ -22858,7 +23270,8 @@
           "views": 7566,
           "thumb": "assets/reelthumbs/x-atletienglish-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "AC Milan",
@@ -22890,7 +23303,8 @@
           "views": 57623,
           "thumb": "assets/reelthumbs/x-acmilan-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Borussia Dortmund",
@@ -22922,7 +23336,8 @@
           "views": 64614,
           "thumb": "assets/reelthumbs/x-bvb-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "AFC Ajax",
@@ -22954,7 +23369,8 @@
           "views": 23387,
           "thumb": "assets/reelthumbs/x-afcajax-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Celtic Football Club",
@@ -22987,7 +23403,8 @@
           "views": 20107,
           "thumb": "assets/reelthumbs/x-celticfc-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Rangers Football Club",
@@ -23020,7 +23437,8 @@
           "views": 26149,
           "thumb": "assets/reelthumbs/x-rangersfc-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Saïd Business School",
@@ -23085,7 +23503,8 @@
           "views": 16356,
           "thumb": "assets/reelthumbs/x-nhsuk-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "UK Prime Minister",
@@ -23116,7 +23535,9 @@
           "views": 122732,
           "thumb": "assets/reelthumbs/x-10downingstreet-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-10downingstreet.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Boston Symphony",
@@ -23311,7 +23732,8 @@
           "views": 32031,
           "thumb": "assets/reelthumbs/x-nationalgallery-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Dallas Museum of Art",
@@ -23731,7 +24153,8 @@
           "views": 20068,
           "thumb": "assets/reelthumbs/x-49ers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Philadelphia Eagles",
@@ -23764,7 +24187,8 @@
           "views": 131726,
           "thumb": "assets/reelthumbs/x-eagles-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Baltimore Ravens",
@@ -23797,7 +24221,14 @@
           "views": 63931,
           "thumb": "assets/reelthumbs/x-ravens-3.jpg"
         }
-      ]
+      ],
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@Ravens"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "EmiliaHult",
@@ -24634,7 +25065,9 @@
       "platform": "Threads",
       "followers": 561234,
       "status": "unverified",
-      "niche": "Entertainment"
+      "niche": "Entertainment",
+      "avatar": "assets/avatars/threads-bustle.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "The Cut",
@@ -24682,7 +25115,8 @@
       "followers": 649229,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/threads-nicekicks.jpg"
+      "avatar": "assets/avatars/threads-nicekicks.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "ET NOW",

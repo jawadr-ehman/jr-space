@@ -49581,7 +49581,30 @@
       "name": "Jacques in the Garden",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 59000
+      "views": 59000,
+      "avatar": "assets/avatars/youtube-jacquesinthegarden.jpg",
+      "reels": [
+        {
+          "title": "My Fall Garden Is Looking Incredible!",
+          "url": "https://www.youtube.com/watch?v=59sgMREajw8",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/59sgMREajw8/hq720.jpg"
+        },
+        {
+          "title": "Planting A Fall Garden In A Heatwave So It Actually Survives",
+          "url": "https://www.youtube.com/watch?v=RpUU7WyOe_A",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/RpUU7WyOe_A/hq720.jpg"
+        },
+        {
+          "title": "Tilling My Garden For The First Time...",
+          "url": "https://www.youtube.com/watch?v=L4IweC_PuW0",
+          "views": 52000,
+          "thumb": "https://i.ytimg.com/vi/L4IweC_PuW0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-01",
+      "updated": "2026-12-15"
     },
     {
       "email": "contact@lamycosphere.com",
@@ -49820,7 +49843,36 @@
       "name": "Crime Pays But Botany Doesn't",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 33750
+      "views": 33750,
+      "avatar": "assets/avatars/youtube-crimepaysbutbotanydoesnt.jpg",
+      "reels": [
+        {
+          "title": "Peruvian Bog & Spiritual Colonic",
+          "url": "https://www.youtube.com/watch?v=qnexlg90_SY",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/qnexlg90_SY/hq720.jpg"
+        },
+        {
+          "title": "Slaughtering Boxwoods in South Texas",
+          "url": "https://www.youtube.com/watch?v=XMKglG__ZsE",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/XMKglG__ZsE/hq720.jpg"
+        },
+        {
+          "title": "The High and Dry Road to La Paz - Bolivia Botany Journal Day 6",
+          "url": "https://www.youtube.com/watch?v=g2tlcg_w4QY",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/g2tlcg_w4QY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@crimepaysbutbotanydoesnt"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/YEaw5UXnaC_LVKRSbL0lUHCaORilWco4GmIqDtCmJxrua8etBUphMEWDiNYE7WfBbOAhLp89lA=s900-c-k-c0x00ffffff-no-rj",
@@ -51483,14 +51535,16 @@
     {
       "bio": "Clinical Herbalist 🌱\nfounder: @Provherbs 💚",
       "email": "ash.ruizt@gmail.com",
-      "followers": 538700,
+      "followers": 554912,
       "handle": "@herbal.ash",
-      "likes": 4700000,
+      "likes": 4822373,
       "link": "https://www.tiktok.com/@herbal.ash",
       "location": "United States",
       "name": "Herbal Ash",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-herbal.ash.jpg",
+      "updated": "2026-12-15"
     },
     {
       "bio": "Herbal Educator, Clinical-Functional Herbalist, Forager",
@@ -52079,7 +52133,14 @@
       "location": "United States",
       "name": "Crime Pays But Botany Doesn’t",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@CrimePaysButBotanyDoesnt"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "bio": "🌱 Lessons from plants, wisdom for life\n🌳 Watch my children's show on YT @gardenmarcuskids\n✉️ info@gardenmarcus.com",

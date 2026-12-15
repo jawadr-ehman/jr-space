@@ -8131,7 +8131,14 @@
       "name": "Enobong Etteh",
       "niche": "tech",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Booredatwork"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "nvzion@undercurrent.net",
@@ -11241,7 +11248,14 @@
       "name": "Sebastian Raschka",
       "niche": "Machine learning",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "LinkedIn",
+          "handle": "@sebastianraschka"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-wesbos.jpg",
@@ -15857,7 +15871,14 @@
       "name": "Tamara Kalinic Testa",
       "niche": "Fashion",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@TamaraKalinic"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "also_on": [
@@ -16653,7 +16674,8 @@
       "name": "MissMikkaa",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-imperialhal__.jpg",
@@ -19898,7 +19920,8 @@
       "niche": "Real estate",
       "platform": "X",
       "status": "unverified",
-      "views": 26600
+      "views": 26600,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-mitchellh.jpg",
@@ -24708,7 +24731,8 @@
       "name": "Jameson Lopp",
       "niche": "Bitcoin, crypto security",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-documentingbtc.jpg",
@@ -27357,7 +27381,8 @@
       "name": "Aswath Damodaran",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-thestalwart.jpg",
@@ -27567,7 +27592,14 @@
       "link": "https://www.twitch.tv/ChessNetwork",
       "niche": "Chess",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ChessNetwork"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-gmhansn.jpg",
@@ -30444,7 +30476,8 @@
       "name": "AK",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-drjimfan.jpg",
@@ -36181,7 +36214,13 @@
       "niche": "news",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-12-15",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@dylan.page."
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-lexibrookerivera.jpg",
@@ -39326,15 +39365,16 @@
     {
       "avatar": "assets/avatars/tiktok-thatnewteacher.jpg",
       "bio": "History Teacher. California.",
-      "followers": 537500,
+      "followers": 537140,
       "handle": "@thatnewteacher",
-      "likes": 13600000,
+      "likes": 13589441,
       "link": "https://www.tiktok.com/@thatnewteacher",
       "location": "California",
       "name": "Mrs. Rogers",
       "niche": "Education",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-larrylexicon.jpg",
@@ -40002,32 +40042,34 @@
       "avatar": "assets/avatars/youtube-mattandjulia.jpg",
       "followers": 534000,
       "handle": "@MattandJulia",
-      "last_post": "2026-11-25",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@MattandJulia",
       "name": "Matt and Julia",
       "niche": "Travel",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/dWPEuPMvsOU/hqdefault.jpg",
+          "title": "Entering the \"Greatest Country in Europe\"",
+          "url": "https://www.youtube.com/watch?v=8o7lnbZWdcg",
+          "views": 312000,
+          "thumb": "https://i.ytimg.com/vi/8o7lnbZWdcg/hq720.jpg"
+        },
+        {
+          "title": "What on Earth Happened to East Germany?! 🇩🇪",
+          "url": "https://www.youtube.com/watch?v=YIvZ0kcFwIc",
+          "views": 317000,
+          "thumb": "https://i.ytimg.com/vi/YIvZ0kcFwIc/hq720.jpg"
+        },
+        {
           "title": "The Reality of Life in Germany Right Now (The Brutal Truth)",
           "url": "https://www.youtube.com/watch?v=dWPEuPMvsOU",
-          "views": 527000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/LnlyLLFZKp0/hqdefault.jpg",
-          "title": "We Went Drinking in Small Town South Korea 🇰🇷",
-          "url": "https://www.youtube.com/watch?v=LnlyLLFZKp0",
-          "views": 135000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/SGGW71uT0JQ/hqdefault.jpg",
-          "title": "Entering the Korean Town where Everyone Speaks Russian",
-          "url": "https://www.youtube.com/watch?v=SGGW71uT0JQ",
-          "views": 466000
+          "views": 705000,
+          "thumb": "https://i.ytimg.com/vi/dWPEuPMvsOU/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "sponsorships@mattandjulia.co.uk",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-meikehijman.jpg",
@@ -50797,7 +50839,7 @@
       "bio": "This channel is all about astrophotography. I'll take you with me as I shoot nebulae, galaxies, and star clusters with my camera and telescope in the backyard. Whether you are in the middle of town with heavy light pollution or blessed with dark country skies, I'll show you how to capture the night sky.  Here's what to expect:\n\n• Astrophotography Tutorials\n• The Astrophotography Equipment you need\n• Smart Telescope Reviews\n• The Camera Settings I Use\n• Image Processing Tips and Tricks\n• Examples of what to expect with similar gear\n\nFind more information at: https://astrobackyard.com/",
       "followers": 538000,
       "handle": "@AstroBackyard",
-      "last_post": "2026-11-25",
+      "last_post": "2026-12-01",
       "link": "https://www.youtube.com/@AstroBackyard",
       "location": "Canada",
       "name": "AstroBackyard",
@@ -50805,26 +50847,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/-0owjCiBb98/hqdefault.jpg",
           "title": "The Best Telescope For Beginners (My Top 4!)",
           "url": "https://www.youtube.com/watch?v=-0owjCiBb98",
-          "views": 48000
+          "views": 76000,
+          "thumb": "https://i.ytimg.com/vi/-0owjCiBb98/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/eA_Z6ewfHyM/hqdefault.jpg",
           "title": "Another One?! The Seestar S30 Plus is Different!",
           "url": "https://www.youtube.com/watch?v=eA_Z6ewfHyM",
-          "views": 49000
+          "views": 52000,
+          "thumb": "https://i.ytimg.com/vi/eA_Z6ewfHyM/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/FFfbkIVI0LM/hqdefault.jpg",
           "title": "What Can the Seestar S50 Pro REALLY Capture?",
           "url": "https://www.youtube.com/watch?v=FFfbkIVI0LM",
-          "views": 149000
+          "views": 158000,
+          "thumb": "https://i.ytimg.com/vi/FFfbkIVI0LM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 73671295
+      "views": 73671295,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-slrlounge.jpg",

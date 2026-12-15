@@ -1368,7 +1368,9 @@
       "location": "United Kingdom",
       "name": "Neil",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-neilmccoyward.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "themulliganbrother@gmail.com",
@@ -1498,7 +1500,30 @@
       "location": "Australia",
       "name": "SAMTIME",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-samtime.jpg",
+      "reels": [
+        {
+          "title": "Microsoft Just Got Hacked… Again",
+          "url": "https://www.youtube.com/watch?v=5eFW3N1wjLY",
+          "views": 335000,
+          "thumb": "https://i.ytimg.com/vi/5eFW3N1wjLY/hq720.jpg"
+        },
+        {
+          "title": "The iPhone Duo Has a New Problem",
+          "url": "https://www.youtube.com/watch?v=oHeuGnOYctA",
+          "views": 742000,
+          "thumb": "https://i.ytimg.com/vi/oHeuGnOYctA/hq720.jpg"
+        },
+        {
+          "title": "Apple is Running Out of Duo Repair Screens",
+          "url": "https://www.youtube.com/watch?v=YqT7PRBKvmg",
+          "views": 569000,
+          "thumb": "https://i.ytimg.com/vi/YqT7PRBKvmg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "brettintech1@gmail.com",
@@ -4150,7 +4175,30 @@
       "link": "https://youtube.com/@mrltd",
       "name": "Mr. Livin' The Dream",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mrltd.jpg",
+      "reels": [
+        {
+          "title": "I Went to Check on One House… and Bought Another",
+          "url": "https://www.youtube.com/watch?v=EMtqh607S-Q",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/EMtqh607S-Q/hq720.jpg"
+        },
+        {
+          "title": "HOARDER HOUSE: From DISASTER to LIVIN’ THE DREAM in Just 8 Weeks!",
+          "url": "https://www.youtube.com/watch?v=i_ch1q8N920",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/i_ch1q8N920/hq720.jpg"
+        },
+        {
+          "title": "Bought Sight Unseen—Did the Numbers Hold Up?",
+          "url": "https://www.youtube.com/watch?v=FAhurPqUbVc",
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/FAhurPqUbVc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-15"
     },
     {
       "followers": 473000,
@@ -11043,7 +11091,29 @@
       "name": "AI Founders",
       "location": "United States",
       "niche": "AI",
-      "updated": "2026-11-29"
+      "updated": "2026-12-15",
+      "avatar": "assets/avatars/youtube-aifoundershq.jpg",
+      "reels": [
+        {
+          "title": "Anthropic Built You a Free Claude Degree. Here’s the Cheatsheet",
+          "url": "https://www.youtube.com/watch?v=eVn-gvraKlA",
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/eVn-gvraKlA/hq720.jpg"
+        },
+        {
+          "title": "3 AI Systems You Can Easily Build And Sell With Claude",
+          "url": "https://www.youtube.com/watch?v=_-1E_txl2cQ",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/_-1E_txl2cQ/hq720.jpg"
+        },
+        {
+          "title": "You're Using Claude The Hard Way. Copy This",
+          "url": "https://www.youtube.com/watch?v=svnAwpSi_9Y",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/svnAwpSi_9Y/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04"
     },
     {
       "followers": 18700,
