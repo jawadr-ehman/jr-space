@@ -32465,7 +32465,14 @@
       "link": "https://www.instagram.com/blogwithben",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@blogwithben"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "followers": 0,

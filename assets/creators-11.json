@@ -2759,7 +2759,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 104400
+      "views": 104400,
+      "avatar": "assets/avatars/youtube-danbecker.jpg",
+      "reels": [
+        {
+          "title": "This Might Be Your New Camp Gadget Next Year",
+          "url": "https://www.youtube.com/watch?v=r8vVRcShpLw",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/r8vVRcShpLw/hq720.jpg"
+        },
+        {
+          "title": "Sawyer Sales Just Spiked 500% .. Here's Why",
+          "url": "https://www.youtube.com/watch?v=pg5Nnp5tfYY",
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/pg5Nnp5tfYY/hq720.jpg"
+        },
+        {
+          "title": "I Tried Camping In a Brand New Tesla",
+          "url": "https://www.youtube.com/watch?v=uqKaEbr_AgQ",
+          "views": 121000,
+          "thumb": "https://i.ytimg.com/vi/uqKaEbr_AgQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-16"
     },
     {
       "email": "theoutdoorgearreview@gmail.com",
@@ -6423,7 +6446,29 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26"
+      "updated": "2026-12-16",
+      "avatar": "assets/avatars/youtube-cheapaudioman.jpg",
+      "reels": [
+        {
+          "title": "Best Hifi and Home Theater of 2026! CheapAudioMan Awards",
+          "url": "https://www.youtube.com/watch?v=P4wgRfAliWI",
+          "views": 54000,
+          "thumb": "https://i.ytimg.com/vi/P4wgRfAliWI/hq720_custom_1.jpg"
+        },
+        {
+          "title": "The Klipsch Rebellion and KLH Model 4 are \"Cheap\" Speakers!",
+          "url": "https://www.youtube.com/watch?v=Z-MdRj9MNko",
+          "views": 83000,
+          "thumb": "https://i.ytimg.com/vi/Z-MdRj9MNko/hq720.jpg"
+        },
+        {
+          "title": "Cheap Class D Amps Aren't a Joke Anymore (One Crushes)",
+          "url": "https://www.youtube.com/watch?v=YCDTU20-vQw",
+          "views": 172000,
+          "thumb": "https://i.ytimg.com/vi/YCDTU20-vQw/hq720_custom_2.jpg"
+        }
+      ],
+      "last_post": "2026-12-15"
     },
     {
       "email": "jonimperial@undercurrent.net",
@@ -14677,7 +14722,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 141200
+      "views": 141200,
+      "reels": [
+        {
+          "title": "I Tested Norwegian Haven Against Ultra-Luxury: The Differences Were Surprising!",
+          "url": "https://www.youtube.com/watch?v=ExJUv9qOAyA",
+          "views": 64000,
+          "thumb": "https://i.ytimg.com/vi/ExJUv9qOAyA/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Norwegian Cruisers Keep Complaining About These 4 Things. Are They Right?",
+          "url": "https://www.youtube.com/watch?v=eHHvXp3XUWM",
+          "views": 111000,
+          "thumb": "https://i.ytimg.com/vi/eHHvXp3XUWM/hq720.jpg"
+        },
+        {
+          "title": "I Spent 2 Nights On The Famous SS Rotterdam Ocean Liner. I Didn't Expect This!",
+          "url": "https://www.youtube.com/watch?v=U7dqbiHcjCQ",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/U7dqbiHcjCQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-dannyvsfoodyt.jpg",
@@ -21944,7 +22011,35 @@
       "name": "Blog With Ben",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "GoDaddy Domain Review: How to Choose and Buy a Domain",
+          "url": "https://www.youtube.com/watch?v=ZfHHuVjDruM",
+          "views": 8000,
+          "thumb": "https://i.ytimg.com/vi/ZfHHuVjDruM/hq720.jpg"
+        },
+        {
+          "title": "Templafy Document Agents Tutorial: Proposals, Decks and Reports in Minutes",
+          "url": "https://www.youtube.com/watch?v=yKenrj4KRpM",
+          "views": 8300,
+          "thumb": "https://i.ytimg.com/vi/yKenrj4KRpM/hq720.jpg"
+        },
+        {
+          "title": "How to Use Tripo CLI to Create 3D Models",
+          "url": "https://www.youtube.com/watch?v=ezc8ESfVQM4",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/ezc8ESfVQM4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@blogwithben"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-jasoncooperson.jpg",
@@ -27032,7 +27127,8 @@
       "niche": "cooking",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 246176306
+      "views": 246176306,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-codingtech.jpg",
@@ -30847,7 +30943,10 @@
       "name": "AnnieFuchsia",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "I try to hit 100% in games. I play a lot of World of Warcraft :) Business inquiries: anniefuchsia@ggtalentgroup.com",
+      "email": "anniefuchsia@ggtalentgroup.com",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-barleytheburr.jpg",
@@ -34944,7 +35043,8 @@
       "name": "GitHub",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-guardian.jpg",
@@ -45098,7 +45198,8 @@
       "name": "Massy Arias",
       "niche": "Fitness",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-soheefit.jpg",
@@ -53229,15 +53330,16 @@
     {
       "avatar": "assets/avatars/tiktok-rubimichael1.jpg",
       "bio": "בישול מקצועי במטבח ביתי Kosher כשר 🥣 משלוחי קובה לכל הארץ כנסו ללינק 🥣 בית הספר לקובה 👇🏼קורס דיגיטלי להכנת קובה",
-      "followers": 511900,
+      "followers": 512439,
       "handle": "@rubimichael1",
-      "likes": 18300000,
+      "likes": 18357711,
       "link": "https://www.tiktok.com/@rubimichael1",
       "location": "Israel",
       "name": "Rubi Michael",
       "niche": "food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-spider_slack.jpg",
@@ -55362,7 +55464,8 @@
       "name": "King Arthur Baking Company",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-avespaper.jpg",
@@ -61838,7 +61941,9 @@
       "name": "zekken",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "21 y/o Valorant Player for @NRGgg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-wardell.jpg",
@@ -73058,7 +73163,8 @@
       "name": "Veritasium",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-bhorowitz.jpg",
@@ -80294,7 +80400,8 @@
       "name": "maxim",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-areslps.jpg",
@@ -82041,7 +82148,7 @@
       "bio": "Rocking the world one guitar lesson, music video, gear review, poorly made cartoon at a time.",
       "followers": 521000,
       "handle": "@seandaniel23",
-      "last_post": "1d ago",
+      "last_post": "2026-12-15",
       "link": "https://www.youtube.com/@seandaniel23",
       "location": "United States",
       "name": "Sean Daniel",
@@ -82049,26 +82156,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/4JNkn-x037M/hqdefault.jpg",
-          "title": "Want to Master Rhythm Guitar?",
-          "url": "https://www.youtube.com/watch?v=4JNkn-x037M",
-          "views": 3100
+          "title": "Fender’s Best New Instrument Isn’t Even a Guitar?",
+          "url": "https://www.youtube.com/watch?v=7qGcZOvm630",
+          "views": 6000,
+          "thumb": "https://i.ytimg.com/vi/7qGcZOvm630/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/nbS92e53BtM/hqdefault.jpg",
-          "title": "We Tried that New Guitar Amp Everyone is Talking About",
-          "url": "https://www.youtube.com/watch?v=nbS92e53BtM",
-          "views": 12000
+          "title": "A Pedal Company Made a Smart Bass... Is It Actually Good?",
+          "url": "https://www.youtube.com/watch?v=AyulymfFBN0",
+          "views": 2900,
+          "thumb": "https://i.ytimg.com/vi/AyulymfFBN0/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/23dtS-lRIPo/hqdefault.jpg",
-          "title": "How to Fake JUST Enough Piano for Christmas",
-          "url": "https://www.youtube.com/watch?v=23dtS-lRIPo",
-          "views": 3200
+          "title": "Best Gifts for Guitarists & Musicians Under $200",
+          "url": "https://www.youtube.com/watch?v=qsglwi-0x-o",
+          "views": 5000,
+          "thumb": "https://i.ytimg.com/vi/qsglwi-0x-o/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 96182048
+      "views": 96182048,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-musicmattersgb.jpg",
@@ -83360,7 +83468,8 @@
       "name": "Angela Rasmussen",
       "niche": "Virology",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-florian_krammer.jpg",
@@ -87473,7 +87582,9 @@
       "name": "Clinique",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/threads-clinique.jpg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-esteelauder.jpg",
@@ -89443,26 +89554,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/LlkziznE-WI/hqdefault.jpg",
           "title": "The Imaginary City of Urville",
           "url": "https://www.youtube.com/watch?v=LlkziznE-WI",
-          "views": 293000
+          "views": 294000,
+          "thumb": "https://i.ytimg.com/vi/LlkziznE-WI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/mxfSMcNP_HQ/hqdefault.jpg",
           "title": "Master of the Temple: The Tragedy of Jack Parsons",
           "url": "https://www.youtube.com/watch?v=mxfSMcNP_HQ",
-          "views": 756000
+          "views": 760000,
+          "thumb": "https://i.ytimg.com/vi/mxfSMcNP_HQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/urMxgevzd4c/hqdefault.jpg",
           "title": "The Enlightenment Fraud of Zen Master Rama",
           "url": "https://www.youtube.com/watch?v=urMxgevzd4c",
-          "views": 1700000
+          "views": 1700000,
+          "thumb": "https://i.ytimg.com/vi/urMxgevzd4c/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 29724844
+      "views": 29724844,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-fredrikknudsen.jpg",
