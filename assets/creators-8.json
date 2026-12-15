@@ -55750,15 +55750,17 @@
     {
       "bio": "🇵🇷 BIANCA OUT NOW",
       "email": "trillitaryent@gmail.com",
-      "followers": 565900,
+      "followers": 569904,
       "handle": "@bia",
-      "likes": 8000000,
+      "likes": 8019973,
       "link": "https://www.tiktok.com/@bia",
       "location": "United States",
       "name": "bia",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-bia.jpg",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/9f2f4c2c1d81649548d9ecdc74824c02~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9f6d83b7&x-expires=1794387600&x-signature=P8tM02h5wDM03h2Yerm4x4%2Bs5a4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -62857,16 +62859,17 @@
       "updated": "2026-12-15"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7e0a61374fed875e33ba21af8a6fdd86~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=50ce1841&x-expires=1794344400&x-signature=ub8fSYaSxrqZ8ZXoEuxUE28ZCf4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-shirinjka.jpg",
       "bio": "Talking, eating and living with haters \n📍SATX \n📧Sharynne7@gmail.com\n20",
       "email": "Sharynne7@gmail.com",
-      "followers": 573800,
+      "followers": 583346,
       "handle": "@shirinjka",
-      "likes": 40400000,
+      "likes": 40535545,
       "link": "https://tiktok.com/@shirinjka",
       "name": "Shirin J.K.A.",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7317448711703887877~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=51fa6c2b&x-expires=1794344400&x-signature=CqGKN%2BHgFFwXnrw2T0rmx8PuuxM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -82850,16 +82853,16 @@
       "views": ""
     },
     {
-      "avatar": "",
+      "avatar": "assets/avatars/tiktok-beckylupilatesflow.jpg",
       "bio": "I'm becky, a certified pilates instructor, creating flowing routines you can do anywhere. 🧘‍♀️",
       "email": "",
       "er": "",
       "fail_reason": "",
-      "followers": 567100,
+      "followers": 562995,
       "handle": "@beckylupilatesflow",
       "hashtags": [],
       "last_post": "",
-      "likes": "",
+      "likes": 8791728,
       "link": "https://www.tiktok.com/@beckylupilatesflow",
       "location": "",
       "muslim_evidence": "",
@@ -82869,7 +82872,7 @@
       "reels": [],
       "sponsored": null,
       "status": "unverified",
-      "updated": "2026-11-12",
+      "updated": "2026-12-15",
       "views": ""
     },
     {
@@ -93886,8 +93889,14 @@
       "reels": [],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-20",
-      "views": 487
+      "updated": "2026-12-15",
+      "views": 487,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@sfm_fitness"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-madfit.jpg",

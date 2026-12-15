@@ -12414,7 +12414,9 @@
       "platform": "Threads",
       "followers": 564625,
       "status": "unverified",
-      "niche": "Fashion"
+      "niche": "Fashion",
+      "avatar": "assets/avatars/threads-nastygal.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "FWRD",
@@ -13237,12 +13239,13 @@
       "handle": "@alaninutrition",
       "link": "https://www.tiktok.com/@alaninutrition",
       "platform": "TikTok",
-      "followers": 1100000,
+      "followers": 1097460,
       "niche": "Fitness",
       "status": "unverified",
-      "likes": 11200000,
+      "likes": 11239855,
       "bio": "You’re on our nice list, bestie 😉❄️🍪💖\nFind us at Target, Walmart, Costco, Sam’s Club, Kroger, The Vitamin Shoppe, GNC, Circle K, 7-Eleven + more 🌟",
-      "avatar": "assets/avatars/tiktok-alaninutrition.jpg"
+      "avatar": "assets/avatars/tiktok-alaninutrition.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "BuckedUp",
@@ -13284,24 +13287,32 @@
       "handle": "@jaycutler",
       "link": "https://www.tiktok.com/@jaycutler",
       "platform": "TikTok",
-      "followers": 1800000,
+      "followers": 1826711,
       "niche": "Fitness",
       "status": "unverified",
-      "likes": 35500000,
+      "likes": 35463260,
       "bio": "The Legend | 4X MrOlympia",
-      "avatar": "assets/avatars/tiktok-jaycutler.jpg"
+      "avatar": "assets/avatars/tiktok-jaycutler.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Bradley Martyn",
       "handle": "@bradleymartyn",
       "link": "https://www.tiktok.com/@bradleymartyn",
       "platform": "TikTok",
-      "followers": 3400000,
+      "followers": 3446631,
       "niche": "Fitness",
       "status": "unverified",
-      "likes": 101300000,
+      "likes": 101256852,
       "bio": "Find me on Instagram: @Bradleymartyn\nRAWGEAR ⏬CODE:RAW",
-      "avatar": "assets/avatars/tiktok-bradleymartyn.jpg"
+      "avatar": "assets/avatars/tiktok-bradleymartyn.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@Bradleymartyn"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "natachaoceane",
@@ -13320,12 +13331,13 @@
       "handle": "@menshealthmag",
       "link": "https://www.tiktok.com/@menshealthmag",
       "platform": "TikTok",
-      "followers": 630800,
+      "followers": 631003,
       "niche": "Health",
       "status": "unverified",
-      "likes": 20300000,
+      "likes": 20302704,
       "bio": "Congratulations, you’ve come to the best account on TikTok.",
-      "avatar": "assets/avatars/tiktok-menshealthmag.jpg"
+      "avatar": "assets/avatars/tiktok-menshealthmag.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Women's Health",
@@ -13344,12 +13356,13 @@
       "handle": "@selfmagazine",
       "link": "https://www.tiktok.com/@selfmagazine",
       "platform": "TikTok",
-      "followers": 984300,
+      "followers": 984301,
       "niche": "Health",
       "status": "unverified",
-      "likes": 24900000,
+      "likes": 24929634,
       "bio": "Wellness you can actually trust. Link in bio below 👇",
-      "avatar": "assets/avatars/tiktok-selfmagazine.jpg"
+      "avatar": "assets/avatars/tiktok-selfmagazine.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Fitbit",
@@ -13482,12 +13495,13 @@
       "handle": "@ninjakitchen",
       "link": "https://www.tiktok.com/@ninjakitchen",
       "platform": "TikTok",
-      "followers": 2200000,
+      "followers": 2213963,
       "niche": "Food",
       "status": "unverified",
-      "likes": 11700000,
+      "likes": 11715448,
       "bio": "You can make it 🍽️",
-      "avatar": "assets/avatars/tiktok-ninjakitchen.jpg"
+      "avatar": "assets/avatars/tiktok-ninjakitchen.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Vitamix",
@@ -13658,23 +13672,24 @@
           "title": "How to Recognize and Treat the BONK!",
           "url": "https://www.youtube.com/watch?v=px9FQoFTo2E",
           "views": 9700,
-          "thumb": "https://i.ytimg.com/vi/px9FQoFTo2E/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/px9FQoFTo2E/hq720.jpg"
         },
         {
           "title": "START RUNNING STAY RUNNING! You can do this!",
           "url": "https://www.youtube.com/watch?v=-VnEXHhF-Ow",
           "views": 5100,
-          "thumb": "https://i.ytimg.com/vi/-VnEXHhF-Ow/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/-VnEXHhF-Ow/hq720.jpg"
         },
         {
           "title": "The Hidden Danger of Holiday Sleep Deprivation for Athletes!",
           "url": "https://www.youtube.com/watch?v=fbNI548mHGw",
           "views": 2200,
-          "thumb": "https://i.ytimg.com/vi/fbNI548mHGw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/fbNI548mHGw/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-therunexperience.jpg"
+      "avatar": "assets/avatars/youtube-therunexperience.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Ben Parkes",
@@ -13759,24 +13774,31 @@
         {
           "title": "RACE DAY | HYROX DALLAS 2026",
           "url": "https://www.youtube.com/watch?v=F09DAcpxHhY",
-          "views": 336000,
-          "thumb": "https://i.ytimg.com/vi/F09DAcpxHhY/hqdefault.jpg"
+          "views": 337000,
+          "thumb": "https://i.ytimg.com/vi/F09DAcpxHhY/hq720.jpg"
         },
         {
           "title": "A Full Day of Hybrid Training | LIFT, RUN, SHOOT",
           "url": "https://www.youtube.com/watch?v=BMu4DO3jlIs",
-          "views": 620000,
-          "thumb": "https://i.ytimg.com/vi/BMu4DO3jlIs/hqdefault.jpg"
+          "views": 621000,
+          "thumb": "https://i.ytimg.com/vi/BMu4DO3jlIs/hq720.jpg"
         },
         {
           "title": "I Invited 200 People To Run My Ultra Course At Bare Ranch",
           "url": "https://www.youtube.com/watch?v=A-SwQe38nng",
           "views": 105000,
-          "thumb": "https://i.ytimg.com/vi/A-SwQe38nng/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/A-SwQe38nng/hq720.jpg"
         }
       ],
-      "last_post": "2w ago",
-      "avatar": "assets/avatars/youtube-nickbarefitness.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-nickbarefitness.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@nickbarefitness"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Vo2maxProductions",
@@ -13997,24 +14019,26 @@
         {
           "title": "Why Swimmers Are Suddenly So Much Faster (32 WRs in Beijing)",
           "url": "https://www.youtube.com/watch?v=T2zKdHba300",
-          "views": 44000,
-          "thumb": "https://i.ytimg.com/vi/T2zKdHba300/hqdefault.jpg"
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/T2zKdHba300/hq720.jpg"
         },
         {
           "title": "The OLDER I get, the FASTER I Swim: Here’s How I Do It",
           "url": "https://www.youtube.com/watch?v=OWBnvf8PqNg",
           "views": 9200,
-          "thumb": "https://i.ytimg.com/vi/OWBnvf8PqNg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/OWBnvf8PqNg/hq720.jpg"
         },
         {
           "title": "The #1 Mistake I See New Swimmers Make (Fix This ASAP)",
           "url": "https://www.youtube.com/watch?v=lHkoENGuGQs",
           "views": 33000,
-          "thumb": "https://i.ytimg.com/vi/lHkoENGuGQs/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/lHkoENGuGQs/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-faresksebati.jpg"
+      "last_post": "2026-12-11",
+      "avatar": "assets/avatars/youtube-faresksebati.jpg",
+      "email": "dan@myswimpro.com",
+      "updated": "2026-12-15"
     },
     {
       "name": "Matt Amys",
@@ -14065,14 +14089,14 @@
         {
           "title": "NTSB Prelim N691DS Scud Running Como MT",
           "url": "https://www.youtube.com/watch?v=bAywV8RgKHA",
-          "views": 166000,
-          "thumb": "https://i.ytimg.com/vi/bAywV8RgKHA/hqdefault.jpg"
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/bAywV8RgKHA/hq720.jpg"
         },
         {
           "title": "NTSB Prelim PA-24 N7217P Grand Canyon AZ 15 Nov 2026",
           "url": "https://www.youtube.com/watch?v=OVp6jnRlhMU",
           "views": 213000,
-          "thumb": "https://i.ytimg.com/vi/OVp6jnRlhMU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/OVp6jnRlhMU/hq720.jpg"
         },
         {
           "title": "Time to end the Vmca Demo!",
@@ -14081,8 +14105,10 @@
           "thumb": "https://i.ytimg.com/vi/z-OFQ_Naiug/hqdefault.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-blancolirio.jpg"
+      "last_post": "2026-12-11",
+      "avatar": "assets/avatars/youtube-blancolirio.jpg",
+      "email": "jblancolirio@gmail.com",
+      "updated": "2026-12-15"
     },
     {
       "name": "Aviation101",
@@ -14133,23 +14159,25 @@
           "title": "A Routine Emirates Takeoff almost Turns into Australia's Worst Disaster",
           "url": "https://www.youtube.com/watch?v=bb1KsFYMkqQ",
           "views": 108000,
-          "thumb": "https://i.ytimg.com/vi/bb1KsFYMkqQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/bb1KsFYMkqQ/hq720.jpg"
         },
         {
           "title": "Air Force C-17 Crashes Just 40 Seconds After Takeoff in Alaska (With Real Video)",
           "url": "https://www.youtube.com/watch?v=9Fcce5o6oKk",
           "views": 202000,
-          "thumb": "https://i.ytimg.com/vi/9Fcce5o6oKk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/9Fcce5o6oKk/hq720.jpg"
         },
         {
           "title": "Boeing 747 Breaks Up in Mid-Air Over the Indian Ocean (With Real Audio)",
           "url": "https://www.youtube.com/watch?v=0i_leqUGOPo",
           "views": 156000,
-          "thumb": "https://i.ytimg.com/vi/0i_leqUGOPo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/0i_leqUGOPo/hq720.jpg"
         }
       ],
-      "last_post": "3d ago",
-      "avatar": "assets/avatars/youtube-theflightchannel.jpg"
+      "last_post": "2026-12-12",
+      "avatar": "assets/avatars/youtube-theflightchannel.jpg",
+      "email": "contact.theflightchannel@gmail.com",
+      "updated": "2026-12-15"
     },
     {
       "name": "Lindybeige",
@@ -14166,23 +14194,24 @@
           "title": "Falconers' knots - can they speed up the donning of medieval armour?",
           "url": "https://www.youtube.com/watch?v=FMjdTxbIc0c",
           "views": 52000,
-          "thumb": "https://i.ytimg.com/vi/FMjdTxbIc0c/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/FMjdTxbIc0c/hq720.jpg"
         },
         {
           "title": "Medieval Stig visits a modern city",
           "url": "https://www.youtube.com/watch?v=xdtDMx3fFDk",
           "views": 65000,
-          "thumb": "https://i.ytimg.com/vi/xdtDMx3fFDk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/xdtDMx3fFDk/hq720.jpg"
         },
         {
           "title": "How quickly can a 15th century knight don his armour ALONE?",
           "url": "https://www.youtube.com/watch?v=ceg1kegCbd8",
           "views": 85000,
-          "thumb": "https://i.ytimg.com/vi/ceg1kegCbd8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ceg1kegCbd8/hq720.jpg"
         }
       ],
-      "last_post": "13d ago",
-      "avatar": "assets/avatars/youtube-lindybeige.jpg"
+      "last_post": "2026-12-01",
+      "avatar": "assets/avatars/youtube-lindybeige.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "scholagladiatoria",
@@ -14232,26 +14261,27 @@
       "views": 210146771,
       "reels": [
         {
+          "title": "Why Are They Censoring Videogames?",
+          "url": "https://www.youtube.com/watch?v=UuTumkBS_1s",
+          "views": 839,
+          "thumb": "https://i.ytimg.com/vi/UuTumkBS_1s/hq720.jpg"
+        },
+        {
           "title": "This will radicalize you",
           "url": "https://www.youtube.com/watch?v=7BM6w07Z2xE",
-          "views": 252,
-          "thumb": "https://i.ytimg.com/vi/7BM6w07Z2xE/hqdefault.jpg"
+          "views": 7300,
+          "thumb": "https://i.ytimg.com/vi/7BM6w07Z2xE/hq720.jpg"
         },
         {
           "title": "What happened to my book?",
           "url": "https://www.youtube.com/watch?v=0b5pWWNfMoE",
-          "views": 882,
-          "thumb": "https://i.ytimg.com/vi/0b5pWWNfMoE/hqdefault.jpg"
-        },
-        {
-          "title": "Max Miller should not get away with this...",
-          "url": "https://www.youtube.com/watch?v=QhTnpUswm_A",
-          "views": 14000,
-          "thumb": "https://i.ytimg.com/vi/QhTnpUswm_A/hqdefault.jpg"
+          "views": 3900,
+          "thumb": "https://i.ytimg.com/vi/0b5pWWNfMoE/hq720.jpg"
         }
       ],
-      "last_post": "10 min ago",
-      "avatar": "assets/avatars/youtube-metatronyt.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-metatronyt.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Shadiversity",
@@ -14266,25 +14296,26 @@
       "views": 390243029,
       "reels": [
         {
-          "title": "We need to talk about the BAD side of SWORDS",
+          "title": "SWORDS - the ugly truth",
           "url": "https://www.youtube.com/watch?v=afnoNIKDapg",
-          "views": 40000,
-          "thumb": "https://i.ytimg.com/vi/afnoNIKDapg/hqdefault.jpg"
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/afnoNIKDapg/hq720.jpg"
         },
         {
           "title": "Exclusive: Swords with FULL Metal handles?",
           "url": "https://www.youtube.com/watch?v=SK1XYumr5EU",
-          "thumb": "https://i.ytimg.com/vi/SK1XYumr5EU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/SK1XYumr5EU/hq720.jpg"
         },
         {
           "title": "Why this scythe weapon SUCKS!",
           "url": "https://www.youtube.com/watch?v=Hrr7nJOtBCo",
           "views": 32000,
-          "thumb": "https://i.ytimg.com/vi/Hrr7nJOtBCo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Hrr7nJOtBCo/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-shadiversity.jpg"
+      "last_post": "2026-12-13",
+      "avatar": "assets/avatars/youtube-shadiversity.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Forgotten Weapons",
@@ -14301,24 +14332,25 @@
         {
           "title": "Van Karner Improved Hotchkiss: Rebuilding Torched Scrap to Sell to Russia",
           "url": "https://www.youtube.com/watch?v=8mNYDjn_BPI",
-          "views": 66000,
-          "thumb": "https://i.ytimg.com/vi/8mNYDjn_BPI/hqdefault.jpg"
+          "views": 92000,
+          "thumb": "https://i.ytimg.com/vi/8mNYDjn_BPI/hq720.jpg"
         },
         {
           "title": "Colt Bisley Model: Target Shooting with the Single Action Army",
           "url": "https://www.youtube.com/watch?v=R9CKGn8BpTQ",
-          "views": 138000,
-          "thumb": "https://i.ytimg.com/vi/R9CKGn8BpTQ/hqdefault.jpg"
+          "views": 140000,
+          "thumb": "https://i.ytimg.com/vi/R9CKGn8BpTQ/hq720.jpg"
         },
         {
           "title": "Bajo Zutsu: Japan’s Cavalry Matchlock Horse Pistol",
           "url": "https://www.youtube.com/watch?v=0-2qEemXI7g",
-          "views": 181000,
-          "thumb": "https://i.ytimg.com/vi/0-2qEemXI7g/hqdefault.jpg"
+          "views": 183000,
+          "thumb": "https://i.ytimg.com/vi/0-2qEemXI7g/hq720.jpg"
         }
       ],
-      "last_post": "7h ago",
-      "avatar": "assets/avatars/youtube-forgottenweapons.jpg"
+      "last_post": "2026-12-14",
+      "avatar": "assets/avatars/youtube-forgottenweapons.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Cappy Army",
@@ -14333,26 +14365,27 @@
       "views": 172272049,
       "reels": [
         {
-          "title": "America Is Building Something Near China",
+          "title": "America Is Building Something HUGE Next to China",
           "url": "https://www.youtube.com/watch?v=JMMVuZkJi_o",
-          "views": 313000,
-          "thumb": "https://i.ytimg.com/vi/JMMVuZkJi_o/hqdefault.jpg"
+          "views": 330000,
+          "thumb": "https://i.ytimg.com/vi/JMMVuZkJi_o/hq720.jpg"
         },
         {
           "title": "Haiti’s Gangs Are Totally Crashing Out",
           "url": "https://www.youtube.com/watch?v=i1IpvRiAiWw",
-          "views": 779000,
-          "thumb": "https://i.ytimg.com/vi/i1IpvRiAiWw/hqdefault.jpg"
+          "views": 798000,
+          "thumb": "https://i.ytimg.com/vi/i1IpvRiAiWw/hq720.jpg"
         },
         {
           "title": "Russia Is Cooked (Combat Footage)",
           "url": "https://www.youtube.com/watch?v=qbujOtwptEY",
-          "views": 498000,
-          "thumb": "https://i.ytimg.com/vi/qbujOtwptEY/hqdefault.jpg"
+          "views": 499000,
+          "thumb": "https://i.ytimg.com/vi/qbujOtwptEY/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-chriscappy.jpg"
+      "last_post": "2026-12-14",
+      "avatar": "assets/avatars/youtube-chriscappy.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Task & Purpose",
@@ -14370,23 +14403,24 @@
           "title": "A US-Led Coalition Is Deploying To Gaza To Disarm Hamas",
           "url": "https://www.youtube.com/watch?v=dJvnvPNIFM4",
           "views": 186000,
-          "thumb": "https://i.ytimg.com/vi/dJvnvPNIFM4/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/dJvnvPNIFM4/hq720.jpg"
         },
         {
           "title": "The CV90 Is Taking Over Europe",
           "url": "https://www.youtube.com/watch?v=0yLXY118mEs",
           "views": 227000,
-          "thumb": "https://i.ytimg.com/vi/0yLXY118mEs/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/0yLXY118mEs/hq720.jpg"
         },
         {
           "title": "How Ukraine Sank a Russian Warship in Libya",
           "url": "https://www.youtube.com/watch?v=P5zkIBXaBo0",
           "views": 182000,
-          "thumb": "https://i.ytimg.com/vi/P5zkIBXaBo0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/P5zkIBXaBo0/hq720.jpg"
         }
       ],
-      "last_post": "10d ago",
-      "avatar": "assets/avatars/youtube-taskandpurpose.jpg"
+      "last_post": "2026-12-05",
+      "avatar": "assets/avatars/youtube-taskandpurpose.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Perun",
@@ -14404,24 +14438,25 @@
         {
           "title": "Frontlines And Lies - Russian Reporting vs Reality in the Ukraine War",
           "url": "https://www.youtube.com/watch?v=yZos_m-mdzU",
-          "views": 373000,
-          "thumb": "https://i.ytimg.com/vi/yZos_m-mdzU/hqdefault.jpg"
+          "views": 395000,
+          "thumb": "https://i.ytimg.com/vi/yZos_m-mdzU/hq720.jpg"
         },
         {
           "title": "Small Missiles, Big Threats - Jet Drones & Mini-Cruise Missiles & Ukraine",
           "url": "https://www.youtube.com/watch?v=49y2ynQnPAM",
-          "views": 385000,
-          "thumb": "https://i.ytimg.com/vi/49y2ynQnPAM/hqdefault.jpg"
+          "views": 386000,
+          "thumb": "https://i.ytimg.com/vi/49y2ynQnPAM/hq720.jpg"
         },
         {
           "title": "The War In Yemen - The Forces, Fronts & Recent Fighting",
           "url": "https://www.youtube.com/watch?v=F4BaZI8AI_E",
-          "views": 388000,
-          "thumb": "https://i.ytimg.com/vi/F4BaZI8AI_E/hqdefault.jpg"
+          "views": 389000,
+          "thumb": "https://i.ytimg.com/vi/F4BaZI8AI_E/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-perunau.jpg"
+      "last_post": "2026-12-14",
+      "avatar": "assets/avatars/youtube-perunau.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Covert Cabal",
@@ -14505,24 +14540,25 @@
         {
           "title": "Admiral Cooper's SECRET Warning Before Epic Fury",
           "url": "https://www.youtube.com/watch?v=0jJItEufMUY",
-          "views": 74000,
-          "thumb": "https://i.ytimg.com/vi/0jJItEufMUY/hqdefault.jpg"
+          "views": 75000,
+          "thumb": "https://i.ytimg.com/vi/0jJItEufMUY/hq720.jpg"
         },
         {
           "title": "Deep Intel on the Nvidia Spy Scandal",
           "url": "https://www.youtube.com/watch?v=MgJ6fmu2DFY",
-          "views": 56000,
-          "thumb": "https://i.ytimg.com/vi/MgJ6fmu2DFY/hqdefault.jpg"
+          "views": 57000,
+          "thumb": "https://i.ytimg.com/vi/MgJ6fmu2DFY/hq720.jpg"
         },
         {
           "title": "MiG-23 Crash Pilot FINALLY Breaks His Silence",
           "url": "https://www.youtube.com/watch?v=VjpoTbrzel4",
-          "views": 949000,
-          "thumb": "https://i.ytimg.com/vi/VjpoTbrzel4/hqdefault.jpg"
+          "views": 950000,
+          "thumb": "https://i.ytimg.com/vi/VjpoTbrzel4/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-wardcarroll.jpg"
+      "last_post": "2026-12-13",
+      "avatar": "assets/avatars/youtube-wardcarroll.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Yarnhub",
@@ -14540,24 +14576,25 @@
         {
           "title": "When 37 Nazi Jets fought 1000 B-17s",
           "url": "https://www.youtube.com/watch?v=YhW7PhRrckY",
-          "views": 6400000,
-          "thumb": "https://i.ytimg.com/vi/YhW7PhRrckY/hqdefault.jpg"
+          "views": 6500000,
+          "thumb": "https://i.ytimg.com/vi/YhW7PhRrckY/hq720.jpg"
         },
         {
           "title": "Yarnhub's First Mobile Game is Live !",
           "url": "https://www.youtube.com/watch?v=EFSINErZv3M",
           "views": 68000,
-          "thumb": "https://i.ytimg.com/vi/EFSINErZv3M/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/EFSINErZv3M/hq720.jpg"
         },
         {
           "title": "Trailer - When 37 Nazi Jets fought 1000 B-17s",
           "url": "https://www.youtube.com/watch?v=VUcX0dIoorI",
           "views": 221000,
-          "thumb": "https://i.ytimg.com/vi/VUcX0dIoorI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/VUcX0dIoorI/hq720.jpg"
         }
       ],
-      "last_post": "6d ago",
-      "avatar": "assets/avatars/youtube-yarnhub.jpg"
+      "last_post": "2026-12-09",
+      "avatar": "assets/avatars/youtube-yarnhub.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "House of History",
@@ -14650,7 +14687,9 @@
           "url": "https://x.com/Sephora/status/1587474616385437696",
           "thumb": null
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-sephora.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "M•A•C Cosmetics",
@@ -14683,7 +14722,8 @@
           "views": 12091,
           "thumb": "assets/reelthumbs/x-maccosmetics-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "CaterpillarInc",
@@ -14744,7 +14784,8 @@
           "url": "https://x.com/Airbus/status/2128203579303563520",
           "thumb": "assets/reelthumbs/x-airbus-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Shell",
@@ -14970,7 +15011,8 @@
           "views": 19986,
           "thumb": null
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Chevrolet",
@@ -15002,7 +15044,9 @@
           "views": 20018,
           "thumb": "assets/reelthumbs/x-chevrolet-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-chevrolet.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "Brown University",
@@ -15261,7 +15305,8 @@
           "views": 103289,
           "thumb": "assets/reelthumbs/x-lacma-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Whitney Museum",
@@ -15292,7 +15337,8 @@
           "url": "https://x.com/whitneymuseum/status/2131829809776840940",
           "thumb": "assets/reelthumbs/x-whitneymuseum-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "Brooklyn Museum",
@@ -15324,7 +15370,8 @@
           "url": "https://x.com/brooklynmuseum/status/1819016513841402164",
           "thumb": "assets/reelthumbs/x-brooklynmuseum-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "The Cleveland Museum of Art",
@@ -15451,7 +15498,9 @@
           "views": 91984,
           "thumb": "assets/reelthumbs/x-puma-3.jpg"
         }
-      ]
+      ],
+      "avatar": "assets/avatars/x-puma.jpg",
+      "updated": "2026-12-15"
     },
     {
       "name": "ZARA",
@@ -15483,7 +15532,8 @@
           "views": 56645,
           "thumb": null
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "H&M",
@@ -15515,7 +15565,8 @@
           "views": 37083,
           "thumb": null
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "VERSACE",
@@ -15546,7 +15597,8 @@
           "views": 7173,
           "thumb": "assets/reelthumbs/x-versace-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-15"
     },
     {
       "name": "DostWeDusmaN",

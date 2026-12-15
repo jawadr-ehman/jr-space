@@ -2339,7 +2339,30 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 175900
+      "views": 175900,
+      "avatar": "assets/avatars/youtube-keepyourdaydream.jpg",
+      "reels": [
+        {
+          "title": "Someone tampered with our freshwater door",
+          "url": "https://www.youtube.com/watch?v=NF-ao9vLbRE",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/NF-ao9vLbRE/hq720.jpg"
+        },
+        {
+          "title": "No Hiking Required: 26 Most Accessible National Parks",
+          "url": "https://www.youtube.com/watch?v=GKo2n7JEP6E",
+          "views": 93000,
+          "thumb": "https://i.ytimg.com/vi/GKo2n7JEP6E/hq720.jpg"
+        },
+        {
+          "title": "Caleb bought a wrecked sailboat for $250, but will it float?",
+          "url": "https://www.youtube.com/watch?v=2ZjuXVY5Pis",
+          "views": 173000,
+          "thumb": "https://i.ytimg.com/vi/2ZjuXVY5Pis/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "email": "jonathanyentch@influint.co",
@@ -7772,7 +7795,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 133600
+      "views": 133600,
+      "avatar": "assets/avatars/youtube-scattervolt.jpg",
+      "reels": [
+        {
+          "title": "I Built the Best $3000 Gaming PC in 2026!",
+          "url": "https://www.youtube.com/watch?v=Zz-NoM5dBnA",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/Zz-NoM5dBnA/hq720.jpg"
+        },
+        {
+          "title": "The Solution to Crazy SSD Prices!",
+          "url": "https://www.youtube.com/watch?v=m4sg7GmuQPI",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/m4sg7GmuQPI/hq720.jpg"
+        },
+        {
+          "title": "Last Minute Cyber Monday PC Deals! (2026)",
+          "url": "https://www.youtube.com/watch?v=dL2xyMg0WK0",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/dL2xyMg0WK0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-15"
     },
     {
       "email": "youtube@hdtvtest.co.uk",
@@ -11276,7 +11322,8 @@
       "name": "Will Neff",
       "niche": "actor",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-annacramling.jpg",
@@ -13231,7 +13278,8 @@
       "name": "Shane Parrish",
       "niche": "mental models",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-david_perell.jpg",
@@ -19365,14 +19413,15 @@
     {
       "avatar": "assets/avatars/tiktok-andydesu.jpg",
       "bio": "Join my Weaboo Army 🍙 ⬇️ Check out my online Japanese courses ⬇️",
-      "followers": 564500,
+      "followers": 563891,
       "handle": "@andydesu",
-      "likes": 14800000,
+      "likes": 14795978,
       "link": "https://www.tiktok.com/@andydesu",
       "name": "Andy Watabe",
       "niche": "Language learning",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-timelinechannel.jpg",
@@ -31885,7 +31934,29 @@
       "name": "Get365AI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "OpenArt MCP: I Created a Complete AI Black Friday Ad Campaign Using Just Claude!",
+          "url": "https://www.youtube.com/watch?v=CMQxIH1HUU8",
+          "views": 7500,
+          "thumb": "https://i.ytimg.com/vi/CMQxIH1HUU8/hq720.jpg"
+        },
+        {
+          "title": "Converge AI: Build a Complete Website With AI Visuals!",
+          "url": "https://www.youtube.com/watch?v=8tLG_JbFj-0",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/8tLG_JbFj-0/hq720.jpg"
+        },
+        {
+          "title": "Retell AI: I Built an AI Receptionist That Books Appointments and Transfers Calls!",
+          "url": "https://www.youtube.com/watch?v=ltbMhjTcWwA",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/ltbMhjTcWwA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-matlab_tech.jpg",
@@ -35736,14 +35807,15 @@
     {
       "avatar": "assets/avatars/tiktok-gentilelifts.jpg",
       "bio": "Here to Inspire Heavy Lifting and Getting Huge 20yo Natural @YOUNGLA @PRLIFESTYLE @liftoff_app code Gentile",
-      "followers": 572600,
+      "followers": 574424,
       "handle": "@gentilelifts",
-      "likes": 24100000,
+      "likes": 24369211,
       "link": "https://www.tiktok.com/@gentilelifts",
       "name": "Gentile",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-ulissesworld.jpg",
@@ -40587,7 +40659,8 @@
       "name": "Andrew Weil",
       "niche": "Health, integrative medicine",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-choo_ek.jpg",
@@ -47632,7 +47705,8 @@
       "name": "Jonny Sun",
       "niche": "Comedy",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-dog_feelings.jpg",
@@ -58425,7 +58499,8 @@
       "name": "albert_cancook",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-owen.han.jpg",
@@ -80001,7 +80076,8 @@
       "name": "Dhalucard",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/twitch-maxim.jpg",
@@ -85643,26 +85719,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/b6b_uVA1ZSo/hqdefault.jpg",
           "title": "Van Gogh - Beauty in Suffering",
           "url": "https://www.youtube.com/watch?v=b6b_uVA1ZSo",
-          "views": 32000
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/b6b_uVA1ZSo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/01BrRGEzPaQ/hqdefault.jpg",
           "title": "When Tarantino Learned To Shut Up",
           "url": "https://www.youtube.com/watch?v=01BrRGEzPaQ",
-          "views": 65000
+          "views": 65000,
+          "thumb": "https://i.ytimg.com/vi/01BrRGEzPaQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/4O9RY2n-ckg/hqdefault.jpg",
           "title": "100 Years of History in 100 Films",
           "url": "https://www.youtube.com/watch?v=4O9RY2n-ckg",
-          "views": 74000
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/4O9RY2n-ckg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 30095800
+      "views": 30095800,
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-nerdcity.jpg",
@@ -86288,7 +86365,8 @@
       "name": "Kyle Kulinski",
       "niche": "Politics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-bflay.jpg",

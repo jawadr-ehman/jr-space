@@ -48730,7 +48730,30 @@
       "name": "Home Cooking And Home Remedies",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 602
+      "views": 602,
+      "avatar": "assets/avatars/youtube-homecookingandhomeremedies.jpg",
+      "reels": [
+        {
+          "title": "Weak Legs After 60? Don't Ignore These 6 Muscle-Supporting Foods",
+          "url": "https://www.youtube.com/watch?v=8gEpuyyENP8",
+          "views": 236,
+          "thumb": "https://i.ytimg.com/vi/8gEpuyyENP8/hq720.jpg"
+        },
+        {
+          "title": "What Happens to Your Cholesterol When You Eat Flaxseeds Every Day?",
+          "url": "https://www.youtube.com/watch?v=b1F_mw5H_Sw",
+          "views": 328,
+          "thumb": "https://i.ytimg.com/vi/b1F_mw5H_Sw/hq720_custom_2.jpg"
+        },
+        {
+          "title": "5 Green Tea Mistakes That Block Its Health Benefits",
+          "url": "https://www.youtube.com/watch?v=Wmll0TcBRpc",
+          "views": 308,
+          "thumb": "https://i.ytimg.com/vi/Wmll0TcBRpc/hq720_custom_1.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_ktBCD9j5Jj2029GhrAL8pWs60b7zjOQOyeBe8DTUwdiQ=s900-c-k-c0x00ffffff-no-rj",
@@ -48860,7 +48883,30 @@
       "name": "Gundry MD",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 19970
+      "views": 19970,
+      "avatar": "assets/avatars/youtube-gundrymdyt.jpg",
+      "reels": [
+        {
+          "title": "12 Gut-Friendly Gifts Dr. Gundry Recommends This Holiday Season",
+          "url": "https://www.youtube.com/watch?v=2nSkYf-dO-I",
+          "views": 5000,
+          "thumb": "https://i.ytimg.com/vi/2nSkYf-dO-I/hq720_custom_1.jpg"
+        },
+        {
+          "title": "3 Budget Recipes You Should Be Making Every Week",
+          "url": "https://www.youtube.com/watch?v=8M8mRK_-8vE",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/8M8mRK_-8vE/hq720.jpg"
+        },
+        {
+          "title": "Italian Grandmothers Know the Secret to Living Longer",
+          "url": "https://www.youtube.com/watch?v=IhoAVwJFatw",
+          "views": 9900,
+          "thumb": "https://i.ytimg.com/vi/IhoAVwJFatw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-15"
     },
     {
       "email": "theforagerpnw@gmail.com",
@@ -52662,14 +52708,16 @@
     {
       "bio": "Everything you need to learn to garden—join the movement @gardenaryco",
       "email": "hello@gardenary.com",
-      "followers": 570100,
+      "followers": 569937,
       "handle": "@gardenary",
-      "likes": 7300000,
+      "likes": 7343016,
       "link": "https://www.tiktok.com/@gardenary",
       "location": "United States",
       "name": "Gardenary",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-gardenary.jpg",
+      "updated": "2026-12-15"
     },
     {
       "bio": "Family of four growing our own food rural Georgia. #backyardgrocerystore",

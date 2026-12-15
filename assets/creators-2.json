@@ -17413,7 +17413,14 @@
       "location": "United States",
       "name": "Nick Bare",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@nickbarefitness"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "fitashecht@gmail.com",
