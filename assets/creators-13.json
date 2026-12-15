@@ -32696,6 +32696,123 @@
       "followers": 21220,
       "niche": "Religion",
       "status": "unverified"
+    },
+    {
+      "name": "Benjamin Code",
+      "handle": "@BenjaminCode",
+      "link": "https://www.youtube.com/@BenjaminCode",
+      "platform": "YouTube",
+      "followers": 163000,
+      "location": "France",
+      "niche": "AI Developer",
+      "status": "unverified",
+      "email": "b1jam1code@gmail.com"
+    },
+    {
+      "name": "Ben Holmes",
+      "handle": "@bholmesdev",
+      "link": "https://www.youtube.com/@bholmesdev",
+      "platform": "YouTube",
+      "followers": 26300,
+      "location": "United States",
+      "niche": "AI Developer",
+      "status": "unverified",
+      "email": "hey@bholmes.dev"
+    },
+    {
+      "name": "Edward Donner",
+      "handle": "@Edward.Donner",
+      "link": "https://www.youtube.com/@Edward.Donner",
+      "platform": "YouTube",
+      "followers": 21100,
+      "location": "United States",
+      "niche": "AI Developer",
+      "status": "unverified"
+    },
+    {
+      "name": "Farza Majeed",
+      "handle": "@FarzaTV",
+      "link": "https://www.youtube.com/@FarzaTV",
+      "platform": "YouTube",
+      "followers": 14400,
+      "location": "United States",
+      "niche": "AI Developer",
+      "status": "unverified",
+      "email": "farza@heyclicky.com"
+    },
+    {
+      "name": "Reza Mehdikhanlou (AsmrProg)",
+      "handle": "@AsmrProg",
+      "link": "https://www.youtube.com/@AsmrProg",
+      "platform": "YouTube",
+      "followers": 419000,
+      "location": "United Kingdom",
+      "niche": "Developer",
+      "status": "unverified",
+      "email": "mehdikhanloo90@gmail.com"
+    },
+    {
+      "name": "Mitchell Hashimoto",
+      "handle": "@mitchellh3",
+      "link": "https://www.youtube.com/@Mitchellh3",
+      "platform": "YouTube",
+      "followers": 8500,
+      "location": "United States",
+      "niche": "Developer",
+      "status": "unverified",
+      "email": "m@mitchellh.com"
+    },
+    {
+      "name": "Ryan Carniato",
+      "handle": "@ryansolid",
+      "link": "https://www.youtube.com/@ryansolid",
+      "platform": "YouTube",
+      "followers": 20700,
+      "location": "United States",
+      "niche": "Developer",
+      "status": "unverified"
+    },
+    {
+      "name": "Graven",
+      "handle": "@gravenilvectuto",
+      "link": "https://www.youtube.com/@gravenilvectuto",
+      "platform": "YouTube",
+      "followers": 387000,
+      "location": "France",
+      "niche": "Developer",
+      "status": "unverified"
+    },
+    {
+      "name": "Stephan Raabe",
+      "handle": "@mylinuxforwork",
+      "link": "https://www.youtube.com/@mylinuxforwork",
+      "platform": "YouTube",
+      "followers": 23300,
+      "location": "Germany",
+      "niche": "Developer",
+      "status": "unverified"
+    },
+    {
+      "name": "KTZ Systems",
+      "handle": "@ktzsystems",
+      "link": "https://www.youtube.com/@ktzsystems",
+      "platform": "YouTube",
+      "followers": 41800,
+      "location": "United Kingdom",
+      "niche": "Developer",
+      "status": "unverified",
+      "email": "contact@ktzsystems.com"
+    },
+    {
+      "name": "gingerBill",
+      "handle": "@GingerGames",
+      "link": "https://www.youtube.com/@GingerGames",
+      "platform": "YouTube",
+      "followers": 20000,
+      "location": "United Kingdom",
+      "niche": "Developer",
+      "status": "unverified",
+      "email": "youtube@odin-lang.org"
     }
   ]
 }
