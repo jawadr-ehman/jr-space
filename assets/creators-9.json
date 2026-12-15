@@ -7976,7 +7976,30 @@
       "name": "Companies Expert Team",
       "niche": "Business Coach",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thecompaniesexpert.jpg",
+      "reels": [
+        {
+          "title": "Why Is It So Damn Hard for Gen Z to Get a Job?",
+          "url": "https://www.youtube.com/watch?v=2MvtmByyxkA",
+          "views": 161,
+          "thumb": "https://i.ytimg.com/vi/2MvtmByyxkA/hq720.jpg"
+        },
+        {
+          "title": "Last-Minute Job Interview Preparation (10 Minutes)",
+          "url": "https://www.youtube.com/watch?v=9zuHj5usatY",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/9zuHj5usatY/hq720.jpg"
+        },
+        {
+          "title": "How to Feel MORE CONFIDENT and LESS NERVOUS in Job Interviews | from former CEO",
+          "url": "https://www.youtube.com/watch?v=Ub3bcYoaeGA",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/Ub3bcYoaeGA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "email": "info@alpatlantic.com",
@@ -32280,7 +32303,9 @@
       "location": "United States",
       "name": "Lucky",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-luckylopez777.jpg",
+      "updated": "2026-12-15"
     },
     {
       "email": "info@mntrading.com",
@@ -47788,7 +47813,30 @@
       "location": "New Zealand",
       "name": "James",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-chequesandbalances.jpg",
+      "reels": [
+        {
+          "title": "2027 Financial Checklist: 5 Money Moves to Get Ahead",
+          "url": "https://www.youtube.com/watch?v=1Z695lpS4AM",
+          "views": 2200,
+          "thumb": "https://i.ytimg.com/vi/1Z695lpS4AM/hq720_custom_1.jpg"
+        },
+        {
+          "title": "OCR Hits 3%: How High Will Mortgage Rates Go in 2027?",
+          "url": "https://www.youtube.com/watch?v=MM2cxUr1qYE",
+          "views": 4500,
+          "thumb": "https://i.ytimg.com/vi/MM2cxUr1qYE/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Building Wealth: Are You Taking Too Much Risk?",
+          "url": "https://www.youtube.com/watch?v=NEJfaFBNyWg",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/NEJfaFBNyWg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-15"
     },
     {
       "email": "oneluckydog@lossdog.com",
@@ -47991,7 +48039,30 @@
       "location": "Australia",
       "name": "Chris",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-superguyau.jpg",
+      "reels": [
+        {
+          "title": "Once You Understand This, You'll Stop Working Past 60",
+          "url": "https://www.youtube.com/watch?v=7di0l25W22M",
+          "views": 98000,
+          "thumb": "https://i.ytimg.com/vi/7di0l25W22M/hq720.jpg"
+        },
+        {
+          "title": "They Had $260K in Super & 6 Years Until Retirement. Here's What We Did. [Retirement Scenario]",
+          "url": "https://www.youtube.com/watch?v=OBqaj_8y8vM",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/OBqaj_8y8vM/hq720.jpg"
+        },
+        {
+          "title": "Things I'd NEVER Do With My Super Before Retirement",
+          "url": "https://www.youtube.com/watch?v=f2HKF7QWrJo",
+          "views": 121000,
+          "thumb": "https://i.ytimg.com/vi/f2HKF7QWrJo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-15"
     },
     {
       "email": "hello@mokanwealth.com",

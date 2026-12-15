@@ -30416,7 +30416,14 @@
       "link": "https://www.instagram.com/dumbbellslicey/",
       "name": "ingrid",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@dumbellslicey"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "email": "uraveragesmallperson@gmail.com",

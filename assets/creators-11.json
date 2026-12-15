@@ -19952,7 +19952,8 @@
       "platform": "X",
       "status": "unverified",
       "views": 67900,
-      "location": "Canada"
+      "location": "Canada",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-cathiedwood.jpg",
@@ -30604,7 +30605,8 @@
       "name": "Nouriel Roubini",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-matt_levine.jpg",
@@ -43683,26 +43685,33 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/MCbMko4IXKw/hqdefault.jpg",
           "title": "VPN is just NAT",
           "url": "https://www.youtube.com/watch?v=MCbMko4IXKw",
-          "views": 38000
+          "views": 39000,
+          "thumb": "https://i.ytimg.com/vi/MCbMko4IXKw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/rnJrc1QOFME/hqdefault.jpg",
           "title": "AI will not replace elite engineers",
           "url": "https://www.youtube.com/watch?v=rnJrc1QOFME",
-          "views": 77000
+          "views": 81000,
+          "thumb": "https://i.ytimg.com/vi/rnJrc1QOFME/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/en6Vx7En9HU/hqdefault.jpg",
           "title": "LLMs are worthless without this (Linux devmem)",
           "url": "https://www.youtube.com/watch?v=en6Vx7En9HU",
-          "views": 49000
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/en6Vx7En9HU/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 29863641
+      "views": 29863641,
+      "also_on": [
+        {
+          "platform": "LinkedIn",
+          "handle": "@hnaser"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-boundarybreak.jpg",
@@ -49894,14 +49903,15 @@
     },
     {
       "avatar": "assets/avatars/tiktok-livecopse.jpg",
-      "followers": 529200,
+      "followers": 616824,
       "handle": "@livecopse",
-      "likes": 3800000,
+      "likes": 4285043,
       "link": "https://www.tiktok.com/@livecopse",
       "name": "Restokz",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/youtube-aprilwilkerson.jpg",
@@ -55434,7 +55444,8 @@
       "name": "FitDad",
       "niche": "Fitness",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-gabbysidibe.jpg",
@@ -74150,7 +74161,8 @@
       "link": "https://www.threads.net/@gap",
       "name": "Gap",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-tommyhilfiger.jpg",
@@ -77569,7 +77581,8 @@
       "name": "Intel",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-nvidia.jpg",
@@ -81547,7 +81560,13 @@
       "niche": "Entertainment",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@salmahayek"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-florina_toma.jpg",
@@ -83389,7 +83408,8 @@
       "name": "Scott Gottlieb",
       "niche": "Public health",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-drleanawen.jpg",
@@ -97230,7 +97250,8 @@
           "views": 136475
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/x-liltunechi.jpg",
@@ -98768,15 +98789,15 @@
       ],
       "avatar": "assets/avatars/tiktok-thebucketlistfamily.jpg",
       "bio": "Follow for travel inspiration!\n🌍 Family Travel Journalists",
-      "followers": 525200,
+      "followers": 526642,
       "handle": "@thebucketlistfamily",
-      "likes": 18500000,
+      "likes": 18559626,
       "link": "https://www.tiktok.com/@thebucketlistfamily",
       "name": "Bucket List Family",
       "niche": "Travel",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/tiktok-theblondeabroad.jpg",
@@ -106342,7 +106363,8 @@
       "name": "Wolves",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-15"
     },
     {
       "avatar": "assets/avatars/threads-raptors.jpg",

@@ -18799,20 +18799,30 @@
       "updated": "2026-12-14"
     },
     {
-      "followers": 530200,
+      "followers": 533698,
       "handle": "@tmvalerie",
       "link": "https://tiktok.com/@tmvalerie",
       "name": "tmvalerie",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "NYC My studio: @The femmily | NYC tmvalerie.pr@gmail.com MY ONLINE CLASSES👇🏻",
+      "email": "tmvalerie.pr@gmail.com",
+      "avatar": "assets/avatars/tiktok-tmvalerie.jpg",
+      "likes": 24554738,
+      "updated": "2026-12-15"
     },
     {
-      "followers": 527800,
+      "followers": 558116,
       "handle": "@thevalinskys",
       "link": "https://tiktok.com/@thevalinskys",
       "name": "The Valinskys",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Noah, Claude & Nova 👨‍👩‍👦 Sawcy Dance Fam Collabs: thevalinskys@twartists.com",
+      "email": "thevalinskys@twartists.com",
+      "avatar": "assets/avatars/tiktok-thevalinskys.jpg",
+      "likes": 8549107,
+      "updated": "2026-12-15"
     },
     {
       "followers": 485700,
@@ -19435,12 +19445,23 @@
       "status": "unverified"
     },
     {
-      "followers": 529900,
+      "followers": 1015849,
       "handle": "@dumbellslicey",
       "link": "https://tiktok.com/@dumbellslicey",
       "name": "slicey",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "@clutchy 🤍 @YOUNGLA | SLICEY collabs 👉 sliceylifts@gmail.com",
+      "email": "sliceylifts@gmail.com",
+      "avatar": "assets/avatars/tiktok-dumbellslicey.jpg",
+      "likes": 57893754,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@dumbbellslicey"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "followers": 517200,

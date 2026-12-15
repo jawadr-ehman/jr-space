@@ -7947,7 +7947,14 @@
       "name": "Carly Weinstein",
       "niche": "lifestyle",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@carlyweinstein1"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/65829868_671374379954276_4127980977576214528_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GOx77ANksG2HnGICAAAAAADUiEk5bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=mpnu3APJ7Q4Q7kNvwFMW_dW&_nc_oc=AdpBmtKTix_wYcEYN_O8vm9O5EmFOH9Qkb-uBXnlxSCj-umLSHpO5hbHJyWR8jdBN-iTY2K2rEC5by8NIM9SrTV1&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQRghsjdGiUmOSeV6-aBSWlo1ld85Tgc6lPEs5bA-UAKMg&oe=6AF6DB3F",
@@ -48780,7 +48787,28 @@
       "name": "Home Remedies By JD",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 1054
+      "views": 1054,
+      "reels": [
+        {
+          "title": "Clove Water Before Bed: Is It Good for Your Body?",
+          "url": "https://www.youtube.com/watch?v=X7hmn0VCtD8",
+          "views": 705,
+          "thumb": "https://i.ytimg.com/vi/X7hmn0VCtD8/hq720.jpg"
+        },
+        {
+          "title": "Add THIS to Beetroot Juice After 50 — What Happens to Your Blood Flow",
+          "url": "https://www.youtube.com/watch?v=YpOPhvOqvOg",
+          "views": 1100,
+          "thumb": "https://i.ytimg.com/vi/YpOPhvOqvOg/hq720.jpg"
+        },
+        {
+          "title": "Coconut Water Before Bed: What It Really Does to Your Kidneys",
+          "url": "https://www.youtube.com/watch?v=Wk8bYXNQwho",
+          "views": 769,
+          "thumb": "https://i.ytimg.com/vi/Wk8bYXNQwho/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-15"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/cYv6WfaS4AK_vWoscFJgZN4FzCW0Q1-Tgy82U0qeW_5EVOiQ-jyqt-ODUT2jD3k3bHP95f5D2A=s900-c-k-c0x00ffffff-no-rj",
