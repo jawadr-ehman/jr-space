@@ -26,11 +26,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<!-- Start the small data files downloading in parallel with the page itself,
-     so the first creator results render sooner. The page's data loader
-     fetches these same URLs, so the browser reuses the preloaded copies. -->
-<link rel="preload" href="assets/creators-meta.json" as="fetch" crossorigin="anonymous" />
-<link rel="preload" href="assets/creators-0.json" as="fetch" crossorigin="anonymous" />
+<!-- Creator data loads cache-first from this browser (see the data loader
+     in the script below), so no data preloads are needed here. -->
 <style>
   :root{
     --bg:#f4f6f9; --surface:#ffffff; --surface2:#f1f5f9; --ink:#0d1b2e; --muted:#5b6b82;
@@ -2096,7 +2093,7 @@ body.discover-on #discoverView{padding-bottom:0}
   <div class="sheet" id="sheet"></div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 /* ============================================================
    DATABASE, JR Space
@@ -2116,8 +2113,13 @@ body.discover-on #discoverView{padding-bottom:0}
 var CREATORS_DB = null;
 var CREATORS = [];
 var DATA_READY = false;
-var dedupTotalCache={n:-1,total:0};
-function dedupTotal(){ if(dedupTotalCache.n!==CREATORS.length){ dedupTotalCache={n:CREATORS.length, total:dedupeCreators(CREATORS).length}; } return dedupTotalCache.total; }
+var DATA_VERSION=0;
+var dedupedCache={v:-1,list:null};
+function dedupedCreators(){
+  if(dedupedCache.v!==DATA_VERSION || !dedupedCache.list){ dedupedCache={v:DATA_VERSION, list:dedupeCreators(CREATORS)}; }
+  return dedupedCache.list;
+}
+function dedupTotal(){ return dedupedCreators().length; }
 var DATA_COMPLETE = false;
 var DATA_CHUNKS = 0;
 var dataLoadStarted = false;
@@ -2166,23 +2168,24 @@ function refreshAfterData(){
 function onDataReady(){ refreshAfterData(); }
 function scheduleDataRefresh(){
   if(dataRefreshTimer) return;
-  dataRefreshTimer=setTimeout(function(){ dataRefreshTimer=null; refreshAfterData(); }, 600);
+  dataRefreshTimer=setTimeout(function(){ dataRefreshTimer=null; refreshAfterData(); }, 1000);
 }
-function fetchJSON(url){
-  return fetch(url).then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); });
+function fetchJSON(url, opts){
+  return fetch(url, opts).then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); });
 }
-function fetchChunk(idx, attempt){
-  return fetchJSON("assets/creators-"+idx+".json").catch(function(){
+function fetchChunk(idx, attempt, revalidate){
+  return fetchJSON("assets/creators-"+idx+".json", revalidate ? {cache:"no-cache"} : undefined).catch(function(){
     if(attempt>=8) return null;
     var wait=Math.min(1000*Math.pow(2, attempt-1), 8000);
-    return new Promise(function(res){ setTimeout(res, wait); }).then(function(){ return fetchChunk(idx, attempt+1); });
+    return new Promise(function(res){ setTimeout(res, wait); }).then(function(){ return fetchChunk(idx, attempt+1, revalidate); });
   });
 }
 /* ---------- IndexedDB cache for the creator chunks ----------
-   The full database is ~23 MB of JSON. Without a cache every visit
-   downloads all of it again; with the cache, repeat visits read the
-   chunks from this browser's IndexedDB and only re-download when the
-   published database actually changes (meta total/updated differ).
+   The full database is over 30 MB of JSON and the published meta changes
+   many times a day, so waiting for a fresh download on every visit made
+   the data feel slow. Repeat visits now render the cached chunks from
+   this browser's IndexedDB immediately, then fetch the fresh chunks in
+   the background (unchanged chunks revalidate cheaply) and swap them in.
    Any cache problem falls back to the normal network load. */
 var idbDb=null;
 function idbOpen(){
@@ -2217,16 +2220,15 @@ function loadCreatorData(){
   if(DATA_READY || dataLoadStarted) return;
   dataLoadStarted=true;
   showDataLoading();
-  fetchJSON("assets/creators-meta.json").then(function(meta){
+  fetchJSON("assets/creators-meta.json", {cache:"no-cache"}).then(function(meta){
     CREATORS_DB=meta||{};
     DATA_CHUNKS=(meta && meta.chunks) ? meta.chunks : 0;
     if(!DATA_CHUNKS) throw new Error("bad meta");
     return idbOpen().then(function(db){ idbDb=db; return idbGet("meta"); }).catch(function(){ idbDb=null; return null; });
   }).then(function(cachedMeta){
-    var same = !!(cachedMeta && idbDb && cachedMeta.total===CREATORS_DB.total && cachedMeta.updated===CREATORS_DB.updated && cachedMeta.chunks===DATA_CHUNKS);
-    if(same){
+    if(cachedMeta && idbDb && cachedMeta.chunks){
       var jobs=[];
-      for(var i=0;i<DATA_CHUNKS;i++) jobs.push(idbGet("chunk-"+i));
+      for(var i=0;i<cachedMeta.chunks;i++) jobs.push(idbGet("chunk-"+i));
       return Promise.all(jobs).then(function(parts){
         var all=[], ok=true;
         for(var j=0;j<parts.length;j++){
@@ -2234,17 +2236,39 @@ function loadCreatorData(){
           all=all.concat(parts[j].creators);
         }
         if(!ok || !all.length) throw new Error("cache incomplete");
-        CREATORS=all;
-        DATA_READY=true; DATA_COMPLETE=true;
+        var fresh = (cachedMeta.total===CREATORS_DB.total && cachedMeta.updated===CREATORS_DB.updated && cachedMeta.chunks===DATA_CHUNKS);
+        CREATORS=all; DATA_VERSION++;
+        DATA_READY=true; DATA_COMPLETE=fresh;
         onDataReady();
+        if(!fresh) backgroundRefreshChunks();
       }).catch(function(){ return networkLoadChunks(); });
     }
     return networkLoadChunks();
   }).catch(function(){ dataLoadStarted=false; showDataError(); });
 }
+/* Fresh chunks fetched behind the cached copy; unchanged chunks answer
+   with a cheap revalidation instead of a full download. The swap only
+   happens when every chunk arrived, so the page never shows a mix. */
+function backgroundRefreshChunks(){
+  var jobs=[];
+  for(var i=0;i<DATA_CHUNKS;i++) jobs.push(fetchChunk(i, 1, true));
+  Promise.all(jobs).then(function(parts){
+    var all=[], ok=true;
+    for(var j=0;j<parts.length;j++){
+      if(!parts[j] || !parts[j].creators){ ok=false; break; }
+      all=all.concat(parts[j].creators);
+    }
+    DATA_COMPLETE=true;
+    if(!ok || !all.length){ refreshAfterData(); return; }
+    CREATORS=all; DATA_VERSION++;
+    for(var k=0;k<parts.length;k++) cachePutChunk(k, parts[k]);
+    cacheStoreMeta();
+    refreshAfterData();
+  }).catch(function(){ DATA_COMPLETE=true; refreshAfterData(); });
+}
 function networkLoadChunks(){
   return fetchJSON("assets/creators-0.json").catch(function(){ return fetchJSON("assets/creators-0.json"); }).then(function(first){
-    CREATORS=(first && first.creators) || [];
+    CREATORS=(first && first.creators) || []; DATA_VERSION++;
     cachePutChunk(0, first);
     DATA_READY=true;
     onDataReady();
@@ -2258,7 +2282,7 @@ function streamRemainingChunks(){
   var chain=Promise.resolve();
   pending.forEach(function(item){
     chain=chain.then(function(){ return item.p; }).then(function(part){
-      if(part && part.creators && part.creators.length){ CREATORS=CREATORS.concat(part.creators); cachePutChunk(item.idx, part); scheduleDataRefresh(); }
+      if(part && part.creators && part.creators.length){ CREATORS=CREATORS.concat(part.creators); DATA_VERSION++; cachePutChunk(item.idx, part); scheduleDataRefresh(); }
     });
   });
   chain.then(function(){ DATA_COMPLETE=true; cacheStoreMeta(); refreshAfterData(); });
@@ -2290,7 +2314,7 @@ function fmtInt(n){ return Number(n||0).toLocaleString("en-GB"); }
 function renderPlatCounts(){
   if(!DATA_READY || !CREATORS.length) return;
   var counts={}, total=0;
-  dedupeCreators(CREATORS).forEach(function(c){ var p=c.platform||""; counts[p]=(counts[p]||0)+1; total++; });
+  dedupedCreators().forEach(function(c){ var p=c.platform||""; counts[p]=(counts[p]||0)+1; total++; });
   document.querySelectorAll("[data-ptab]").forEach(function(b){
     var p=b.getAttribute("data-ptab");
     var n=p ? (counts[p]||0) : total;
@@ -2686,7 +2710,7 @@ function applyFilters(){
   var f=getFilters();
   var dbDate=new Date(String(CREATORS_DB.updated)+"T00:00:00");
   var out=CREATORS.filter(function(c){
-    if(f.q){ var hay=(c.name+" "+c.handle+" "+c.location+" "+c.niche+" "+c.platform+" "+(c.email||"")+" "+(c.bio||"")+" "+(c.hashtags ? (Array.isArray(c.hashtags) ? c.hashtags.join(" ") : String(c.hashtags)) : "")).toLowerCase(); if(hay.indexOf(f.q)===-1){ var qt=f.q.replace(/^#+/,"").trim(); if(!qt || !topicMatch(c, qt)) return false; } }
+    if(f.q){ var hay=c._hay || (c._hay=(c.name+" "+c.handle+" "+c.location+" "+c.niche+" "+c.platform+" "+(c.email||"")+" "+(c.bio||"")+" "+(c.hashtags ? (Array.isArray(c.hashtags) ? c.hashtags.join(" ") : String(c.hashtags)) : "")).toLowerCase()); if(hay.indexOf(f.q)===-1){ var qt=f.q.replace(/^#+/,"").trim(); if(!qt || !topicMatch(c, qt)) return false; } }
     if(f.platform && c.platform!==f.platform) return false;
     if(f.status && c.status!==f.status) return false;
     if(f.verifiedOnly && c.status!=="verified_pass") return false;
@@ -2700,7 +2724,7 @@ function applyFilters(){
     if(isExcluded(c)) return false;
     if(f.screen){ var scr=screeningFor(c); var scd=scr && scr.decision ? scr.decision : ""; if(f.screen==="none"){ if(scd) return false; } else if(scd!==f.screen) return false; }
     if(f.location && f.location.length){ var lok=false; for(var li=0; li<f.location.length; li++){ if(locationInCountry(c.location, f.location[li])){ lok=true; break; } } if(!lok) return false; }
-    if(f.bio){ var bh=(c.name+" "+c.handle+" "+(c.bio||"")).toLowerCase(); if(bh.indexOf(f.bio)===-1) return false; }
+    if(f.bio){ var bh=c._bhay || (c._bhay=(c.name+" "+c.handle+" "+(c.bio||"")).toLowerCase()); if(bh.indexOf(f.bio)===-1) return false; }
     if(smartLoc && (c.location||"").toLowerCase().indexOf(smartLoc)===-1) return false;
     if(smartUK){ var ll=(c.location||"").toLowerCase(); if(!(/\buk\b/.test(ll) || ll.indexOf("united kingdom")!==-1 || ll.indexOf("london")!==-1 || ll.indexOf("birmingham")!==-1 || ll.indexOf("manchester")!==-1 || ll.indexOf("england")!==-1 || ll.indexOf("scotland")!==-1 || ll.indexOf("wales")!==-1)) return false; }
     if(smartMuslim && !(c.muslim_evidence && c.muslim_evidence.trim())) return false;
@@ -5364,7 +5388,14 @@ updateTrackCount();
 var SUPABASE_URL="https://owfikhdmxwsiugzyjnup.supabase.co";
 var SUPABASE_ANON="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93ZmlraGRteHdzaXVnenlqbnVwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4ODU0NTEsImV4cCI6MjExMTQ2MTQ1MX0.D0wiZnO0FvwIFWw4-NKWeqgiYpkwBWES-4GBOyKyHPg";
 var sb=null;
-try{ if(window.supabase && window.supabase.createClient) sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON); }catch(e){ sb=null; }
+var sbInitDone=false;
+function initSupabase(){
+  if(sbInitDone) return;
+  if(!(window.supabase && window.supabase.createClient)) return;
+  sbInitDone=true;
+  try{ sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON); }catch(e){ sb=null; }
+  if(sb) restoreCloudSession();
+}
 var cloudUser=null;
 var cloudApplying=false;
 var CLOUD_KEYS=["jdf_lists_v1","jrs_stats_v1","jrs_history_v1","jrs_saved_searches_v1","jrs_recent_v1","jrs_campaigns_v1","jrs_settings_v1","jrs_saved_filters_v1","jrs_tags_v1","jrs_compare_v1","jrs_tracked_v1","jrs_screening_v1","jrs_excluded_v1","jrs_companies_saved_v1"];
@@ -5459,7 +5490,9 @@ try{
     if(cloudUser && !cloudApplying && CLOUD_KEYS.indexOf(k)!==-1) cloudSchedulePush();
   };
 }catch(e){}
-/* Restore an existing cloud session on load. */
+/* Restore an existing cloud session once the deferred Supabase script
+   has loaded (initSupabase calls this; DOMContentLoaded is the trigger). */
+function restoreCloudSession(){
 if(sb){
   sb.auth.getSession().then(function(res){
     var sess=res.data && res.data.session;
@@ -5480,6 +5513,9 @@ if(sb){
     if(event==="PASSWORD_RECOVERY"){ openAuth("cloudreset"); }
   });
 }
+}
+initSupabase();
+document.addEventListener("DOMContentLoaded", initSupabase);
 
 /* ---------- Init ---------- */
 loadListsStore();
