@@ -44331,7 +44331,8 @@
       "link": "https://www.youtube.com/@oskarsalomon2019",
       "name": "Oskar Salomon",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "followers": 12400,
@@ -46849,7 +46850,8 @@
       "link": "https://www.youtube.com/@eatprettywithgrace",
       "name": "Eat pretty with GRACE",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 3300,
@@ -48055,7 +48057,8 @@
       "link": "https://www.youtube.com/@daniellebabybliss",
       "name": "Danielle Zavala",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "bio": "⚽ Official Morenu🎥 Football Challenges🔥 Street Football💛 مورنویی‌هاYUUU MORENU!",
@@ -49747,7 +49750,8 @@
       "link": "https://youtube.com/channel/UCdd659kiYPOuTEX2XLYsswg/videos",
       "name": "",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/0Us3ret5914iWRsKYsbaIEed9Z56P3FAn185qOAZ1oweClGjtjCcvfrt198gTNyadGMAcoMMVw=s900-c-k-c0x00ffffff-no-rj",
@@ -96202,7 +96206,8 @@
       "sponsored": false,
       "status": "unverified",
       "updated": "2026-11-21",
-      "views": 2100
+      "views": 2100,
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-hollydolke.jpg",
