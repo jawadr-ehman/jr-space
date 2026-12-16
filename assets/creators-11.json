@@ -4745,7 +4745,8 @@
       "niche": "Traveling",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 7100
+      "views": 7100,
+      "gender": "female"
     },
     {
       "email": "contact@buildabreak.co.uk",
@@ -53280,7 +53281,8 @@
       "niche": "beauty",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-marimaria.jpg",
