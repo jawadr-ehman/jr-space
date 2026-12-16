@@ -932,6 +932,19 @@
 .land-hero-card .hrow b{font-size:19px}
 @media (max-width:760px){.land-hero{flex-direction:column;align-items:stretch}.land-hero-card{width:auto}}
 
+
+.jr-skel{height:74px;border-radius:14px;margin:0 0 10px;background:linear-gradient(100deg,var(--surface) 40%,var(--line) 50%,var(--surface) 60%);background-size:200% 100%;animation:jrSkel 1.1s infinite linear}
+@keyframes jrSkel{to{background-position:-200% 0}}
+body.jr-hide-email .remail,body.jr-hide-loc .rloc,body.jr-hide-niche .b-niche,body.jr-hide-er .rer,body.jr-hide-er .th-er,body.jr-hide-views .rviews,body.jr-hide-views .th-views{display:none!important}
+.jr-display-wrap{position:relative}
+.jr-display-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:60;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:0 14px 34px rgba(0,0,0,.18);min-width:190px}
+.jr-display-menu label{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;padding:5px 0;cursor:pointer}
+.jr-crm{border:1px solid var(--line);border-radius:14px;padding:14px;margin:14px 0;background:var(--surface)}
+.jr-crm h4{margin:0 0 10px;font-size:15px}
+.jr-crm-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.jr-crm label{font-size:12.5px;font-weight:700;color:var(--muted);display:block;margin-bottom:4px}
+.jr-crm input,.jr-crm select,.jr-crm textarea{width:100%;font:inherit;font-size:14px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg,var(--surface));color:var(--ink);box-sizing:border-box}
+.jr-crm .full{grid-column:1/-1}
 </style>
 <style>
 /* JR Space v4 theme, added 2026-12-09. Full screen layout added the same evening. Original blue and black identity restored the same evening (v5). One block: remove this whole block to revert. */
@@ -1702,6 +1715,14 @@ body.discover-on #discoverView{padding-bottom:0}
               <div class="tag-chips" id="hashChips"></div>
             </div>
             <div class="field">
+              <label for="fCaption">Captions / post titles</label>
+              <input id="fCaption" type="search" placeholder="Any, search in post titles" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="fMention">Mentions</label>
+              <input id="fMention" type="search" placeholder="Any, @mention in bio" autocomplete="off" />
+            </div>
+            <div class="field">
               <label for="fPrecision">Topic match</label>
               <select id="fPrecision">
                 <option value="balanced" selected>Balanced: niche, bio, titles</option>
@@ -1718,6 +1739,10 @@ body.discover-on #discoverView{padding-bottom:0}
             <div class="field">
               <label for="fBio">Bio</label>
               <input id="fBio" type="search" placeholder="Any, search in bio, name or @handle" autocomplete="off" />
+              <div style="display:flex;gap:12px;align-items:center;margin-top:7px">
+                <label style="display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:600;cursor:pointer"><input type="checkbox" id="fBioExclude" /> Exclude from results</label>
+                <button class="mini" type="button" id="fBioClear">Clear ×</button>
+              </div>
             </div>
             <div class="field">
               <label for="fLastPost">Last posted</label>
@@ -1727,6 +1752,10 @@ body.discover-on #discoverView{padding-bottom:0}
                 <option value="30">Last 30 days</option>
               </select>
             </div>
+            <label class="toggle-row" for="fSponsored">
+              <span class="switch"><input type="checkbox" id="fSponsored" /></span>
+              <span class="tlabel">Has sponsored content</span>
+            </label>
             <label class="toggle-row" for="fVerifiedOnly">
               <span class="switch"><input type="checkbox" id="fVerifiedOnly" /></span>
               <span class="tlabel">Show only verified creators</span>
@@ -1813,6 +1842,8 @@ body.discover-on #discoverView{padding-bottom:0}
             <button class="vt-btn active" type="button" id="viewTableBtn">Table</button>
             <button class="vt-btn" type="button" id="viewCardBtn">Cards</button>
           </div>
+          <span class="jr-display-wrap"><button class="btn2" type="button" id="jrDisplayBtn" aria-haspopup="true" aria-expanded="false">Display ▾</button><span class="jr-display-menu" id="jrDisplayMenu" hidden></span></span>
+          <button class="btn2" type="button" id="jrViewHiddenBtn">View hidden (0)</button>
           <button class="btn2" type="button" id="saveSearchBtn">Save search</button>
           <label for="fSort">Sort</label>
           <select id="fSort">
@@ -1822,6 +1853,10 @@ body.discover-on #discoverView{padding-bottom:0}
             <option value="er-asc">ER: low to high</option>
             <option value="recent">Last post: most recent</option>
             <option value="name">Name A – Z</option>
+            <option value="likes-desc">Engagement (likes): high to low</option>
+            <option value="likes-asc">Engagement (likes): low to high</option>
+            <option value="views-desc">Views: high to low</option>
+            <option value="views-asc">Views: low to high</option>
           </select>
         </div>
         <p class="results-note" id="resultsNote"></p>
@@ -1833,8 +1868,8 @@ body.discover-on #discoverView{padding-bottom:0}
         <div class="thead" aria-hidden="true">
           <div class="th" id="thCreator">Creator</div>
           <div class="th num"><button class="sortbtn" type="button" id="sortFolBtn">Followers <span class="arr" id="sortFolArr">▼</span></button></div>
-          <div class="th num"><button class="sortbtn" type="button" id="sortERBtn">ER% <span class="arr" id="sortERArr"></span></button></div>
-          <div class="th num">Views</div>
+          <div class="th num th-er"><button class="sortbtn" type="button" id="sortERBtn">ER% <span class="arr" id="sortERArr"></span></button></div>
+          <div class="th num th-views">Views</div>
           <div class="th"></div>
         </div>
         <div id="bulkBar" hidden><span class="bc" id="bulkCount"></span><button class="mini" type="button" id="bulkAdd">Add to list</button><button class="mini" type="button" id="bulkExport">Export selected CSV</button><button class="mini" type="button" id="bulkPage">Select this page</button><button class="mini" type="button" id="bulkClear">Clear selection</button></div>
@@ -2743,6 +2778,10 @@ function getFilters(){
     hideSaved: document.getElementById("fHideSaved").checked,
     activeOnly: document.getElementById("fActiveOnly").checked,
     bio: document.getElementById("fBio").value.trim().toLowerCase(),
+    bioExclude: !!(document.getElementById("fBioExclude")||{}).checked,
+    caption: ((document.getElementById("fCaption")||{value:""}).value||"").trim().toLowerCase(),
+    mention: ((document.getElementById("fMention")||{value:""}).value||"").trim().toLowerCase().replace(/^@/,""),
+    sponsored: !!(document.getElementById("fSponsored")||{}).checked,
     tag: document.getElementById("fTag").value.trim().toLowerCase(),
     screen: (document.getElementById("fScreen")||{value:""}).value,
     lastPost: document.getElementById("fLastPost").value,
@@ -2791,7 +2830,11 @@ function applyFilters(){
     if(isExcluded(c)) return false;
     if(f.screen){ var scr=screeningFor(c); var scd=scr && scr.decision ? scr.decision : ""; if(f.screen==="none"){ if(scd) return false; } else if(scd!==f.screen) return false; }
     if(f.location && f.location.length){ var lok=false; for(var li=0; li<f.location.length; li++){ if(locationInCountry(c.location, f.location[li])){ lok=true; break; } } if(!lok) return false; }
-    if(f.bio){ var bh=c._bhay || (c._bhay=(c.name+" "+c.handle+" "+(c.bio||"")).toLowerCase()); if(bh.indexOf(f.bio)===-1) return false; }
+    if(typeof jrHiddenSet!=="undefined"){ var isH=!!jrHiddenSet[creatorKey(c)]; if(typeof jrViewHidden!=="undefined" && jrViewHidden){ if(!isH) return false; } else if(isH) return false; }
+    if(f.bio){ var bh=c._bhay || (c._bhay=(c.name+" "+c.handle+" "+(c.bio||"")).toLowerCase()); var bioHit=bh.indexOf(f.bio)!==-1; if(f.bioExclude ? bioHit : !bioHit) return false; }
+    if(f.caption){ var ch=c._chay || (c._chay=((c.reels||[]).map(function(r){ return (r&&r.title)||""; }).join(" ")+" "+(Array.isArray(c.hashtags)?c.hashtags.join(" "):(c.hashtags||""))).toLowerCase()); if(ch.indexOf(f.caption)===-1) return false; }
+    if(f.mention){ if(String(c.bio||"").toLowerCase().indexOf("@"+f.mention)===-1) return false; }
+    if(f.sponsored && !(c.sponsored===true || c.sponsored==="ad" || c.sponsored==="true")) return false;
     if(smartLoc && (c.location||"").toLowerCase().indexOf(smartLoc)===-1) return false;
     if(smartUK){ var ll=(c.location||"").toLowerCase(); if(!(/\buk\b/.test(ll) || ll.indexOf("united kingdom")!==-1 || ll.indexOf("london")!==-1 || ll.indexOf("birmingham")!==-1 || ll.indexOf("manchester")!==-1 || ll.indexOf("england")!==-1 || ll.indexOf("scotland")!==-1 || ll.indexOf("wales")!==-1)) return false; }
     if(smartMuslim && !(c.muslim_evidence && c.muslim_evidence.trim())) return false;
@@ -2854,6 +2897,8 @@ function applyFilters(){
     if(f.sort==="er-asc"){ var x2=erValue(a), y2=erValue(b); if(x2===null&&y2===null) return 0; if(x2===null) return 1; if(y2===null) return -1; return x2-y2; }
     if(f.sort==="recent"){ if(!a.last_post&&!b.last_post) return 0; if(!a.last_post) return 1; if(!b.last_post) return -1; return b.last_post<a.last_post?-1:(b.last_post>a.last_post?1:0); }
     if(f.sort==="name") return displayName(a).localeCompare(displayName(b));
+    if(f.sort==="likes-desc" || f.sort==="likes-asc"){ var la=(a.likes==null||a.likes==="")?null:Number(a.likes), lb=(b.likes==null||b.likes==="")?null:Number(b.likes); if(la===null&&lb===null) return 0; if(la===null) return 1; if(lb===null) return -1; return f.sort==="likes-desc"? lb-la : la-lb; }
+    if(f.sort==="views-desc" || f.sort==="views-asc"){ var va=(a.views==null||a.views==="")?null:Number(a.views), vb=(b.views==null||b.views==="")?null:Number(b.views); if(va===null&&vb===null) return 0; if(va===null) return 1; if(vb===null) return -1; return f.sort==="views-desc"? vb-va : va-vb; }
     return (Number(b.followers)||0)-(Number(a.followers)||0);
   });
   /* Relevance: when a topic/niche search is on, creators whose own niche
@@ -2904,10 +2949,10 @@ function cardHTML(c, idx){
     '<a class="rhandle" href="'+esc(safeUrl(c.link))+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a></span></div>'+
     '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span>'+tagBadges(c)+screenBadge(c)+'</span>'+
     '<div class="cstats"><span>Followers <b>'+fmtNum(c.followers)+'</b></span><span>ER <b>'+erTxt+'</b></span><span>Views <b>'+fmtNum(c.views)+'</b></span></div>'+
-    '<div class="cstats"><span>'+(c.location?esc(c.location):"Location not recorded")+'</span></div>'+
+    '<div class="cstats"><span class="rloc">'+(c.location?esc(c.location):"Location not recorded")+'</span></div>'+
     reelsHTML(c)+
     (c.email?'<div class="cstats"><span>'+esc(c.email)+'</span></div>':'')+
-    '<div class="cact"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button><button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
+    '<div class="cact"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button><button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
   '</div>';
 }
 function renderPager(totalPages){
@@ -2985,11 +3030,11 @@ function rowHTML(c, idx){
     '<div class="rcell"><label class="selbox" title="Select creator"><input type="checkbox" data-sel="'+idx+'"'+(bulkSel[creatorKey(c)]?' checked':'')+'></label>'+avatarHTML(c)+''+
     '<span class="rwho"><span class="rname">'+esc(displayName(c))+(c.status==="verified_pass"?VBADGE:"")+'</span>'+
     '<a class="rhandle" href="'+esc(safeUrl(c.link))+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a>'+
-    '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span><span>'+(c.location?esc(c.location):"Location not recorded")+'</span>'+tagBadges(c)+screenBadge(c)+'</span>'+(c.email?'<span class="remail">'+esc(c.email)+'</span>':'')+'</span></div>'+
+    '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span><span class="rloc">'+(c.location?esc(c.location):"Location not recorded")+'</span>'+tagBadges(c)+screenBadge(c)+'</span>'+(c.email?'<span class="remail">'+esc(c.email)+'</span>':'')+'</span></div>'+
     '<div class="rfol" title="'+(c.followers?fmtInt(c.followers):"0")+' followers">'+fmtNum(c.followers)+'</div>'+
     '<div class="rer">'+erTxt+'</div>'+
     '<div class="rviews" title="'+(c.views?fmtInt(c.views)+" average views":"Average views not recorded")+'">'+fmtNum(c.views)+'</div>'+
-    '<div class="ract"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button>'+(LIST_CTX? '<button class="mini" type="button" data-remove="'+idx+'">Remove from list</button>' : '')+'<button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
+    '<div class="ract"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button>'+(LIST_CTX? '<button class="mini" type="button" data-remove="'+idx+'">Remove from list</button>' : '')+'<button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
   '</div>';
 }
 function wireCardGrid(scope, list){
@@ -3018,6 +3063,15 @@ function wireCardGrid(scope, list){
     btn.addEventListener("click", function(){
       var c=list[parseInt(btn.getAttribute("data-remove"),10)];
       if(c && LIST_CTX) toggleInList(LIST_CTX, c);
+    });
+  });
+  scope.querySelectorAll("[data-hide]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var c=list[parseInt(btn.getAttribute("data-hide"),10)]; if(!c) return;
+      var k=creatorKey(c);
+      if(jrHiddenSet[k]){ delete jrHiddenSet[k]; toast(displayName(c)+" unhidden"); }
+      else { jrHiddenSet[k]=1; toast(displayName(c)+" hidden, use View hidden to bring back"); }
+      jrSaveHidden(); jrUpdateHiddenBtn(); render(false);
     });
   });
   scope.querySelectorAll("[data-compare]").forEach(function(btn){
@@ -3241,6 +3295,7 @@ function openDetail(c){
     '<button class="mini" type="button" id="sheetExclude">'+(isExcluded(c)?'✓ Excluded':'Exclude')+'</button>'+
     '<a class="open" href="'+esc(safeUrl(c.link))+'" target="_blank" rel="noopener" style="margin-left:0">Open profile</a>'+
     '</div>';
+  h += (typeof jrCrmBlockHTML==='function' ? jrCrmBlockHTML(c) : '');
   h += tagsBlockHTML(c);
   h += screeningBlockHTML(c);
   h += outreachHTML(c);
@@ -3267,6 +3322,7 @@ function openDetail(c){
   sheet.querySelectorAll("[data-sim]").forEach(function(btn){
     btn.addEventListener("click", function(){ var t=findCreator(btn.getAttribute("data-sim")); if(t){ openDetail(t); sheet.scrollTop=0; } });
   });
+  if(typeof jrWireCrm==='function') jrWireCrm(c);
   wireScreeningBlock(c);
   wireSimilarActions();
   var exb=document.getElementById("sheetExclude");
@@ -3429,12 +3485,18 @@ function renderListCards(){
     '<button class="btn2" type="button" data-export-list="'+esc(l.id)+'">CSV export</button>'+
     '<button class="btn2" type="button" data-export-emails="'+esc(l.id)+'">Emails CSV</button>'+
     '<button class="btn2" type="button" data-rename-list="'+esc(l.id)+'">Rename</button>'+
+    '<button class="btn2" type="button" data-duplicate-list="'+esc(l.id)+'">Duplicate</button>'+
     '<button class="btn2" type="button" data-delete-list="'+esc(l.id)+'">Delete</button></div></div>';
   }).join("");
   box.querySelectorAll("[data-open-list]").forEach(function(b){ b.addEventListener("click", function(){ openList(b.getAttribute("data-open-list")); }); });
   box.querySelectorAll("[data-export-list]").forEach(function(b){ b.addEventListener("click", function(){ var l=getList(b.getAttribute("data-export-list")); if(l) exportCSV(listMembers(l), "jr-space-list-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); }); });
   box.querySelectorAll("[data-export-emails]").forEach(function(b){ b.addEventListener("click", function(){ var l=getList(b.getAttribute("data-export-emails")); if(l) exportEmailsCSV(listMembers(l), "jr-space-emails-"+l.name.toLowerCase().replace(/[^a-z0-9]+/g,"-")+".csv"); }); });
   box.querySelectorAll("[data-rename-list]").forEach(function(b){ b.addEventListener("click", function(){ openRenameListDialog(b.getAttribute("data-rename-list")); }); });
+  box.querySelectorAll("[data-duplicate-list]").forEach(function(b){ b.addEventListener("click", function(){
+    var l=getList(b.getAttribute("data-duplicate-list")); if(!l) return;
+    savedLists.push({id:"list-"+Date.now(), name:l.name+" copy", keys:l.keys.slice()});
+    saveListsStore(); updateListsTab(); renderListCards(); toast("\u201C"+l.name+"\u201D duplicated");
+  }); });
   box.querySelectorAll("[data-delete-list]").forEach(function(b){ b.addEventListener("click", function(){
     var l=getList(b.getAttribute("data-delete-list")); if(!l) return;
     savedLists=savedLists.filter(function(x){ return x.id!==l.id; });
@@ -3574,6 +3636,8 @@ function resetAll(keepChip){
   document.getElementById("qBasic").value="";
   document.getElementById("fCreator").value="";
   document.getElementById("fBio").value="";
+  ["fCaption","fMention"].forEach(function(id){ var e=document.getElementById(id); if(e) e.value=""; });
+  ["fBioExclude","fSponsored"].forEach(function(id){ var e=document.getElementById(id); if(e) e.checked=false; });
   document.getElementById("fTag").value="";
   var fh=document.getElementById("fHash"); if(fh) fh.value="";
   var fp=document.getElementById("fPrecision"); if(fp) fp.value="balanced";
@@ -3745,7 +3809,7 @@ document.getElementById("basicForm").addEventListener("submit", function(e){
 /* Debounced render for typing-driven inputs, filtering 75k+ rows on every
    single keystroke makes typing feel stuck on slower machines. */
 var renderTimer=null;
-function renderSoon(){ if(renderTimer) clearTimeout(renderTimer); renderTimer=setTimeout(function(){ renderTimer=null; render(); },200); }
+function renderSoon(){ if(renderTimer) clearTimeout(renderTimer); var g=document.getElementById("grid"); var dv=document.getElementById("discoverView"); if(g && dv && !dv.hidden && typeof DATA_READY!=="undefined" && DATA_READY){ g.innerHTML='<div class="jr-skel"></div><div class="jr-skel"></div><div class="jr-skel"></div><div class="jr-skel"></div><div class="jr-skel"></div>'; var rn=document.getElementById("resultsNote"); if(rn) rn.textContent="Searching\u2026"; } renderTimer=setTimeout(function(){ renderTimer=null; render(); },200); }
 function plainMirror(v, srcId){
   if(document.getElementById("nlParsed").innerHTML) clearSmart();
   if(srcId!=="q") document.getElementById("q").value=v;
@@ -4082,6 +4146,10 @@ function captureFilters(){
     hideSaved: document.getElementById("fHideSaved").checked,
     activeOnly: document.getElementById("fActiveOnly").checked,
     bio: document.getElementById("fBio").value,
+    bioExclude: !!(document.getElementById("fBioExclude")||{}).checked,
+    caption: (document.getElementById("fCaption")||{value:""}).value,
+    mention: (document.getElementById("fMention")||{value:""}).value,
+    sponsored: !!(document.getElementById("fSponsored")||{}).checked,
     tag: document.getElementById("fTag").value,
     screen: document.getElementById("fScreen").value,
     lastPost: document.getElementById("fLastPost").value,
@@ -4118,6 +4186,10 @@ function filterSummary(snap){
   if(snap.hideSaved) parts.push("Saved profiles hidden");
   if(snap.activeOnly) parts.push("Active only, posted in last 30 days");
   if(snap.verifiedOnly) parts.push("Verified only");
+  if(snap.bio) parts.push((snap.bioExclude?"Bio excludes: ":"Bio: ")+snap.bio);
+  if(snap.caption) parts.push("Captions: "+snap.caption);
+  if(snap.mention) parts.push("Mentions @"+String(snap.mention).replace(/^@/,""));
+  if(snap.sponsored) parts.push("Has sponsored");
   return parts.length ? parts.join(" · ") : "All creators, no filters";
 }
 function applySnapshot(snap){
@@ -4143,6 +4215,10 @@ function applySnapshot(snap){
   document.getElementById("fHideSaved").checked=!!snap.hideSaved;
   document.getElementById("fActiveOnly").checked=!!snap.activeOnly;
   document.getElementById("fBio").value=snap.bio||"";
+  if(document.getElementById("fBioExclude")) document.getElementById("fBioExclude").checked=!!snap.bioExclude;
+  if(document.getElementById("fCaption")) document.getElementById("fCaption").value=snap.caption||"";
+  if(document.getElementById("fMention")) document.getElementById("fMention").value=snap.mention||"";
+  if(document.getElementById("fSponsored")) document.getElementById("fSponsored").checked=!!snap.sponsored;
   document.getElementById("fTag").value=snap.tag||"";
   document.getElementById("fScreen").value=snap.screen||"";
   document.getElementById("fLastPost").value=snap.lastPost||"";
@@ -6410,6 +6486,100 @@ document.addEventListener("keydown", function(e){
     toast("CSV downloaded");
   });
 })();
+</script>
+
+<script>
+/* JR Space Modash-style tools, added 2026-12-17 (Jawad order): original code,
+   UI/workflow observation only. Hidden profiles, Display columns, profile CRM,
+   CSV list import. Data we do not have is never faked. */
+var jrHiddenSet={}; var jrViewHidden=false;
+try{ (JSON.parse(localStorage.getItem("jrs_hidden_v1")||"[]")||[]).forEach(function(k){ jrHiddenSet[k]=1; }); }catch(e){}
+function jrSaveHidden(){ try{ localStorage.setItem("jrs_hidden_v1", JSON.stringify(Object.keys(jrHiddenSet).slice(-20000))); }catch(e){} }
+function jrUpdateHiddenBtn(){ var b=document.getElementById("jrViewHiddenBtn"); if(!b) return; var n=Object.keys(jrHiddenSet).length; b.textContent=(jrViewHidden?"Back to results":"View hidden")+" ("+n+")"; }
+(function(){
+  var vh=document.getElementById("jrViewHiddenBtn");
+  if(vh) vh.addEventListener("click", function(){ jrViewHidden=!jrViewHidden; jrUpdateHiddenBtn(); render(); });
+  jrUpdateHiddenBtn();
+  ["fCaption","fMention"].forEach(function(id){ var e=document.getElementById(id); if(e) e.addEventListener("input", function(){ renderSoon(); }); });
+  ["fBioExclude","fSponsored"].forEach(function(id){ var e=document.getElementById(id); if(e) e.addEventListener("change", function(){ render(); }); });
+  var bc=document.getElementById("fBioClear");
+  if(bc) bc.addEventListener("click", function(){ document.getElementById("fBio").value=""; var x=document.getElementById("fBioExclude"); if(x) x.checked=false; render(); });
+  /* Display columns */
+  var cols=[["email","Email"],["loc","Location"],["niche","Niche badge"],["er","ER% column"],["views","Views column"]];
+  var hiddenCols={};
+  try{ hiddenCols=JSON.parse(localStorage.getItem("jrs_display_cols_v1")||"{}")||{}; }catch(e){}
+  function applyCols(){ cols.forEach(function(c){ document.body.classList.toggle("jr-hide-"+c[0], !!hiddenCols[c[0]]); }); }
+  var menu=document.getElementById("jrDisplayMenu"), btn=document.getElementById("jrDisplayBtn");
+  if(menu && btn){
+    menu.innerHTML=cols.map(function(c){ return '<label><input type="checkbox" data-jrcol="'+c[0]+'"'+(hiddenCols[c[0]]?"":" checked")+'> '+c[1]+'</label>'; }).join("");
+    menu.querySelectorAll("[data-jrcol]").forEach(function(cb){ cb.addEventListener("change", function(){
+      if(cb.checked) delete hiddenCols[cb.getAttribute("data-jrcol")]; else hiddenCols[cb.getAttribute("data-jrcol")]=1;
+      try{ localStorage.setItem("jrs_display_cols_v1", JSON.stringify(hiddenCols)); }catch(e){}
+      applyCols();
+    }); });
+    btn.addEventListener("click", function(e){ e.stopPropagation(); menu.hidden=!menu.hidden; btn.setAttribute("aria-expanded", menu.hidden?"false":"true"); });
+    document.addEventListener("click", function(e){ if(!menu.hidden && !menu.contains(e.target)) menu.hidden=true; });
+  }
+  applyCols();
+  /* CSV import into a new list (handles/URLs matched against JR Space data) */
+  var form=document.getElementById("createListForm");
+  if(form && !document.getElementById("jrImportCsvBtn")){
+    var ib=document.createElement("button"); ib.className="btn2"; ib.type="button"; ib.id="jrImportCsvBtn"; ib.textContent="Import CSV list";
+    var fi=document.createElement("input"); fi.type="file"; fi.accept=".csv,text/csv,text/plain"; fi.hidden=true; fi.id="jrImportCsvFile";
+    form.appendChild(ib); form.appendChild(fi);
+    ib.addEventListener("click", function(){ fi.click(); });
+    fi.addEventListener("change", function(){
+      var f=fi.files && fi.files[0]; if(!f) return;
+      var rd=new FileReader();
+      rd.onload=function(){
+        var text=String(rd.result||"");
+        var byHandle={};
+        CREATORS.forEach(function(c){ var h=String(c.handle||"").toLowerCase().replace(/^@/,""); if(h && !byHandle[h]) byHandle[h]=c; });
+        var found={}, keys=[];
+        text.split(/[\r\n,;]+/).forEach(function(tok){
+          var t=tok.trim().replace(/^"|"$/g,"").toLowerCase(); if(!t) return;
+          var m=t.match(/(?:instagram\.com|tiktok\.com|youtube\.com|twitter\.com|x\.com|facebook\.com|twitch\.tv|linkedin\.com|threads\.net)\/@?([a-z0-9._-]+)/);
+          var h=m? m[1] : t.replace(/^@/,"");
+          var c=byHandle[h];
+          if(c){ var k=creatorKey(c); if(!found[k]){ found[k]=1; keys.push(k); } }
+        });
+        if(!keys.length){ toast("No creators from that CSV matched JR Space data"); return; }
+        var nm=f.name.replace(/\.csv$/i,"")||"Imported list";
+        savedLists.push({id:"list-"+Date.now(), name:nm, keys:keys});
+        saveListsStore(); updateListsTab(); renderListCards();
+        toast("Imported "+keys.length+" creators into \u201C"+nm+"\u201D");
+      };
+      rd.readAsText(f); fi.value="";
+    });
+  }
+})();
+/* Profile CRM panel (local, this browser) */
+var jrCrmStore={};
+try{ jrCrmStore=JSON.parse(localStorage.getItem("jrs_crm_v1")||"{}")||{}; }catch(e){}
+function jrCrmSave(){ try{ localStorage.setItem("jrs_crm_v1", JSON.stringify(jrCrmStore)); }catch(e){} }
+function jrCrmBlockHTML(c){
+  var r=jrCrmStore[creatorKey(c)]||{};
+  var rels=["","Not contacted","Contacted","Replied","Negotiating","Booked","Paid","Not a fit"];
+  return '<div class="jr-crm"><h4>CRM, your notes on this creator</h4><div class="jr-crm-grid">'+
+    '<div><label for="jrCrmRel">Relationship</label><select id="jrCrmRel">'+rels.map(function(x){ return '<option value="'+esc(x)+'"'+(r.rel===x?" selected":"")+'>'+(x||"Not set")+'</option>'; }).join("")+'</select></div>'+
+    '<div><label for="jrCrmAssignee">Assignee</label><input id="jrCrmAssignee" type="text" placeholder="Who is handling this" value="'+esc(r.assignee||"")+'" /></div>'+
+    '<div><label for="jrCrmLabels">Labels (comma separated)</label><input id="jrCrmLabels" type="text" placeholder="e.g. priority, uk, q1" value="'+esc(r.labels||"")+'" /></div>'+
+    '<div><label for="jrCrmRate">Rate / CPM</label><input id="jrCrmRate" type="text" placeholder="e.g. $250 per post" value="'+esc(r.rate||"")+'" /></div>'+
+    '<div class="full"><label for="jrCrmNotes">Notes</label><textarea id="jrCrmNotes" rows="3" placeholder="Private notes, saved in this browser">'+esc(r.notes||"")+'</textarea></div>'+
+  '</div><p class="mode-note" style="margin:8px 0 0">Saved automatically in this browser. Lists this creator is in: '+(listsContaining(c).length? esc(listsContaining(c).map(function(l){ return l.name; }).join(", ")) : "none yet")+'.</p></div>';
+}
+function jrWireCrm(c){
+  var k=creatorKey(c); var t=null;
+  function save(){
+    jrCrmStore[k]={rel:document.getElementById("jrCrmRel").value, assignee:document.getElementById("jrCrmAssignee").value.trim(), labels:document.getElementById("jrCrmLabels").value.trim(), rate:document.getElementById("jrCrmRate").value.trim(), notes:document.getElementById("jrCrmNotes").value};
+    jrCrmSave();
+  }
+  ["jrCrmRel","jrCrmAssignee","jrCrmLabels","jrCrmRate","jrCrmNotes"].forEach(function(id){
+    var e=document.getElementById(id); if(!e) return;
+    e.addEventListener("input", function(){ clearTimeout(t); t=setTimeout(save,400); });
+    e.addEventListener("change", save);
+  });
+}
 </script>
 </body>
 </html>
