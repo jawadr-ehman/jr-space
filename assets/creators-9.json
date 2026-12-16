@@ -21806,7 +21806,29 @@
       "location": "United States",
       "name": "Reezy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-reezyresells.jpg",
+      "reels": [
+        {
+          "title": "Creator Connections Is Dying... Now What?",
+          "url": "https://www.youtube.com/watch?v=voZna-BvW8A",
+          "views": 3900,
+          "thumb": "https://i.ytimg.com/vi/voZna-BvW8A/hq720.jpg"
+        },
+        {
+          "title": "They Raised $783K for a Cat Litter Box @MoonBox",
+          "url": "https://www.youtube.com/watch?v=0y80o269maI",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/0y80o269maI/hq720.jpg"
+        },
+        {
+          "title": "Best Ways to Make Money Online (2026)",
+          "url": "https://www.youtube.com/watch?v=UbQpnjJJTUw",
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/UbQpnjJJTUw/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "email": "deals@myquickflips.com",
@@ -23946,7 +23968,9 @@
       "location": "United States",
       "name": "Lenny",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-lennyspodcast.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "info@chicagoideas.com",
@@ -26211,7 +26235,9 @@
       "name": "Ken",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-kenmcelroy.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "swfldustin@gmail.com",
@@ -30784,7 +30810,9 @@
       "name": "hdesignidea Team",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-realhousedesignideas.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "tinyhauslife@gmail.com",
@@ -30987,7 +31015,9 @@
       "location": "Brazil",
       "name": "Rodrigo",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-rodrigovitorinosuameta.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "stummer.marcel@gmail.com",
@@ -80795,7 +80825,30 @@
       "location": "Spain",
       "name": "Pedro",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-pedrobuerbaum.jpg",
+      "reels": [
+        {
+          "title": "How to Turn Strangers Into Customers (in 11 Steps) - Complete Guide",
+          "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/NxLc-ILHAmg/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Stop Acting Broke",
+          "url": "https://www.youtube.com/watch?v=Ew_7LiSvciM",
+          "views": 121000,
+          "thumb": "https://i.ytimg.com/vi/Ew_7LiSvciM/hq720.jpg"
+        },
+        {
+          "title": "You can be lost and in the right place at the same time",
+          "url": "https://www.youtube.com/watch?v=YIBvX1QqWGQ",
+          "views": 77000,
+          "thumb": "https://i.ytimg.com/vi/YIBvX1QqWGQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-16"
     },
     {
       "email": "joao@stealthmanager.com",
@@ -80825,7 +80878,29 @@
       "location": "United States",
       "name": "Ziad",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-ziadshares.jpg",
+      "reels": [
+        {
+          "title": "How to Think Like a Strategy Genius (Even If You're Not One)",
+          "url": "https://www.youtube.com/watch?v=hFEhVfj0zsE",
+          "views": 1000,
+          "thumb": "https://i.ytimg.com/vi/hFEhVfj0zsE/hq720.jpg"
+        },
+        {
+          "title": "8 Business Lessons from Harvard in 8 Mins",
+          "url": "https://www.youtube.com/watch?v=3f-QjNwz7pA",
+          "views": 708,
+          "thumb": "https://i.ytimg.com/vi/3f-QjNwz7pA/hq720.jpg"
+        },
+        {
+          "title": "How to Get Into Consulting As an Engineer",
+          "url": "https://www.youtube.com/watch?v=vhmA8yKEmuE",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/vhmA8yKEmuE/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "email": "info@humbleandbrag.com",

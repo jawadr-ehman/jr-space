@@ -1312,7 +1312,14 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 31200000
+      "views": 31200000,
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@MarkRober"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-kurzgesagt.jpg",
@@ -2315,7 +2322,7 @@
     {
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162985519,
+      "followers": 162983943,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2328,7 +2335,7 @@
         "#handsdown",
         "#doordashpartner"
       ],
-      "likes": 2705977489,
+      "likes": 2705991140,
       "link": "https://www.tiktok.com/@khaby.lame",
       "location": "Milan, Milan, Italy",
       "name": "Khabane Lame",
@@ -2342,12 +2349,12 @@
     {
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160789294,
+      "followers": 160790326,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
       ],
-      "likes": 12418102331,
+      "likes": 12418190329,
       "link": "https://www.tiktok.com/@charlidamelio",
       "location": "Los Angeles, California, United States",
       "name": "charli d'amelio",
@@ -2361,9 +2368,9 @@
     {
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
       "bio": "Checkout My New Book! 👇",
-      "followers": 150143561,
+      "followers": 150161855,
       "handle": "@mrbeast",
-      "likes": 1601107975,
+      "likes": 1601273069,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -7146,7 +7153,7 @@
       "hashtags": [
         "#Prahaar"
       ],
-      "last_post": "2026-12-15",
+      "last_post": "2026-12-16",
       "link": "https://www.youtube.com/@tseries",
       "location": "India",
       "name": "T-Series",
@@ -7154,22 +7161,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "Ishq Hai Tumse (Official Video): Ashu Shukla | New Hindi Song | T-Series",
+          "url": "https://www.youtube.com/watch?v=o8gRN57AzH4",
+          "views": 7100,
+          "thumb": "https://i.ytimg.com/vi/o8gRN57AzH4/hq720.jpg"
+        },
+        {
           "title": "Maa Behen: Kaari Kaari (Lyrical Video) | Madhuri, Triptii, Dharna | Neelkamal Singh | Akashdeep S",
           "url": "https://www.youtube.com/watch?v=ZuX7-nhZj5U",
-          "views": 25000,
+          "views": 30000,
           "thumb": "https://i.ytimg.com/vi/ZuX7-nhZj5U/hq720.jpg"
         },
         {
           "title": "GLORY: Laadli Roothe Na (Lyrical Video) | Divyenndu | Pulkit Samrat | Gauranga Bixal",
           "url": "https://www.youtube.com/watch?v=y9RFCN49xdQ",
-          "views": 24000,
+          "views": 25000,
           "thumb": "https://i.ytimg.com/vi/y9RFCN49xdQ/hq720.jpg"
-        },
-        {
-          "title": "Ek Naya Dil (Official Video): MYNK | New Hindi Song | T-Series",
-          "url": "https://www.youtube.com/watch?v=pIcaB6MsmdA",
-          "views": 67000,
-          "thumb": "https://i.ytimg.com/vi/pIcaB6MsmdA/hq720.jpg"
         }
       ],
       "sponsored": false,
@@ -7197,7 +7204,7 @@
         {
           "title": "Baa Baa Black Sheep | Grandpa's Colorful Sheep Escape! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=aFWYqSKyiK8",
-          "views": 698000,
+          "views": 900000,
           "thumb": "https://i.ytimg.com/vi/aFWYqSKyiK8/hq720.jpg"
         },
         {
@@ -7232,19 +7239,19 @@
         {
           "title": "The Blackmailing Mystery | Crime Patrol Satark S2 |Inspector Series| Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=YtV3vZP20J4",
-          "views": 3300,
+          "views": 4400,
           "thumb": "https://i.ytimg.com/vi/YtV3vZP20J4/hq720.jpg"
         },
         {
           "title": "Who Is Deceiving Team CID? | CID | Full Episode | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=uj9GgoQsXIY",
-          "views": 261,
+          "views": 309,
           "thumb": "https://i.ytimg.com/vi/uj9GgoQsXIY/hq720.jpg"
         },
         {
           "title": "Hastinapur Ke Veer | Mon–Sat at 9 PM | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=p2ijSt-eQ8c",
-          "views": 148,
+          "views": 179,
           "thumb": "https://i.ytimg.com/vi/p2ijSt-eQ8c/hq720.jpg"
         }
       ],
@@ -7273,7 +7280,7 @@
         {
           "title": "A Volcano ERUPTS in the House! Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=10h8oDd-7pY",
-          "views": 5800000,
+          "views": 5900000,
           "thumb": "https://i.ytimg.com/vi/10h8oDd-7pY/hq720.jpg"
         },
         {
@@ -7313,7 +7320,7 @@
         {
           "title": "Last To Leave Minecraft Bunker Wins $10,000!",
           "url": "https://www.youtube.com/watch?v=j_TZx1U0e2E",
-          "views": 9500000,
+          "views": 9700000,
           "thumb": "https://i.ytimg.com/vi/j_TZx1U0e2E/hq720.jpg"
         },
         {
@@ -7350,19 +7357,19 @@
         {
           "title": "Dinosaurs Escape the Park and Other Fun Stories for Kids",
           "url": "https://www.youtube.com/watch?v=Li4Q4Mb2tGg",
-          "views": 48000,
+          "views": 67000,
           "thumb": "https://i.ytimg.com/vi/Li4Q4Mb2tGg/hq720.jpg"
         },
         {
           "title": "The Grinch Steals Santa’s Christmas Train",
           "url": "https://www.youtube.com/watch?v=JJq1xevHszw",
-          "views": 216000,
+          "views": 218000,
           "thumb": "https://i.ytimg.com/vi/JJq1xevHszw/hq720.jpg"
         },
         {
           "title": "Family Prank Day and More Adventures for Kids",
           "url": "https://www.youtube.com/watch?v=YqAPdXNR1m0",
-          "views": 161000,
+          "views": 163000,
           "thumb": "https://i.ytimg.com/vi/YqAPdXNR1m0/hq720.jpg"
         }
       ],

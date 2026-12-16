@@ -43507,7 +43507,14 @@
       "location": "United States",
       "name": "Kyle Lybarger",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@nativeplanttok"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-19/845880544_18118468301052413_8832118352045867423_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GOAcazL9WfWipl5AAJ8B57vY-JF6bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=RswdJV1BINkQ7kNvwH7qJE_&_nc_oc=AdqUtlC7EP4-cB5eehW8mfi16Ghz_hwddECNJ48jgmpX9NU6oVAfOsaB8XhUArWF_O5RUiouxk7gMV3yEgp7EzAf&_nc_zt=24&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=uuhl1b2ZnmsPivW2Knuhdw&_nc_ss=7260f&oh=00_AQTOdxXAo2qgH7a52-SyLqcGWZit8zITQbuKlM4p2JQwqQ&oe=6AF6D09F",
@@ -51947,17 +51954,18 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/08c09ce8b2c75a53e2190d9b54332be5~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7796c92a&x-expires=1794348000&x-signature=9m2E0KZ86ab6RVB3KGkX0oSWUkk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-pharmunique_.jpg",
       "bio": "I teach people how to grow food \n📍Florida Zone 9b\nFAMU Grad 🐍 DST 1913 ❤️ Pharmacist 💊\n📧 admin@pharmunique.com\nNo niche page @DominiqueGrows",
       "email": "admin@pharmunique.com",
-      "followers": 495500,
+      "followers": 495142,
       "handle": "@pharmunique_",
-      "likes": 2600000,
+      "likes": 2612575,
       "link": "https://www.tiktok.com/@pharmunique_",
       "location": "United States",
       "name": "Dominique 🥬",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7352821027681861674~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=72f26f5d&x-expires=1794348000&x-signature=zjUbC%2F169YMaZ%2FhTqVmOfnNcRDA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -53453,17 +53461,24 @@
       "status": "verified_pass"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/22cd212c18168d60f763f245198b8121~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=88b1e57b&x-expires=1794348000&x-signature=WO3d9OfGyNh8vrSqleE%2BJxP7ZfM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "assets/avatars/tiktok-nativeplanttok.jpg",
       "bio": "Forester🌳and Conservationist🦌in AL. Follow @NativeHabitatProject on Instagram!",
       "email": "nativehabitatproject@gmail.com",
-      "followers": 494300,
+      "followers": 495394,
       "handle": "@nativeplanttok",
-      "likes": 11200000,
+      "likes": 11225693,
       "link": "https://www.tiktok.com/@nativeplanttok",
       "location": "United States",
       "name": "Kyle Lybarger",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@nativehabitatproject"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7348437295235596330~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d267b8ea&x-expires=1794384000&x-signature=vqKOx%2BGClLKvq6d64ioBnCJfyNA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -67454,7 +67469,33 @@
       "name": "Marie",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 86000
+      "views": 86000,
+      "reels": [
+        {
+          "title": "30 Min. Real Upper Body Strength Workout with Dumbbells for Back, Shoulders, Arms & Abs",
+          "url": "https://www.youtube.com/watch?v=C9omL-xLwEY",
+          "thumb": "https://i.ytimg.com/vi/C9omL-xLwEY/hq720_custom_3.jpg"
+        },
+        {
+          "title": "25 Min. Weighted Mobility Workout for Hips, Spine & Shoulders",
+          "url": "https://www.youtube.com/watch?v=D00_u_45WFY",
+          "thumb": "https://i.ytimg.com/vi/D00_u_45WFY/hq720.jpg"
+        },
+        {
+          "title": "30 Min Standing Pilates x Strength Workout Full Body with weights | Low Impact",
+          "url": "https://www.youtube.com/watch?v=8Bc0M2KYNhU",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/8Bc0M2KYNhU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@mariesteff"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_m6ywbAWoKqTG7Ug5KdWG7_weYJpeCZbnzd4nCpNCo1sE8=s900-c-k-c0x00ffffff-no-rj",

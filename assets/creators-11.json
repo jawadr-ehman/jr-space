@@ -82,7 +82,9 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 512000
+      "views": 512000,
+      "avatar": "assets/avatars/youtube-hardwarehaven.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "briantong@gmail.com",
@@ -481,7 +483,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 68200
+      "views": 68200,
+      "avatar": "assets/avatars/youtube-hanstechtalk.jpg",
+      "reels": [
+        {
+          "title": "XPENG's AI Revolution – Interview with CEO He Xiaopeng, Robots and Flying Cars",
+          "url": "https://www.youtube.com/watch?v=pYdz0WFKzOw",
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/pYdz0WFKzOw/hq720.jpg"
+        },
+        {
+          "title": "Anker MagStand Charging Station Review — There's More to This Charger Than You Think",
+          "url": "https://www.youtube.com/watch?v=Qd3_pqgzlMg",
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/Qd3_pqgzlMg/hq720.jpg"
+        },
+        {
+          "title": "Xiaomi 18 Pro Max Long Term Review – The Truth After 30 Days!",
+          "url": "https://www.youtube.com/watch?v=_EkjjSZNcO0",
+          "views": 223000,
+          "thumb": "https://i.ytimg.com/vi/_EkjjSZNcO0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-16"
     },
     {
       "email": "loyal@thelmshow.com",
@@ -11449,7 +11474,14 @@
       "name": "Anna Cramling",
       "niche": "chess player",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@annacramling"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-jvnq.jpg",
@@ -14491,7 +14523,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 105500
+      "views": 105500,
+      "reels": [
+        {
+          "title": "48 Hours in Madison, Wisconsin: Capitol, Cheese Curds, and Polar Bears",
+          "url": "https://www.youtube.com/watch?v=xD1-b6mcXBM",
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/xD1-b6mcXBM/hq720.jpg"
+        },
+        {
+          "title": "I Visited America's Strangest Christmas Attraction (House on the Rock)",
+          "url": "https://www.youtube.com/watch?v=PtDMOfWCUXw",
+          "views": 59000,
+          "thumb": "https://i.ytimg.com/vi/PtDMOfWCUXw/hq720.jpg"
+        },
+        {
+          "title": "The Perfect Weekend in Boulder, Colorado",
+          "url": "https://www.youtube.com/watch?v=MeKx2Ui8oj4",
+          "views": 74000,
+          "thumb": "https://i.ytimg.com/vi/MeKx2Ui8oj4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-joel_emilia.jpg",
@@ -34130,7 +34184,8 @@
       "name": "Zain Kahn",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-dwarkesh_sp.jpg",
@@ -35166,7 +35221,8 @@
       "name": "Bill Nye",
       "niche": "Science",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-google.jpg",
@@ -37602,7 +37658,8 @@
       "name": "Amjad Masad",
       "niche": "tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-eladgil.jpg",
@@ -43972,7 +44029,7 @@
       "bio": "\"The Pinnacle of Online Entertainment.\" -Civvie11 \"Sucks at Blood.\" - Various \"Small YouTuber who talks about old games\" -Reddit",
       "followers": 494000,
       "handle": "@Civvie11",
-      "last_post": "2026-11-17",
+      "last_post": "2026-12-15",
       "link": "https://www.youtube.com/@Civvie11",
       "location": "United States",
       "name": "Civvie 11",
@@ -43980,26 +44037,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Za7geOXUxAo/hqdefault.jpg",
+          "title": "BOOMSHOOT STOCKING STUFFERS",
+          "url": "https://www.youtube.com/watch?v=MdfdoF20Y9w",
+          "views": 223000,
+          "thumb": "https://i.ytimg.com/vi/MdfdoF20Y9w/hq720.jpg"
+        },
+        {
           "title": "ESCAPE FROM CASTLE JANKENSTEIN",
           "url": "https://www.youtube.com/watch?v=Za7geOXUxAo",
-          "views": 353000
+          "views": 383000,
+          "thumb": "https://i.ytimg.com/vi/Za7geOXUxAo/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/YRUKQVPMX20/hqdefault.jpg",
           "title": "TIME-TRAPPED ISLE",
           "url": "https://www.youtube.com/watch?v=YRUKQVPMX20",
-          "views": 361000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/MRjz9CXPnj4/hqdefault.jpg",
-          "title": "INTRUSIVE THOUGHT EXPERIMENT",
-          "url": "https://www.youtube.com/watch?v=MRjz9CXPnj4",
-          "views": 366000
+          "views": 373000,
+          "thumb": "https://i.ytimg.com/vi/YRUKQVPMX20/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 236536033
+      "views": 236536033,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-kobeissiletter.jpg",
@@ -44500,7 +44558,9 @@
       "name": "cidcidoso",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Um cara dando role por ai, não esquece de seguir!",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-sylvee.jpg",
@@ -47982,7 +48042,8 @@
       "name": "Phil Plait",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-brainpicker.jpg",
@@ -51168,7 +51229,8 @@
       "name": "WOLF",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-jasonferruggia.jpg",
@@ -62095,7 +62157,8 @@
       "name": "Zellsis",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-babybay.jpg",
@@ -62477,7 +62540,8 @@
       "name": "Delish",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-eater.jpg",
@@ -74324,7 +74388,8 @@
       "link": "https://www.threads.net/@uniqlo",
       "name": "UNIQLO Global",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-gap.jpg",
@@ -76669,7 +76734,8 @@
       "name": "George Monbiot",
       "niche": "Environment",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-gretathunberg.jpg",
@@ -79356,7 +79422,7 @@
       "bio": "VIDEO GAMES AHHHHHHHHHHHHH",
       "followers": 495000,
       "handle": "@KPopp",
-      "last_post": "6d ago",
+      "last_post": "2026-12-16",
       "link": "https://www.youtube.com/@KPopp",
       "location": "United States",
       "name": "KPopp",
@@ -79364,26 +79430,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/3i68vlb-WNU/hqdefault.jpg",
+          "title": "GTA 6 - Nothing Witchcraft Can't Fix... | Kelly's Cab Service",
+          "url": "https://www.youtube.com/watch?v=wwiv59VeWcQ",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/wwiv59VeWcQ/hq720.jpg"
+        },
+        {
           "title": "GTA 6 - NPCs are NOT THANKFUL for Our Holiday Cheer!",
           "url": "https://www.youtube.com/watch?v=3i68vlb-WNU",
-          "views": 7300
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/3i68vlb-WNU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/wTt5aV5lFMI/hqdefault.jpg",
           "title": "Cooking Simulator & IRL most CHAOTIC moments",
           "url": "https://www.youtube.com/watch?v=wTt5aV5lFMI",
-          "views": 11000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/HXXnLhcZvBA/hqdefault.jpg",
-          "title": "Killer Singer Destroys Society - inZOI Creator Challenge WINNER",
-          "url": "https://www.youtube.com/watch?v=HXXnLhcZvBA",
-          "views": 13000
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/wTt5aV5lFMI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 135045074
+      "views": 135045074,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-spacehamstergames.jpg",
@@ -86645,7 +86712,8 @@
       "name": "Keith Rabois",
       "niche": "Venture Capital",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-kevinmkruse.jpg",
@@ -87869,7 +87937,8 @@
       "name": "Coco Gauff",
       "niche": "Tennis",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/threads-simonebiles.jpg",
@@ -102160,7 +102229,8 @@
       "name": "Ryanair_European_Airline",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "followers": 83577,
