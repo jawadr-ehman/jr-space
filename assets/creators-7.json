@@ -50069,7 +50069,8 @@
       "location": "United States",
       "name": "Rosemary Gladstar's Science & Art of Herbalism",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "email": "support@kamimcbride.com",
@@ -50468,7 +50469,8 @@
       ],
       "status": "verified_pass",
       "updated": "2026-12-02",
-      "views": 13850
+      "views": 13850,
+      "gender": "female"
     },
     {
       "bio": "The Physicians Committee for Responsible Medicine promotes prevention, especially good nutrition, conducts clinical research, and advocates for higher standa... (truncated by source)",
@@ -50524,7 +50526,8 @@
       "location": "United States",
       "name": "Dr. Marianne Teitelbaum",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "email": "stevenhorne@treelite.com",
@@ -55320,7 +55323,8 @@
       "location": "United States",
       "name": "Rooted In J’s",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "email": "contact@growfitfl.com",
@@ -55330,7 +55334,8 @@
       "location": "United States",
       "name": "GrowFitFL",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "email": "contact@groleafy.com",
@@ -67354,7 +67359,8 @@
       "link": "https://www.youtube.com/@dminetz",
       "name": "dminetzinternational Team",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "email": "presse@rki.de",
