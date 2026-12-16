@@ -15737,7 +15737,9 @@
       "name": "The Finance Zone Team",
       "niche": "Making online money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-thefinancezone.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "joegentile93@gmail.com",
@@ -25237,7 +25239,30 @@
       "name": "Mikael",
       "niche": "Online Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-earnwithmike.jpg",
+      "reels": [
+        {
+          "title": "A Paid-to-Play App Unlike the Usual Ones? I Tested Game Cashouts (Full Review)",
+          "url": "https://www.youtube.com/watch?v=gbYIx8iOGd8",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/gbYIx8iOGd8/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Can You Turn your Screentime into Extra Income? I Tested Halos GG (Full Review)",
+          "url": "https://www.youtube.com/watch?v=waIlqm4nFfY",
+          "views": 9400,
+          "thumb": "https://i.ytimg.com/vi/waIlqm4nFfY/hq720.jpg"
+        },
+        {
+          "title": "New Side Hustle: Get Paid for the Work You Already Do? (Full Hub Breakdown)",
+          "url": "https://www.youtube.com/watch?v=UaOupn7Aq9s",
+          "views": 6400,
+          "thumb": "https://i.ytimg.com/vi/UaOupn7Aq9s/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-16"
     },
     {
       "email": "wowneche@gmail.com",
@@ -53123,7 +53148,28 @@
       "location": "United States",
       "name": "Keith",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-getricheducation.jpg",
+      "reels": [
+        {
+          "title": "My 2027 Housing Market Forecast Most Accurate in",
+          "url": "https://www.youtube.com/watch?v=SVIflSF31c0",
+          "thumb": "https://i.ytimg.com/vi/SVIflSF31c0/hq720.jpg"
+        },
+        {
+          "title": "How to Get a Portable Mortgage | Move & Keep Your 3% Rate for Decades",
+          "url": "https://www.youtube.com/watch?v=Fydo1xo30Kw",
+          "views": 1500,
+          "thumb": "https://i.ytimg.com/vi/Fydo1xo30Kw/hq720.jpg"
+        },
+        {
+          "title": "Why Inflation Is GREAT If You Own Real Estate",
+          "url": "https://www.youtube.com/watch?v=5kDXo-5c7PI",
+          "views": 2000,
+          "thumb": "https://i.ytimg.com/vi/5kDXo-5c7PI/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "email": "info@afire.org",

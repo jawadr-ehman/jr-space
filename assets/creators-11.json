@@ -27325,7 +27325,8 @@
       "platform": "X",
       "status": "unverified",
       "views": 104000,
-      "location": "United States"
+      "location": "United States",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-swiftonsecurity.jpg",
@@ -39794,14 +39795,15 @@
       "avatar": "assets/avatars/tiktok-betimtech.jpg",
       "bio": "Tech creator and reviewer. iPhone camera tricks. betimm2022@gmail.com",
       "email": "betimm2022@gmail.com",
-      "followers": 502300,
+      "followers": 503499,
       "handle": "@betimtech",
-      "likes": 37500000,
+      "likes": 37643483,
       "link": "https://www.tiktok.com/@betimtech",
       "name": "Betim Tech",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-periodicvideos.jpg",
@@ -51035,7 +51037,7 @@
       "bio": "SLR Lounge is where working photographers learn to turn real skill into a business that actually pays.\n\nFor years I taught the craft. Now the focus is the part nobody teaches you in a tutorial: pricing, booking, marketing, sales, systems, and where AI fits without erasing the human work that makes you worth hiring in the first place. \n\nI'm Pye Jirsa. I co-founded Lin & Jirsa Photography, a wedding and portrait studio that's passing $32M in lifetime CLIENT revenue as of 2026, and built SLR Lounge to teach photographers their craft. The focus now is the business behind the camera, the stuff that decides whether you end up booked and profitable or busy and broke.\n\nNew video every Tuesday. If you're serious about building a photography business that supports the life you actually want, subscribe and stick around.\n\nFree 5-Day AI Business Sprint: https://slrlounge.mykajabi.com/ai-sprint-with-pye\n\nWork with me in my Mentorship Program: https://www.slrloungeworkshops.com/mentorship",
       "followers": 506000,
       "handle": "@SLRLounge",
-      "last_post": "2026-11-25",
+      "last_post": "2026-12-02",
       "link": "https://www.youtube.com/@SLRLounge",
       "location": "United States",
       "name": "SLR Lounge | Photography Tutorials",
@@ -51043,26 +51045,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/PDRpmKCOqFQ/hqdefault.jpg",
+          "title": "8 Routine Tasks you can hand to AI right now (photographer edition)",
+          "url": "https://www.youtube.com/watch?v=R7a0YlYEXag",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/R7a0YlYEXag/hq720.jpg"
+        },
+        {
           "title": "Why One Great Shot Won't Sell Wall Art (Creative Audit)",
           "url": "https://www.youtube.com/watch?v=PDRpmKCOqFQ",
-          "views": 2600
+          "views": 2800,
+          "thumb": "https://i.ytimg.com/vi/PDRpmKCOqFQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/pWaOsVgveyk/hqdefault.jpg",
           "title": "Why 'I Just Need More Leads' Is Killing Your Photography Business (+ Full Mentorship Pitch)",
           "url": "https://www.youtube.com/watch?v=pWaOsVgveyk",
-          "views": 2200
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/kqgtwaNU4OQ/hqdefault.jpg",
-          "title": "A Photographer Called Me a Grifter. Here's What He Missed",
-          "url": "https://www.youtube.com/watch?v=kqgtwaNU4OQ",
-          "views": 3100
+          "views": 2400,
+          "thumb": "https://i.ytimg.com/vi/pWaOsVgveyk/hqdefault.jpg"
         }
       ],
       "status": "unverified",
-      "views": 43125216
+      "views": 43125216,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-benjaminkeep.jpg",
@@ -88607,14 +88610,15 @@
       "avatar": "assets/avatars/tiktok-maxthefit.jpg",
       "bio": "DM for Inquiries IG: max_dridi \n6'5, 190lbs, Miami 🏝️\nFind me on Twitch \nmaxthefit.management@gmail.com ✉️",
       "email": "maxthefit.management@gmail.com",
-      "followers": 503700,
+      "followers": 506653,
       "handle": "@maxthefit",
-      "likes": 73800000,
+      "likes": 74038913,
       "link": "https://www.tiktok.com/@maxthefit",
       "name": "MaxTheFit",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-yd07_official.jpg",
