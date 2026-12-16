@@ -11897,14 +11897,44 @@
           "platform": "YouTube"
         }
       ],
-      "followers": 289511301,
+      "followers": 289511268,
       "handle": "@nike",
       "link": "https://www.instagram.com/nike/",
       "name": "Moïse Alexandre Scott",
       "platform": "Instagram",
       "status": "unverified",
       "updated": "2026-12-16",
-      "avatar": "assets/avatars/instagram-nike.jpg"
+      "avatar": "assets/avatars/instagram-nike.jpg",
+      "reels": [
+        {
+          "comments": 2561,
+          "date": "2026-11-19",
+          "likes": 545085,
+          "thumb": null,
+          "title": "reel Df8Tj7uNwUe",
+          "url": "https://www.instagram.com/reel/Df8Tj7uNwUe/",
+          "views": 11688082
+        },
+        {
+          "comments": 775,
+          "date": "2026-11-16",
+          "likes": 47793,
+          "thumb": null,
+          "title": "reel Df0U_JQP8Y3",
+          "url": "https://www.instagram.com/reel/Df0U_JQP8Y3/",
+          "views": 13328080
+        },
+        {
+          "comments": 5,
+          "date": "2026-11-16",
+          "likes": 189,
+          "thumb": null,
+          "title": "reel Df0CVKMsp2E",
+          "url": "https://www.instagram.com/reel/Df0CVKMsp2E/",
+          "views": 4668
+        }
+      ],
+      "last_post": "2026-11-19"
     },
     {
       "followers": 0,
