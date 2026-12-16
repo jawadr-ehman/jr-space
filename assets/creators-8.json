@@ -45182,7 +45182,8 @@
       "link": "https://www.youtube.com/@MomMessPodcast",
       "name": "Mom Mess",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 2700,
@@ -46503,7 +46504,8 @@
       "link": "https://www.youtube.com/@duotone.windsurfing",
       "name": "Duotone Windsurfing International",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 27200,
@@ -47213,7 +47215,8 @@
       "link": "https://www.youtube.com/@paulaschmidt2836",
       "name": "Entrenando con pau",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 1400,
@@ -47799,7 +47802,8 @@
       "link": "https://www.youtube.com/@elegant_praise",
       "name": "ELEGANT PRAISE",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 1500,
@@ -48086,7 +48090,8 @@
       "link": "https://www.youtube.com/@moniisza",
       "name": "Moniisza",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 29100,
@@ -48390,7 +48395,8 @@
       "link": "https://www.youtube.com/@kumbulanimunaku",
       "name": "Kumbulani Munaku",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "followers": 6100,
@@ -48846,7 +48852,8 @@
       "link": "https://www.youtube.com/@bangladeshigirlingermany",
       "name": "Bangladeshi girl in Germany",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 1600,
@@ -94814,7 +94821,8 @@
       "sponsored": null,
       "status": "unverified",
       "updated": "2026-11-20",
-      "views": ""
+      "views": "",
+      "gender": "male"
     },
     {
       "avatar": "",
@@ -98009,7 +98017,8 @@
       "sponsored": false,
       "status": "unverified",
       "updated": "2026-11-22",
-      "views": ""
+      "views": "",
+      "gender": "male"
     },
     {
       "avatar": "",
@@ -99283,7 +99292,8 @@
       "sponsored": false,
       "status": "unverified",
       "updated": "2026-11-23",
-      "views": 1180
+      "views": 1180,
+      "gender": "female"
     },
     {
       "also_on": [
@@ -99731,7 +99741,8 @@
       "sponsored": false,
       "status": "unverified",
       "updated": "2026-11-23",
-      "views": ""
+      "views": "",
+      "gender": "male"
     },
     {
       "avatar": "",
@@ -99869,7 +99880,8 @@
       "sponsored": false,
       "status": "unverified",
       "updated": "2026-11-23",
-      "views": ""
+      "views": "",
+      "gender": "female"
     },
     {
       "avatar": "",
