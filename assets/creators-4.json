@@ -594,7 +594,8 @@
       "link": "https://www.instagram.com/that.shepherd.girl",
       "name": "Jessi Debold",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.75761-19/494797690_18476726845070022_517635318844365218_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GHoDfh3GWjY0fKRBAKIZ6naUAi8HbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40NzMuQzMifQ%3D%3D&_nc_ohc=cTKAWTD2GHsQ7kNvwG-xm1R&_nc_oc=AdoN5pJc0Jd_wDkrbWztVMPIxH_nhdtOJ2HI2lN0yhQTZBZuVTjBrqz0fhhKXZpoqZ7eIbyf_UIoGOegS6zgyZAI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=qK6Ku-NbP8jODB6wa_6AeQ&_nc_ss=7260f&oh=00_AQRMTPorsfpy6OV7MteCxK50T3N0r7lKpGK4rOqgDH9FSA&oe=6AF72CE8",
@@ -1745,7 +1746,8 @@
       "link": "https://www.instagram.com/mdog.fitness/",
       "name": "Mad Dog Fitness LLC",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -1921,7 +1923,8 @@
       "link": "https://www.instagram.com/maria_moves_/",
       "name": "MS | MOVES",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -2833,7 +2836,8 @@
       "link": "https://www.instagram.com/streetfittv/",
       "name": "STREET FIT LLC",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -3925,7 +3929,8 @@
       "link": "https://www.instagram.com/__venedacarter/",
       "name": "Outlander Magazine",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -4348,7 +4353,8 @@
       "link": "https://www.instagram.com/natefriedman_/",
       "name": "The Snow League",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -4757,7 +4763,8 @@
       "link": "https://www.instagram.com/_kendrabailey/",
       "name": "AP Studio, Inc",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -5149,7 +5156,8 @@
       "link": "https://www.instagram.com/david_popa_art/",
       "name": "MR.K",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -5707,7 +5715,8 @@
       "link": "https://www.instagram.com/filmstudypodcast/",
       "name": "National Women's Soccer League",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 27671753,
@@ -6759,7 +6768,8 @@
       "link": "https://www.instagram.com/langy/",
       "name": "Girl Gains Kean University",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -7719,7 +7729,8 @@
       "link": "https://www.instagram.com/lukefranchina/",
       "name": "Paper Magazine",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -8839,7 +8850,8 @@
       "link": "https://www.instagram.com/johannaherrstedt/",
       "name": "The Swimfluence Network",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -10051,7 +10063,8 @@
       "link": "https://www.instagram.com/madeandtaylored/",
       "name": "VANCOUVER SLEEP CLINIC",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -10291,7 +10304,8 @@
       "link": "https://www.instagram.com/ericcressey/",
       "name": "HDEU | Premium Headwear Company",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -10924,7 +10938,8 @@
       "link": "https://www.instagram.com/morgankachenmeister/",
       "name": "Miss Fame",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -13825,7 +13840,8 @@
       "link": "https://www.instagram.com/bigal_entertainment",
       "name": "BigAl Entertainment",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -18524,7 +18540,8 @@
       "link": "https://www.instagram.com/overtimeathletes/",
       "name": "Overtime Athletes Inc.",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -19259,7 +19276,8 @@
       "link": "https://www.instagram.com/thekatelynrhoades/",
       "name": "KATELYN RHOADES | Social Media Agency",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -19299,7 +19317,8 @@
       "link": "https://www.instagram.com/eatmovies/",
       "name": "Mr. MT",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -19706,7 +19725,8 @@
       "link": "https://www.instagram.com/vegoutmagazine/",
       "name": "VegOut Magazine",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 32986538,
@@ -19851,7 +19871,8 @@
       "link": "https://www.instagram.com/sacrilegemotors/",
       "name": "Sacrilege Motors",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -20073,7 +20094,8 @@
       "link": "https://www.instagram.com/lyran.music/",
       "name": "MR LYRAN",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -21322,7 +21344,8 @@
       "link": "https://www.instagram.com/obviousmag/",
       "name": "OBVIOUS Magazine",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -21378,7 +21401,8 @@
       "link": "https://www.instagram.com/flossangeles/",
       "name": "MR HENDRIX    Tyrell Hendrix",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -21786,7 +21810,8 @@
       "link": "https://www.instagram.com/mrsjessicabiancia/",
       "name": "Mrs. Jessica V. BSN, RN",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -22130,7 +22155,8 @@
       "link": "https://www.instagram.com/mrs2weeksout/",
       "name": "Halani Blake-Lobdell",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -22146,7 +22172,8 @@
       "link": "https://www.instagram.com/sakileswink_/",
       "name": "Mrs.Swink",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -22218,7 +22245,8 @@
       "link": "https://www.instagram.com/__ducee/",
       "name": "Ms. NoWaist 🏋🏽‍♀️",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -22977,7 +23005,8 @@
       "link": "https://www.instagram.com/sarahsartanddesign__/",
       "name": "Sarah’s Art & Design, LLC",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -23737,7 +23766,8 @@
       "link": "https://www.instagram.com/showellientertainment/",
       "name": "Showelli Entertainment",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -23905,7 +23935,8 @@
       "link": "https://www.instagram.com/blackbirdcage/",
       "name": "Black Birdcage Agency",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -24377,7 +24408,8 @@
       "link": "https://www.instagram.com/scout_motors/",
       "name": "Scout Motors Inc.",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -24904,7 +24936,8 @@
       "link": "https://www.instagram.com/goodnews_movement/",
       "name": "Good News Movement",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -25231,7 +25264,8 @@
       "link": "https://www.instagram.com/desert.media/",
       "name": "Desert Media",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -25543,7 +25577,8 @@
       "link": "https://www.instagram.com/builtrightind/",
       "name": "BuiltRight Industries",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -25631,7 +25666,8 @@
       "link": "https://www.instagram.com/kealafoundation/",
       "name": "Keala Foundation",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -26622,7 +26658,8 @@
       "link": "https://www.instagram.com/gottmaninstitute/",
       "name": "The Gottman Institute",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -28444,7 +28481,8 @@
       "link": "https://www.instagram.com/mrolympiafc/",
       "name": "Mr. Olympia FC",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -29996,7 +30034,8 @@
       "link": "https://www.instagram.com/mama_hazle/",
       "name": "Emily Hazle",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -30708,7 +30747,8 @@
       "link": "https://www.instagram.com/mrs_h1971/",
       "name": "Kate",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -31540,7 +31580,8 @@
       "link": "https://www.instagram.com/natlyingym/",
       "name": "Ms Natly",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -40743,7 +40784,8 @@
       "link": "https://www.instagram.com/little_gymnast_lil",
       "name": "Lil",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/519580695_18515448766031925_4807825005619639285_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GBcs_B41aI7as8dBAPXzMqJe07hCbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=6HgcKLRtSHQQ7kNvwGJ0A8H&_nc_oc=AdrtPuzbGUlCO_l6rTHK1Cm-l1vVMDjTo_Ed8j81DfVr7JtIcI0340r8L8B1hJWlZbKKJ6FLBsJ4DyvYbLxf31Ez&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=x6XRHFJmqKx0rDuNgS8rng&_nc_ss=7260f&oh=00_AQRtkdJ91Kvrcsr9CbqMMjS09Y00A_o4DFqmcaub1ay8Iw&oe=6AF76DD9",
@@ -40763,7 +40805,8 @@
       "link": "https://www.instagram.com/joannapallante",
       "name": "JoAnna Pallante",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "bio": "My other IG account is howardsnooks_72. I use it as backup.",
@@ -42229,7 +42272,8 @@
       "link": "https://www.instagram.com/latoyaward/",
       "name": "LaToya Ward | Actress | AKA Toy",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -42533,7 +42577,8 @@
       "link": "https://www.instagram.com/mama.fit.life/",
       "name": "Penny | Mama-hood + Fitness",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -42885,7 +42930,8 @@
       "link": "https://www.instagram.com/dtjax/",
       "name": "Downtown Vision, Inc.",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -42893,7 +42939,8 @@
       "link": "https://www.instagram.com/stephaniesantosprata/",
       "name": "STEPHANIE SANTOS PRATA | Rhode Island Model & Actress",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -42965,7 +43012,8 @@
       "link": "https://www.instagram.com/1nfluenc3media/",
       "name": "1NFLUENC3 MEDIA",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -44565,7 +44613,8 @@
       "link": "https://www.instagram.com/papa_bear13/",
       "name": "RICARDO EDWARDS",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -44605,7 +44654,8 @@
       "link": "https://www.instagram.com/jupitermagazine/",
       "name": "Jupiter Magazine",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -45309,7 +45359,8 @@
       "link": "https://www.instagram.com/instituteofhumananatomy/",
       "name": "Institute of Human Anatomy",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -45581,7 +45632,8 @@
       "link": "https://www.instagram.com/prostrongmanleague/",
       "name": "Professional Strongman League",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -45645,7 +45697,8 @@
       "link": "https://www.instagram.com/officialstrongmangames/",
       "name": "Official Strongman Games",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -47811,7 +47864,8 @@
       "link": "https://www.instagram.com/sorad.agency/",
       "name": "SO RAD AGENCY",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -48405,7 +48459,8 @@
       "link": "https://www.instagram.com/theexoticsnetwork/",
       "name": "THE EXOTICS NETWORK | TEN",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -48413,7 +48468,8 @@
       "link": "https://www.instagram.com/limitedspec/",
       "name": "Limited Spec Automotive",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -51269,7 +51325,8 @@
       "link": "https://www.instagram.com/gxddess.nails/",
       "name": "Gxddess Nails LLC®️",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -51709,7 +51766,8 @@
       "link": "https://www.instagram.com/liugainz/",
       "name": "Foundation is the 🔑.....  Athlete with superhuman strength",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -53701,7 +53759,8 @@
       "link": "https://www.instagram.com/innerfight/",
       "name": "InnerFight | Fitness and Performance Company",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -53909,7 +53968,8 @@
       "link": "https://www.instagram.com/kateli_talents/",
       "name": "KateLi Talents agency",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -56437,7 +56497,8 @@
       "link": "https://www.instagram.com/moores.media/",
       "name": "Moores Media | Media Production Company",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -57061,7 +57122,8 @@
       "link": "https://www.instagram.com/nixusagency/",
       "name": "Nixus Sport & Entertainment",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -57285,7 +57347,8 @@
       "link": "https://www.instagram.com/mrs_demoncheese/",
       "name": "Jennie Cole",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -57469,7 +57532,8 @@
       "link": "https://www.instagram.com/gasserprinthouse/",
       "name": "GASSER PRINT HOUSE LTD | Custom Apparel Printing",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -57501,7 +57565,8 @@
       "link": "https://www.instagram.com/get_curious_health/",
       "name": "Get Curious Ltd | Amanda",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -57965,7 +58030,8 @@
       "link": "https://www.instagram.com/stridetalent/",
       "name": "Stride Social - Influencer Talent Agency",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -58669,7 +58735,8 @@
       "link": "https://www.instagram.com/dasportstherapyy/",
       "name": "Darcey Arnold | RCVRY Injury Clinic",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -59317,7 +59384,8 @@
       "link": "https://www.instagram.com/petsittingwitholivia/",
       "name": "Pet Sitting With Olivia LLC",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -61688,7 +61756,8 @@
       "link": "https://www.instagram.com/torokhtiy_media/",
       "name": "Torokhtiy Weightlifting MEDIA",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -61776,7 +61845,8 @@
       "link": "https://www.instagram.com/wulfsnacks/",
       "name": "Wulf Snacks Inc.",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -62095,7 +62165,8 @@
       "link": "https://www.instagram.com/iwfnet/",
       "name": "International Weightlifting Federation",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -62191,7 +62262,8 @@
       "link": "https://www.instagram.com/barbend/",
       "name": "BarBend Strength Sports News",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
