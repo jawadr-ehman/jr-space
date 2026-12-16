@@ -262,7 +262,8 @@
       "name": "FX Evolution",
       "niche": "making online money",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "email": "team@optothemes.com",
@@ -3403,7 +3404,8 @@
       "handle": "@projectjen2.0",
       "link": "https://youtube.com/@projectjen2.0",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 2000,
@@ -3424,7 +3426,8 @@
       "handle": "@theangelatezeno",
       "link": "https://youtube.com/@theangelatezeno",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 370,
@@ -3529,7 +3532,8 @@
       "handle": "@admortgage",
       "link": "https://youtube.com/@admortgage",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 293,
@@ -3591,7 +3595,8 @@
       "handle": "@paulasbudget",
       "link": "https://youtube.com/@paulasbudget",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 294,
@@ -3675,7 +3680,8 @@
       "handle": "@joiemiller436",
       "link": "https://youtube.com/@joiemiller436",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 185,
@@ -3836,7 +3842,8 @@
       "handle": "@lindsey_morris",
       "link": "https://youtube.com/@lindsey_morris",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 161600,
@@ -3864,14 +3871,16 @@
       "handle": "@missymoney",
       "link": "https://youtube.com/@missymoney",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 531,
       "handle": "@twinmomonabudget",
       "link": "https://youtube.com/@twinmomonabudget",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 62,
@@ -3885,7 +3894,8 @@
       "handle": "@stefsonabudget",
       "link": "https://youtube.com/@stefsonabudget",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 1700,
@@ -4025,7 +4035,8 @@
       "handle": "@rachellee",
       "link": "https://youtube.com/@rachellee",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 1700,
@@ -4067,7 +4078,8 @@
       "handle": "@jasonportnoy",
       "link": "https://youtube.com/@jasonportnoy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 283,
@@ -4411,7 +4423,8 @@
       "link": "https://youtube.com/@sandovalge",
       "name": "Live Trading with Guillermo",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 129000,
@@ -4547,7 +4560,8 @@
       "link": "https://youtube.com/@satoshisean",
       "name": "Satoshi Sean",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 68800,
@@ -5355,7 +5369,8 @@
       "link": "https://youtube.com/@arishah",
       "name": "Ari Shah",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 15600,
@@ -5755,7 +5770,8 @@
       "link": "https://youtube.com/@healerofwallets",
       "name": "Healer Of Wallets",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 9400,
@@ -6100,7 +6116,8 @@
       "link": "https://youtube.com/@automatedincomelifestyle",
       "name": "A.I. Lifestyle",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 5600,
@@ -6124,7 +6141,8 @@
       "link": "https://youtube.com/@glenn_schworm",
       "name": "Glenn Schworm - Dad & Investor",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 5400,
@@ -6140,7 +6158,8 @@
       "link": "https://youtube.com/@gordonlawltd",
       "name": "Gordon Law Group",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 5300,
@@ -6340,7 +6359,8 @@
       "link": "https://youtube.com/@wealthfitnesslifestyle",
       "name": "Wealth & Fitness Lifestyle",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 3700,
@@ -6412,7 +6432,8 @@
       "link": "https://youtube.com/@baskal88k",
       "name": "Baskal Korkis",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 3500,
@@ -6733,7 +6754,8 @@
       "link": "https://youtube.com/@howardhospitalitygroup",
       "name": "Howard Hospitality Group",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2100,
@@ -7198,7 +7220,8 @@
       "link": "https://youtube.com/@trung_van",
       "name": "Trung Van",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 1200,
@@ -7784,7 +7807,8 @@
       "link": "https://youtube.com/@thisawkwardlife",
       "name": "Eric Adcock This Awkward Life",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 1300,
@@ -7864,7 +7888,8 @@
       "link": "https://youtube.com/@tylernakazaki",
       "name": "Tyler Nakazaki",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 1400,
@@ -8072,7 +8097,8 @@
       "link": "https://youtube.com/@jrmfamilyroom",
       "name": "The Family Room",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 2000,
@@ -8649,7 +8675,8 @@
       "link": "https://youtube.com/@theronnievshow",
       "name": "TheRonnieVShow",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 5500,
@@ -8953,7 +8980,8 @@
       "link": "https://youtube.com/@mpopack",
       "name": "Moshe Popack",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 9300,
@@ -9210,7 +9238,8 @@
       "link": "https://youtube.com/@coreypsmith",
       "name": "Corey P Smith",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 16100,
@@ -9572,7 +9601,8 @@
       "link": "https://youtube.com/@timlovesdrums",
       "name": "Tim Cameron-Kitchen",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 2800,
@@ -9690,7 +9720,8 @@
       "link": "https://youtube.com/@zuesordaz",
       "name": "Zues Ordaz",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 86600,
@@ -9746,7 +9777,8 @@
       "link": "https://youtube.com/@productlaunch",
       "name": "Jeff Walker",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 52200,
@@ -10067,7 +10099,8 @@
       "link": "https://youtube.com/@nathen",
       "name": "Nathen Aaren",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 7600,
@@ -10180,7 +10213,8 @@
       "link": "https://youtube.com/@elitecommercegroup",
       "name": "Elite Commerce Group - With Eric J. Martindale",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 4700,
@@ -10284,7 +10318,8 @@
       "link": "https://youtube.com/@emanlosangeles",
       "name": "Eman Los Angeles",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 4000,
@@ -10922,7 +10957,8 @@
       "location": "United States",
       "name": "Dave Hanson",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 41900,
@@ -11094,7 +11130,8 @@
       "handle": "@digitalbizbestie",
       "link": "https://youtube.com/@digitalbizbestie",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 228000,
@@ -11339,7 +11376,8 @@
       "handle": "@marissaromero",
       "link": "https://youtube.com/@marissaromero",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 5900,
@@ -11381,7 +11419,8 @@
       "handle": "@iamdestinyadams",
       "link": "https://youtube.com/@iamdestinyadams",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 6100,
