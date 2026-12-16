@@ -870,7 +870,8 @@
       "link": "https://www.instagram.com/mrs_myler/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -2013,7 +2014,8 @@
       "link": "https://www.instagram.com/yoga_girl/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -6965,7 +6967,8 @@
       "link": "https://www.instagram.com/colorful_yoga_girl/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -7916,7 +7919,8 @@
       "link": "https://www.instagram.com/surfer_magazine/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 0,
@@ -9923,7 +9927,8 @@
       "link": "https://www.instagram.com/mrs.roossien/",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 0,
@@ -13814,7 +13819,8 @@
       "link": "https://www.instagram.com/truelivingfitness",
       "name": "True Living Fitness LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 18800,
@@ -13910,7 +13916,8 @@
       "link": "https://www.instagram.com/1983trainingcompany",
       "name": "1983 Training Company",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 18000,
@@ -14118,7 +14125,8 @@
       "link": "https://www.instagram.com/muscle_mommy__",
       "name": "Clairease💖",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 15700,
@@ -14286,7 +14294,8 @@
       "link": "https://www.instagram.com/deathless__fitness",
       "name": "🇱🇷 🇧🇴Deathless-fitness LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 14700,
@@ -14326,7 +14335,8 @@
       "link": "https://www.instagram.com/alchemy_labs",
       "name": "Alchemy Labs 💊",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 14400,
@@ -14726,7 +14736,8 @@
       "link": "https://www.instagram.com/duespaid_fitness_llc",
       "name": "DuesPaid Fitness LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 12000,
@@ -14774,7 +14785,8 @@
       "link": "https://www.instagram.com/certifiedblade",
       "name": "Mr Certified",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "followers": 11800,
@@ -15014,7 +15026,8 @@
       "link": "https://www.instagram.com/workitfitnessboutique",
       "name": "Work It Fitness Boutique LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 11100,
@@ -15142,7 +15155,8 @@
       "link": "https://www.instagram.com/primofitnessusa",
       "name": "Primo Fitness Solutions LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 10600,
@@ -16254,7 +16268,8 @@
       "link": "https://www.instagram.com/boaw_fit_girl",
       "name": "Shakera Boaw",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 6600,
@@ -17150,7 +17165,8 @@
       "link": "https://www.instagram.com/mr.alpha_fit",
       "name": "Mr Alpha",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "followers": 5100,
@@ -17566,7 +17582,8 @@
       "link": "https://www.instagram.com/kayfitnesz",
       "name": "Mr K IFBB 🦂",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "followers": 18100,
@@ -17934,7 +17951,8 @@
       "link": "https://www.instagram.com/theflexunitgym",
       "name": "The Flex Unit Gym ltd",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 6000,
@@ -18063,7 +18081,8 @@
       "link": "https://www.instagram.com/phxgymwitham",
       "name": "PHX Gym Witham LTD",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 31500,
@@ -19280,7 +19299,8 @@
       "link": "https://www.instagram.com/arsenikstudios",
       "name": "Arsenik Studios Inc.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 26100,
@@ -20328,7 +20348,8 @@
       "link": "https://www.instagram.com/functionstudiosinc",
       "name": "Function Studios Inc",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 11400,
@@ -20472,7 +20493,8 @@
       "link": "https://www.instagram.com/frasergolfinstitute",
       "name": "Fraser Golf Institute",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 10600,
@@ -20528,7 +20550,8 @@
       "link": "https://www.instagram.com/quad_girl09",
       "name": "Inderpreet kaur",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 10100,
@@ -20712,7 +20735,8 @@
       "link": "https://www.instagram.com/kaliandrewsdance",
       "name": "KaliAndrews Dance Company",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 8900,
@@ -21184,7 +21208,8 @@
       "link": "https://www.instagram.com/league_yyc",
       "name": "LEAGUE",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 6400,
@@ -21800,7 +21825,8 @@
       "link": "https://www.instagram.com/24hrflexfitnessclub",
       "name": "24 Hr Flex Fitness Club Inc.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 4700,
@@ -21880,7 +21906,8 @@
       "link": "https://www.instagram.com/yorkurecreation",
       "name": "York University Recreation - Keele & Markham Campus",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 4600,
@@ -22714,7 +22741,8 @@
       "link": "https://www.instagram.com/teammel.ca",
       "name": "Team Mel Coaching Ltd.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 1500,
@@ -23714,7 +23742,8 @@
       "link": "https://www.instagram.com/sweateliteathletics",
       "name": "Sweat Elite Athletics Inc.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 8800,
@@ -23842,7 +23871,8 @@
       "link": "https://www.instagram.com/dur1health",
       "name": "Dur1Health Clinic",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 6200,
@@ -23954,7 +23984,8 @@
       "link": "https://www.instagram.com/maritimewomen",
       "name": "Maritime Women Apparel Inc.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 4400,
@@ -26271,7 +26302,8 @@
       "link": "https://www.instagram.com/axelaboratories",
       "name": "Axe Laboratories Pty Ltd",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 14000,
@@ -26391,7 +26423,8 @@
       "link": "https://www.instagram.com/fitfam.com.au",
       "name": "FITFAM - Fitness Content Agency",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 13200,
@@ -27247,7 +27280,8 @@
       "link": "https://www.instagram.com/wilson_brewing_company",
       "name": "Wilson Brewing Company",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 9000,
@@ -27535,7 +27569,8 @@
       "link": "https://www.instagram.com/the_left_bank",
       "name": "The Left Bank",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 7900,
@@ -27799,7 +27834,8 @@
       "link": "https://www.instagram.com/missmi.perth",
       "name": "Miss Mi Perth",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 6900,
@@ -29605,7 +29641,8 @@
       "link": "https://www.instagram.com/womensfitness_aus",
       "name": "Women's Fitness Magazine Australia/NZ",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 87700,
@@ -32221,7 +32258,8 @@
       "link": "https://www.instagram.com/hulky_dad",
       "name": "Hulky Dad",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-mia3-1.cdninstagram.com/v/t51.2885-19/441490065_1409296419724204_7364363420371209858_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GJGaUBqsG3tkvwEFAIJOG0SDeTNmbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0\\u00253D&_nc_ohc=M9X22ohGZdgQ7kNvwFrOpdN&_nc_oc=Adrx7X7euw5SPS-LqZwxSCxuILuDEjJJnVdZhCpKoSkveDr-dIdRg__gsD2UX83BVxwVaQdGidBs16X07HGujNf4&_nc_zt=24&_nc_ht=scontent-mia3-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQRlXxTdmpufUC7eO7ERxJD093xquGcoxNVc-1JzvULCyQ&oe=6AF702D0",
@@ -32817,7 +32855,8 @@
       "link": "https://www.instagram.com/primesuppsnation",
       "name": "Prime Supps Llc ®",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 81600,
@@ -32995,7 +33034,8 @@
       "link": "https://www.instagram.com/the.girl.in.the.city_",
       "name": "Momina Basit",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-19/610839835_18320892523223155_5086544940108917528_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GButaCRzmNAywRZBABirQGGsCZdGbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=tX3w5X811r0Q7kNvwGtXonQ&_nc_oc=AdoqSJoqAvk5r6WaQlv6myyQ_6ij9XGFYAnnWPXy95pBeE8OLlyRTNh-4Fb4YFV5OO6HSrBsCIIBHKGoGTsg-iMI&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=ynLRYo_Jl8A3VZLPIqEDWw&_nc_ss=7260f&oh=00_AQT8ieEyhkVQkq4kwOZielCmoV2rM2XpG81edS9RaQf9ow&oe=6AF71031",
@@ -33821,7 +33861,8 @@
       "link": "https://www.instagram.com/mynameiselectra",
       "name": "Miss.Booked N Busy",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 28600,
@@ -33869,7 +33910,8 @@
       "link": "https://www.instagram.com/kseniaofficial_",
       "name": "KSENIA | Toronto Bellydance & Luxury Entertainment",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 25100,
@@ -34109,7 +34151,8 @@
       "link": "https://www.instagram.com/littlejinglebeans",
       "name": "Little Jingle Beans Inc.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 18200,
@@ -34205,7 +34248,8 @@
       "link": "https://www.instagram.com/fittsocialworker",
       "name": "Mr. Duane Wiafe MSW",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "followers": 15400,
@@ -35104,7 +35148,8 @@
       "link": "https://www.instagram.com/thefitnesscompanyhq",
       "name": "The Fitness Company",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 108900,
@@ -35762,7 +35807,8 @@
       "link": "https://www.instagram.com/patriot.labs",
       "name": "Patriot Labs 🇺🇸",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/483952801_627351453594716_6655078682891566312_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GKGI2BxcdIqkkjoCAOi8Bk7NlltcbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=YAsghlm4IM0Q7kNvwHNkUNm&_nc_oc=Adp77axMqBOziDR_P1J_x472DrfZzDnwm9mllo5tr_zArs108cjAQGgIcfLkg_ohtXeC1YEuKfPuHSa6ow71Mz5b&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQTVuiO6aD6D4eeLa7Xq_VDn5ll58XEMNHrabJJJDb0MuQ&oe=6AF740A0",
@@ -35918,7 +35964,8 @@
       "link": "https://www.instagram.com/iamgigibois",
       "name": "Gigi | Influencer • Foodie",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/649180836_18565232107033468_6276091196150819926_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GKS2sSZ8k_nw_vRBAFashtSwJxlXbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=3K3_a8LexzcQ7kNvwEK2iU7&_nc_oc=AdoZoDrrKvZMSK1mKw-av_VMS9tWcjoeEf2oupI5_-m9XKWb7SGMaockidlt-N9FuxXH8kgiJWZIgnb7m1YpfuT-&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=RjdVmccPiurI8LygHkA7cQ&_nc_ss=7260f&oh=00_AQQQEuWiNziqEin9hi7W-cqzk_LYAQ4aUbQ1eaJmVIYqoA&oe=6AF87E6D",
@@ -36045,7 +36092,8 @@
       "link": "https://www.instagram.com/access.granted.miami.llc",
       "name": "Access Granted Miami LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 71200,
@@ -36653,7 +36701,8 @@
       "link": "https://www.instagram.com/ktfitgym1",
       "name": "KT FIT & Co, LLC.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 10800,
@@ -37160,7 +37209,8 @@
       "link": "https://www.instagram.com/fajomagazine",
       "name": "FAJO Magazine",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 40400,
@@ -38113,7 +38163,8 @@
       "link": "https://www.instagram.com/diabetic_health_coach_",
       "name": "Vanessa Haydock | The Diabetic Health Coach Ltd.",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 51000,
@@ -38297,7 +38348,8 @@
       "link": "https://www.instagram.com/the_girl_outdoors_x",
       "name": "Hayley | Outdoor Creator ⛺",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 33900,
@@ -40145,7 +40197,8 @@
       "link": "https://www.instagram.com/juliagilas",
       "name": "Stoke Media.TV",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 2100000,
@@ -45066,7 +45119,8 @@
       "link": "https://www.instagram.com/theebawselady",
       "name": "Ms. D",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 783600,
@@ -46498,7 +46552,8 @@
       "link": "https://www.instagram.com/the.fit.mom.club",
       "name": "the.fit.mom.club",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 39700,
@@ -46884,7 +46939,8 @@
       "link": "https://www.instagram.com/chrishogan_15",
       "name": "Chris Hogan",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/240944345_386688859700610_9203232921039170726_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GNmEXA6C-R4EsV8BAKZsuLOUc7h-bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ogINHT_N9LsQ7kNvwFYHnY-&_nc_oc=AdorP4oYRQQHzMdNUNWaLAnbW55V3jG4bwtcvY_34wI5s0K2TmgDtE4lM6Z8juq9v5VYIWgBhcco6WWYCuXEs-21&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQREGWefa9qBoCSdILAd2uQPcwWhhgeMVGFhrCL-YghJfg&oe=6AF6E897",
@@ -47116,7 +47172,8 @@
       "link": "https://www.instagram.com/themrkittyshow",
       "name": "Mr. Kitty",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/339945202_606909351334769_5859957589720447128_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GPImQxRxE0wY_ycCAJg4JGZhwFJRbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=Zv5YFucfA1oQ7kNvwEO-dCD&_nc_oc=AdqneY_dqNbVs3axw-sf_-Trb08PRDBrT-ZMgPqCEr5IJjznjw7xqIAqar6BIb9kk0OJsePMtTIP3kgJqhJvnVUP&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQTuqJy4vDKS6c_NeWSjKqqnsCFS5Qhf2bwI2Sfbtd77tA&oe=6AF6F045",
@@ -48174,7 +48231,8 @@
       "link": "https://www.instagram.com/dr.shaan.mbbs",
       "name": "Royal Wharf Clinic | Hair Transplants",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/354535654_1339370283310651_3382028844185131738_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GObIIRU7nvVxJsIEANqax6VQYe8ubkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=1Jnf59-HwjcQ7kNvwHBkD29&_nc_oc=Adphw6yXsREG0wKh20ZlGZMfNr1-v-nYiHzP2lyLW5aSq28cfbDdw0AkXr7f8xqZPjfn1VJWFRDd3X9y7_WLiW7h&_nc_zt=24&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQQrvd2L0Fva_yzmfzAJjePxzsUxgT3iiIM6rqIR9wb2_A&oe=6AF6F53B",
@@ -48268,7 +48326,8 @@
       "link": "https://www.instagram.com/katieabaker__",
       "name": "Katherine Baker",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/611314670_18551205937026350_849312104692367125_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GO7rbyQuFQg4OehBABW-oP-bXMkLbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MTIuQzMifQ%3D%3D&_nc_ohc=8Iwr8B9arsUQ7kNvwHVzcix&_nc_oc=AdrLA759Iy-EyF1LExkEp-7oxKe1xBWavyVJhcR2uAtIkLQrjbGvi1T5FtPNTqp-63i_aIq6StZ0G8MQsTUOJcmL&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=XqNWlGiJUSuS10xVFudrVA&_nc_ss=7260f&oh=00_AQRrDu_Z_G83MpdNQYILVe01KApe_g5Gyg_oVdRnnGKXdA&oe=6AF723B8",
@@ -48979,7 +49038,8 @@
       "link": "https://www.instagram.com/everydayamandarenee",
       "name": "Amanda Lawrence",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-19/649265357_18366736375200524_1609518523696004401_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GM0AsyYMu1MNc0BBADG9T9iRKFYWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=PRuAV1c7sf4Q7kNvwFQbRLR&_nc_oc=AdpVjkmOZlRyTN3nPRxH_EbUH9LHM1RPIQdBHBVPCNuRZ1AfgKr4JTsQbAE-lpPrOoa-tpI5s0JqC7a_9ugj5OOG&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=io2LJXg8M58kcX5MW1Y7FQ&_nc_ss=7260f&oh=00_AQQKF8Q0-0gaOvUdmsny5fj8afNqyjvl3m08AQF4Zg4S3g&oe=6AF7598C",
@@ -49448,7 +49508,8 @@
       "link": "https://www.instagram.com/nursedoza",
       "name": "Nurse Doza Clinic",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "followers": 90500,
@@ -49568,7 +49629,8 @@
       "link": "https://www.instagram.com/thehealthy.mama",
       "name": "Paula Guidi",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 74700,
@@ -49856,7 +49918,8 @@
       "link": "https://www.instagram.com/mum_on_a_mission_x",
       "name": "Jessica Clements 💗",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 45500,
@@ -50347,7 +50410,8 @@
       "link": "https://www.instagram.com/schlesstrength",
       "name": "Cory Schlesinger",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-19/730171656_18566817694064622_3705979177532194749_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&ig_cache_key=GAiJhSvun0MdbPZBAL3-zEVtSG4zbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=BBSHH-eKtfIQ7kNvwFu7e1s&_nc_oc=Ado9olVha4F76bnGg3IKULpZJee6C0LxuCZvcXuZluFKJwIhr_BP-sNMmIfBgQANQqlBbqZoNEN8yZM3OeNGHoYz&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=ohQOAM1nKKIZ5JzE8xoc3A&_nc_ss=7260f&oh=00_AQRtIZm1WglwZ5Xz7-nZgwpsYLwbxL6JIlCNvqFGpZDbxA&oe=6AF86AEC",
@@ -50786,7 +50850,8 @@
       "link": "https://www.instagram.com/jessica_carrillo",
       "name": "Jessica Carrillo ❤️🙏🏻",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "followers": 426000,
@@ -50964,7 +51029,8 @@
       "link": "https://www.instagram.com/mrbelmar",
       "name": "MR BELMAR ⛩",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-19/829554993_18372021001212390_5764739041614808792_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GDEBcjHmUZV5QUVBANjGRo6ddwBQbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=7_3u9y9alnsQ7kNvwH2dl83&_nc_oc=Adol-NGgGDUSkw04YOUmfsbZeegkDi7soPSfrqdWErLiEb2dncQT5H1ypj-p32z9pHalXSqsYN1eQXedyRtCEnK1&_nc_zt=24&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=88k639wB1YiRDGI6hhd56A&_nc_ss=7260f&oh=00_AQRQPKV_CGWe36yCvc1oRfZJoxqjDhl9z6vCtI3iyYk4aw&oe=6AF72591",
@@ -51064,7 +51130,8 @@
       "link": "https://www.instagram.com/pjbraunfitness",
       "name": "PJ Drew Braun",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/464241569_1280226646680298_753022964127875907_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&ig_cache_key=GKHDqxvq4oH_W4wEAEPDjWxlRnMKbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0TsnyYOycccQ7kNvwHYyDur&_nc_oc=Adr1t4A7IAkvpmRmuOmkefWlEMdR1GS2vIA83HIlYTxTqlhhKpTTdaZyK9owdFA-C2HTYADViDu7HFk-__iLWQVM&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQSssq2t3wrlF47E5qTltBRD016ApI6siDMXzmlXM2gQAA&oe=6AF77F6E",
@@ -51867,7 +51934,8 @@
       "link": "https://www.instagram.com/carosuki",
       "name": "Carolina Sicoli",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "bio": "Dallas Tx\nCheck my highlights 🔗",
@@ -52159,7 +52227,8 @@
       "link": "https://www.instagram.com/grindstone.foundation",
       "name": "Glenn Wilkinson",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-19/770738377_18630176962054575_4219426824299012353_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GMmI8C2vCe0XDDBCAAHhGFpXao46bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41OTMuQzMifQ\\u00253D\\u00253D&_nc_ohc=Pp2C8xjs0SIQ7kNvwFdubde&_nc_oc=Adrn3kSTcdpsb2ggxHjScVEtLQbX4rwzyu0cDAMeaH347TcbsvGtEumfsxYH-EIatfBCo3Szv-5gC_HSGvPjokOi&_nc_zt=24&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=q1WfcWlReVfdncEErO-l5g&_nc_ss=7260f&oh=00_AQSbrCcayAMV6314P3FRvVPfVmBCDgVFscDcFFyaZf6wCA&oe=6AF6DB30",
@@ -53932,7 +54001,8 @@
       "link": "https://www.instagram.com/queen_hajar_aitassou",
       "name": "Hajar ait assou سفيرة الطاقة الإيجابية",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/466867157_533984856097377_1080802249541070029_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&ig_cache_key=GNXT0xthwqkJqOUBAM2sVmzrx-8ObkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=YFcS62t362EQ7kNvwGe9DuZ&_nc_oc=Ado7DTPQw86tjohtdm-UVMuno03XXwUlMvOxTJAZ6poiRah9i-Hnunhm7ymv1klXzkghRUc2dex5fNA40lBmrYzv&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQSQIVdzSRp62hHOQ3lQn1-t0civ5lnZ4Wx_DpUBmVFf1Q&oe=6AF6E5F2",
@@ -54290,7 +54360,8 @@
       "link": "https://www.instagram.com/powerandprecision",
       "name": "Cameron Corp",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "https://scontent-mia3-2.cdninstagram.com/v/t51.2885-19/357376664_233195396199445_7236574101073115197_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GJgiTRUV9MAIF9QAAD04Qc3NeW1kbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lGzk6XgMjqEQ7kNvwG_iatg&_nc_oc=AdrO_7e786vbpWXFyVJaTShytNkxFpcRlaDMaRFN8R1nyFxyrdEs9xjed9KV-_vY_XKi_q4K5V80yROHOyCuTj3h&_nc_zt=24&_nc_ht=scontent-mia3-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQR8ujkGcllssn-95lh1t8TVINpZycLF3ZqCT4TDI-ubvg&oe=6AF6DD43",
@@ -54466,7 +54537,8 @@
       "link": "https://www.instagram.com/rachybox",
       "name": "Rachel Atherton",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-lax3-2.cdninstagram.com/v/t51.2885-19/101446739_245721233544147_3756858359676928000_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GFP0CwbT09Zue98AAAAAAADGCiM0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45MTIuQzMifQ%3D%3D&_nc_ohc=6w6c00kndM0Q7kNvwEVfgz1&_nc_oc=Adop-XsRwTuOR7mrXZniB7v6BcqbmDPskbKw5Dfye7ZVjTnD7rEWWfw1Da_TaXHV0tsKZKapYgJiqGgN1e6ugzix&_nc_zt=24&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQRcj-5jlS_LoHsFu5WGpM9zfz0QBcVzSmvN1T1o_ZMFzw&oe=6AF6DEC7",
@@ -54807,7 +54879,8 @@
       "link": "https://www.instagram.com/promotion._company",
       "name": "PROMOTION COMPANY",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/330115494_117424904595736_6808971284147891084_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GKYprRMY6bkdzGoAAIxreLVOU35ebkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDkuQzMifQ%3D%3D&_nc_ohc=Gp77ssrKOs4Q7kNvwFTIkLL&_nc_oc=AdrvBE8AC9RjTQn2YwGa4bF9DlCVWWSrfGvUy5wCaPQQditZ-TB6b6j843KCiV6NxURskG0cK_nz53Wz0m_1OnIN&_nc_zt=24&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQR2CYasRoKf_SIOl1vF9rL-BJBW7rQkpcdwtZ6ZuY_UAg&oe=6AF707D6",
@@ -55162,7 +55235,8 @@
       "link": "https://www.instagram.com/bigdaddybsfoods",
       "name": "Big Daddy B",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "male"
     },
     {
       "avatar": "https://scontent-dfw5-2.cdninstagram.com/v/t51.2885-19/473611231_606834912093352_68678176583574615_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&ig_cache_key=GN_7OhyoZF-D6ScCAFfkFQ9w-vMAbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MTMuQzMifQ%3D%3D&_nc_ohc=di_tQbMNIsEQ7kNvwGlMfns&_nc_oc=Adoovd9jLWruRUULBUCJ4umxtjEvrqGoow2dhBVd8rL14XIHr8ERt54cX-mE_IYELg4tVJDiyVJ1eaACBq_38LVf&_nc_zt=24&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQSNWbcb_Ut3hGQFwLbggBVuX8kwqZJrqfhT0Y0xPAn7pw&oe=6AF6EE3F",
@@ -56707,7 +56781,8 @@
       "location": "Dallas",
       "name": "Dr.Kalee, MD 🇭🇹🇱🇧🇨🇺",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-den2-1.cdninstagram.com/v/t51.2885-19/471830660_919246347015605_8785188098807427631_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GISQHxy1lfm3DEQDAC-yZ6oHQut5bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=3OcdaKaEVyYQ7kNvwFzoBOI&_nc_oc=AdplUTPlbgKL2vSTkJyupMMFfI95owsxW26hgK5Tyu9rwVmtRWHYlnCidCjIZk6UEQvNhVw8HDaVTe4m-LvSd3c3&_nc_zt=24&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQST0zqKdEbTdqV111wMhLHKN5aJEL_kr_t4Jq95ayfhYA&oe=6AF763AD",
@@ -56845,7 +56920,8 @@
       "link": "https://www.instagram.com/dejariley",
       "name": "Deja Riley Izydorczyk",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/710831076_18594697489061928_1581039998844824883_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GORrXioomIpixw9CADNt1JKA_-AVbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=U545SqiWj7QQ7kNvwGsMBry&_nc_oc=Adp1atfYq-IHWiBebJkN_-cc9G5YI-ayEEQp6kCCzTnSuJ93b6WsRKGO8Y8LCQ39VKQyjqqm4ag3TFEvht8La82C&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=qNE0eTScOWgzssw_DYnizg&_nc_ss=7260f&oh=00_AQSyGN7GG6IBPxJmJs31ohm419OBOc-vGH63Hl8T6wnf2A&oe=6AF7526C",
@@ -56998,7 +57074,8 @@
       "link": "https://www.instagram.com/lexingtonbrewer",
       "name": "LEXINGTON ||",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/734622867_18334758985269149_2231799937477723642_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GJN0ySud-1u8XSNBAPpFGfM38vgebmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=bynJzQwSi1AQ7kNvwG5BFAu&_nc_oc=AdqicEqqBUYc81939Elg-AnoFWQxqX5MZMdsG4iXUGn6ZRlZ8d15s6oHrZ0vps1WYM44di4PGGYoqVctUEk8-zX3&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=S5pKcrvyeFi4PRaafiTmZA&_nc_ss=7260f&oh=00_AQTfABKjcQmQZwo0jexY_b7y30UraKshX6nGMYJeXZVpfA&oe=6AF753F0",
@@ -57322,7 +57399,8 @@
       "link": "https://www.instagram.com/vver0niica",
       "name": "veronica rodriguez",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/491502810_661676139987039_3813641939949137150_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GNq8Sx1fwEd7ylkCAP4sM4sjx_w0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMyIn0%3D&_nc_ohc=YJ4QXndvHMUQ7kNvwGQcnA2&_nc_oc=AdplCdJML_4PYkvSRopXQ5HSoL063S4AXJyUQ8eMv2TZvsugwPH-JaTPqod5-883paR38ox0epp0n7bpAuvaaBHj&_nc_zt=24&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQSNLpgyphaDLx51-mnKkHJGdigrz_NUIiPs8wNr8vuwKQ&oe=6AF76B66",
@@ -57478,7 +57556,8 @@
       "link": "https://www.instagram.com/minxmindy",
       "name": "Mindy Minx💫",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/591140049_18086319817959658_5240757036342466518_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&ig_cache_key=GNEUPCPqKAt8aUFAANZXUgHC6LpIbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NTUuQzMifQ%3D%3D&_nc_ohc=95N07M9AOV0Q7kNvwETSEck&_nc_oc=AdpZ5IGVgZjFCQ6Ja6JsEW1F_pl6LxVrRyitSdFeGMoq4oI13Ex5Yl9tCH-JJFJa5VJ1x3kfjXxY1OGzFjBhVo1S&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=ndvDAQ9oK04nRNl_ZhWIpQ&_nc_ss=7260f&oh=00_AQQpVghcEMw96sQb4_hWFswod1K85Jeox5W5RTnD76oSoA&oe=6AF77AFF",
@@ -57617,7 +57696,8 @@
       "link": "https://www.instagram.com/jen_kish",
       "name": "Jen Kish",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/621678249_18505014961073456_3287094737823783120_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GKkODiUwbVGLNr5BANDYCo8-G54tbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HwNxFEEj5sAQ7kNvwG7Zo8U&_nc_oc=Adoe6onYZ8I50G4NUzLC1XKm85RfqX9009300rVjvJ1JTFAEHF4WPhqyOLKHkyIb3Pihb0iQvGsbZl1FibbwY3WK&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=onbfU07kB_6jI5UTnNIZbw&_nc_ss=7260f&oh=00_AQRPf_rEzHR8hnVH7Xvl0fefyYIme8k7p3BVGzc-BxGxNg&oe=6AF75642",
@@ -57669,7 +57749,8 @@
       "link": "https://www.instagram.com/leahvidaurre",
       "name": "Leah Vidaurre | Toddler food & activities",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-19/609177575_18077204912258407_5177540627912584366_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GOdPTyRnvVNBHzlAAK7s4fDEUdpHbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=-f1_UP9_UKUQ7kNvwFxTjnR&_nc_oc=AdqHgAImAD0LypPGplZC_uPbIv-tWu9h2ZXogKKwj7LLUveaJr16M8dtxo4vxIdJ4aeLCPZ2MP9NBXlV3A2PMrIG&_nc_zt=24&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=EYGAjHjEbaQuX5WYWsOkOQ&_nc_ss=7260f&oh=00_AQRUs1-iZeRBdSmJanI0B-5pz__6rgcfypOHZJsubjR3tg&oe=6AF7640D",
@@ -61631,7 +61712,8 @@
       "link": "https://www.instagram.com/auntie_kale/",
       "name": "Kaleigh",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "email": "ashleywaradysm@gmail.com",
@@ -61924,7 +62006,8 @@
       "link": "https://www.instagram.com/raii_fitness/",
       "name": "Ms",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "email": "avocadoskillet@gmail.com",
@@ -62627,7 +62710,8 @@
       "link": "https://www.instagram.com/the_forester_mum",
       "name": "Emily Morgan✨️",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/435880463_399798222982387_8247922731649501439_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&ig_cache_key=GA8C_xnzDBBHnWsBAP_I1moGgnZybkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NTUuQzMifQ%3D%3D&_nc_ohc=-tf-6OmI33kQ7kNvwGpz70D&_nc_oc=Ado9tlBWVdWS1zVPTYru4dK8SFuKizxQTfCSvG3W2HPxkk2fBY_L59pOE4zygS14l-8GlCRjVx0ePalmwsTVcapc&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7260f&oh=00_AQTkxfE0C32VR6wY2JPZYEIxEkugwvjmD20OhGlfryVHTQ&oe=6AF70728",
@@ -64222,7 +64306,8 @@
       "link": "https://www.instagram.com/yorkshiredentalsuite",
       "name": "Yorkshire Dental Suite",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/745144583_18608124613039246_3677581582561625113_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&ig_cache_key=GAcBaiyOFH_h-RtCABnEGvX2ZAkzbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=b6ivqFCgcbQQ7kNvwG83-gE&_nc_oc=AdpGWqNxXa6pyFvpeapt-pfMfHz_7WgA9dkg6yGB0DaansCkL5K7lUDetZJXHUB2eVuUhtr6_yKzQ4d1_xF1-ojY&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=wWKPBeUSLoR6fj-EoVrRBQ&_nc_ss=7260f&oh=00_AQSYOrGQPbuOA3EWSHsoSFULtHtgBWrXZU2XIwe9LncyGg&oe=6AF72062",
