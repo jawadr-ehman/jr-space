@@ -240,7 +240,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 65700
+      "views": 65700,
+      "brand": true
     },
     {
       "email": "matt.wieland@theblendedgroup.com",
@@ -398,7 +399,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 74700
+      "views": 74700,
+      "gender": "male"
     },
     {
       "email": "hello@matheson.media",
@@ -410,7 +412,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 80600
+      "views": 80600,
+      "gender": "male"
     },
     {
       "email": "mackid27@gmail.com",
@@ -2269,7 +2272,8 @@
         }
       ],
       "last_post": "2026-12-11",
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "gender": "female"
     },
     {
       "email": "rshirleymedia@gmail.com",
@@ -2842,7 +2846,8 @@
         }
       ],
       "last_post": "2026-12-11",
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-woodsboundoutdoors.jpg",
@@ -3067,7 +3072,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "updated": "2026-11-26",
-      "views": 86600
+      "views": 86600,
+      "gender": "male"
     },
     {
       "email": "wanderoffroadcollab@gmail.com",
@@ -5692,7 +5698,8 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 93000
+      "views": 93000,
+      "gender": "male"
     },
     {
       "email": "martin@martinzero.com",
@@ -7567,7 +7574,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "handle": "@techinthecar",
@@ -7702,7 +7710,8 @@
       "handle": "@ranakhalil101",
       "link": "https://www.youtube.com/@RanaKhalil101",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@techtutorialswithpiyush",
@@ -7986,7 +7995,8 @@
         }
       ],
       "last_post": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-tld.jpg",
@@ -10585,7 +10595,8 @@
       "name": "Anni K.",
       "niche": "Webcomics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "email": "Harry.Concept@gmail.com",
@@ -10721,7 +10732,8 @@
       "name": "Atla Hrafney",
       "niche": "Webcomics",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "email": "hello@tapasmedia.co",
@@ -11294,7 +11306,8 @@
       "niche": "writer",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-fchollet.jpg",
@@ -11396,7 +11409,8 @@
       "name": "Simon Willison",
       "niche": "engineer",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-lynaldencontact.jpg",
@@ -14700,7 +14714,8 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 5100000
+      "views": 5100000,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-sidetrackadventures.jpg",
@@ -14917,7 +14932,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-09",
-      "views": 259000
+      "views": 259000,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-drewsimms.jpg",
@@ -15265,7 +15281,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-08",
-      "views": 643200
+      "views": 643200,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-royalcaribbeanblog.jpg",
@@ -16515,7 +16532,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-01",
-      "views": 553788352
+      "views": 553788352,
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-twominutepapers.jpg",
@@ -19361,7 +19379,8 @@
         }
       ],
       "last_post": "2026-12-13",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-lume-channel.jpg",
@@ -19421,7 +19440,8 @@
       "name": "Money Talk With Leon",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-josephmartin.jpg",
@@ -19834,7 +19854,8 @@
       ],
       "status": "unverified",
       "updated": "2026-11-30",
-      "views": 1113732865
+      "views": 1113732865,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-toldinstone.jpg",
@@ -19902,7 +19923,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-01",
-      "views": 459650878
+      "views": 459650878,
+      "brand": true
     },
     {
       "also_on": [
@@ -21922,7 +21944,8 @@
         }
       ],
       "last_post": "2026-12-09",
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-mattkloskowski.jpg",
@@ -30913,7 +30936,8 @@
       "name": "Boyce Watkins",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-budgetdog_.jpg",
@@ -33702,7 +33726,8 @@
           "views": 49000
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-aliyocooking.jpg",
@@ -34170,7 +34195,8 @@
       "name": "Cassidy Williams",
       "niche": "Tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-samczsun.jpg",
@@ -36810,7 +36836,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-nytcooking.jpg",
@@ -36914,7 +36941,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-11-30",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-dianxixiaoge.jpg",
@@ -37241,7 +37269,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-11-30",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-techlinked.jpg",
@@ -40361,7 +40390,8 @@
           "views": 716000
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-therpgminx.jpg",
@@ -40744,7 +40774,8 @@
           "handle": "@calisthenics.bypaulina"
         }
       ],
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-lilyylifts.jpg",
@@ -41245,7 +41276,8 @@
       "name": "MissMercyy",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/twitch-syanne.jpg",
@@ -46036,7 +46068,8 @@
       "name": "Cerebras",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-futureoflifeinstitute.jpg",
@@ -48166,7 +48199,8 @@
       "niche": "Comedy",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-dog_feelings.jpg",
@@ -51322,7 +51356,8 @@
       "name": "Craig Ballantyne",
       "niche": "Fitness",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-stevekamb.jpg",
@@ -51388,7 +51423,8 @@
       "name": "Joanne Manaster",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-holland_tom.jpg",
@@ -53807,7 +53843,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-yousuckatcooking.jpg",
@@ -54810,7 +54847,8 @@
       "niche": "Finance",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-unusual_whales.jpg",
@@ -57481,7 +57519,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-soupeduprecipes.jpg",
@@ -58177,7 +58216,8 @@
       "niche": "Business",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-carlquintanilla.jpg",
@@ -61452,7 +61492,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-ajakitchen.jpg",
@@ -61675,7 +61716,8 @@
       "name": "Ethan Siegel",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-sciguyspace.jpg",
@@ -63943,7 +63985,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "brand": true
     },
     {
       "also_on": [
@@ -64542,7 +64585,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-thekingofrandom.jpg",
@@ -67867,7 +67911,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-waynegoss.jpg",
@@ -68634,7 +68679,8 @@
       "name": "WinnieDaPoohhh",
       "niche": "The Legend of Zelda: Ocarina of Time",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/twitch-tagard.jpg",
@@ -70464,7 +70510,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-blenderguru.jpg",
@@ -70831,7 +70878,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-alexandrus1337.jpg",
@@ -71218,7 +71266,8 @@
       "name": "The Phawx",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "email": "contact@mikeyposada.com",
@@ -74815,7 +74864,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "last_post": "2026-12-09",
-      "views": 118000
+      "views": 118000,
+      "brand": true
     },
     {
       "also_on": [
@@ -80172,7 +80222,8 @@
       "niche": "Politics",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-kamalaharris.jpg",
@@ -80185,7 +80236,8 @@
       "niche": "Politics",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-aoc.jpg",
@@ -80224,7 +80276,8 @@
       "niche": "Politics",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-hillaryclinton.jpg",
@@ -80237,7 +80290,8 @@
       "niche": "Politics",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-ev.jpg",
@@ -80311,7 +80365,8 @@
       "name": "Morgan Brown",
       "niche": "Growth Marketing, Startups",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-howardmarks.jpg",
@@ -80358,7 +80413,8 @@
       "name": "KaitlynRLive",
       "niche": "Rocket League",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/twitch-brycexd.jpg",
@@ -83461,7 +83517,8 @@
       "name": "Anne Lamott",
       "niche": "Author",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-nhannahjones.jpg",
@@ -83595,7 +83652,8 @@
       "name": "Sarah McAnulty",
       "niche": "Marine biology",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-oceanramsey.jpg",
@@ -83680,7 +83738,8 @@
       "name": "Bob Wachter",
       "niche": "Medicine",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-celinegounder.jpg",
@@ -83729,7 +83788,8 @@
       "niche": "Virology",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-florian_krammer.jpg",
@@ -86911,7 +86971,8 @@
       "niche": "Journalism",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-joyannreid.jpg",
@@ -86975,7 +87036,8 @@
       "niche": "Food",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-chefjoseandres.jpg",
@@ -87054,7 +87116,8 @@
       "niche": "Comedy",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-eltonofficial.jpg",
@@ -87092,7 +87155,8 @@
       "name": "Richard Deitsch",
       "niche": "Sports Media",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-chrisburkard.jpg",
@@ -87178,7 +87242,8 @@
       "name": "John King",
       "niche": "Journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-chriscuomo.jpg",
@@ -90530,7 +90595,8 @@
       "niche": "Acting",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-robertdowneyjr.jpg",
@@ -101692,7 +101758,8 @@
       "name": "KahNell_",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/twitch-nix.jpg",
@@ -103008,7 +103075,8 @@
       "name": "Vicki Davis",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-alicekeeler.jpg",
@@ -103020,7 +103088,8 @@
       "name": "Alice Keeler",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-jakemilleredu.jpg",
