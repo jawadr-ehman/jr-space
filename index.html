@@ -958,6 +958,13 @@ body.jr-hide-email .remail,body.jr-hide-loc .rloc,body.jr-hide-niche .b-niche,bo
 .jr-crm label{font-size:12.5px;font-weight:700;color:var(--muted);display:block;margin-bottom:4px}
 .jr-crm input,.jr-crm select,.jr-crm textarea{width:100%;font:inherit;font-size:14px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg,var(--surface));color:var(--ink);box-sizing:border-box}
 .jr-crm .full{grid-column:1/-1}
+
+/* Card/row actions: only important buttons, one clean row (Jawad 2026-12-17) */
+.ccard .cact,.trow .ract{display:flex;flex-wrap:nowrap;gap:6px}
+.ccard .cact .mini,.trow .ract .mini{flex:1 1 0;min-width:0;justify-content:center;padding:0 6px;min-height:30px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ccard .cact .view,.trow .ract .view{flex:0 0 64px}
+.trow .ract{justify-content:flex-end}
+@media (max-width:760px){.ccard .cact .mini,.trow .ract .mini{font-size:12px;padding:0 4px}.ccard .cact .view,.trow .ract .view{flex-basis:56px}}
 </style>
 <style>
 /* JR Space v4 theme, added 2026-12-09. Full screen layout added the same evening. Original blue and black identity restored the same evening (v5). One block: remove this whole block to revert. */
@@ -2977,7 +2984,7 @@ function cardHTML(c, idx){
     '<div class="cstats"><span class="rloc">'+(c.location?esc(c.location):"Location not recorded")+'</span></div>'+
     reelsHTML(c, false, "fallback")+
     (c.email?'<div class="cstats"><span>'+esc(c.email)+'</span></div>':'')+
-    '<div class="cact"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button><button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
+    '<div class="cact"><button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button></div>'+
   '</div>';
 }
 function renderPager(totalPages){
@@ -3059,7 +3066,7 @@ function rowHTML(c, idx){
     '<div class="rfol" title="'+(c.followers?fmtInt(c.followers):"0")+' followers">'+fmtNum(c.followers)+'</div>'+
     '<div class="rer">'+erTxt+'</div>'+
     '<div class="rviews" title="'+(c.views?fmtInt(c.views)+" average views":"Average views not recorded")+'">'+fmtNum(c.views)+'</div>'+
-    '<div class="ract"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button>'+(LIST_CTX? '<button class="mini" type="button" data-remove="'+idx+'">Remove from list</button>' : '')+'<button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
+    '<div class="ract"><button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button>'+(LIST_CTX? '<button class="mini" type="button" data-remove="'+idx+'">Remove</button>' : '')+'</div>'+
   '</div>';
 }
 function wireCardGrid(scope, list){
