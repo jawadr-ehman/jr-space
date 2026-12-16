@@ -3104,6 +3104,91 @@ function alsoOnHTML(c){
   return '<div style="margin:0 0 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap"><span style="font-size:13px;color:var(--muted);font-weight:700">Also on:</span>'+list.map(function(x){ return '<button class="mini" type="button" data-sim="'+esc(creatorKey(x))+'">'+esc(x.platform)+' · '+fmtNum(x.followers)+' followers</button>'; }).join("")+'</div>';
 }
 
+
+/* ---------- Live-on-open check (Modash-style original data) ----------
+   Fetches the creator's current public data from the er-lookup Edge
+   Function when the detail view opens. Only a successful function
+   response is labelled Live; saved data is never relabelled. Results
+   cache in localStorage for 6 hours to respect rate limits. */
+var LIVE_TTL_MS = 6 * 60 * 60 * 1000;
+function liveCacheKey(c){ return "jrs_live_v1_" + String(c.platform||"").toLowerCase() + "_" + String(c.handle||"").toLowerCase().replace(/^@/,""); }
+function liveTimeStr(ts){ var d = new Date(ts); return String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0"); }
+function livePanelHTML(c, d, ts, cached){
+  var posts = (d.latest && d.latest.length) ? d.latest : (d.top || []);
+  var h = '<div class="detail-ev" style="margin:0"><span class="k"><span class="badge b-pass">Live</span> Checked ' + liveTimeStr(ts) + (cached ? " (cached)" : "") + '</span>';
+  h += '<div style="font-size:15px"><b>' + esc(fmtInt(d.followers)) + '</b> followers right now on ' + esc(d.platform || c.platform);
+  if(c.followers && Number(c.followers) !== Number(d.followers)){
+    var diff = Number(d.followers) - Number(c.followers);
+    h += ' <span style="color:var(--muted)">(' + (diff > 0 ? "+" : "") + esc(fmtInt(diff)) + ' vs saved)</span>';
+  }
+  h += '</div>';
+  if(d.avg_views) h += '<div style="font-size:13px;color:var(--muted);margin-top:2px">Average views on recent posts: ' + esc(fmtInt(d.avg_views)) + '</div>';
+  if(posts.length){
+    h += '<div style="margin-top:8px;font-size:13px;font-weight:700">Latest posts</div>' + posts.slice(0,3).map(function(r){
+      return '<div style="font-size:13px;margin-top:2px"><a href="' + esc(safeUrl(r.url || "#")) + '" target="_blank" rel="noopener">' + esc(r.title || "Untitled") + '</a>' + (r.views ? ' <span style="color:var(--muted)">' + esc(fmtNum(r.views)) + ' views</span>' : '') + '</div>';
+    }).join("");
+  }
+  h += '</div>';
+  return h;
+}
+function liveDetailCheck(c){
+  var panel = document.getElementById("livePanel");
+  if(!panel || !c || !c.handle) return;
+  var plat = c.platform;
+  if(["TikTok","YouTube","X","Twitch","Threads","Instagram"].indexOf(plat) < 0){
+    panel.innerHTML = '<div class="land-src">Live check is not available for ' + esc(plat || "this platform") + ' yet. Showing saved data.</div>';
+    return;
+  }
+  var key = liveCacheKey(c);
+  var sheet = document.getElementById("sheet");
+  if(sheet) sheet.setAttribute("data-live-key", key);
+  function stillCurrent(){ var sh = document.getElementById("sheet"); return sh && sh.getAttribute("data-live-key") === key && document.getElementById("livePanel"); }
+  function applyAvatar(d){
+    if(!d.avatar || !/^https:\/\//i.test(d.avatar)) return;
+    var head = document.querySelector(".detail-head .avatar");
+    if(!head) return;
+    var img = head.querySelector("img.avatar-img");
+    if(img){ img.removeAttribute("data-live"); img.src = d.avatar; }
+    else { var ni = document.createElement("img"); ni.className = "avatar-img"; ni.alt = ""; ni.referrerPolicy = "no-referrer"; ni.src = d.avatar; ni.onerror = function(){ ni.remove(); }; head.appendChild(ni); }
+  }
+  try{
+    var raw = localStorage.getItem(key);
+    if(raw){
+      var hit = JSON.parse(raw);
+      if(hit && hit.ts && (Date.now() - hit.ts) < LIVE_TTL_MS && hit.data && hit.data.ok){
+        panel.innerHTML = livePanelHTML(c, hit.data, hit.ts, true);
+        applyAvatar(hit.data);
+        return;
+      }
+    }
+  }catch(e){}
+  panel.innerHTML = '<div class="land-src">Checking live profile…</div>';
+  var user = String(c.handle).replace(/^@/,"");
+  var url = SUPABASE_URL + "/functions/v1/er-lookup?platform=" + encodeURIComponent(plat) + "&username=" + encodeURIComponent(user) + "&live=1";
+  fetch(url, { headers: { "Authorization": "Bearer " + SUPABASE_ANON, "apikey": SUPABASE_ANON } })
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if(!stillCurrent()) return;
+      var p2 = document.getElementById("livePanel");
+      if(d && d.ok && d.followers){
+        var ts = Date.now();
+        try{ localStorage.setItem(key, JSON.stringify({ ts: ts, data: d })); }catch(e){}
+        p2.innerHTML = livePanelHTML(c, d, ts, false);
+        applyAvatar(d);
+      } else if(d && d.error === "login_wall"){
+        p2.innerHTML = '<div class="land-src">' + esc(plat) + ' shows profiles only to signed-in users, so a live check is not possible here. Showing saved data.</div>';
+      } else if(d && d.error === "unsupported"){
+        p2.innerHTML = '<div class="land-src">Live check is not available for ' + esc(plat) + ' yet. Showing saved data.</div>';
+      } else {
+        p2.innerHTML = '<div class="land-src">Live check did not answer this time. Showing saved data.</div>';
+      }
+    })
+    .catch(function(){
+      if(!stillCurrent()) return;
+      document.getElementById("livePanel").innerHTML = '<div class="land-src">Live check did not answer this time. Showing saved data.</div>';
+    });
+}
+
 function openDetail(c){
   if(!c) return;
   var sm=statusMeta(c.status);
@@ -3114,6 +3199,7 @@ function openDetail(c){
   var h = '<div class="detail-head">'+avatarHTML(c,"avatar-lg")+'<div><h3>'+esc(displayName(c))+(c.status==="verified_pass"?" "+VBADGE:"")+'</h3>'+
     '<div class="sub" style="margin-bottom:0"><a href="'+esc(safeUrl(c.link))+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a> · '+esc(c.platform)+' · '+esc(fl.txt)+(fl.fresh?' <span class="badge b-pass">Fresh today</span>':'')+'</div></div></div>';
   h += '<div class="badges" style="margin-bottom:12px"><span class="badge b-platform">'+esc(c.platform)+'</span><span class="badge '+sm.cls+'">'+sm.label+'</span>'+(c.niche?'<span class="badge b-niche">Niche: '+esc(c.niche)+'</span>':'')+'</div>';
+  h += '<div id="livePanel" style="margin:0 0 12px"></div>';
   h += alsoOnHTML(c);
   if(c.status==="verified_fail" && c.fail_reason) h += '<div class="detail-fail"><span class="k">Fail reason</span>'+esc(c.fail_reason)+'</div>';
   if(c.muslim_evidence) h += '<div class="detail-ev"><span class="k">Evidence</span>'+esc(c.muslim_evidence)+'</div>';
@@ -3175,6 +3261,7 @@ function openDetail(c){
   var scp=document.getElementById("sheetCampaign");
   if(scp) scp.addEventListener("click", function(){ openCampaignPicker(c); });
   wireDetailExtras(c);
+  liveDetailCheck(c);
   var ce=document.getElementById("sheetCopyEmail");
   if(ce) ce.addEventListener("click", function(){ if(navigator.clipboard) navigator.clipboard.writeText(c.email); ce.textContent="Copied ✓"; setTimeout(function(){ ce.textContent="Copy email"; },1400); });
   sheet.querySelectorAll("[data-sim]").forEach(function(btn){
