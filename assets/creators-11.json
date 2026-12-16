@@ -12948,7 +12948,8 @@
       "name": "Shaan Puri",
       "niche": "business ideas",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-caedrel.jpg",
@@ -13972,7 +13973,8 @@
       "name": "David Perell",
       "niche": "writing",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-tarik.jpg",
@@ -16513,7 +16515,28 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-17",
+      "reels": [
+        {
+          "title": "17 Magic OS 11 Settings to Change First ( Honor Magic 9 Pro Max )",
+          "url": "https://www.youtube.com/watch?v=jTeaODmeBHE",
+          "views": 815,
+          "thumb": "https://i.ytimg.com/vi/jTeaODmeBHE/hq720_custom_2.jpg"
+        },
+        {
+          "title": "#AD Alexa+ Review - Who Is It Actually For? (UK)",
+          "url": "https://www.youtube.com/watch?v=MtLjbzdQl_E",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/MtLjbzdQl_E/hq720.jpg"
+        },
+        {
+          "title": "OLED Has a Problem... Hisense UR9S RGB MiniLED",
+          "url": "https://www.youtube.com/watch?v=du05y5W4e1o",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/du05y5W4e1o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-thedisplayguy.jpg",
@@ -25477,7 +25500,8 @@
       "name": "Zeynep Tufekci",
       "niche": "Technology and society, journalism",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-jason_kint.jpg",
@@ -28550,7 +28574,10 @@
       "link": "https://www.twitch.tv/cincinbear",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Welcome little ones, you may call me Goddess Cin.",
+      "name": "CinCinBear",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-carolinestormi.jpg",
@@ -30248,14 +30275,15 @@
     {
       "avatar": "assets/avatars/tiktok-wheretofindme.jpg",
       "bio": "Maz. Hotels & Travel. Plan your perfect Japan trip.",
-      "followers": 482500,
+      "followers": 482007,
       "handle": "@wheretofindme",
-      "likes": 26500000,
+      "likes": 26474118,
       "link": "https://www.tiktok.com/@wheretofindme",
       "name": "Maz",
       "niche": "travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-thriftedbyeli.jpg",
@@ -49811,7 +49839,8 @@
       "name": "keshi",
       "niche": "music",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-iamjukaia.jpg",
@@ -63822,7 +63851,8 @@
       "name": "Conde Nast Traveler",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-f1.jpg",
@@ -63852,7 +63882,9 @@
       "name": "Glossier",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/threads-glossier.jpg",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-theatlantic.jpg",
@@ -72158,7 +72190,28 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-farzad-fm.jpg"
+      "avatar": "assets/avatars/youtube-farzad-fm.jpg",
+      "reels": [
+        {
+          "title": "Elon's Neuralink Just Outran the Human Hand",
+          "url": "https://www.youtube.com/watch?v=3jZmwyEjEPM",
+          "thumb": "https://i.ytimg.com/vi/3jZmwyEjEPM/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Tesla Threatens Uber's $52 Billion Empire",
+          "url": "https://www.youtube.com/watch?v=vnnyMT3eIq4",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/vnnyMT3eIq4/hq720_custom_2.jpg"
+        },
+        {
+          "title": "OpenAI's Voice Control Threatens Desk Jobs",
+          "url": "https://www.youtube.com/watch?v=tQD7s2OHRMI",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/tQD7s2OHRMI/hq720_custom_2.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "email": "nfttigersspoton@gmail.com",
@@ -79191,7 +79244,8 @@
       "name": "NVIDIA",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "followers": 344579,
@@ -80206,14 +80260,15 @@
       "avatar": "assets/avatars/tiktok-judetrew.jpg",
       "bio": "thank you for 478k! I love all of you! 🦭  💌: jude@theartmgmt.com",
       "email": "jude@theartmgmt.com",
-      "followers": 479100,
+      "followers": 480946,
       "handle": "@judetrew",
-      "likes": 41600000,
+      "likes": 41853929,
       "link": "https://www.tiktok.com/@judetrew",
       "name": "jude trew",
       "niche": "Comedy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-libbyythorntonn.jpg",
@@ -85320,7 +85375,8 @@
       "niche": "World of Warcraft",
       "platform": "Twitch",
       "status": "unverified",
-      "avatar": "assets/avatars/twitch-melharucos.jpg"
+      "avatar": "assets/avatars/twitch-melharucos.jpg",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-grubby.jpg",
@@ -102452,7 +102508,8 @@
           "url": "https://x.com/NikkiGlaser/status/1601366380557000705"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-adammgrant.jpg",
@@ -104725,7 +104782,29 @@
       "name": "TheTech",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "What's the Best AI 3D Model Tool? Meshy AI+ ChatGPT Tutorial",
+          "url": "https://www.youtube.com/watch?v=1y5I5EW4NTs",
+          "views": 27,
+          "thumb": "https://i.ytimg.com/vi/1y5I5EW4NTs/hq720.jpg"
+        },
+        {
+          "title": "VideoGen AI Tutorial: From Text to Professional Videos",
+          "url": "https://www.youtube.com/watch?v=pDBKQazi7DU",
+          "views": 872,
+          "thumb": "https://i.ytimg.com/vi/pDBKQazi7DU/hq720.jpg"
+        },
+        {
+          "title": "No Canva, No ChatGPT! Making a Pro Product Poster with SenseNova U1.6",
+          "url": "https://www.youtube.com/watch?v=0fvs_3rTxOk",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/0fvs_3rTxOk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-mighelle333.jpg",
@@ -112083,7 +112162,8 @@
       "name": "PWGood",
       "niche": "Minecraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-forever.jpg",

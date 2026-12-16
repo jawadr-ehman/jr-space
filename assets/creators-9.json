@@ -37904,7 +37904,8 @@
       "name": "Dailytekk Team",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-dailytekk.jpg"
+      "avatar": "assets/avatars/youtube-dailytekk.jpg",
+      "updated": "2026-12-17"
     },
     {
       "email": "contact@ezequielmoglia.com",
@@ -43630,7 +43631,29 @@
       "name": "Timothy",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-timothysykestrader.jpg"
+      "avatar": "assets/avatars/youtube-timothysykestrader.jpg",
+      "reels": [
+        {
+          "title": "Everything You Need To Know About 23-Hour Trading (Before Dec 6)",
+          "url": "https://www.youtube.com/watch?v=5wH3p3p8Ntg",
+          "views": 69000,
+          "thumb": "https://i.ytimg.com/vi/5wH3p3p8Ntg/hq720.jpg"
+        },
+        {
+          "title": "What Is Float and Why It's the Most Important Number in Trading",
+          "url": "https://www.youtube.com/watch?v=lSSr6gCsICA",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/lSSr6gCsICA/hq720.jpg"
+        },
+        {
+          "title": "From College Hustler to $500K in Trading Profits",
+          "url": "https://www.youtube.com/watch?v=hFHaE7_DSmQ",
+          "views": 7000,
+          "thumb": "https://i.ytimg.com/vi/hFHaE7_DSmQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-17"
     },
     {
       "email": "info@joinwealthuniversity.com",
@@ -46983,7 +47006,29 @@
       "name": "Luis",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-luisrsilva.jpg"
+      "avatar": "assets/avatars/youtube-luisrsilva.jpg",
+      "reels": [
+        {
+          "title": "Anyone Can Make a Website with AI… But Not All of Them Sell | The 5-Second Test",
+          "url": "https://www.youtube.com/watch?v=JPxnq4yq6K8",
+          "views": 894,
+          "thumb": "https://i.ytimg.com/vi/JPxnq4yq6K8/hq720.jpg"
+        },
+        {
+          "title": "How to Get AI to Recommend My Business in 2027 | ChatGPT, Gemini, and Google",
+          "url": "https://www.youtube.com/watch?v=655PZkUx1sc",
+          "views": 1600,
+          "thumb": "https://i.ytimg.com/vi/655PZkUx1sc/hq720.jpg"
+        },
+        {
+          "title": "Website with AI in minutes 🚀 2027 Method for businesses",
+          "url": "https://www.youtube.com/watch?v=jcl7uwdIBiE",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/jcl7uwdIBiE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-26",
+      "updated": "2026-12-17"
     },
     {
       "email": "caleb@calebralston.com",
@@ -51825,7 +51870,29 @@
       "name": "Abe",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-abichfinancial.jpg"
+      "avatar": "assets/avatars/youtube-abichfinancial.jpg",
+      "reels": [
+        {
+          "title": "Are You Saving Too Much and Spending Too Little in Retirement?",
+          "url": "https://www.youtube.com/watch?v=_HQrjz54ydg",
+          "views": 20,
+          "thumb": "https://i.ytimg.com/vi/_HQrjz54ydg/hq720.jpg"
+        },
+        {
+          "title": "Could Your Retirement Savings Become a Tax Time Bomb?",
+          "url": "https://www.youtube.com/watch?v=3bDwsZDo1Rc",
+          "views": 29,
+          "thumb": "https://i.ytimg.com/vi/3bDwsZDo1Rc/hq720.jpg"
+        },
+        {
+          "title": "Are You Asking the Wrong Question About Retirement Taxes?",
+          "url": "https://www.youtube.com/watch?v=9-gabq3Araw",
+          "views": 43,
+          "thumb": "https://i.ytimg.com/vi/9-gabq3Araw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "email": "ryan@navwealthpartners.com",
@@ -67331,9 +67398,28 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26",
+      "updated": "2026-12-17",
       "views": 142000,
-      "avatar": "assets/avatars/youtube-azisk.jpg"
+      "avatar": "assets/avatars/youtube-azisk.jpg",
+      "reels": [
+        {
+          "title": "I’ve Been Timing AI All Wrong",
+          "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
+          "views": 149000,
+          "thumb": "https://i.ytimg.com/vi/6W3FUlPMqfw/hq720.jpg"
+        },
+        {
+          "title": "I’ve Been Timing AI All Wrong 🛡️ MEMBERS PREVIEW",
+          "url": "https://www.youtube.com/watch?v=2OyroZyZ9mY",
+          "thumb": "https://i.ytimg.com/vi/2OyroZyZ9mY/hq720.jpg"
+        },
+        {
+          "title": "I Tried to Beat llama.cpp Not Knowing GPU Programming 🛡️ MEMBERS PREVIEW",
+          "url": "https://www.youtube.com/watch?v=bJ-EvOfQ_Hk",
+          "thumb": "https://i.ytimg.com/vi/bJ-EvOfQ_Hk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14"
     },
     {
       "email": "lessonryan@gmail.com",
@@ -80985,7 +81071,28 @@
       "name": "Benjamin",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-makemoneywben.jpg"
+      "avatar": "assets/avatars/youtube-makemoneywben.jpg",
+      "reels": [
+        {
+          "title": "How To Create $500-$1,000 Day's Selling Digital Products",
+          "url": "https://www.youtube.com/watch?v=-NzPS7xtg-8",
+          "views": 7300,
+          "thumb": "https://i.ytimg.com/vi/-NzPS7xtg-8/hq720.jpg"
+        },
+        {
+          "title": "How To Sell PLR Products on Social Media",
+          "url": "https://www.youtube.com/watch?v=dE6vaM_OYD8",
+          "views": 169,
+          "thumb": "https://i.ytimg.com/vi/dE6vaM_OYD8/hq720.jpg"
+        },
+        {
+          "title": "1 Digital Product Can Replace Your 9-5 Job",
+          "url": "https://www.youtube.com/watch?v=mzlhYN4IpNE",
+          "views": 83,
+          "thumb": "https://i.ytimg.com/vi/mzlhYN4IpNE/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "hello@ericnomics.com",
