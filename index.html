@@ -253,6 +253,19 @@
 .rtile-views{display:block;font-size:10px;font-weight:500;color:rgba(255,255,255,.88);margin-top:2px}
 .reels-lg .rtile-title{font-size:12px}
 .reels-lg .rtile-views{font-size:11px}
+  /* Modash-style content preview on cards (2026-12-17): real thumbnails
+     at the top of the card, hover overlay with per-post stats. */
+  .reels-top{margin:-14px -14px 2px}
+  .reels-top .reels-head{display:none}
+  .reels-top .reels-strip{gap:2px}
+  .reels-top .rtile{border-radius:0;aspect-ratio:3/4}
+  .reels-top .rtile:first-child{border-top-left-radius:12px}
+  .reels-top .rtile:last-child{border-top-right-radius:12px}
+  .rtile-hover{position:absolute;inset:0;background:rgba(5,9,16,.78);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:6px;text-align:center;opacity:0;transition:opacity .15s ease;pointer-events:none}
+  .rtile:hover .rtile-hover,.rtile:focus-visible .rtile-hover{opacity:1}
+  .rtile-hover b{font-size:12px;line-height:1.25}
+  .rtile-hover span{font-size:11px;color:rgba(255,255,255,.9);line-height:1.3}
+  @media (hover:none){.rtile-hover{display:none}}
   .detail-bio{font-size:13.5px;color:var(--ink);white-space:pre-line;background:var(--panel,#f4f7fb);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;line-height:1.5}
   .avatar-lg{width:64px;height:64px;font-size:22px}
   .detail-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
@@ -2558,26 +2571,37 @@ function contentLinks(c){ var h=String(c.handle||"").trim().replace(/^@/,""); if
   default: return c.link? [{t:"Open profile", u:c.link}] : [];
 } }
 function reelImgErr(img){ var fb=img.getAttribute("data-fb"); if(fb){ img.removeAttribute("data-fb"); img.src=fb; return; } avatarErr(img); }
-function reelsHTML(c, lg){
-  var reels=(c.reels && c.reels.length)? c.reels.slice(0,3).filter(function(r){ return r && r.url; }) : [];
+function reelsHTML(c, lg, mode){
+  /* mode "top": card-top preview, real content only (Modash-style).
+     mode "fallback": card body, only when no real content exists.
+     No mode: profile/detail, previous behaviour. */
+  var reels=(c.reels && c.reels.length)? c.reels.filter(function(r){ return r && (r.url || r.post_url); }).slice(0,4) : [];
   if(reels.length){
+    if(mode==="fallback") return "";
     var label=(c.platform==="Instagram" || c.platform==="TikTok")? "Recent reels" : "Recent videos";
     var u=avatarURL(c); var live=liveAvatarURL(c); var prof=u||live;
     var tiles=reels.map(function(r){
-      var thumb=(r.thumb && (/^https?:\/\//i.test(String(r.thumb)) || /^assets\//i.test(String(r.thumb))))? String(r.thumb) : "";
+      var rawThumb=r.thumb || r.thumbnail || "";
+      var thumb=(rawThumb && (/^https?:\/\//i.test(String(rawThumb)) || /^assets\//i.test(String(rawThumb))))? String(rawThumb) : "";
       var img=thumb||prof;
       var inner='<span class="rtile-ini" aria-hidden="true">'+esc(initials(c))+'</span>';
       if(img){
         var fb=(thumb && prof && thumb!==prof)? ' data-fb="'+esc(prof)+'"' : '';
         var dl=(img===u && live && live!==u)? ' data-live="'+esc(live)+'"' : '';
-        inner+='<img class="rtile-img" src="'+esc(img)+'"'+fb+dl+' alt="" loading="lazy" referrerpolicy="no-referrer" onerror="reelImgErr(this)" />';
+        inner+='<img class="rtile-img" src="'+esc(img)+'"'+fb+dl+' alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="reelImgErr(this)" />';
       }
       var ttl=String(r.title||""); if(/^reel\s+[A-Za-z0-9_-]{5,}$/i.test(ttl)) ttl=(c.platform==="Instagram"?"Instagram reel":"Reel");
       var views=r.views? fmtNum(r.views)+" views" : "";
-      return '<a class="rtile" href="'+esc(safeUrl(r.url))+'" target="_blank" rel="noopener" title="'+esc(ttl)+'">'+inner+'<span class="rtile-shade"></span><span class="rtile-play">&#9654;</span><span class="rtile-meta"><span class="rtile-title">'+esc(ttl)+'</span>'+(views? '<span class="rtile-views">'+esc(views)+'</span>' : '')+'</span></a>';
+      var stats=[];
+      if(r.views) stats.push("&#9654; "+fmtNum(r.views)+" views");
+      if(r.likes) stats.push("&#10084; "+fmtNum(r.likes)+" likes");
+      if(r.comments) stats.push("&#128172; "+fmtNum(r.comments)+" comments");
+      var hover='<span class="rtile-hover">'+(ttl? '<b>'+esc(ttl)+'</b>' : '')+(stats.length? '<span>'+stats.join("<br>")+'</span>' : '')+'<span>Open post &#8599;</span></span>';
+      return '<a class="rtile" href="'+esc(safeUrl(r.url || r.post_url))+'" target="_blank" rel="noopener" title="'+esc(ttl)+'" aria-label="'+esc(ttl || label)+'">'+inner+'<span class="rtile-shade"></span><span class="rtile-play">&#9654;</span><span class="rtile-meta"><span class="rtile-title">'+esc(ttl)+'</span>'+(views? '<span class="rtile-views">'+esc(views)+'</span>' : '')+'</span>'+hover+'</a>';
     }).join("");
-    return '<div class="reels-wrap'+(lg?" reels-lg":"")+'"><div class="reels-head">&#9654; '+label+'</div><div class="reels-strip">'+tiles+'</div></div>';
+    return '<div class="reels-wrap'+(lg?" reels-lg":"")+(mode==="top"?" reels-top":"")+'"><div class="reels-head">&#9654; '+label+'</div><div class="reels-strip">'+tiles+'</div></div>';
   }
+  if(mode==="top") return "";
   var links=contentLinks(c); if(!links.length) return ""; var u2=avatarURL(c); var live2=liveAvatarURL(c); var src=u2||live2; var dl2=(u2 && live2 && live2!==u2)? ' data-live="'+esc(live2)+'"' : ''; var tiles2=links.map(function(L){ return '<a class="rtile" href="'+esc(safeUrl(L.u))+'" target="_blank" rel="noopener" title="'+esc(L.t)+", opens on "+esc(c.platform)+'">'+(src? '<img class="rtile-img" src="'+esc(src)+'"'+dl2+' alt="" loading="lazy" referrerpolicy="no-referrer" onerror="avatarErr(this)" />' : '<span class="rtile-ini" aria-hidden="true">'+esc(initials(c))+'</span>')+'<span class="rtile-shade"></span><span class="rtile-play">&#9654;</span><span class="rtile-lbl">'+esc(L.t)+'</span></a>'; }).join(""); return '<div class="reels-wrap'+(lg?" reels-lg":"")+'"><div class="reels-head">&#9654; Watch on <b>'+esc(c.platform)+'</b>, opens the creator&rsquo;s own pages</div><div class="reels-strip">'+tiles2+'</div>'+(lg? '<div class="reels-note">These open the creator&rsquo;s own '+esc(c.platform)+' tabs, where their reels and posts play live.</div>' : '')+'</div>'; }
 var VBADGE = '<svg class="vbadge" width="16" height="16" viewBox="0 0 24 24" role="img" aria-label="Verified pass"><circle cx="12" cy="12" r="10" fill="#1d9bf0"/><path d="M8.2 12.5l2.4 2.4 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
@@ -2944,13 +2968,14 @@ function cardHTML(c, idx){
   var erTxt = erText(c);
   var savedIn = listsContaining(c).length;
   return '<div class="ccard">'+
+    reelsHTML(c, false, "top")+
     '<div class="chead"><label class="selbox" title="Select creator"><input type="checkbox" data-sel="'+idx+'"'+(bulkSel[creatorKey(c)]?' checked':'')+'></label>'+avatarHTML(c)+''+
     '<span class="rwho"><span class="rname">'+esc(displayName(c))+(c.status==="verified_pass"?VBADGE:"")+'</span>'+
     '<a class="rhandle" href="'+esc(safeUrl(c.link))+'" target="_blank" rel="noopener">'+esc(c.handle)+'</a></span></div>'+
     '<span class="rmeta"><span class="badge b-platform">'+esc(c.platform)+'</span>'+(c.niche?'<span class="badge b-niche">'+esc(c.niche)+'</span>':'')+'<span class="badge '+sm.cls+'">'+sm.label+'</span>'+tagBadges(c)+screenBadge(c)+'</span>'+
     '<div class="cstats"><span>Followers <b>'+fmtNum(c.followers)+'</b></span><span>ER <b>'+erTxt+'</b></span><span>Views <b>'+fmtNum(c.views)+'</b></span></div>'+
     '<div class="cstats"><span class="rloc">'+(c.location?esc(c.location):"Location not recorded")+'</span></div>'+
-    reelsHTML(c)+
+    reelsHTML(c, false, "fallback")+
     (c.email?'<div class="cstats"><span>'+esc(c.email)+'</span></div>':'')+
     '<div class="cact"><button class="mini keep-btn'+(screeningDecision(c)==="keep"?' active':'')+'" type="button" data-keep="'+idx+'">'+(screeningDecision(c)==="keep"?'✓ Kept':'Keep')+'</button><button class="mini reject-btn'+(screeningDecision(c)==="reject"?' active':'')+'" type="button" data-reject="'+idx+'">'+(screeningDecision(c)==="reject"?'✕ Rejected':'Reject')+'</button><button class="mini save-btn'+(savedIn?' saved':'')+'" type="button" data-save="'+idx+'">'+(savedIn? '★ Saved ('+savedIn+')' : 'Save to list')+'</button><button class="mini view" type="button" data-detail="'+idx+'">View</button><button class="mini" type="button" data-hide="'+idx+'">'+((typeof jrHiddenSet!=="undefined"&&jrHiddenSet[creatorKey(c)])?'Unhide':'Hide')+'</button><button class="mini cmp-btn'+(isCompared(c)?' active':'')+'" type="button" data-compare="'+idx+'">'+(isCompared(c)?'✓ Comparing':'Compare')+'</button><button class="mini track-btn'+(isTracked(c)?' active':'')+'" type="button" data-track="'+idx+'">'+(isTracked(c)?'✓ Tracked':'Track')+'</button></div>'+
   '</div>';
