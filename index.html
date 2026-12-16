@@ -1511,6 +1511,37 @@ body.discover-on #discoverView{padding-bottom:0}
       </div>
       <button class="btn" type="submit">Search creators</button>
     </form>
+      <div class="jr-tools" id="jrTools" style="margin:0 0 20px">
+        <div class="jr-tools-row">
+          <span style="font-size:13px;font-weight:800">Intelligent Search tools</span>
+          <button class="mini jr-ex" type="button" data-jr-example="US skincare creators 50k+ followers with email, no crypto">Example: skincare</button>
+          <button class="mini jr-ex" type="button" data-jr-example="fitness coaches avg views 100k+ exclude gaming">Example: fitness</button>
+          <button class="mini" type="button" id="jrShareBtn">Copy share link</button>
+          <label style="font-size:13px;font-weight:700;display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="jrHideSeen" /> Hide already seen</label>
+          <button class="mini" type="button" id="jrMarkSeen">Mark shown as seen</button>
+          <button class="mini" type="button" id="jrClearSeen">Clear seen</button>
+          <span id="jrSeenCount" style="font-size:12.5px;color:#5b6b82"></span>
+        </div>
+        <details>
+          <summary>Find similar creators by profile URL or @handle</summary>
+          <div class="jr-tools-row" style="margin-top:8px">
+            <input type="text" id="jrSimilarInput" placeholder="Paste a creator profile URL or @handle" autocomplete="off" />
+            <button class="mini" type="button" id="jrSimilarBtn">Find similar</button>
+          </div>
+        </details>
+        <details>
+          <summary>Bulk email lookup by profile URLs or @handles</summary>
+          <div style="margin-top:8px">
+            <textarea id="jrBulkInput" placeholder="Paste one profile URL or @handle per line"></textarea>
+            <div class="jr-tools-row" style="margin-top:8px">
+              <button class="mini" type="button" id="jrBulkBtn">Look up emails</button>
+              <button class="mini" type="button" id="jrBulkCopy">Copy CSV</button>
+              <button class="mini" type="button" id="jrBulkCsv">Download CSV</button>
+            </div>
+            <div class="jr-bulk-out" id="jrBulkOut"></div>
+          </div>
+        </details>
+      </div>
     <div class="dash-tiles" id="dashTiles"></div>
     <div class="dash-cols">
       <div class="dash-col">
@@ -1559,37 +1590,6 @@ body.discover-on #discoverView{padding-bottom:0}
       </form>
       <div class="nl-parsed" id="nlParsed" aria-live="polite"></div>
       <div class="jr-preview" id="jrParsePreview" aria-live="polite"></div>
-      <div class="jr-tools" id="jrTools">
-        <div class="jr-tools-row">
-          <span style="font-size:13px;font-weight:800">Intelligent Search tools</span>
-          <button class="mini jr-ex" type="button" data-jr-example="US skincare creators 50k+ followers with email, no crypto">Example: skincare</button>
-          <button class="mini jr-ex" type="button" data-jr-example="fitness coaches avg views 100k+ exclude gaming">Example: fitness</button>
-          <button class="mini" type="button" id="jrShareBtn">Copy share link</button>
-          <label style="font-size:13px;font-weight:700;display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="jrHideSeen" /> Hide already seen</label>
-          <button class="mini" type="button" id="jrMarkSeen">Mark shown as seen</button>
-          <button class="mini" type="button" id="jrClearSeen">Clear seen</button>
-          <span id="jrSeenCount" style="font-size:12.5px;color:#5b6b82"></span>
-        </div>
-        <details>
-          <summary>Find similar creators by profile URL or @handle</summary>
-          <div class="jr-tools-row" style="margin-top:8px">
-            <input type="text" id="jrSimilarInput" placeholder="Paste a creator profile URL or @handle" autocomplete="off" />
-            <button class="mini" type="button" id="jrSimilarBtn">Find similar</button>
-          </div>
-        </details>
-        <details>
-          <summary>Bulk email lookup by profile URLs or @handles</summary>
-          <div style="margin-top:8px">
-            <textarea id="jrBulkInput" placeholder="Paste one profile URL or @handle per line"></textarea>
-            <div class="jr-tools-row" style="margin-top:8px">
-              <button class="mini" type="button" id="jrBulkBtn">Look up emails</button>
-              <button class="mini" type="button" id="jrBulkCopy">Copy CSV</button>
-              <button class="mini" type="button" id="jrBulkCsv">Download CSV</button>
-            </div>
-            <div class="jr-bulk-out" id="jrBulkOut"></div>
-          </div>
-        </details>
-      </div>
     </div>
 
     <div class="mode-panel" id="searchPanel" hidden>
@@ -6183,7 +6183,7 @@ document.addEventListener("keydown", function(e){
   var qEl=$("q");
   if(qEl) qEl.addEventListener("input",function(){ clearTimeout(prevTimer); prevTimer=setTimeout(showPreview,250); });
   document.querySelectorAll("[data-jr-example]").forEach(function(b){
-    b.addEventListener("click",function(){ if(qEl){ qEl.value=b.getAttribute("data-jr-example"); qEl.focus(); showPreview(); } });
+    b.addEventListener("click",function(){ if(qEl){ qEl.value=b.getAttribute("data-jr-example"); if(typeof showView==="function") showView("discover"); if(typeof switchMode==="function") switchMode("ai"); showPreview(); qEl.focus(); window.scrollTo({top:0,behavior:"smooth"}); } });
   });
 
   /* ---- Hide already seen (search-round dedup) ---- */
@@ -6268,6 +6268,7 @@ document.addEventListener("keydown", function(e){
     smartSearched=true;
     render(); renderSmartChips();
     toast("Similar creators to "+seed.handle+": "+fmtInt(currentList.length));
+    if(typeof showView==="function") showView("discover");
     var g=$("grid"); if(g) g.scrollIntoView({behavior:"smooth",block:"start"});
   }
   if(simBtn) simBtn.addEventListener("click",runSimilar);
