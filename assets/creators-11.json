@@ -8739,7 +8739,9 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 94700
+      "views": 94700,
+      "location": "United States",
+      "updated": "2026-12-16"
     },
     {
       "email": "tim@technotim.com",
@@ -20867,7 +20869,9 @@
       "name": "CodeHead",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "email": "codehead@mediacohesion.com",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-aiedgehq.jpg",
@@ -82990,8 +82994,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04",
-      "views": 1741837448
+      "updated": "2026-12-16",
+      "views": 1741837448,
+      "email": "skepbusiness@gmail.com"
     },
     {
       "avatar": "assets/avatars/youtube-a6d.jpg",
@@ -85625,8 +85630,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07",
-      "views": 248847587
+      "updated": "2026-12-16",
+      "views": 248847587,
+      "email": "jakey@oddprojects.com"
     },
     {
       "avatar": "assets/avatars/youtube-raycevick.jpg",
