@@ -3160,7 +3160,8 @@
       "name": "Tabitha Brown",
       "niche": "food",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-scheckeats.jpg",
@@ -3587,7 +3588,8 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 3258673
+      "views": 3258673,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-cristiano.jpg",
@@ -3761,7 +3763,8 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 2529028
+      "views": 2529028,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-kimkardashian.jpg",
@@ -5226,7 +5229,8 @@
       "niche": "DIY",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 292000
+      "views": 292000,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-lonefox.jpg",
@@ -5458,7 +5462,8 @@
       "sponsored": false,
       "status": "verified_pass",
       "updated": "2026-12-06",
-      "views": 318650
+      "views": 318650,
+      "brand": true
     },
     {
       "also_on": [
@@ -5492,7 +5497,8 @@
       "niche": "news",
       "platform": "Instagram",
       "sponsored": false,
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/instagram-banksy.jpg",
@@ -6530,7 +6536,8 @@
       "name": "Mr Mansy",
       "niche": "routine",
       "platform": "Instagram",
-      "status": "verified_fail"
+      "status": "verified_fail",
+      "gender": "male"
     },
     {
       "followers": 8999018,
@@ -8332,7 +8339,8 @@
       "link": "https://www.instagram.com/fitcircuit_dc",
       "name": "Fit Circuit, LLC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "brand": true
     },
     {
       "email": "vardanianweightlifting@yahoo.com",
@@ -9636,7 +9644,8 @@
       "link": "https://www.instagram.com/_milanrouge",
       "name": "Ms.Milan, LMHC, CPT, PPSC",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "email": "Molly.Littman@gtlaw.com",
@@ -11407,7 +11416,8 @@
       "link": "https://www.instagram.com/strongish.woman",
       "name": "strongishwoman",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "gender": "female"
     },
     {
       "email": "heavyhitteraz@icloud.com",
@@ -16204,7 +16214,8 @@
       "link": "https://www.instagram.com/king.blackburn/",
       "name": "King Nic👑",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,
@@ -16420,7 +16431,8 @@
       "link": "https://www.instagram.com/tattedheis/",
       "name": "Mr. One Play Away 🏁",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 0,

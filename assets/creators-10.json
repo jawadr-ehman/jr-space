@@ -7,7 +7,8 @@
       "name": "Mr. Taylor TV",
       "niche": "Transport",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 2100,
@@ -2232,7 +2233,8 @@
       "last_post": "2026-12-05",
       "views": 115152,
       "avatar": "assets/avatars/youtube-crosstalksolutions.jpg",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "followers": 1410,
@@ -2700,7 +2702,8 @@
       "location": "United States",
       "name": "The Daily Traders",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 175000,
@@ -2911,7 +2914,8 @@
       "location": "United Kingdom",
       "name": "HilltopAds",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "email": "fabayo.samuel@gmail.com",
@@ -3180,7 +3184,8 @@
       "link": "https://youtube.com/@yourrichauntie",
       "name": "Your Rich Auntie",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "email": "stalterkate@gmail.com",
@@ -3198,7 +3203,8 @@
       "link": "https://youtube.com/@paydowndebtsolutions",
       "name": "Pay Down Debt Solutions",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "email": "hessel@studiohessel.com",
@@ -4204,7 +4210,8 @@
         }
       ],
       "last_post": "2026-12-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "gender": "male"
     },
     {
       "followers": 473000,
@@ -5283,7 +5290,8 @@
       "link": "https://youtube.com/@mrmoneysavvy",
       "name": "Mr Money Savvy",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 17900,
@@ -6083,7 +6091,8 @@
       "link": "https://youtube.com/@mr.minato1",
       "name": "Mr. Minato",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "followers": 5700,
@@ -6459,7 +6468,8 @@
       "link": "https://youtube.com/@snellerfinancialservicesll5303",
       "name": "Sneller Financial Services, LLC.",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 3000,
@@ -7171,7 +7181,8 @@
       "link": "https://youtube.com/@hamptonnetwork",
       "name": "Hampton Network",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1300,
@@ -8582,7 +8593,8 @@
       "link": "https://youtube.com/@c32ttu",
       "name": "Carson Enterprise Retirement Education Center LLC",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 5000,
@@ -9006,7 +9018,8 @@
       "link": "https://youtube.com/@cmslawfirmllc",
       "name": "CMS Law Firm LLC",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 13000,
@@ -9190,7 +9203,8 @@
       "link": "https://youtube.com/@copleyfinancialgroupinc",
       "name": "Copley Financial Group, Inc.",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 19100,
@@ -9334,7 +9348,8 @@
       "link": "https://youtube.com/@creditrepairbusinesssoftware",
       "name": "Client Dispute Manager Credit Repair Software",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 34600,
@@ -9916,7 +9931,8 @@
       "link": "https://youtube.com/@evolvemediaagency",
       "name": "Evolve Media Agency",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 12800,
@@ -10068,7 +10084,8 @@
       "link": "https://youtube.com/@getbizzyllc",
       "name": "Israel Saucedo | Get Bizzy LLC",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 6700,
@@ -10340,7 +10357,8 @@
       "link": "https://youtube.com/@thedlaguru",
       "name": "The DLA Vendor Network™ (DVN)",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 3300,
@@ -10444,7 +10462,8 @@
       "link": "https://youtube.com/@redtorrentmediallc",
       "name": "Red Torrent Media LLC",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2600,
@@ -12012,7 +12031,8 @@
       "handle": "@ot_mom_files",
       "link": "https://tiktok.com/@ot_mom_files",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@anastasiya_ray",
@@ -13020,7 +13040,8 @@
       "handle": "@the.colic.mama",
       "link": "https://tiktok.com/@the.colic.mama",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@ashleyelderkin",
@@ -14658,7 +14679,8 @@
       "handle": "@rae.mama7",
       "link": "https://tiktok.com/@rae.mama7",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@fifftyshadesofgrace",
@@ -14700,7 +14722,8 @@
       "handle": "@your.girl.kate",
       "link": "https://tiktok.com/@your.girl.kate",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@lauren_andher_littles",
@@ -14886,7 +14909,8 @@
       "handle": "@mama.lysssss",
       "link": "https://tiktok.com/@mama.lysssss",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@marilizzzzzzz",
@@ -15768,7 +15792,8 @@
       "handle": "@kenni.mom",
       "link": "https://tiktok.com/@kenni.mom",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@slaywithserenity",
@@ -16488,13 +16513,15 @@
       "handle": "@mommy_mykyyy",
       "link": "https://tiktok.com/@mommy_mykyyy",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@mama2tripletsandtoddler",
       "link": "https://tiktok.com/@mama2tripletsandtoddler",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@shelbss83",
@@ -16710,13 +16737,15 @@
       "handle": "@mama.morgsss",
       "link": "https://tiktok.com/@mama.morgsss",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@mrs.robertwiatrak",
       "link": "https://tiktok.com/@mrs.robertwiatrak",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@saltandlightblonde",
@@ -16968,7 +16997,8 @@
       "handle": "@just_simply_mom",
       "link": "https://tiktok.com/@just_simply_mom",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@daissygracia",
@@ -17004,7 +17034,8 @@
       "handle": "@millenial_mom_2",
       "link": "https://tiktok.com/@millenial_mom_2",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@stacisthename",
@@ -17124,7 +17155,8 @@
       "handle": "@the_car_mom",
       "link": "https://tiktok.com/@the_car_mom",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@megsd96",
@@ -17352,7 +17384,8 @@
       "handle": "@kelley_mom",
       "link": "https://tiktok.com/@kelley_mom",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "handle": "@moments_with_camilamae",
@@ -18154,7 +18187,8 @@
       "name": "Done Is Better Than Perfect Network",
       "niche": "B2B Marketing",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2700,
@@ -19036,7 +19070,8 @@
       "link": "https://tiktok.com/@iamsophiarae",
       "name": "Miss Rae 🪩",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 132100,

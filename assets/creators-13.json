@@ -1446,7 +1446,8 @@
           "thumb": "assets/reelthumbs/x-uniofoxford-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Cambridge University",
@@ -1480,7 +1481,8 @@
           "thumb": "assets/reelthumbs/x-cambridge_uni-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Newsweek",
@@ -1614,7 +1616,8 @@
           "thumb": "assets/reelthumbs/x-britishmuseum-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "The Metropolitan Museum of Art",
@@ -1648,7 +1651,8 @@
           "thumb": "assets/reelthumbs/x-metmuseum-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "MoMA The Museum of Modern Art",
@@ -1682,7 +1686,8 @@
           "thumb": "assets/reelthumbs/x-museummodernart-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "CERN",
@@ -1746,7 +1751,8 @@
           "thumb": "assets/reelthumbs/x-qatarairways-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Air France",
@@ -1811,7 +1817,8 @@
           "thumb": "assets/reelthumbs/x-turkishairlines-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Volkswagen",
@@ -1983,7 +1990,8 @@
           "handle": "@columbia"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Cornell University",
@@ -2016,7 +2024,8 @@
           "views": 423441,
           "thumb": "assets/reelthumbs/x-cornell-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "The University of Chicago",
@@ -2049,7 +2058,8 @@
           "views": 1692,
           "thumb": "assets/reelthumbs/x-uchicago-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Duke University",
@@ -2081,7 +2091,8 @@
           "views": 7219,
           "thumb": "assets/reelthumbs/x-dukeu-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Northwestern",
@@ -2147,7 +2158,8 @@
           "views": 4228,
           "thumb": "assets/reelthumbs/x-johnshopkins-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Caltech",
@@ -2212,7 +2224,8 @@
           "views": 4439,
           "thumb": "assets/reelthumbs/x-imperialcollege-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "LSE",
@@ -3056,7 +3069,8 @@
       "followers": 63859,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-tamu.jpg"
+      "avatar": "assets/avatars/threads-tamu.jpg",
+      "brand": true
     },
     {
       "name": "Texas Tech University",
@@ -3066,7 +3080,8 @@
       "followers": 37948,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-texastech.jpg"
+      "avatar": "assets/avatars/threads-texastech.jpg",
+      "brand": true
     },
     {
       "name": "Drexel University",
@@ -3076,7 +3091,8 @@
       "followers": 8893,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-drexeluniv.jpg"
+      "avatar": "assets/avatars/threads-drexeluniv.jpg",
+      "brand": true
     },
     {
       "name": "The University of Arizona",
@@ -3086,7 +3102,8 @@
       "followers": 29980,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-uarizona.jpg"
+      "avatar": "assets/avatars/threads-uarizona.jpg",
+      "brand": true
     },
     {
       "name": "University of Colorado Boulder",
@@ -3096,7 +3113,8 @@
       "followers": 38210,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-cuboulder.jpg"
+      "avatar": "assets/avatars/threads-cuboulder.jpg",
+      "brand": true
     },
     {
       "name": "UNLV",
@@ -3116,7 +3134,8 @@
       "followers": 46151,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-uoregon.jpg"
+      "avatar": "assets/avatars/threads-uoregon.jpg",
+      "brand": true
     },
     {
       "name": "Oregon State University",
@@ -3126,7 +3145,8 @@
       "followers": 15507,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-oregonstate.jpg"
+      "avatar": "assets/avatars/threads-oregonstate.jpg",
+      "brand": true
     },
     {
       "name": "University of Idaho",
@@ -3136,7 +3156,8 @@
       "followers": 7962,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-uidaho.jpg"
+      "avatar": "assets/avatars/threads-uidaho.jpg",
+      "brand": true
     },
     {
       "name": "University of Notre Dame",
@@ -3146,7 +3167,8 @@
       "followers": 42540,
       "status": "unverified",
       "niche": "Education",
-      "avatar": "assets/avatars/threads-notredame.jpg"
+      "avatar": "assets/avatars/threads-notredame.jpg",
+      "brand": true
     },
     {
       "name": "F45 Training",
@@ -3534,7 +3556,8 @@
       "followers": 142000,
       "niche": "Travel",
       "status": "unverified",
-      "last_post": "2026-12-13"
+      "last_post": "2026-12-13",
+      "brand": true
     },
     {
       "name": "Heathrow Airport",
@@ -3787,7 +3810,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "info@tiaedu.com",
-      "avatar": "assets/avatars/youtube-technicalinstituteofamerica.jpg"
+      "avatar": "assets/avatars/youtube-technicalinstituteofamerica.jpg",
+      "brand": true
     },
     {
       "name": "Cloud Inspired",
@@ -3941,7 +3965,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "info@spxlabs.com",
-      "avatar": "assets/avatars/youtube-spxlabs.jpg"
+      "avatar": "assets/avatars/youtube-spxlabs.jpg",
+      "brand": true
     },
     {
       "name": "LifeHackster",
@@ -4018,7 +4043,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "thecryptodad@gmail.com",
-      "avatar": "assets/avatars/youtube-cryptodad.jpg"
+      "avatar": "assets/avatars/youtube-cryptodad.jpg",
+      "gender": "male"
     },
     {
       "name": "Ethernet Blueprint (Tim)",
@@ -4452,7 +4478,8 @@
       "followers": 144000,
       "location": "United States",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-technodad.jpg"
+      "avatar": "assets/avatars/youtube-technodad.jpg",
+      "gender": "male"
     },
     {
       "name": "George Langabeer",
@@ -5097,7 +5124,8 @@
       "status": "unverified",
       "likes": 55300,
       "bio": "Building connections and turning possibilities into achievements. What would you like the power to do?® For account help, please visit us on FB, IG, or X.",
-      "avatar": "assets/avatars/tiktok-bankofamerica.jpg"
+      "avatar": "assets/avatars/tiktok-bankofamerica.jpg",
+      "brand": true
     },
     {
       "name": "Bitdefender",
@@ -5145,7 +5173,8 @@
       "status": "unverified",
       "likes": 184600,
       "bio": "Your next money move supported by U.S. Bank. Member FDIC. Equal Housing Lender.",
-      "avatar": "assets/avatars/tiktok-usbank.jpg"
+      "avatar": "assets/avatars/tiktok-usbank.jpg",
+      "brand": true
     },
     {
       "name": "Truist Bank",
@@ -5156,7 +5185,8 @@
       "niche": "Finance",
       "status": "unverified",
       "likes": 45500,
-      "bio": "Committed to inspiring & building a better future together. Member FDIC"
+      "bio": "Committed to inspiring & building a better future together. Member FDIC",
+      "brand": true
     },
     {
       "name": "Capital One",
@@ -6443,7 +6473,8 @@
           "views": 7240,
           "thumb": "assets/reelthumbs/x-govpritzker-3.jpg"
         }
-      ]
+      ],
+      "gender": "male"
     },
     {
       "name": "Dept. of Agriculture",
@@ -7004,7 +7035,8 @@
           "thumb": "assets/reelthumbs/x-bankofamerica-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Wells Fargo",
@@ -7037,7 +7069,8 @@
           "views": 10823,
           "thumb": null
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Pfizer Inc.",
@@ -7070,7 +7103,8 @@
           "views": 5085,
           "thumb": "assets/reelthumbs/x-pfizer-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Novartis",
@@ -7201,7 +7235,8 @@
           "thumb": "assets/reelthumbs/x-clevelandclinic-3.jpg"
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Real Madrid C.F. 🇬🇧🇺🇸",
@@ -8269,7 +8304,8 @@
       "followers": 105000,
       "niche": "Education",
       "status": "unverified",
-      "last_post": "2026-12-13"
+      "last_post": "2026-12-13",
+      "brand": true
     },
     {
       "name": "The Fitzwilliam Museum, Cambridge",
@@ -8279,7 +8315,8 @@
       "followers": 36000,
       "niche": "Education",
       "status": "unverified",
-      "last_post": "2026-12-13"
+      "last_post": "2026-12-13",
+      "brand": true
     },
     {
       "name": "National Museums Scotland",
@@ -8299,7 +8336,8 @@
       "followers": 46000,
       "niche": "Education",
       "status": "unverified",
-      "last_post": "2026-12-05"
+      "last_post": "2026-12-05",
+      "brand": true
     },
     {
       "name": "National Theatre",
@@ -8349,7 +8387,8 @@
       "followers": 373000,
       "niche": "Animals",
       "status": "unverified",
-      "last_post": "2026-12-14"
+      "last_post": "2026-12-14",
+      "brand": true
     },
     {
       "name": "Edinburgh Zoo",
@@ -8359,7 +8398,8 @@
       "followers": 298000,
       "niche": "Animals",
       "status": "unverified",
-      "last_post": "2026-12-11"
+      "last_post": "2026-12-11",
+      "brand": true
     },
     {
       "name": "British Heart Foundation",
@@ -8369,7 +8409,8 @@
       "followers": 650000,
       "niche": "Charity",
       "status": "unverified",
-      "last_post": "2026-12-12"
+      "last_post": "2026-12-12",
+      "brand": true
     },
     {
       "name": "Scope",
@@ -9491,7 +9532,8 @@
       "niche": "Finance",
       "status": "unverified",
       "likes": 2200000,
-      "bio": "Money for here, there and everywhere. \nFor customer support DM us on IG, FB or X"
+      "bio": "Money for here, there and everywhere. \nFor customer support DM us on IG, FB or X",
+      "brand": true
     },
     {
       "name": "N26",
@@ -10809,7 +10851,8 @@
       ],
       "last_post": "2026-12-13",
       "avatar": "assets/avatars/youtube-gtn.jpg",
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "name": "The Running Channel",
@@ -11010,7 +11053,8 @@
           "views": 32762,
           "thumb": "assets/reelthumbs/x-sandiegozoo-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Bronx Zoo",
@@ -11043,7 +11087,8 @@
           "views": 64910,
           "thumb": "assets/reelthumbs/x-bronxzoo-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Shedd Aquarium",
@@ -11076,7 +11121,8 @@
           "views": 26047,
           "thumb": "assets/reelthumbs/x-shedd_aquarium-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Monterey Bay Aquarium",
@@ -11109,7 +11155,8 @@
           "views": 36691,
           "thumb": null
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "New York Philharmonic",
@@ -11686,7 +11733,8 @@
           "url": "https://x.com/IHGhotels/status/1593092689310134273",
           "thumb": null
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Accor Group",
@@ -12803,7 +12851,8 @@
       "platform": "Facebook",
       "followers": 109000,
       "niche": "Charity",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "name": "Tottenham Hotspur",
@@ -12839,7 +12888,8 @@
       "platform": "Facebook",
       "followers": 5300000,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Leeds United",
@@ -13401,7 +13451,8 @@
       "likes": 24929634,
       "bio": "Wellness you can actually trust. Link in bio below 👇",
       "avatar": "assets/avatars/tiktok-selfmagazine.jpg",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Fitbit",
@@ -15023,7 +15074,8 @@
           "views": 12728,
           "thumb": "assets/reelthumbs/x-alaskaair-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Singapore Airlines",
@@ -15056,7 +15108,8 @@
           "thumb": null
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Chevrolet",
@@ -15123,7 +15176,8 @@
           "views": 1222,
           "thumb": "assets/reelthumbs/x-brownuniversity-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Dartmouth 🌲",
@@ -15186,7 +15240,8 @@
           "url": "https://x.com/VanderbiltU/status/2131209244703637868",
           "thumb": "assets/reelthumbs/x-vanderbiltu-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Rice University",
@@ -15219,7 +15274,8 @@
           "views": 1489,
           "thumb": "assets/reelthumbs/x-riceuniversity-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Emory University",
@@ -15252,7 +15308,8 @@
           "views": 728,
           "thumb": "assets/reelthumbs/x-emoryuniversity-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "National Gallery of Art",
@@ -15317,7 +15374,8 @@
           "views": 12748,
           "thumb": "assets/reelthumbs/x-artinstitutechi-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "LACMA",
@@ -15382,7 +15440,8 @@
           "thumb": "assets/reelthumbs/x-whitneymuseum-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Brooklyn Museum",
@@ -15415,7 +15474,8 @@
           "thumb": "assets/reelthumbs/x-brooklynmuseum-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "The Cleveland Museum of Art",
@@ -15448,7 +15508,8 @@
           "views": 1314,
           "thumb": "assets/reelthumbs/x-clevelandart-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Museum of Fine Arts, Boston",
@@ -15481,7 +15542,8 @@
           "views": 1490,
           "thumb": "assets/reelthumbs/x-mfaboston-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "IKEA USA",
@@ -15577,7 +15639,8 @@
           "thumb": null
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "H&M",
@@ -16272,7 +16335,8 @@
       "followers": 53,
       "niche": "Quality analysis / customer support",
       "status": "unverified",
-      "bio": "Bilingual (English & French) Quality Analyst and Customer Support Specialist"
+      "bio": "Bilingual (English & French) Quality Analyst and Customer Support Specialist",
+      "brand": true
     },
     {
       "name": "Matrix",
@@ -16331,7 +16395,8 @@
       "followers": 227781,
       "status": "unverified",
       "niche": "Beauty",
-      "avatar": "assets/avatars/threads-mielleorganics.jpg"
+      "avatar": "assets/avatars/threads-mielleorganics.jpg",
+      "brand": true
     },
     {
       "name": "PATTERN",
@@ -16415,7 +16480,8 @@
       "platform": "Threads",
       "followers": 10037,
       "status": "unverified",
-      "niche": "Finance"
+      "niche": "Finance",
+      "brand": true
     },
     {
       "name": "Truist",
@@ -16513,7 +16579,8 @@
       "followers": 166415,
       "status": "unverified",
       "niche": "Health",
-      "avatar": "assets/avatars/threads-mayoclinic.jpg"
+      "avatar": "assets/avatars/threads-mayoclinic.jpg",
+      "brand": true
     },
     {
       "name": "Cleveland Clinic",
@@ -16523,7 +16590,8 @@
       "followers": 79843,
       "status": "unverified",
       "niche": "Health",
-      "avatar": "assets/avatars/threads-clevelandclinic.jpg"
+      "avatar": "assets/avatars/threads-clevelandclinic.jpg",
+      "brand": true
     },
     {
       "name": "Johns Hopkins Medicine (JHM)",
@@ -16542,7 +16610,8 @@
       "platform": "Threads",
       "followers": 125141,
       "status": "unverified",
-      "niche": "Health"
+      "niche": "Health",
+      "brand": true
     },
     {
       "name": "Shriners Children’s",
@@ -16652,7 +16721,8 @@
       "platform": "Facebook",
       "followers": 195000,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Twycross Zoo",
@@ -16661,7 +16731,8 @@
       "platform": "Facebook",
       "followers": 198000,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Durham Cathedral",
@@ -16724,7 +16795,8 @@
       "platform": "Facebook",
       "followers": 86000,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Exeter City Football Club",
@@ -16733,7 +16805,8 @@
       "platform": "Facebook",
       "followers": 112000,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Leicester Tigers",
@@ -16769,7 +16842,8 @@
       "platform": "Facebook",
       "followers": 156000,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Surrey Cricket",
@@ -16823,7 +16897,8 @@
       "platform": "Facebook",
       "followers": 172000,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "London Symphony Orchestra",
@@ -18749,7 +18824,8 @@
           "url": "https://x.com/WyndhamHotels/status/1167180553650495489",
           "thumb": "assets/reelthumbs/x-wyndhamhotels-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Choice Hotels",
@@ -18780,7 +18856,8 @@
           "views": 17741,
           "thumb": "assets/reelthumbs/x-choicehotels-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Best Western Hotels & Resorts",
@@ -19211,7 +19288,8 @@
           "thumb": "assets/reelthumbs/x-citi-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Stripe",
@@ -19308,7 +19386,8 @@
           "thumb": "assets/reelthumbs/x-gettymuseum-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Science Museum",
@@ -19342,7 +19421,8 @@
           "thumb": "assets/reelthumbs/x-sciencemuseum-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "American Museum of Natural History",
@@ -19374,7 +19454,8 @@
           "views": 5717,
           "thumb": "assets/reelthumbs/x-amnh-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Field Museum",
@@ -19407,7 +19488,8 @@
           "views": 17220,
           "thumb": "assets/reelthumbs/x-fieldmuseum-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "California Academy of Sciences",
@@ -20171,7 +20253,8 @@
       "followers": 48438,
       "status": "unverified",
       "niche": "Charity",
-      "avatar": "assets/avatars/threads-surfrider.jpg"
+      "avatar": "assets/avatars/threads-surfrider.jpg",
+      "brand": true
     },
     {
       "name": "Choice Hotels",
@@ -20345,7 +20428,8 @@
       "followers": 92185,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-chicagotribune.jpg"
+      "avatar": "assets/avatars/threads-chicagotribune.jpg",
+      "brand": true
     },
     {
       "name": "The Boston Globe",
@@ -20375,7 +20459,8 @@
       "followers": 74736,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-miamiherald.jpg"
+      "avatar": "assets/avatars/threads-miamiherald.jpg",
+      "brand": true
     },
     {
       "name": "The Denver Post",
@@ -20474,7 +20559,8 @@
       "platform": "Facebook",
       "followers": 99503,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Paignton Zoo",
@@ -20483,7 +20569,8 @@
       "platform": "Facebook",
       "followers": 112227,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Belfast Zoo",
@@ -20492,7 +20579,8 @@
       "platform": "Facebook",
       "followers": 79720,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Chichester Cathedral",
@@ -20609,7 +20697,8 @@
       "platform": "Facebook",
       "followers": 170344,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Middlesex Cricket",
@@ -20627,7 +20716,8 @@
       "platform": "Facebook",
       "followers": 213995,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Harlequins Rugby Union",
@@ -20731,7 +20821,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "Misha@jungleincxrp.com",
-      "avatar": "assets/avatars/youtube-jungleinc.jpg"
+      "avatar": "assets/avatars/youtube-jungleinc.jpg",
+      "brand": true
     },
     {
       "name": "Bankless",
@@ -21026,7 +21117,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "dailyaimarketing@gmail.com",
-      "avatar": "assets/avatars/youtube-dailyai_solutions.jpg"
+      "avatar": "assets/avatars/youtube-dailyai_solutions.jpg",
+      "brand": true
     },
     {
       "name": "PlanetScale",
@@ -21510,7 +21602,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "josh@hamtactical.com",
-      "avatar": "assets/avatars/youtube-hamradiocrashcourse.jpg"
+      "avatar": "assets/avatars/youtube-hamradiocrashcourse.jpg",
+      "brand": true
     },
     {
       "name": "RV with Tito DIY",
@@ -22031,7 +22124,8 @@
       "status": "unverified",
       "likes": 2600000,
       "bio": "Nonstop from the West Coast to your FYP.",
-      "avatar": "assets/avatars/tiktok-alaskaair.jpg"
+      "avatar": "assets/avatars/tiktok-alaskaair.jpg",
+      "brand": true
     },
     {
       "name": "Hawaiian Airlines",
@@ -22043,7 +22137,8 @@
       "status": "unverified",
       "likes": 966500,
       "bio": "Sharing aloha since 1929 ✈️🌺",
-      "avatar": "assets/avatars/tiktok-hawaiianair.jpg"
+      "avatar": "assets/avatars/tiktok-hawaiianair.jpg",
+      "brand": true
     },
     {
       "name": "Breeze Airways",
@@ -22054,7 +22149,8 @@
       "niche": "Travel",
       "status": "unverified",
       "likes": 190000,
-      "bio": "Hi, nice to meet you. We make travel easy to book and fun to fly ✈️"
+      "bio": "Hi, nice to meet you. We make travel easy to book and fun to fly ✈️",
+      "brand": true
     },
     {
       "name": "GlobeAir #MyPrivateJet",
@@ -22278,7 +22374,8 @@
         }
       ],
       "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-gardeningincanada.jpg"
+      "avatar": "assets/avatars/youtube-gardeningincanada.jpg",
+      "gender": "female"
     },
     {
       "name": "Praxxus55712",
@@ -23442,7 +23539,8 @@
           "thumb": "assets/reelthumbs/x-celticfc-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Rangers Football Club",
@@ -23476,7 +23574,8 @@
           "thumb": "assets/reelthumbs/x-rangersfc-3.jpg"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "name": "Saïd Business School",
@@ -23804,7 +23903,8 @@
           "views": 292,
           "thumb": "assets/reelthumbs/x-dallasmuseumart-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Denver Art Museum",
@@ -23837,7 +23937,8 @@
           "views": 1941,
           "thumb": "assets/reelthumbs/x-denverartmuseum-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "UCLA",
@@ -23933,7 +24034,8 @@
           "views": 35888,
           "thumb": null
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Northeastern University",
@@ -23964,7 +24066,8 @@
           "views": 1062,
           "thumb": "assets/reelthumbs/x-northeastern-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "University of Michigan",
@@ -23997,7 +24100,8 @@
           "views": 4855,
           "thumb": "assets/reelthumbs/x-umich-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Ohio State",
@@ -24093,7 +24197,8 @@
           "views": 1645,
           "thumb": "assets/reelthumbs/x-georgetown-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "University of Notre Dame",
@@ -24126,7 +24231,8 @@
           "views": 3288,
           "thumb": "assets/reelthumbs/x-notredame-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "USC",
@@ -24930,7 +25036,8 @@
       "followers": 52907,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-seattletimes.jpg"
+      "avatar": "assets/avatars/threads-seattletimes.jpg",
+      "brand": true
     },
     {
       "name": "The Minnesota Star Tribune",
@@ -24939,7 +25046,8 @@
       "platform": "Threads",
       "followers": 63708,
       "status": "unverified",
-      "niche": "News"
+      "niche": "News",
+      "brand": true
     },
     {
       "name": "The Detroit News",
@@ -24949,7 +25057,8 @@
       "followers": 44600,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-detroitnews.jpg"
+      "avatar": "assets/avatars/threads-detroitnews.jpg",
+      "brand": true
     },
     {
       "name": "Tampa Bay Times",
@@ -24959,7 +25068,8 @@
       "followers": 33116,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-tampabaytimes.jpg"
+      "avatar": "assets/avatars/threads-tampabaytimes.jpg",
+      "brand": true
     },
     {
       "name": "Orlando Sentinel",
@@ -24988,7 +25098,8 @@
       "followers": 20215,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-newsobserver.jpg"
+      "avatar": "assets/avatars/threads-newsobserver.jpg",
+      "brand": true
     },
     {
       "name": "The Virginian-Pilot",
@@ -25027,7 +25138,8 @@
       "followers": 9211,
       "status": "unverified",
       "niche": "News",
-      "avatar": "assets/avatars/threads-timesunion.jpg"
+      "avatar": "assets/avatars/threads-timesunion.jpg",
+      "brand": true
     },
     {
       "name": "Hartford Courant",
@@ -25056,7 +25168,8 @@
       "platform": "Threads",
       "followers": 18033,
       "status": "unverified",
-      "niche": "News"
+      "niche": "News",
+      "brand": true
     },
     {
       "name": "Teen Vogue",
@@ -25250,7 +25363,8 @@
       "platform": "Facebook",
       "followers": 200245,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Yorkshire Wildlife Park",
@@ -25304,7 +25418,8 @@
       "platform": "Facebook",
       "followers": 37731,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Exmoor Zoo",
@@ -25313,7 +25428,8 @@
       "platform": "Facebook",
       "followers": 50213,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Drusillas Park",
@@ -25331,7 +25447,8 @@
       "platform": "Facebook",
       "followers": 24533,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Science Museum of Minnesota",
@@ -25340,7 +25457,8 @@
       "platform": "Facebook",
       "followers": 107907,
       "niche": "Museum",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "The Tank Museum",
@@ -25349,7 +25467,8 @@
       "platform": "Facebook",
       "followers": 717255,
       "niche": "Museum",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Ely Cathedral",
@@ -25430,7 +25549,8 @@
       "platform": "Facebook",
       "followers": 203794,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Derbyshire Cricket Foundation Ltd",
@@ -25439,7 +25559,8 @@
       "platform": "Facebook",
       "followers": 3324,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Stockport County",
@@ -28017,7 +28138,8 @@
           "views": 3677,
           "thumb": null
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "NEW YORK KNICKS",
@@ -29138,7 +29260,8 @@
       "platform": "Facebook",
       "followers": 5714669,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Cambridge",
@@ -29147,7 +29270,8 @@
       "platform": "Facebook",
       "followers": 2908169,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Imperial College London",
@@ -29156,7 +29280,8 @@
       "platform": "Facebook",
       "followers": 238827,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "King's College London",
@@ -29165,7 +29290,8 @@
       "platform": "Facebook",
       "followers": 404281,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "The University of Edinburgh",
@@ -29174,7 +29300,8 @@
       "platform": "Facebook",
       "followers": 350170,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Leeds",
@@ -29183,7 +29310,8 @@
       "platform": "Facebook",
       "followers": 240114,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of York",
@@ -29192,7 +29320,8 @@
       "platform": "Facebook",
       "followers": 97313,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Aberdeen",
@@ -29201,7 +29330,8 @@
       "platform": "Facebook",
       "followers": 200486,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Newcastle University",
@@ -29210,7 +29340,8 @@
       "platform": "Facebook",
       "followers": 191548,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Liverpool",
@@ -29219,7 +29350,8 @@
       "platform": "Facebook",
       "followers": 192519,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Lancaster University",
@@ -29228,7 +29360,8 @@
       "platform": "Facebook",
       "followers": 129736,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Surrey",
@@ -29237,7 +29370,8 @@
       "platform": "Facebook",
       "followers": 176772,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Kent",
@@ -29246,7 +29380,8 @@
       "platform": "Facebook",
       "followers": 190574,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Brunel University of London",
@@ -29255,7 +29390,8 @@
       "platform": "Facebook",
       "followers": 122305,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Royal Holloway, University of London",
@@ -29264,7 +29400,8 @@
       "platform": "Facebook",
       "followers": 116526,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Science Museum",
@@ -29273,7 +29410,8 @@
       "platform": "Facebook",
       "followers": 249461,
       "niche": "Museum",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Design Museum",
@@ -29282,7 +29420,8 @@
       "platform": "Facebook",
       "followers": 477875,
       "niche": "Museum",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Whitechapel Gallery",
@@ -29372,7 +29511,8 @@
       "platform": "Facebook",
       "followers": 356063,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "MLB",
@@ -29961,7 +30101,8 @@
       "likes": 63550944,
       "bio": "We’ve got news #foryou\n\nWhen taking part in discussions under our content, please have a look at DW's netiquette policy: https://p.dw.com/p/MF1G",
       "avatar": "assets/avatars/tiktok-dwnews.jpg",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "name": "TRT World",
@@ -29999,7 +30140,8 @@
       "status": "unverified",
       "likes": 10100000,
       "bio": "The biggest icons 🌟",
-      "avatar": "assets/avatars/tiktok-smoothradio.jpg"
+      "avatar": "assets/avatars/tiktok-smoothradio.jpg",
+      "brand": true
     },
     {
       "name": "Milliken Fishing",
@@ -30616,7 +30758,8 @@
       ],
       "last_post": "3mo ago",
       "avatar": "assets/avatars/youtube-internetmoneyrecords.jpg",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "name": "Smitha Deepak",
@@ -30853,7 +30996,8 @@
       ],
       "last_post": "1y ago",
       "avatar": "assets/avatars/youtube-cassandrabankson.jpg",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "gender": "female"
     },
     {
       "name": "Brad Mondo",
@@ -31031,7 +31175,8 @@
       ],
       "last_post": "2026-12-15",
       "avatar": "assets/avatars/youtube-hair-buddha.jpg",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "gender": "male"
     },
     {
       "name": "Morgan Turner",
@@ -32611,7 +32756,8 @@
       "followers": 6258,
       "status": "unverified",
       "niche": "Retail",
-      "avatar": "assets/avatars/threads-gapinc.jpg"
+      "avatar": "assets/avatars/threads-gapinc.jpg",
+      "brand": true
     },
     {
       "name": "UNIQLO USA",
@@ -32728,7 +32874,8 @@
       "platform": "Facebook",
       "followers": 212671,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Banham Zoo",
@@ -32737,7 +32884,8 @@
       "platform": "Facebook",
       "followers": 77338,
       "niche": "Zoo",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Longleat",
@@ -32755,7 +32903,8 @@
       "platform": "Facebook",
       "followers": 86417,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Warwick",
@@ -32764,7 +32913,8 @@
       "platform": "Facebook",
       "followers": 5092,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Truro Cathedral",
@@ -32924,7 +33074,8 @@
       "location": "United Kingdom",
       "niche": "Developer",
       "status": "unverified",
-      "email": "contact@ktzsystems.com"
+      "email": "contact@ktzsystems.com",
+      "brand": true
     },
     {
       "name": "gingerBill",
@@ -32988,7 +33139,8 @@
       "platform": "Instagram",
       "followers": 4050773,
       "niche": "Music",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Kevin Cahill",
@@ -33205,7 +33357,8 @@
       "status": "unverified",
       "likes": 12400000,
       "bio": "The Best Variety from the 80s to Now…📻🎵 Listen on @Rayo",
-      "avatar": "assets/avatars/tiktok-magicfm.jpg"
+      "avatar": "assets/avatars/tiktok-magicfm.jpg",
+      "brand": true
     },
     {
       "name": "Absolute Radio",
@@ -33217,7 +33370,8 @@
       "status": "unverified",
       "likes": 9100000,
       "bio": "Listen on smart speaker or the Rayo app.\nHome of Dave Berry, Chris McCausland, Jon Richardson, Skin & The No Repeat Guarantee. Real Music Matters, obvs.",
-      "avatar": "assets/avatars/tiktok-absoluteradio.jpg"
+      "avatar": "assets/avatars/tiktok-absoluteradio.jpg",
+      "brand": true
     },
     {
       "name": "Radio X",
@@ -33229,7 +33383,8 @@
       "status": "unverified",
       "likes": 9500000,
       "bio": "That rock n’ roll.\n\nRadio X is available on FM, DAB, and Global Player 💚",
-      "avatar": "assets/avatars/tiktok-radiox.jpg"
+      "avatar": "assets/avatars/tiktok-radiox.jpg",
+      "brand": true
     },
     {
       "name": "BBC Radio 6 Music",
@@ -33241,7 +33396,8 @@
       "status": "unverified",
       "likes": 4000000,
       "bio": "Music beyond the mainstream 💚 Listen on @BBC Sounds",
-      "avatar": "assets/avatars/tiktok-bbc6music.jpg"
+      "avatar": "assets/avatars/tiktok-bbc6music.jpg",
+      "brand": true
     },
     {
       "name": "BBC Radio 2",
@@ -33253,7 +33409,8 @@
       "status": "unverified",
       "likes": 29900000,
       "bio": "The biggest stars on the UK's most listened to station ✨ Listen on @BBC Sounds",
-      "avatar": "assets/avatars/tiktok-bbcradio2.jpg"
+      "avatar": "assets/avatars/tiktok-bbcradio2.jpg",
+      "brand": true
     },
     {
       "name": "BBC Radio 4",
@@ -33265,7 +33422,8 @@
       "status": "unverified",
       "likes": 2400000,
       "bio": "Your audio friend. The best podcasts, radio and more from BBC Radio 4.",
-      "avatar": "assets/avatars/tiktok-bbcradio4.jpg"
+      "avatar": "assets/avatars/tiktok-bbcradio4.jpg",
+      "brand": true
     },
     {
       "name": "LBC",
@@ -33763,7 +33921,8 @@
       "last_post": "2026-12-02",
       "avatar": "assets/avatars/youtube-antscanada.jpg",
       "email": "info@antscanada.com",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "name": "The Dark Den",
@@ -36369,7 +36528,8 @@
       "platform": "Facebook",
       "followers": 1350523,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Cardiff City Football Club",
@@ -36378,7 +36538,8 @@
       "platform": "Facebook",
       "followers": 565724,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Hull City",
@@ -36414,7 +36575,8 @@
       "platform": "Facebook",
       "followers": 250178,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Strathclyde",
@@ -36423,7 +36585,8 @@
       "platform": "Facebook",
       "followers": 117171,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Edinburgh Napier University",
@@ -36432,7 +36595,8 @@
       "platform": "Facebook",
       "followers": 96164,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Glasgow Caledonian University",
@@ -36441,7 +36605,8 @@
       "platform": "Facebook",
       "followers": 86338,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Dundee",
@@ -36450,7 +36615,8 @@
       "platform": "Facebook",
       "followers": 154122,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "St. Andrews University",
@@ -36459,7 +36625,8 @@
       "platform": "Facebook",
       "followers": 11972,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Bangor University",
@@ -36468,7 +36635,8 @@
       "platform": "Facebook",
       "followers": 112171,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Swansea University",
@@ -36477,7 +36645,8 @@
       "platform": "Facebook",
       "followers": 86121,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Aberystwyth University",
@@ -36486,7 +36655,8 @@
       "platform": "Facebook",
       "followers": 36946,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Cardiff Metropolitan University",
@@ -36495,7 +36665,8 @@
       "platform": "Facebook",
       "followers": 63289,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of South Wales",
@@ -36504,7 +36675,8 @@
       "platform": "Facebook",
       "followers": 95991,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Portsmouth",
@@ -36513,7 +36685,8 @@
       "platform": "Facebook",
       "followers": 120526,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Bournemouth University",
@@ -36521,7 +36694,8 @@
       "link": "https://www.facebook.com/bournemouth.university",
       "platform": "Facebook",
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Middlesex University",
@@ -36530,7 +36704,8 @@
       "platform": "Facebook",
       "followers": 144741,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of Westminster: South Asia",
@@ -36539,7 +36714,8 @@
       "platform": "Facebook",
       "followers": 37830,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "University of East London",
@@ -36548,7 +36724,8 @@
       "platform": "Facebook",
       "followers": 110145,
       "niche": "Education",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "RHS Garden Wisley",
@@ -37477,7 +37654,8 @@
       "location": "United States",
       "status": "unverified",
       "email": "hamradioconcepts@gmail.com",
-      "avatar": "assets/avatars/youtube-hamradioconcepts.jpg"
+      "avatar": "assets/avatars/youtube-hamradioconcepts.jpg",
+      "brand": true
     },
     {
       "name": "Tim Ruswick",
@@ -37504,7 +37682,8 @@
       "link": "https://www.instagram.com/copaairlines/",
       "platform": "Instagram",
       "followers": 1541777,
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Dilia Avila",
@@ -37849,7 +38028,8 @@
       "status": "unverified",
       "likes": 5900000,
       "bio": "Welcome to the official American Girl TikTok ✨",
-      "avatar": "assets/avatars/tiktok-americangirl.jpg"
+      "avatar": "assets/avatars/tiktok-americangirl.jpg",
+      "gender": "female"
     },
     {
       "name": "Build-A-Bear Workshop",
@@ -37992,7 +38172,8 @@
       "status": "unverified",
       "likes": 3900000,
       "bio": "Unbelievably soft sleepwear + sleep bags.\n300k+ ★ ★ ★ ★ ★ reviews.",
-      "avatar": "assets/avatars/tiktok-kytebaby.jpg"
+      "avatar": "assets/avatars/tiktok-kytebaby.jpg",
+      "brand": true
     },
     {
       "name": "Pampers",
@@ -38334,7 +38515,8 @@
         }
       ],
       "last_post": "12d ago",
-      "avatar": "assets/avatars/youtube-ceramicartsnetwork.jpg"
+      "avatar": "assets/avatars/youtube-ceramicartsnetwork.jpg",
+      "brand": true
     },
     {
       "name": "RJ Knits",
@@ -38843,7 +39025,8 @@
         }
       ],
       "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-uncarley.jpg"
+      "avatar": "assets/avatars/youtube-uncarley.jpg",
+      "gender": "female"
     },
     {
       "name": "readwithcindy",
@@ -39880,7 +40063,8 @@
           "views": 22530,
           "thumb": "assets/reelthumbs/x-fulhamfc-3.jpg"
         }
-      ]
+      ],
+      "brand": true
     },
     {
       "name": "Crystal Palace F.C.",
@@ -41058,7 +41242,8 @@
       "platform": "Facebook",
       "followers": 140822,
       "niche": "Sports",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "name": "Gloucestershire Cricket",
@@ -41121,7 +41306,8 @@
       "platform": "Facebook",
       "followers": 6990,
       "niche": "Museum",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     }
   ]
 }
