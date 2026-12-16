@@ -19698,7 +19698,30 @@
       "name": "Brock",
       "niche": "Cloth Hual",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-brockmcgoff.jpg",
+      "reels": [
+        {
+          "title": "I Tried the \"Most Comfortable\" Shoes You Can Buy",
+          "url": "https://www.youtube.com/watch?v=0Rug9oEceqk",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/0Rug9oEceqk/hq720.jpg"
+        },
+        {
+          "title": "43 Little Things That Improve Your Home",
+          "url": "https://www.youtube.com/watch?v=rlqQg9Jtalo",
+          "views": 136000,
+          "thumb": "https://i.ytimg.com/vi/rlqQg9Jtalo/hq720.jpg"
+        },
+        {
+          "title": "28 Gift Ideas for Guys ($0 to $500)",
+          "url": "https://www.youtube.com/watch?v=7jkcMgZstlk",
+          "views": 167000,
+          "thumb": "https://i.ytimg.com/vi/7jkcMgZstlk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-16"
     },
     {
       "email": "jairwoo@gmail.com",

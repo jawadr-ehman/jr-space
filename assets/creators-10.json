@@ -7425,7 +7425,30 @@
       "link": "https://youtube.com/@theworldwidemachinist",
       "name": "The WorldWide Machinist",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-theworldwidemachinist.jpg",
+      "reels": [
+        {
+          "title": "How Liebherr Welds the Steel That Moves Mountains in Brazil!",
+          "url": "https://www.youtube.com/watch?v=aDaSt17LkjY",
+          "views": 534,
+          "thumb": "https://i.ytimg.com/vi/aDaSt17LkjY/hq720.jpg"
+        },
+        {
+          "title": "The Argentine Family That Makes Tools for Other Toolmakers - Inside Silmar Herramental",
+          "url": "https://www.youtube.com/watch?v=orCW8l6cAQY",
+          "views": 5100,
+          "thumb": "https://i.ytimg.com/vi/orCW8l6cAQY/hq720.jpg"
+        },
+        {
+          "title": "How C&M Found 178 More Hours per Machine With Datanomix",
+          "url": "https://www.youtube.com/watch?v=rXeEYsEWYYs",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/rXeEYsEWYYs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-16"
     },
     {
       "followers": 471000,

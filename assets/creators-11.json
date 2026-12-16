@@ -51830,7 +51830,8 @@
       "name": "Payo",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-guzu.jpg",
@@ -77419,7 +77420,13 @@
       "niche": "Rainbow Six Siege",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@VarsityGaming"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/twitch-dsensify.jpg",
