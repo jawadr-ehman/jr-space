@@ -3496,7 +3496,8 @@
       "name": "Mr.elvin1",
       "niche": "Traveling",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "email": "info@wildcampingaustralia.com",
@@ -5287,7 +5288,8 @@
       "niche": "Traveling",
       "platform": "TikTok",
       "status": "unverified",
-      "views": 8300
+      "views": 8300,
+      "brand": true
     },
     {
       "email": "shane@itsthattravelguy.com",
@@ -6546,7 +6548,8 @@
       "name": "Raw Motive Works LLC ™",
       "platform": "Instagram",
       "status": "unverified",
-      "views": 8800
+      "views": 8800,
+      "brand": true
     },
     {
       "followers": 168200,
@@ -6700,7 +6703,8 @@
       "name": "FLEX ®️",
       "platform": "Instagram",
       "status": "unverified",
-      "views": 14100
+      "views": 14100,
+      "brand": true
     },
     {
       "er": "0.64%",
@@ -7297,7 +7301,8 @@
       "niche": "TECH",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 12000
+      "views": 12000,
+      "brand": true
     },
     {
       "email": "ToolsElectroDIY@gmail.com",
@@ -12791,7 +12796,8 @@
       "link": "https://www.facebook.com/bbcnews",
       "name": "BBC News",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 19028076,
@@ -14031,7 +14037,8 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 129200
+      "views": 129200,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-spawnpoiint.jpg",
@@ -15482,7 +15489,8 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 71600
+      "views": 71600,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-junkyardfox.jpg",
@@ -17327,7 +17335,8 @@
       "name": "Samantha Roobottom",
       "niche": "Interior Design",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 244635,
@@ -18703,7 +18712,8 @@
       "name": "Theoretically Media",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-ai_zayan.jpg",
@@ -19565,7 +19575,8 @@
       "name": "Jill The Squirrel",
       "niche": "pets",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 836751,
@@ -20634,7 +20645,8 @@
       "name": "Food Network",
       "niche": "cooking",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-approvedai.jpg",
@@ -20670,7 +20682,8 @@
       "name": "Mr How",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-maximalist_yt.jpg",
@@ -20795,7 +20808,8 @@
         }
       ],
       "last_post": "2026-12-14",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-briancasel.jpg",
@@ -21047,7 +21061,8 @@
       "name": "FatherPhi",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-minimunchdev.jpg",
@@ -21382,7 +21397,8 @@
         }
       ],
       "last_post": "2026-11-26",
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-bostondynamics.jpg",
@@ -23047,7 +23063,8 @@
       "name": "Road & Track Magazine",
       "niche": "Motors",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 9161368,
@@ -23254,7 +23271,8 @@
       "niche": "Comedy",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/tiktok-sarahelizabethhyde.jpg",
@@ -25893,7 +25911,8 @@
       "name": "Sydney Rae Bass",
       "niche": "parenting",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "bio": "Engineering & Technology & Gadgets & DIY",
@@ -26869,7 +26888,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-01",
-      "views": 547280512
+      "views": 547280512,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-fallofcivilizations.jpg",
@@ -27791,7 +27811,8 @@
           "handle": "@ChessNetwork"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/twitch-gmhansn.jpg",
@@ -28686,7 +28707,8 @@
       "name": "Sports News Hausa",
       "niche": "sports",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 13347,
@@ -28760,7 +28782,8 @@
       "name": "Local News: For The People",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2944493,
@@ -28843,7 +28866,8 @@
       "name": "Habersham News",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 13255,
@@ -31223,7 +31247,8 @@
       "niche": "Minecraft",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-11-30"
+      "updated": "2026-11-30",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/twitch-dragtrashly.jpg",
@@ -31734,7 +31759,8 @@
       "name": "Fox News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-washingtonpost.jpg",
@@ -31887,7 +31913,8 @@
       "name": "ABC News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-cbsnews.jpg",
@@ -31898,7 +31925,8 @@
       "niche": "news",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-nbcnews.jpg",
@@ -31908,7 +31936,8 @@
       "name": "NBC News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-wsj.jpg",
@@ -31992,7 +32021,8 @@
       "name": "Mr Bean",
       "niche": "comedy",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "bio": "Football club",
@@ -32069,7 +32099,8 @@
       "name": "China Daily",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "brand": true,
@@ -32113,7 +32144,8 @@
       "name": "Xinhua News Agency",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "bio": "Wrestling competition",
@@ -32168,7 +32200,8 @@
       "name": "UEFA Champions League",
       "niche": "sports",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "bio": "Football player",
@@ -32222,7 +32255,8 @@
       "name": "People's Daily",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "bio": "Musician and actress",
@@ -32246,7 +32280,8 @@
       "name": "National Geographic TV",
       "niche": "entertainment",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 82098496,
@@ -32277,7 +32312,8 @@
       "name": "Global Times",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-get365ai.jpg",
@@ -32402,7 +32438,8 @@
       "name": "Bob Doyle Media",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-paulmcwhorter.jpg",
@@ -35171,7 +35208,8 @@
       "niche": "News",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-pbs.jpg",
@@ -35407,7 +35445,8 @@
       "name": "People Magazine",
       "niche": "Lifestyle",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-funnyordie.jpg",
@@ -35456,7 +35495,8 @@
       "name": "The New York Times",
       "niche": "News",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2990294,
@@ -35613,7 +35653,8 @@
       "name": "Olympics",
       "niche": "Sports",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "brand": true,
@@ -35723,7 +35764,8 @@
       "name": "CollegeHumor",
       "niche": "Comedy",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "bio": "Italian recipes, told with drama",
@@ -38602,7 +38644,8 @@
       "niche": "news",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-thesun.jpg",
@@ -38694,7 +38737,8 @@
       "niche": "news",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-itvnews.jpg",
@@ -38704,7 +38748,8 @@
       "name": "ITV News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-channel4news.jpg",
@@ -38714,7 +38759,8 @@
       "name": "Channel 4 News",
       "niche": "news",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-goodmorningamerica.jpg",
@@ -38799,7 +38845,8 @@
       "niche": "fashion",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-vanityfair.jpg",
@@ -39138,7 +39185,8 @@
       "name": "Fox News",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "bio": "Psychology, lifestyle and fitness creator",
@@ -39451,7 +39499,8 @@
       "name": "Ms Rachel",
       "niche": "Education",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "bio": "Education creator for students",
@@ -39567,7 +39616,8 @@
       "niche": "Education",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-thatnewteacher.jpg",
@@ -39581,7 +39631,8 @@
       "niche": "Education",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-larrylexicon.jpg",
@@ -39609,7 +39660,8 @@
       "niche": "Education",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-mr.mctiktok.jpg",
@@ -41131,7 +41183,8 @@
       "name": "IMF News",
       "niche": "Finance, economics, global markets",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/twitch-juliakins.jpg",
@@ -42911,7 +42964,8 @@
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-bethanyydobson.jpg",
@@ -44473,7 +44527,8 @@
       "niche": "Sports",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/twitch-zerator.jpg",
@@ -45495,7 +45550,8 @@
       "name": "Bon Appétit Magazine",
       "niche": "Food",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1179795,
@@ -45693,7 +45749,8 @@
       "name": "Honest Cooking Magazine",
       "niche": "Food",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1869716,
@@ -45711,7 +45768,8 @@
       "name": "RecipeGirl",
       "niche": "Food",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 95848,
@@ -45989,7 +46047,8 @@
       "name": "Future of Life Institute",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-evanburgeraisystems.jpg",
@@ -46886,7 +46945,8 @@
       "niche": "Education",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-particleclara.jpg",
@@ -47565,7 +47625,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-johnheisz.jpg",
@@ -47629,7 +47690,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-snakediscovery.jpg",
@@ -48090,7 +48152,8 @@
       "niche": "Comedy",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-jonnysun.jpg",
@@ -48671,7 +48734,8 @@
       "name": "Ghazal Alagh",
       "niche": "Entrepreneurship",
       "platform": "LinkedIn",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "bio": "Head of Growth at Lovable and creator of Elena's Growth Scoop, a newsletter about growth, leadership, and building your career. She previously led growth at SurveyMonkey, Miro, Amplitude, and Dropbox.",
@@ -49549,7 +49613,8 @@
       "name": "Ms Anna",
       "niche": "Fashion",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 122707,
@@ -49709,7 +49774,8 @@
       "name": "Joanne Burns",
       "niche": "Beauty",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "followers": 94576,
@@ -49827,7 +49893,8 @@
       "name": "Mr MoneyJar | Rotimi DipFA",
       "niche": "Finance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/tiktok-devamshagunput.jpg",
@@ -50717,7 +50784,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-04",
-      "views": 1060937773
+      "views": 1060937773,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-ww2honestly.jpg",
@@ -50784,7 +50852,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-07",
-      "views": 409414643
+      "views": 409414643,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-joyeeyang.jpg",
@@ -54406,7 +54475,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-geologynick.jpg",
@@ -55590,7 +55660,8 @@
       "niche": "Food",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-avespaper.jpg",
@@ -56583,7 +56654,8 @@
       "niche": "Comedy",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-02"
+      "updated": "2026-12-02",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/tiktok-itsjojosiwa.jpg",
@@ -57016,7 +57088,8 @@
           "views": 3700
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-newscientist.jpg",
@@ -59024,7 +59097,8 @@
       "name": "Rachel Brathen",
       "niche": "Fitness",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/threads-steficohen.jpg",
@@ -59196,7 +59270,8 @@
       "name": "Mayo Clinic",
       "niche": "Health",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 7416788,
@@ -59259,7 +59334,8 @@
       "name": "Science",
       "niche": "Science",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 3446667,
@@ -59286,7 +59362,8 @@
       "name": "CBS News",
       "niche": "News",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 11600689,
@@ -59349,7 +59426,8 @@
       "name": "Discover Magazine",
       "niche": "Science",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1428745,
@@ -59607,7 +59685,8 @@
       "name": "AI News",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-ethanmercert.jpg",
@@ -59653,7 +59732,8 @@
       "name": "Mr omi",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-aivsterra.jpg",
@@ -60261,7 +60341,8 @@
       "niche": "Lifestyle",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/tiktok-squeezie.jpg",
@@ -61206,7 +61287,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-02"
+      "updated": "2026-12-02",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-professorofhow.jpg",
@@ -62695,7 +62777,8 @@
       "name": "Allure Magazine",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-apartmenttherapy.jpg",
@@ -62849,7 +62932,8 @@
       "name": "Cartoon Network",
       "niche": "Entertainment",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2873566,
@@ -63029,7 +63113,8 @@
       "name": "Outside Magazine",
       "niche": "Outdoors",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 6869171,
@@ -63923,7 +64008,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/youtube-chillhopmusic.jpg",
@@ -64684,7 +64770,8 @@
       ],
       "status": "unverified",
       "last_post": "2026-12-14",
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-olympics.jpg",
@@ -66559,7 +66646,8 @@
       "name": "Chandni",
       "niche": "Travel",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "bio": "Travel. Dating. Confidence",
@@ -67582,7 +67670,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-properdiy.jpg",
@@ -69246,7 +69335,8 @@
       "niche": "Football",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-mancity.jpg",
@@ -69291,7 +69381,8 @@
       "niche": "Football",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-psg.jpg",
@@ -69480,7 +69571,8 @@
       "niche": "Football",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-aljazeeraenglish.jpg",
@@ -69533,7 +69625,8 @@
       "name": "China Xinhua News",
       "niche": "news",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 12593793,
@@ -69551,7 +69644,8 @@
       "name": "Qatar Airways",
       "niche": "airlines",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 4292708,
@@ -69560,7 +69654,8 @@
       "name": "Singapore Airlines",
       "niche": "airlines",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 10643133,
@@ -69569,7 +69664,8 @@
       "name": "Turkish Airlines",
       "niche": "airlines",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 4001329,
@@ -69587,7 +69683,8 @@
       "name": "British Airways",
       "niche": "airlines",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 7155142,
@@ -69605,7 +69702,8 @@
       "name": "KLM Royal Dutch Airlines",
       "niche": "airlines",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 3510713,
@@ -69623,7 +69721,8 @@
       "name": "American Airlines",
       "niche": "airlines",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 4406099,
@@ -69652,7 +69751,8 @@
       "name": "Ford Motor Company",
       "niche": "automotive",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 21261153,
@@ -69762,7 +69862,8 @@
       "name": "Bank of America",
       "niche": "banking",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1114685,
@@ -70592,7 +70693,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-aitools-e5t.jpg",
@@ -71049,7 +71151,8 @@
       "name": "Asian Dad Energy",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "male"
     },
     {
       "email": "flash@flashcash.dev",
@@ -72179,7 +72282,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-07",
-      "views": 166456125
+      "views": 166456125,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-feastwithwei.jpg",
@@ -72797,7 +72901,8 @@
         }
       ],
       "status": "unverified",
-      "views": 6556455
+      "views": 6556455,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-thebaldbuilders.jpg",
@@ -73049,7 +73154,8 @@
         }
       ],
       "status": "unverified",
-      "views": 12657101
+      "views": 12657101,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-redwanhushen.jpg",
@@ -74489,7 +74595,8 @@
       "link": "https://www.facebook.com/Boeing",
       "name": "The Boeing Company",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1824787,
@@ -74497,7 +74604,8 @@
       "link": "https://www.facebook.com/HiltonHotels",
       "name": "Hilton Hotels & Resorts",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2581319,
@@ -76960,7 +77068,8 @@
       "niche": "Politics",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-beeple.jpg",
@@ -77745,7 +77854,8 @@
       "niche": "Automotive",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-honda.jpg",
@@ -77980,7 +78090,8 @@
       "name": "Southwest Airlines",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 5780838,
@@ -78025,7 +78136,8 @@
       "name": "Radisson Hotels",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1105099,
@@ -79246,7 +79358,8 @@
         }
       ],
       "status": "unverified",
-      "views": 22664556
+      "views": 22664556,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-criish.jpg",
@@ -81210,7 +81323,8 @@
       "name": "Hawaiian Airlines",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 576763,
@@ -81453,7 +81567,8 @@
       "name": "UEFA Champions League",
       "niche": "Sports",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 57129601,
@@ -81669,7 +81784,8 @@
       "niche": "Entertainment",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "followers": 39591428,
@@ -81745,7 +81861,8 @@
       "name": "Apple Inc.",
       "platform": "Instagram",
       "status": "unverified",
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "brand": true
     },
     {
       "followers": 37650740,
@@ -84660,7 +84777,8 @@
       "name": "LATAM Airlines",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1306708,
@@ -84678,7 +84796,8 @@
       "name": "Thai Airways",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 660660,
@@ -84696,7 +84815,8 @@
       "name": "Asiana Airlines",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2089560,
@@ -84705,7 +84825,8 @@
       "name": "Malaysia Airlines",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 2025933,
@@ -84795,7 +84916,8 @@
       "name": "Moxy Hotels",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 158598,
@@ -84813,7 +84935,8 @@
       "name": "Renaissance Hotels",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 324225,
@@ -84849,7 +84972,8 @@
       "name": "Mercure Hotels",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 198827,
@@ -84867,7 +84991,8 @@
       "name": "Raffles Hotels & Resorts",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 372442,
@@ -84885,7 +85010,8 @@
       "name": "Mövenpick Hotels & Resorts",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 463434,
@@ -87784,7 +87910,8 @@
       "niche": "Football",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-marshmello.jpg",
@@ -88105,7 +88232,8 @@
       "name": "Wingate by Wyndham",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 84746,
@@ -88114,7 +88242,8 @@
       "name": "TRYP HOTELS",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 5108257,
@@ -88878,7 +89007,8 @@
       "niche": "Comedy",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/tiktok-thebentist.jpg",
@@ -90773,7 +90903,8 @@
       "name": "WowGrandma78",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/twitch-greekwario.jpg",
@@ -92564,7 +92695,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-05",
-      "views": 870543368
+      "views": 870543368,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-timtom.jpg",
@@ -94598,7 +94730,8 @@
       "name": "Bentley Motors",
       "niche": "Automotive",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 5004710,
@@ -96623,7 +96756,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-repaoc.jpg",
@@ -98417,7 +98551,8 @@
       "name": "American Airlines",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-southwestair.jpg",
@@ -98427,7 +98562,8 @@
       "name": "Southwest Airlines",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-jetblue.jpg",
@@ -98447,7 +98583,8 @@
       "name": "Alaska Airlines",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 21088451,
@@ -98519,7 +98656,8 @@
       "name": "Lucid Motors",
       "niche": "Automotive",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 142442,
@@ -100627,7 +100765,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-tiffanyhaddish.jpg",
@@ -101075,7 +101214,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-billclinton.jpg",
@@ -101106,7 +101246,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "gender": "male"
     },
     {
       "also_on": [
@@ -102147,7 +102288,8 @@
       "name": "Spirit Airlines",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-emirates.jpg",
@@ -102169,7 +102311,8 @@
       "niche": "Travel",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-etihad.jpg",
@@ -102199,7 +102342,8 @@
       "name": "British Airways",
       "niche": "Travel",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-airfrance.jpg",
@@ -102368,7 +102512,8 @@
       "name": "Rangers Football Club",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-celticfc.jpg",
@@ -102378,7 +102523,8 @@
       "name": "Celtic Football Club",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-fcporto.jpg",
@@ -102497,7 +102643,8 @@
       "name": "Starling Bank",
       "niche": "Finance",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 312912,
@@ -102614,7 +102761,8 @@
       "name": "Huntington National Bank",
       "niche": "Finance",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 185299,
@@ -102632,7 +102780,8 @@
       "name": "Bank of the West",
       "niche": "Finance",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 355535,
@@ -102982,7 +103131,8 @@
       "name": "Systems by Vic",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-justinserrandigital.jpg",
@@ -103018,7 +103168,8 @@
       "name": "Brian G. Johnson TV",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-daviddtech.jpg",
@@ -104317,7 +104468,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-07",
-      "views": 771634172
+      "views": 771634172,
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/youtube-cinemasins.jpg",
@@ -104691,7 +104843,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 4467597797
+      "views": 4467597797,
+      "gender": "male"
     },
     {
       "also_on": [
@@ -105113,7 +105266,8 @@
       "niche": "Sports",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "gender": "male"
     },
     {
       "avatar": "assets/avatars/x-niallofficial.jpg",
@@ -105311,7 +105465,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-u2.jpg",
@@ -105819,7 +105974,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-mclarenf1.jpg",
@@ -105887,7 +106043,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/twitch-horcus.jpg",
@@ -106594,7 +106751,8 @@
       "name": "Brentford Football Club",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-fulhamfc.jpg",
@@ -106604,7 +106762,8 @@
       "name": "Fulham Football Club",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-wolves.jpg",
@@ -106724,7 +106883,8 @@
       "niche": "Football",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-nwsl.jpg",
@@ -106734,7 +106894,8 @@
       "name": "National Women's Soccer League",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-suns.jpg",
@@ -106900,7 +107061,8 @@
       "name": "UEFA Europa League",
       "niche": "Football",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 13285770,
@@ -106909,7 +107071,8 @@
       "name": "Sky News",
       "niche": "News",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 22830958,
@@ -106918,7 +107081,8 @@
       "name": "ABC News",
       "niche": "News",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 16763064,
@@ -106927,7 +107091,8 @@
       "name": "NBC News",
       "niche": "News",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 8178131,
@@ -106983,7 +107148,8 @@
       "name": "Sky Sports",
       "niche": "Sports",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 6339288,
@@ -107485,7 +107651,8 @@
       "niche": "Sports",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/tiktok-nbcsnl.jpg",
@@ -108022,7 +108189,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-05",
-      "views": 26346460480
+      "views": 26346460480,
+      "gender": "female"
     },
     {
       "also_on": [
@@ -109630,7 +109798,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-bleacherreport.jpg",
@@ -110098,7 +110267,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/twitch-rezonfn.jpg",
@@ -111037,7 +111207,8 @@
       "name": "Major League Soccer (MLS)",
       "niche": "Football",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 1753443,
@@ -111136,7 +111307,8 @@
       "name": "The Ritz-Carlton Hotel Company",
       "niche": "Travel",
       "platform": "Facebook",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "followers": 22960801,
@@ -111766,7 +111938,8 @@
       "niche": "Food",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/tiktok-metallica.jpg",
@@ -112005,7 +112178,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 7710003967
+      "views": 7710003967,
+      "brand": true
     },
     {
       "also_on": [
@@ -112091,7 +112265,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 6048621760
+      "views": 6048621760,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-theeconomist.jpg",
@@ -112127,7 +112302,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-09",
-      "views": 621861535
+      "views": 621861535,
+      "brand": true
     },
     {
       "also_on": [
@@ -112362,7 +112538,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 3639872017
+      "views": 3639872017,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-france24.jpg",
@@ -112438,7 +112615,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 1698179868
+      "views": 1698179868,
+      "brand": true
     },
     {
       "also_on": [
@@ -112479,7 +112657,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 19550272742
+      "views": 19550272742,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-nbcnews.jpg",
@@ -112513,7 +112692,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 10899189158
+      "views": 10899189158,
+      "brand": true
     },
     {
       "also_on": [
@@ -112555,7 +112735,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 6913399338
+      "views": 6913399338,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-foxnews.jpg",
@@ -112590,7 +112771,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 27718284365
+      "views": 27718284365,
+      "brand": true
     },
     {
       "also_on": [
@@ -112666,7 +112848,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 4768235627
+      "views": 4768235627,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-nytimes.jpg",
@@ -112701,7 +112884,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 1528673797
+      "views": 1528673797,
+      "brand": true
     },
     {
       "avatar": "assets/avatars/youtube-washingtonpost.jpg",
@@ -113144,7 +113328,8 @@
       ],
       "status": "unverified",
       "updated": "2026-12-06",
-      "views": 11766462017
+      "views": 11766462017,
+      "gender": "female"
     },
     {
       "avatar": "assets/avatars/x-natgeotv.jpg",
@@ -113178,7 +113363,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-instagram.jpg",
@@ -113450,7 +113636,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-hbomax.jpg",
@@ -113524,7 +113711,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "also_on": [
@@ -113564,7 +113752,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-foxnews.jpg",
@@ -113597,7 +113786,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-nbcnews.jpg",
@@ -113631,7 +113821,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "also_on": [
@@ -113671,7 +113862,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "also_on": [
@@ -113711,7 +113903,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-washingtonpost.jpg",
@@ -113886,7 +114079,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-ajenglish.jpg",
@@ -114022,7 +114216,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-lpga.jpg",
@@ -114095,7 +114290,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07"
+      "updated": "2026-12-07",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-skysportsnews.jpg",
@@ -114129,7 +114325,8 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/x-dazn.jpg",
@@ -114869,7 +115066,8 @@
       "name": "Los Angeles Football Club",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "brand": true
     },
     {
       "avatar": "assets/avatars/threads-lagalaxy.jpg",
