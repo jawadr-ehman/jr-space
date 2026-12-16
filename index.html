@@ -101,6 +101,19 @@
   .btn:hover{background:var(--accent-dark)}
   .nl-parsed{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
   .nl-parsed:empty{display:none}
+  .jr-tools{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--surface,#fff)}
+  .jr-tools-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .jr-tools details{margin-top:10px}
+  .jr-tools summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--ink)}
+  .jr-tools input[type=text],.jr-tools textarea{flex:1;min-width:220px;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1px solid var(--line);background:var(--surface,#fff);color:var(--ink)}
+  .jr-tools textarea{width:100%;min-height:84px;box-sizing:border-box}
+  .jr-preview{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:12.5px;color:#5b6b82}
+  .jr-preview:empty{display:none}
+  .jr-prev-pill{font-weight:700;background:rgba(37,99,235,.12);color:var(--ink);border:1px dashed var(--accent);border-radius:999px;padding:3px 9px}
+  .jr-ex{cursor:pointer}
+  .jr-bulk-out{margin-top:10px;font-size:13px;max-height:260px;overflow:auto}
+  .jr-bulk-out table{border-collapse:collapse;width:100%}
+  .jr-bulk-out td,.jr-bulk-out th{border-bottom:1px solid var(--line);padding:5px 7px;text-align:left;word-break:break-all}
   .parsed-pill{font-size:12.5px;font-weight:700;background:var(--accent);color:#fff;border-radius:999px;padding:4px 10px}
   .parsed-clear{font-size:12.5px;font-weight:700;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
   .mode-note{margin:10px 0 0;color:var(--muted);font-size:13.5px}
@@ -1545,6 +1558,38 @@ body.discover-on #discoverView{padding-bottom:0}
         <button class="btn" type="submit">AI Search</button>
       </form>
       <div class="nl-parsed" id="nlParsed" aria-live="polite"></div>
+      <div class="jr-preview" id="jrParsePreview" aria-live="polite"></div>
+      <div class="jr-tools" id="jrTools">
+        <div class="jr-tools-row">
+          <span style="font-size:13px;font-weight:800">Intelligent Search tools</span>
+          <button class="mini jr-ex" type="button" data-jr-example="US skincare creators 50k+ followers with email, no crypto">Example: skincare</button>
+          <button class="mini jr-ex" type="button" data-jr-example="fitness coaches avg views 100k+ exclude gaming">Example: fitness</button>
+          <button class="mini" type="button" id="jrShareBtn">Copy share link</button>
+          <label style="font-size:13px;font-weight:700;display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="jrHideSeen" /> Hide already seen</label>
+          <button class="mini" type="button" id="jrMarkSeen">Mark shown as seen</button>
+          <button class="mini" type="button" id="jrClearSeen">Clear seen</button>
+          <span id="jrSeenCount" style="font-size:12.5px;color:#5b6b82"></span>
+        </div>
+        <details>
+          <summary>Find similar creators by profile URL or @handle</summary>
+          <div class="jr-tools-row" style="margin-top:8px">
+            <input type="text" id="jrSimilarInput" placeholder="Paste a creator profile URL or @handle" autocomplete="off" />
+            <button class="mini" type="button" id="jrSimilarBtn">Find similar</button>
+          </div>
+        </details>
+        <details>
+          <summary>Bulk email lookup by profile URLs or @handles</summary>
+          <div style="margin-top:8px">
+            <textarea id="jrBulkInput" placeholder="Paste one profile URL or @handle per line"></textarea>
+            <div class="jr-tools-row" style="margin-top:8px">
+              <button class="mini" type="button" id="jrBulkBtn">Look up emails</button>
+              <button class="mini" type="button" id="jrBulkCopy">Copy CSV</button>
+              <button class="mini" type="button" id="jrBulkCsv">Download CSV</button>
+            </div>
+            <div class="jr-bulk-out" id="jrBulkOut"></div>
+          </div>
+        </details>
+      </div>
     </div>
 
     <div class="mode-panel" id="searchPanel" hidden>
@@ -2331,7 +2376,12 @@ var smartMin=null, smartMax=null, smartERmin=null;
 var smartChips=[];
 var smartSearched=false;
 var smartTags=[];
-function clearSmart(){ smartLoc=""; smartUK=false; smartMuslim=false; smartNoMusic=false; smartNoFlex=false; smartNoFight=false; smartMin=null; smartMax=null; smartERmin=null; smartChips=[]; smartSearched=false; smartTags=[]; var box=document.getElementById("nlParsed"); if(box) box.innerHTML=""; }
+var smartExclude=[];
+var jrSimilarSeed=null;
+var jrSeenSet={};
+try{ (JSON.parse(localStorage.getItem('jrs_seen_v1')||'[]')).forEach(function(k){ jrSeenSet[k]=1; }); }catch(e){}
+function jrSaveSeen(){ try{ localStorage.setItem('jrs_seen_v1', JSON.stringify(Object.keys(jrSeenSet).slice(-20000))); }catch(e){} }
+function clearSmart(){ smartLoc=""; smartUK=false; smartMuslim=false; smartNoMusic=false; smartNoFlex=false; smartNoFight=false; smartMin=null; smartMax=null; smartERmin=null; smartChips=[]; smartSearched=false; smartTags=[]; smartExclude=[]; jrSimilarSeed=null; var box=document.getElementById("nlParsed"); if(box) box.innerHTML=""; }
 /* Topic / #hashtag matching, a tag like #dailyroutine matches the topic
    "daily routine" (spaces, underscores and dashes ignored) in a creator's
    topics, bio or hashtags, and also matches the plain word in name or @handle. */
@@ -2710,6 +2760,20 @@ function applyFilters(){
   if(sharedMode && sharedSet){
     return CREATORS.filter(function(c){ return sharedSet.has(creatorKey(c)); });
   }
+  if(jrSimilarSeed){
+    var seed=jrSimilarSeed, seedFol=Math.max(1,Number(seed.followers)||1);
+    var sims=CREATORS.filter(function(c){
+      if(creatorKey(c)===creatorKey(seed)) return false;
+      if(isExcluded(c)) return false;
+      if(seed.niche) return String(c.niche||"").toLowerCase()===String(seed.niche).toLowerCase() || topicMatch(c, seed.niche);
+      return c.platform===seed.platform;
+    });
+    sims.sort(function(a,b){
+      var pa=(a.platform===seed.platform?0:1)-(b.platform===seed.platform?0:1); if(pa) return pa;
+      return Math.abs(Math.log(Math.max(1,Number(a.followers)||1)/seedFol))-Math.abs(Math.log(Math.max(1,Number(b.followers)||1)/seedFol));
+    });
+    return dedupeCreators(sims);
+  }
   var f=getFilters();
   var dbDate=new Date(String(CREATORS_DB.updated)+"T00:00:00");
   var out=CREATORS.filter(function(c){
@@ -2734,6 +2798,8 @@ function applyFilters(){
     if(smartNoMusic && /music/i.test(c.fail_reason||"")) return false;
     if(smartNoFlex && /flex/i.test(c.fail_reason||"")) return false;
     if(smartNoFight && /(fighter|fighting|boxing)/i.test(c.fail_reason||"")) return false;
+    if(smartExclude.length){ for(var xi=0; xi<smartExclude.length; xi++){ if(topicMatch(c, smartExclude[xi])) return false; } }
+    var hsEl=document.getElementById("jrHideSeen"); if(hsEl && hsEl.checked && jrSeenSet[creatorKey(c)]) return false;
     if(smartMin!==null && !(c.followers>=smartMin)) return false;
     if(smartMax!==null && !(c.followers<=smartMax)) return false;
     if(smartERmin!==null){ var ev2=erValue(c); if(ev2===null || ev2<smartERmin) return false; }
@@ -3564,6 +3630,9 @@ document.getElementById("modeTabAI").addEventListener("click", function(){ switc
 document.getElementById("modeTabSearch").addEventListener("click", function(){ switchMode("search"); });
 function applySmartSearch(){
   var raw=document.getElementById("q").value;
+  window.jrLastBrief=raw;
+  var hs0=document.getElementById("jrHideSeen");
+  if(hs0 && hs0.checked && typeof lastShown!=="undefined" && lastShown && lastShown.length){ lastShown.forEach(function(c){ jrSeenSet[creatorKey(c)]=1; }); jrSaveSeen(); if(typeof jrUpdateSeenCount==="function") jrUpdateSeenCount(); }
   resetAll(true);
   parseSmartQuery(raw);
   recordSearch("AI search", raw);
@@ -3692,6 +3761,10 @@ function undoSmartChip(key){
   else if(key==="verified"){ document.getElementById("fVerifiedOnly").checked=false; }
   else if(key==="email"){ document.getElementById("fEmailToggle").checked=false; }
   else if(key==="recent"){ document.getElementById("fLastPost").value=""; }
+  else if(key==="views"){ document.getElementById("fViewsFrom").value=""; document.getElementById("fViewsTo").value=""; }
+  else if(key.indexOf("excl:")===0){ var ex=key.slice(5); smartExclude=smartExclude.filter(function(x){ return x!==ex; }); }
+  else if(key==="syn"){ smartTags=[]; }
+  else if(key==="similar"){ jrSimilarSeed=null; }
   else if(key.indexOf("tag:")===0){ var tg=key.slice(4); smartTags=smartTags.filter(function(x){ return x!==tg; }); }
   else if(key==="text"){ document.getElementById("q").value=""; document.getElementById("qBasic").value=""; document.getElementById("fCreator").value=""; }
   smartChips=smartChips.filter(function(ch){ return ch.key!==key; });
@@ -3708,6 +3781,23 @@ function parseSmartQuery(raw){
   rest=rest.replace(/#([a-z0-9_]+)/g, function(mm, g){ if(tagHits.indexOf(g)===-1) tagHits.push(g); return " "; });
   tagHits.forEach(function(g){ if(smartTags.indexOf(g)===-1) smartTags.push(g); chip("tag:"+g, "#"+g); });
   function mult(v,u){ v=parseFloat(v); if(u==="k") return Math.round(v*1000); if(u==="m") return Math.round(v*1000000); return Math.round(v); }
+  /* Average views first, so "avg views 100k+" is not read as followers */
+  var vm=rest.match(/(?:avg|average)?\s*views?\s*(?:over|above|more than|>=)?\s*(\d+(?:\.\d+)?)\s*(k|m)?\s*\+/) || rest.match(/(\d+(?:\.\d+)?)\s*(k|m)\+?\s*(?:avg|average)?\s*views?/) || rest.match(/(?:avg|average)?\s*views?\s*(?:over|above|more than)\s*(\d+(?:\.\d+)?)\s*(k|m)?/);
+  if(vm){ var vv2=mult(vm[1],vm[2]); document.getElementById("fViewsFrom").value=vv2; chip("views","Avg views "+fmtNum(vv2)+"+"); rest=rest.replace(vm[0]," "); }
+  var vmu=rest.match(/(?:avg|average)?\s*views?\s*(?:under|below|less than)\s*(\d+(?:\.\d+)?)\s*(k|m)?/);
+  if(vmu){ var vu2=mult(vmu[1],vmu[2]); document.getElementById("fViewsTo").value=vu2; chip("views","Avg views under "+fmtNum(vu2)); rest=rest.replace(vmu[0]," "); }
+  /* Topic exclusions: "no crypto", "exclude gaming", "without alcohol" */
+  var exclStop={email:1,music:1,flex:1,fight:1,fighting:1,creators:1,creator:1,followers:1,views:1,likes:1};
+  rest=rest.replace(/\b(?:exclude|excluding|no|without)\s+([a-z][a-z0-9]*(?:\s+[a-z][a-z0-9]*)?)/g, function(mm, term){
+    var words=term.trim().split(/\s+/);
+    if(exclStop[words[0]]) return mm;
+    var tailStop={creators:1,creator:1,followers:1,follower:1,with:1,and:1,over:1,under:1,in:1,from:1,only:1};
+    if(words.length>1 && tailStop[words[1]]) words=[words[0]];
+    var exTerm=words.join(" ");
+    if(smartExclude.indexOf(exTerm)===-1) smartExclude.push(exTerm);
+    chip("excl:"+exTerm, "Exclude: "+exTerm);
+    return " ";
+  });
   /* Followers, "5k-100k", "between 5k and 100k", "10k+", "1M+", "under 50k" */
   var m=rest.match(/between\s+(\d+(?:\.\d+)?)\s*(k|m)?\s+(?:and|to)\s+(\d+(?:\.\d+)?)\s*(k|m)?/) || rest.match(/(\d+(?:\.\d+)?)\s*(k|m)?\s*-\s*(\d+(?:\.\d+)?)\s*(k|m)?/);
   if(m){
@@ -3734,6 +3824,15 @@ function parseSmartQuery(raw){
       setPlatform(platMap[pi][1]); chip("platform","Platform: "+platMap[pi][1]); rest=rest.split(platMap[pi][0]).join(" "); break;
     }
   }
+  /* Synonym / tag expansion: one brief word also matches related topics */
+  var synMap={skincare:["skincare","skin care","beauty","acne","glow"],fitness:["fitness","gym","workout","bodybuilding"],makeup:["makeup","beauty","cosmetics"],crypto:["crypto","bitcoin","web3"],gaming:["gaming","gamer","esports"],food:["food","recipe","cooking","chef"],travel:["travel","tourism","adventure"],fashion:["fashion","style","outfit"],tech:["tech","technology","gadgets","software"],finance:["finance","investing","money","stocks"],comedy:["comedy","funny","humor"],music:["music","singer","song"],dance:["dance","dancer"],health:["health","wellness","nutrition"],business:["business","entrepreneur","marketing"],education:["education","teacher","learning"],photography:["photography","photographer","camera"],pets:["pets","dog","cat","animals"],cars:["cars","automotive","auto"],sports:["sports","athlete","football"],parenting:["parenting","mom","family"],diy:["diy","crafts","handmade"]};
+  var synHit="";
+  Object.keys(synMap).forEach(function(k){ if(!synHit && rest.indexOf(" "+k+" ")!==-1) synHit=k; });
+  if(synHit){
+    synMap[synHit].forEach(function(tg){ if(smartTags.indexOf(tg)===-1) smartTags.push(tg); });
+    chip("syn","Topic: "+synHit+" (also "+synMap[synHit].slice(1).join(", ")+")");
+    rest=rest.split(" "+synHit+" ").join(" ");
+  }
   /* Niche / topic, matched against the topics that exist in the data */
   var niches=[]; CREATORS.forEach(function(c){ if(c.niche && niches.indexOf(c.niche)===-1) niches.push(c.niche); });
   niches.sort(function(a,b){ return b.length-a.length; });
@@ -3753,13 +3852,13 @@ function parseSmartQuery(raw){
     });
     foundNiche=exact||partialTok||"";
   }
-  if(foundNiche){ document.getElementById("fNiche").value=foundNiche; chip("niche","Niche: "+foundNiche); rest=rest.split(foundNiche.toLowerCase()).join(" "); nicheTokens({niche:foundNiche}).forEach(function(tok){ rest=rest.split(" "+tok+" ").join(" "); }); }
+  if(foundNiche && !synHit){ document.getElementById("fNiche").value=foundNiche; chip("niche","Niche: "+foundNiche); rest=rest.split(foundNiche.toLowerCase()).join(" "); nicheTokens({niche:foundNiche}).forEach(function(tok){ rest=rest.split(" "+tok+" ").join(" "); }); }
   /* Location, UK, then country names, then cities from the data */
   if(rest.indexOf(" uk ")!==-1 || rest.indexOf("united kingdom")!==-1 || rest.indexOf(" britain ")!==-1 || rest.indexOf(" england ")!==-1){
     smartUK=true; chip("loc","Location: UK"); rest=rest.split(" uk ").join(" ").split("united kingdom").join(" ").split(" britain ").join(" ").split(" england ").join(" ");
   } else {
     var countryHit="";
-    var aliases={"usa":"United States","america":"United States","uae":"United Arab Emirates"};
+    var aliases={"usa":"United States","us":"United States","america":"United States","uae":"United Arab Emirates"};
     var aliasKeys=Object.keys(aliases);
     for(var ai=0; ai<aliasKeys.length; ai++){
       if(rest.indexOf(" "+aliasKeys[ai]+" ")!==-1){ countryHit=aliases[aliasKeys[ai]]; rest=rest.split(" "+aliasKeys[ai]+" ").join(" "); break; }
@@ -3806,7 +3905,7 @@ function parseSmartQuery(raw){
      otherwise just ignore it via the stop list). */
   if(/\b(male|female|men|women|man|woman|ladies|girls|boys|guys)\b/.test(rest)){ chip("gender","Gender is not recorded in the data yet"); }
   /* Leftover words → plain text search; a lone "x" means the X platform */
-  var stop={the:1,creators:1,creator:1,find:1,in:1,followers:1,follower:1,subscribers:1,subscriber:1,subs:1,fans:1,over:1,above:1,under:1,below:1,than:1,more:1,less:1,views:1,likes:1,engagement:1,from:1,between:1,for:1,to:1,of:1,a:1,an:1,on:1,at:1,least:1,minimum:1,maximum:1,around:1,about:1,based:1,located:1,who:1,have:1,having:1,their:1,channels:1,channel:1,accounts:1,account:1,influencers:1,influencer:1,people:1,posts:1,videos:1,per:1,by:1,near:1,dhoondo:1,chahiye:1,with:1,and:1,aur:1,mein:1,wale:1,wala:1,only:1,sirf:1,show:1,dikhao:1,ko:1,ka:1,ki:1,ke:1,ho:1,hai:1,er:1,no:1,has:1,without:1,male:1,men:1,man:1,female:1,women:1,woman:1,ladies:1,girls:1,boys:1,guys:1};
+  var stop={the:1,creators:1,creator:1,find:1,in:1,followers:1,follower:1,subscribers:1,subscriber:1,subs:1,fans:1,over:1,above:1,under:1,below:1,than:1,more:1,less:1,views:1,likes:1,engagement:1,from:1,between:1,for:1,to:1,of:1,a:1,an:1,on:1,at:1,least:1,minimum:1,maximum:1,around:1,about:1,based:1,located:1,who:1,have:1,having:1,their:1,channels:1,channel:1,accounts:1,account:1,influencers:1,influencer:1,people:1,posts:1,videos:1,coach:1,coaches:1,trainer:1,trainers:1,expert:1,experts:1,specialist:1,specialists:1,per:1,by:1,near:1,dhoondo:1,chahiye:1,with:1,and:1,aur:1,mein:1,wale:1,wala:1,only:1,sirf:1,show:1,dikhao:1,ko:1,ka:1,ki:1,ke:1,ho:1,hai:1,er:1,no:1,has:1,without:1,male:1,men:1,man:1,female:1,women:1,woman:1,ladies:1,girls:1,boys:1,guys:1};
   var leftover=rest.split(/\s+/).map(function(w){ return w.replace(/[^a-z0-9@_.\-]/g,""); }).filter(function(w){ return (w.length>=2 || w==="x") && !stop[w] && isNaN(parseFloat(w)); });
   leftover=leftover.filter(function(w){
     if(w==="x"){ if(!platformFilter){ setPlatform("X"); chip("platform","Platform: X"); } return false; }
@@ -6042,6 +6141,187 @@ document.addEventListener("keydown", function(e){
   var q = document.getElementById("q");
   if(q){ e.preventDefault(); q.focus(); q.scrollIntoView({block:"center", behavior:"smooth"}); }
 });
+</script>
+<script>
+/* JR Space Intelligent Search tools, added 2026-12-16 (Jawad approved):
+   AI Parse live preview, similar-by-URL, hide-seen dedup, shareable
+   snapshot link, bulk email lookup. Original code, own data only. */
+(function(){
+  function $(id){ return document.getElementById(id); }
+  window.jrUpdateSeenCount=function(){
+    var el=$("jrSeenCount"); if(el) el.textContent=Object.keys(jrSeenSet).length+" seen";
+  };
+  jrUpdateSeenCount();
+
+  /* ---- AI Parse live preview: shows what the brief will become,
+     before Search is pressed. Edit the brief to change it. ---- */
+  var synKeys=["skincare","fitness","makeup","crypto","gaming","food","travel","fashion","tech","finance","comedy","music","dance","health","business","education","photography","pets","cars","sports","parenting","diy"];
+  function previewLabels(raw){
+    var t=" "+String(raw||"").toLowerCase()+" ", labels=[];
+    var vm=t.match(/(?:avg|average)?\s*views?\s*(?:over|above|more than)?\s*(\d+(?:\.\d+)?)\s*(k|m)?\s*\+/)||t.match(/(\d+(?:\.\d+)?)\s*(k|m)\+?\s*(?:avg|average)?\s*views?/);
+    if(vm){ labels.push("Avg views "+vm[1]+(vm[2]||"")+"+"); t=t.replace(vm[0]," "); }
+    t=t.replace(/\b(?:exclude|excluding|no|without)\s+([a-z][a-z0-9]*)/g,function(mm,w){ if(["email","music","flex","fight"].indexOf(w)===-1) labels.push("Exclude: "+w); return " "; });
+    var fm=t.match(/(\d+(?:\.\d+)?)\s*(k|m)\s*\+/)||t.match(/(?:over|above|more than)\s*(\d+(?:\.\d+)?)\s*(k|m)?/);
+    if(fm) labels.push("Followers "+fm[1]+(fm[2]||"")+"+");
+    var fu=t.match(/(?:under|below|less than)\s*(\d+(?:\.\d+)?)\s*(k|m)?/); if(fu) labels.push("Followers under "+fu[1]+(fu[2]||""));
+    ["instagram","tiktok","youtube","twitch","linkedin","threads","facebook","twitter"].forEach(function(p){ if(t.indexOf(" "+p+" ")!==-1) labels.push("Platform: "+p); });
+    synKeys.forEach(function(k){ if(t.indexOf(" "+k+" ")!==-1) labels.push("Topic: "+k+" + related"); });
+    if(t.indexOf("email")!==-1 && t.indexOf("no email")===-1) labels.push("Has email");
+    if(/\b(us|usa|america|united states)\b/.test(t)) labels.push("Location: United States");
+    if(/\b(uk|united kingdom|england)\b/.test(t)) labels.push("Location: UK");
+    if(t.indexOf(" verified ")!==-1) labels.push("Verified only");
+    return labels;
+  }
+  var prevTimer=null;
+  function showPreview(){
+    var box=$("jrParsePreview"), q=$("q"); if(!box||!q) return;
+    var raw=q.value.trim();
+    if(raw.length<3){ box.innerHTML=""; return; }
+    var labels=previewLabels(raw);
+    box.innerHTML='<span style="font-weight:800">AI Parse preview:</span>'+(labels.length?labels.map(function(l){ return '<span class="jr-prev-pill">'+esc(l)+'</span>'; }).join(""):'<span>topic search</span>')+'<span>Review, edit the brief if needed, then press AI Search.</span>';
+  }
+  var qEl=$("q");
+  if(qEl) qEl.addEventListener("input",function(){ clearTimeout(prevTimer); prevTimer=setTimeout(showPreview,250); });
+  document.querySelectorAll("[data-jr-example]").forEach(function(b){
+    b.addEventListener("click",function(){ if(qEl){ qEl.value=b.getAttribute("data-jr-example"); qEl.focus(); showPreview(); } });
+  });
+
+  /* ---- Hide already seen (search-round dedup) ---- */
+  var hideEl=$("jrHideSeen");
+  if(hideEl) hideEl.addEventListener("change",function(){ render(); });
+  var markBtn=$("jrMarkSeen");
+  if(markBtn) markBtn.addEventListener("click",function(){
+    var list=(typeof lastShown!=="undefined"&&lastShown&&lastShown.length)?lastShown:currentList.slice(0,50);
+    list.forEach(function(c){ jrSeenSet[creatorKey(c)]=1; }); jrSaveSeen(); jrUpdateSeenCount();
+    toast("Marked "+list.length+" creators as seen");
+    if(hideEl&&hideEl.checked) render();
+  });
+  var clearBtn=$("jrClearSeen");
+  if(clearBtn) clearBtn.addEventListener("click",function(){
+    jrSeenSet={}; jrSaveSeen(); jrUpdateSeenCount(); toast("Seen list cleared"); render();
+  });
+
+  /* ---- Shareable snapshot link ---- */
+  function b64e(str){ return btoa(unescape(encodeURIComponent(str))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); }
+  function b64d(str){ str=str.replace(/-/g,"+").replace(/_/g,"/"); while(str.length%4) str+="="; return decodeURIComponent(escape(atob(str))); }
+  var shareBtn=$("jrShareBtn");
+  if(shareBtn) shareBtn.addEventListener("click",function(){
+    var snap=captureFilters();
+    snap._smart={min:smartMin,max:smartMax,tags:smartTags,exclude:smartExclude,loc:smartLoc,uk:smartUK,brief:(window.jrLastBrief||($("q")?$("q").value:""))};
+    var url=location.origin+location.pathname+"#s="+b64e(JSON.stringify(snap));
+    function done(){ toast("Share link copied"); }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done,function(){ prompt("Copy this share link:",url); }); }
+    else prompt("Copy this share link:",url);
+    try{ history.replaceState(null,"","#s="+b64e(JSON.stringify(snap))); }catch(e){}
+  });
+  (function restoreSnapshot(){
+    var m=String(location.hash||"").match(/#s=([A-Za-z0-9\-_]+)/); if(!m) return;
+    try{
+      var snap=JSON.parse(b64d(m[1])); if(!snap||typeof snap!=="object") return;
+      var sm=snap._smart||{}; delete snap._smart;
+      applySnapshot(snap);
+      smartMin=(sm.min===undefined?null:sm.min); smartMax=(sm.max===undefined?null:sm.max);
+      smartTags=sm.tags||[]; smartExclude=sm.exclude||[]; smartLoc=sm.loc||""; smartUK=!!sm.uk;
+      smartChips=[]; smartSearched=true;
+      if(sm.brief){ window.jrLastBrief=sm.brief; var pv=$("jrParsePreview"); if(pv) pv.innerHTML='<span style="font-weight:800">Shared brief:</span><span class="jr-prev-pill">'+esc(sm.brief)+'</span>'; }
+      if(smartTags.length) smartChips.push({key:"syn",label:"Topics: "+smartTags.join(", ")});
+      smartExclude.forEach(function(x){ smartChips.push({key:"excl:"+x,label:"Exclude: "+x}); });
+      render(); renderSmartChips();
+      toast("Shared search restored");
+    }catch(e){}
+  })();
+
+  /* ---- Similar creators by URL / handle ---- */
+  function extractHandle(input){
+    var s=String(input||"").trim(); if(!s) return "";
+    var at=s.match(/@([A-Za-z0-9._\-]+)/); if(at) return at[1].toLowerCase();
+    if(/^[A-Za-z0-9._\-]+$/.test(s)) return s.toLowerCase();
+    try{
+      var u=new URL(s.indexOf("://")===-1?"https://"+s:s);
+      var parts=u.pathname.split("/").filter(function(x){ return x&&["channel","user","c","in","company","profile.php"].indexOf(x.toLowerCase())===-1; });
+      if(parts.length) return parts[parts.length-1].replace(/^@/,"").toLowerCase();
+    }catch(e){}
+    return "";
+  }
+  window.jrExtractHandle=extractHandle;
+  function findByHandle(h){
+    if(!h) return null;
+    var exact=null, partial=null;
+    for(var i=0;i<CREATORS.length;i++){
+      var c=CREATORS[i], ch=String(c.handle||"").replace(/^@/,"").toLowerCase();
+      if(ch===h){ if(c.niche) return c; exact=exact||c; }
+      else if(!partial && normLink(c.link).indexOf("/"+h)!==-1) partial=c;
+    }
+    return exact||partial;
+  }
+  var simBtn=$("jrSimilarBtn");
+  function runSimilar(){
+    var inp=$("jrSimilarInput"); if(!inp) return;
+    var h=extractHandle(inp.value);
+    if(!h){ toast("Paste a profile URL or @handle first"); return; }
+    if(!CREATORS.length){ toast("Database is still loading, try again in a moment"); return; }
+    var seed=findByHandle(h);
+    if(!seed){ toast("@"+h+" is not in the JR Space database yet"); return; }
+    resetAll(false);
+    jrSimilarSeed=seed;
+    smartChips=[{key:"similar",label:"Similar to "+seed.handle+" ("+seed.platform+(seed.niche?", "+seed.niche:"")+")"}];
+    smartSearched=true;
+    render(); renderSmartChips();
+    toast("Similar creators to "+seed.handle+": "+fmtInt(currentList.length));
+    var g=$("grid"); if(g) g.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  if(simBtn) simBtn.addEventListener("click",runSimilar);
+  var simInp=$("jrSimilarInput");
+  if(simInp) simInp.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); runSimilar(); } });
+
+  /* ---- Bulk email lookup ---- */
+  var bulkRows=[];
+  function bulkCSV(){
+    var lines=["input,handle,platform,email"];
+    bulkRows.forEach(function(r){ lines.push([r.input,r.handle,r.platform,r.email].map(function(v){ return '"'+String(v||"").replace(/"/g,'""')+'"'; }).join(",")); });
+    return lines.join("\n");
+  }
+  var bulkBtn=$("jrBulkBtn");
+  if(bulkBtn) bulkBtn.addEventListener("click",function(){
+    var inp=$("jrBulkInput"), out=$("jrBulkOut"); if(!inp||!out) return;
+    var tokens=inp.value.split(/[\s,;]+/).map(function(x){ return x.trim(); }).filter(Boolean);
+    if(!tokens.length){ toast("Paste profile URLs or @handles first"); return; }
+    if(!CREATORS.length){ toast("Database is still loading, try again in a moment"); return; }
+    var byHandle={}, byEmail={};
+    CREATORS.forEach(function(c){
+      var ch=String(c.handle||"").replace(/^@/,"").toLowerCase();
+      if(ch&&(!byHandle[ch]||c.email)) byHandle[ch]=c;
+      if(c.email) byEmail[String(c.email).toLowerCase()]=c;
+    });
+    bulkRows=[]; var found=0;
+    tokens.forEach(function(tok){
+      var c=null;
+      if(tok.indexOf("@")!==-1&&tok.indexOf(".")!==-1&&tok.indexOf("/")=== -1&&!/instagram|tiktok|youtube/.test(tok)) c=byEmail[tok.toLowerCase()]||null;
+      if(!c){ var h=extractHandle(tok); c=h?(byHandle[h]||findByHandle(h)):null; }
+      if(c&&c.email) found++;
+      bulkRows.push({input:tok,handle:c?c.handle:"",platform:c?c.platform:"",email:c&&c.email?c.email:"Not found"});
+    });
+    out.innerHTML='<div style="font-weight:800;margin-bottom:6px">'+found+" of "+tokens.length+" emails found</div>"+
+      "<table><tr><th>Input</th><th>Handle</th><th>Platform</th><th>Email</th></tr>"+
+      bulkRows.map(function(r){ return "<tr><td>"+esc(r.input)+"</td><td>"+esc(r.handle)+"</td><td>"+esc(r.platform)+"</td><td>"+esc(r.email)+"</td></tr>"; }).join("")+"</table>";
+    toast(found+" of "+tokens.length+" emails found");
+  });
+  var bulkCopy=$("jrBulkCopy");
+  if(bulkCopy) bulkCopy.addEventListener("click",function(){
+    if(!bulkRows.length){ toast("Run the lookup first"); return; }
+    if(navigator.clipboard) navigator.clipboard.writeText(bulkCSV());
+    toast("CSV copied");
+  });
+  var bulkCsv=$("jrBulkCsv");
+  if(bulkCsv) bulkCsv.addEventListener("click",function(){
+    if(!bulkRows.length){ toast("Run the lookup first"); return; }
+    var blob=new Blob([bulkCSV()],{type:"text/csv"});
+    var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="jr-space-bulk-emails.csv";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); },2000);
+    toast("CSV downloaded");
+  });
+})();
 </script>
 </body>
 </html>
