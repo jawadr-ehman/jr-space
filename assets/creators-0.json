@@ -515,7 +515,8 @@
       "name": "Jahedul",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-j4hedul_.jpg"
     },
     {
       "bio": "Gym Owner | Transformation Specialist\nTransforming Bodies. Building Mindsets.\nNo Excuses. Just Results.\nReady to transform? APPLY NOW ⬇️\n@teamzpt",
@@ -528,7 +529,8 @@
       "name": "ZAFF THE PERSONAL TRAINER",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-zaffthept.jpg"
     },
     {
       "bio": "الحمد لله\nI recite Qur’aan and lift sometimes everyday🫡",
@@ -542,7 +544,8 @@
       "name": "Mohamed",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "verified_fail"
+      "status": "verified_fail",
+      "avatar": "assets/avatars/tiktok-haafiz_lifts.jpg"
     },
     {
       "bio": "I help career-driven Muslim men build the body, master their nafs & strengthen their deen.\n👇 Apply or DM “IHSAN” for info",
@@ -554,7 +557,8 @@
       "name": "Ginoe Musa",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-ginoemusa.jpg"
     },
     {
       "bio": "La ilaha illa allah\n\nAkhi_alfie Instagram 🤲💚\n\nUp for content collabs inbox me 💚",
@@ -568,7 +572,8 @@
       "name": "akhi_alfie",
       "niche": "lifestyle",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-akhi_alfie.jpg"
     },
     {
       "bio": "Football, Food, Things to Do\nSubscribe to my YouTube channel.",
@@ -581,7 +586,8 @@
       "name": "onlyonecaptain",
       "niche": "lifestyle",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-onlyonecaptain.jpg"
     },
     {
       "bio": "IG: amadukanujr\n\nHere to inspire, not impress.",
@@ -595,7 +601,8 @@
       "name": "AMADU",
       "niche": "fitness/lifestyle",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-amadukanujr.jpg"
     },
     {
       "bio": "ᴇʟᴇᴄᴛʀɪᴄ ᴇɴɢɪɴᴇᴇʀ ⚡︎\nᴘᴇʀsᴏɴᴀʟ ᴛʀᴀɪɴᴇʀ 𝄂—𝄂\nʙɢᴡ | 𝟷𝟼ᴛʜ | ᴀᴘʀɪʟ ♈︎",
@@ -607,7 +614,8 @@
       "name": "Mustafa Ali",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-mustafa_gym1.jpg"
     },
     {
       "bio": "🇧🇩\nJust straight Real Talk & Value \nPT/Online Fitness Coach \n100+ Transformations \n1-1 Coaching 👇",
@@ -620,7 +628,8 @@
       "name": "bilalhussainfitness",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "verified_fail"
+      "status": "verified_fail",
+      "avatar": "assets/avatars/tiktok-bilalhussainfitness.jpg"
     },
     {
       "bio": "Just a normal person living life 🙂",
@@ -634,7 +643,8 @@
       "name": "abutorabislam",
       "niche": "lifestyle",
       "platform": "TikTok",
-      "status": "verified_fail"
+      "status": "verified_fail",
+      "avatar": "assets/avatars/tiktok-abutorabislam.jpg"
     },
     {
       "bio": "Im here to running",
@@ -647,7 +657,8 @@
       "name": "eslamcalix",
       "niche": "fitness",
       "platform": "TikTok",
-      "status": "pending"
+      "status": "pending",
+      "avatar": "assets/avatars/tiktok-eslamcalix.jpg"
     },
     {
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_n_1ODQx19XQ6G29JytVGt1maDNJEzakv_Lz24UVY60gZE=s48-c-k-c0x00ffffff-no-rj",
@@ -833,7 +844,8 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 708000
+      "views": 708000,
+      "avatar": "assets/avatars/youtube-nikkietutorials.jpg"
     },
     {
       "avatar": "assets/avatars/youtube-jeffreestar.jpg",
@@ -1149,7 +1161,8 @@
       "sponsored": false,
       "status": "verified_pass",
       "updated": "2026-12-01",
-      "views": 12440000
+      "views": 12440000,
+      "avatar": "assets/avatars/youtube-mrwhosetheboss.jpg"
     },
     {
       "avatar": "assets/avatars/youtube-linustechtips.jpg",
@@ -1405,7 +1418,8 @@
       "niche": "finance",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 596500
+      "views": 596500,
+      "avatar": "assets/avatars/youtube-grahamstephan.jpg"
     },
     {
       "avatar": "assets/avatars/youtube-andreijikh.jpg",
@@ -2322,7 +2336,7 @@
     {
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162983068,
+      "followers": 162981775,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2335,7 +2349,7 @@
         "#handsdown",
         "#doordashpartner"
       ],
-      "likes": 2706009439,
+      "likes": 2706030100,
       "link": "https://www.tiktok.com/@khaby.lame",
       "location": "Milan, Milan, Italy",
       "name": "Khabane Lame",
@@ -2349,12 +2363,12 @@
     {
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160791110,
+      "followers": 160793286,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
       ],
-      "likes": 12418247639,
+      "likes": 12418389121,
       "link": "https://www.tiktok.com/@charlidamelio",
       "location": "Los Angeles, California, United States",
       "name": "charli d'amelio",
@@ -2368,9 +2382,9 @@
     {
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
       "bio": "Checkout My New Book! 👇",
-      "followers": 150158731,
+      "followers": 150168672,
       "handle": "@mrbeast",
-      "likes": 1601435537,
+      "likes": 1601649678,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -2382,7 +2396,7 @@
     {
       "avatar": "assets/avatars/tiktok-bellapoarch.jpg",
       "bio": "Picnic At The Cemetery",
-      "followers": 91400000,
+      "followers": 91230285,
       "handle": "@bellapoarch",
       "link": "https://www.tiktok.com/@bellapoarch",
       "location": "Los Angeles, California, United States",
@@ -2391,11 +2405,12 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1121380
+      "views": 1121380,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-addisonre.jpg",
-      "followers": 87600000,
+      "followers": 87451388,
       "handle": "@addisonre",
       "hashtags": [
         "#SummerForever",
@@ -2415,12 +2430,13 @@
       "platform": "TikTok",
       "sponsored": true,
       "status": "verified_pass",
-      "views": 8370000
+      "views": 8370000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-zachking.jpg",
       "bio": "Bringing a little more wonder into the world, 15 seconds at a time",
-      "followers": 86700000,
+      "followers": 86852135,
       "handle": "@zachking",
       "hashtags": [
         "#hack",
@@ -2442,12 +2458,13 @@
       "platform": "TikTok",
       "sponsored": true,
       "status": "verified_pass",
-      "views": 11730000
+      "views": 11730000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-kimberly.loaiza.jpg",
       "bio": "Hola linduras ✨ Únete al grupo 👇🏻",
-      "followers": 83500000,
+      "followers": 83535881,
       "handle": "@kimberly.loaiza",
       "hashtags": [
         "#fyp",
@@ -2468,12 +2485,13 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 9260000
+      "views": 9260000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-therock.jpg",
       "bio": "CEO of #RockTok / Life's so much sweeter when you're not an asshole",
-      "followers": 80200000,
+      "followers": 80413376,
       "handle": "@therock",
       "hashtags": [
         "#JUMANJI",
@@ -2514,12 +2532,13 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 660450
+      "views": 660450,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-willsmith.jpg",
       "bio": "Same kid from West Philly.",
-      "followers": 77700000,
+      "followers": 77492246,
       "handle": "@willsmith",
       "hashtags": [
         "#Supermax",
@@ -2553,12 +2572,13 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1024830
+      "views": 1024830,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-cznburak.jpg",
       "bio": "İstanbul / Dubai / Birmingham / Madinah / China /Bradford / Egypt / Türkmenstan / Baghdad / Erbil",
-      "followers": 73100000,
+      "followers": 72934486,
       "handle": "@cznburak",
       "hashtags": [
         "#cznburak",
@@ -2606,12 +2626,13 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 462530
+      "views": 462530,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-riaricis.jpg",
       "bio": "Doain aja.. @tokoricisofficial 🛒",
-      "followers": 55100000,
+      "followers": 55276041,
       "handle": "@riaricis",
       "hashtags": [
         "#Vitabumin"
@@ -2650,12 +2671,13 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1042710
+      "views": 1042710,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-spencerx.jpg",
       "bio": "Gaming / Card Page: @lvlx",
-      "followers": 53400000,
+      "followers": 53245049,
       "handle": "@spencerx",
       "hashtags": [
         "#streetfightermovie",
@@ -2697,11 +2719,12 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 353880
+      "views": 353880,
+      "updated": "2026-12-16"
     },
     {
       "bio": "LIVE DAILY (Battles @8pm PST) 🤖: @Michael Le 🧑🧑🧒: @Shluv Family @Dance Tutorials w/ JustMaiko CoFounder of @SAIGON BONBON",
-      "followers": 49600000,
+      "followers": 49520932,
       "handle": "@justmaiko",
       "hashtags": [
         "#scarymovie4",
@@ -2719,11 +2742,13 @@
       "platform": "TikTok",
       "sponsored": true,
       "status": "verified_pass",
-      "views": 303000
+      "views": 303000,
+      "avatar": "assets/avatars/tiktok-justmaiko.jpg",
+      "updated": "2026-12-16"
     },
     {
       "bio": "do what makes u happy — \"sidelined 2\" streaming nov 27th — linktr.ee/noahbeck",
-      "followers": 32600000,
+      "followers": 32582583,
       "handle": "@noahbeck",
       "link": "https://www.tiktok.com/@noahbeck",
       "location": "Los Angeles, California, United States",
@@ -2732,7 +2757,8 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1529310
+      "views": 1529310,
+      "updated": "2026-12-16"
     },
     {
       "bio": "actress / singer 🇧🇷",
@@ -2752,10 +2778,11 @@
       "sponsored": true,
       "status": "verified_pass",
       "updated": "2026-12-10",
-      "views": 187850
+      "views": 187850,
+      "avatar": "assets/avatars/tiktok-larissamanoela.jpg"
     },
     {
-      "followers": 28100000,
+      "followers": 28117737,
       "handle": "@nishaguragain",
       "hashtags": [
         "#CapCut"
@@ -2767,11 +2794,13 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 133610
+      "views": 133610,
+      "avatar": "assets/avatars/tiktok-nishaguragain.jpg",
+      "updated": "2026-12-16"
     },
     {
       "bio": "GRAVAÇÃO ESPECIAL 👇🏼🎤",
-      "followers": 22500000,
+      "followers": 22435105,
       "handle": "@whinderssonnunes",
       "likes": 1700000,
       "link": "https://www.tiktok.com/@whinderssonnunes",
@@ -2789,11 +2818,13 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 2337240
+      "views": 2337240,
+      "avatar": "assets/avatars/tiktok-whinderssonnunes.jpg",
+      "updated": "2026-12-16"
     },
     {
       "bio": "🇫🇷Fitness, Fun, Motivation @Inshape Nutrition 📲 @ShapeYou",
-      "followers": 19200000,
+      "followers": 19237991,
       "handle": "@tiboinshape",
       "hashtags": [
         "#calisthenics"
@@ -2832,12 +2863,14 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 304750
+      "views": 304750,
+      "avatar": "assets/avatars/tiktok-tiboinshape.jpg",
+      "updated": "2026-12-16"
     },
     {
       "bio": "MUA | Masshole | Pug Mom | Founder @Point of View Beauty | Available at Sephora / Business/PR: haley.walsh@thedigitalbrandarchitects.com",
       "email": "haley.walsh@thedigitalbrandarchitects.com",
-      "followers": 17500000,
+      "followers": 17948157,
       "handle": "@mikaylanogueira",
       "hashtags": [
         "#xmas",
@@ -2884,7 +2917,9 @@
         }
       ],
       "status": "verified_pass",
-      "views": 1126625
+      "views": 1126625,
+      "avatar": "assets/avatars/tiktok-mikaylanogueira.jpg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-angelrai07.jpg",
@@ -2904,7 +2939,7 @@
     {
       "avatar": "assets/avatars/tiktok-demibagby.jpg",
       "bio": "What’s holding you back?! 👻 DemiBagby",
-      "followers": 13900000,
+      "followers": 13913623,
       "handle": "@demibagby",
       "hashtags": [
         "#SportsResearchPartner",
@@ -2945,7 +2980,8 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 22044
+      "views": 22044,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -3006,7 +3042,7 @@
     {
       "avatar": "assets/avatars/tiktok-billnye.jpg",
       "bio": "Everyone you will ever meet knows something you don’t.",
-      "followers": 9800000,
+      "followers": 9797931,
       "handle": "@billnye",
       "likes": 649474,
       "link": "https://www.tiktok.com/@billnye",
@@ -3014,13 +3050,14 @@
       "name": "Bill Nye",
       "niche": "science",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/97a364716c8908863f25db40a9861646~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=17bc45e0&x-expires=1794322800&x-signature=%2Bbw7KHd%2FSduCzsdWqGhijUkfLyE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
       "bio": "💪🏾 Fitness Model @Frank \n🎥 Content Creator\n📧: hello@you1stlondon.co.uk",
       "email": "hello@you1stlondon.co.uk",
-      "followers": 8800000,
+      "followers": 9191177,
       "handle": "@you1stlondon",
       "hashtags": [
         "#homeworkout",
@@ -3056,12 +3093,13 @@
         }
       ],
       "status": "verified_pass",
-      "views": 2666667
+      "views": 2666667,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7310146475541921835~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1690f5d7&x-expires=1794322800&x-signature=Tu65UGKbcvgvlkVddFFlOK11n9Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
       "bio": "MORE TIPS/ROUTINES on IG☝️\nWeekly vids on YT 📺",
-      "followers": 8300000,
+      "followers": 8248712,
       "handle": "@leanbeefpatty",
       "hashtags": [
         "#smoothie",
@@ -3101,12 +3139,13 @@
         }
       ],
       "status": "verified_pass",
-      "views": 1087425
+      "views": 1087425,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7334740391723302918~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d0f759ef&x-expires=1794322800&x-signature=Lske0EP5yh98Y01J%2B1FIPtNhpCA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
       "bio": "I cook food.",
-      "followers": 7000000,
+      "followers": 6974370,
       "handle": "@flakeysalt",
       "hashtags": [
         "#HyundaiPartner",
@@ -3148,11 +3187,12 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 18275000
+      "views": 18275000,
+      "updated": "2026-12-16"
     },
     {
       "bio": "Your favorite Auntie/Moma❤️\nFounder of @Donna’s Recipe & @tabandchance",
-      "followers": 5200000,
+      "followers": 5197810,
       "handle": "@iamtabithabrown",
       "likes": 107600000,
       "link": "https://www.tiktok.com/@iamtabithabrown",
@@ -3161,7 +3201,9 @@
       "niche": "food",
       "platform": "TikTok",
       "status": "verified_pass",
-      "gender": "female"
+      "gender": "female",
+      "avatar": "assets/avatars/tiktok-iamtabithabrown.jpg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-scheckeats.jpg",
@@ -3580,7 +3622,7 @@
     {
       "avatar": "assets/avatars/x-barackobama.jpg",
       "bio": "Dad, husband, President, citizen.",
-      "followers": 118800000,
+      "followers": 118493116,
       "handle": "@BarackObama",
       "link": "https://x.com/BarackObama",
       "name": "Barack Obama",
@@ -3589,12 +3631,13 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 3258673,
-      "gender": "male"
+      "gender": "male",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-cristiano.jpg",
       "bio": "Welcome to the official account of Cristiano Ronaldo.",
-      "followers": 114400000,
+      "followers": 114273102,
       "handle": "@Cristiano",
       "link": "https://x.com/Cristiano",
       "name": "Cristiano Ronaldo",
@@ -3602,12 +3645,13 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 15212955
+      "views": 15212955,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-realdonaldtrump.jpg",
       "bio": "45th & 47th President of the United States of America🇺🇸",
-      "followers": 111800000,
+      "followers": 111690136,
       "handle": "@realDonaldTrump",
       "link": "https://x.com/realDonaldTrump",
       "name": "Donald Trump",
@@ -3615,12 +3659,13 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 7211586
+      "views": 7211586,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-narendramodi.jpg",
       "bio": "Prime Minister of India",
-      "followers": 107000000,
+      "followers": 106858960,
       "handle": "@narendramodi",
       "link": "https://x.com/narendramodi",
       "name": "Narendra Modi",
@@ -3628,7 +3673,8 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1245338
+      "views": 1245338,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -3715,7 +3761,7 @@
     {
       "avatar": "assets/avatars/x-taylorswift13.jpg",
       "bio": "And, baby, that's sh0w business f0r y0u. ❤️🔥",
-      "followers": 83900000,
+      "followers": 83889130,
       "handle": "@taylorswift13",
       "link": "https://x.com/taylorswift13",
       "name": "Taylor Swift",
@@ -3723,7 +3769,8 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 10978908
+      "views": 10978908,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -3748,7 +3795,7 @@
     {
       "avatar": "assets/avatars/x-imvkohli.jpg",
       "bio": "A proud husband and father ❤️",
-      "followers": 73400000,
+      "followers": 73225479,
       "handle": "@imVkohli",
       "hashtags": [
         "#MRFZLX",
@@ -3764,12 +3811,13 @@
       "sponsored": false,
       "status": "verified_pass",
       "views": 2529028,
-      "gender": "male"
+      "gender": "male",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-kimkardashian.jpg",
       "bio": "@SKIMS",
-      "followers": 70800000,
+      "followers": 70784221,
       "handle": "@KimKardashian",
       "link": "https://x.com/KimKardashian",
       "name": "Kim Kardashian",
@@ -3777,12 +3825,13 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 5104000
+      "views": 5104000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-neymarjr.jpg",
       "bio": "Filho de Deus, Pai, Feliz e Ousado !",
-      "followers": 66400000,
+      "followers": 66225892,
       "handle": "@neymarjr",
       "hashtags": [
         "#CançãoAlimentos",
@@ -3794,12 +3843,13 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 993734
+      "views": 993734,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-billgates.jpg",
       "bio": "Sharing things I'm learning through my foundation work and other interests.",
-      "followers": 65200000,
+      "followers": 65134204,
       "handle": "@BillGates",
       "link": "https://x.com/BillGates",
       "name": "Bill Gates",
@@ -3807,7 +3857,8 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1666447
+      "views": 1666447,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -3833,7 +3884,7 @@
     {
       "avatar": "assets/avatars/twitch-ibai.png",
       "bio": "Si lees esto que sepas que te aprecio",
-      "followers": 20331756,
+      "followers": 20325396,
       "handle": "@ibai",
       "hashtags": [
         "#WORLDS2026"
@@ -3844,7 +3895,8 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "views": 548500
+      "views": 548500,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -3869,7 +3921,7 @@
     {
       "avatar": "assets/avatars/twitch-auronplay.png",
       "bio": "feliz pero no mucho",
-      "followers": 17152519,
+      "followers": 17233494,
       "handle": "@auronplay",
       "link": "https://www.twitch.tv/auronplay",
       "location": "Spain",
@@ -3877,11 +3929,12 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "views": 762500
+      "views": 762500,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-rubius.jpg",
-      "followers": 16617143,
+      "followers": 16943304,
       "handle": "@rubius",
       "hashtags": [
         "#ad"
@@ -3919,7 +3972,8 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 560817
+      "views": 560817,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -3970,7 +4024,7 @@
     {
       "avatar": "assets/avatars/twitch-thegrefg.jpg",
       "bio": "Hazlo con PASIÓN! Business: contact@thegrefg.com",
-      "followers": 12293442,
+      "followers": 12362618,
       "handle": "@thegrefg",
       "link": "https://www.twitch.tv/thegrefg",
       "location": "Spain",
@@ -4004,12 +4058,13 @@
         }
       ],
       "status": "verified_pass",
-      "views": 171750
+      "views": 171750,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-jynxzi.png",
       "bio": "BUSINESS EMAIL: jynxzi@rightclick.gg",
-      "followers": 11715625,
+      "followers": 11931359,
       "handle": "@jynxzi",
       "link": "https://www.twitch.tv/jynxzi",
       "location": "United States",
@@ -4043,31 +4098,34 @@
         }
       ],
       "status": "verified_pass",
-      "views": 679825
+      "views": 679825,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-juansguarnizo.jpg",
       "bio": "Fenómeno viral 2020, 2021, 2022, 2023, 2024, 2025 y 2026. Presidente de Aniquiladores FC. Ganador de un premio Esland, un premio Eliot, un premio MCA, 11 premios Simones, 15 premios Zorman y voz de Spectacular Spider-Man en el cine.",
-      "followers": 11685847,
+      "followers": 11706569,
       "handle": "@juansguarnizo",
       "link": "https://www.twitch.tv/juansguarnizo",
       "location": "Colombia / Mexico",
       "name": "Juan Guarnizo",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-tfue.jpg",
       "bio": "@Tfue on Socials",
-      "followers": 11537049,
+      "followers": 11606555,
       "handle": "@tfue",
       "link": "https://www.twitch.tv/tfue",
       "location": "United States",
       "name": "Tfue",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -4091,24 +4149,27 @@
     {
       "avatar": "assets/avatars/twitch-elmariana.jpg",
       "bio": "Me gusta hacer desmadre, jalate y pasemos un buen rato juntos.",
-      "followers": 11192574,
+      "followers": 11261195,
       "handle": "@elmariana",
       "link": "https://www.twitch.tv/elmariana",
       "location": "Mexico",
       "name": "ElMariana",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-16"
     },
     {
-      "followers": 9686601,
+      "followers": 9714467,
       "handle": "@elspreen",
       "link": "https://www.twitch.tv/elspreen",
       "location": "Argentina",
       "name": "ElSpreen",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-elspreen.jpg",
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -4129,17 +4190,20 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "avatar": "assets/avatars/twitch-pokimane.jpg"
     },
     {
-      "followers": 9077288,
+      "followers": 9525626,
       "handle": "@caseoh_",
       "link": "https://www.twitch.tv/caseoh_",
       "location": "United States",
       "name": "CaseOh",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-caseoh_.jpg",
+      "updated": "2026-12-16"
     },
     {
       "followers": 36000000,
@@ -4157,7 +4221,8 @@
       "name": "Richard Branson",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-richardbranson.jpg"
     },
     {
       "followers": 11000000,
@@ -4166,7 +4231,8 @@
       "name": "Jeff Weiner",
       "niche": "tech",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-jeffweiner.jpg"
     },
     {
       "followers": 10000000,
@@ -4175,7 +4241,8 @@
       "name": "Satya Nadella",
       "niche": "tech",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-satyanadella.jpg"
     },
     {
       "followers": 9000000,
@@ -4184,7 +4251,8 @@
       "name": "Arianna Huffington",
       "niche": "entertainment",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-ariannahuffington.jpg"
     },
     {
       "followers": 8500000,
@@ -4211,7 +4279,8 @@
       "name": "Simon Sinek",
       "niche": "leadership",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-simonsinek.jpg"
     },
     {
       "followers": 7000000,
@@ -4229,7 +4298,8 @@
       "name": "Tony Robbins",
       "niche": "motivation",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-tonyrobbins.jpg"
     },
     {
       "followers": 6000000,
@@ -4238,7 +4308,8 @@
       "name": "Adam Grant",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-adamgrant.jpg"
     },
     {
       "followers": 5000000,
@@ -4247,7 +4318,8 @@
       "name": "Ryan Roslansky",
       "niche": "tech",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-ryanroslansky.jpg"
     },
     {
       "bio": "Isaías 54:17 🙏🏽",
@@ -4259,7 +4331,8 @@
       "platform": "Threads",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 330400
+      "views": 330400,
+      "avatar": "assets/avatars/threads-neymarjr.jpg"
     },
     {
       "followers": 20781133,
@@ -4268,7 +4341,8 @@
       "name": "Selena Gomez",
       "niche": "music",
       "platform": "Threads",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/threads-selenagomez.jpg"
     },
     {
       "avatar": "https://scontent.cdninstagram.com/v/t51.2885-19/473794995_18040895485435603_6501333283230502431_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ccb=7-5&_nc_sid=1d7a5b&_nc_ohc=9n3m2x8v7b6a5s4d3f2g1h0j9k8l7m6n5&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.cdninstagram.com&_nc_gid=3uJgqP1HhN5W7kN1Y0Q&oh=00_AYD2v9YqP6hZqY9vQnG0nRz0nM7mJz3Rz2xY&oe=691AD1F5",
@@ -4486,7 +4560,7 @@
     {
       "avatar": "assets/avatars/tiktok-sam_sulek.jpg",
       "bio": "@gymshark SAM10",
-      "followers": 2811577,
+      "followers": 2807224,
       "handle": "@sam_sulek",
       "likes": 24313937,
       "link": "https://www.tiktok.com/@sam_sulek",
@@ -4495,12 +4569,12 @@
       "niche": "fitness",
       "platform": "TikTok",
       "status": "verified_pass",
-      "updated": "2026-11-28"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-alexeubank2.0.jpg",
       "bio": "Jacked Prince Charming\n\nClick for links ⬇️⬇️",
-      "followers": 2895185,
+      "followers": 2893494,
       "handle": "@alexeubank2.0",
       "likes": 153767754,
       "link": "https://www.tiktok.com/@alexeubank2.0",
@@ -4509,12 +4583,12 @@
       "niche": "fitness",
       "platform": "TikTok",
       "status": "verified_pass",
-      "updated": "2026-11-28"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/0f939e73cd08d3d14d04c6f7a1d6d2b6~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=15020ff6&x-expires=1794322800&x-signature=alRTy7Q1YvwTP6htrlrl8L5goFA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
       "bio": "CEO of GYM POSITIVITY\n📬 joey@joeyswoll.com\n@Taste Flavor Co @RYSE \nORDER YOUR TASTE ⬇️ NOW!",
-      "followers": 8000000,
+      "followers": 7965127,
       "handle": "@thejoeyswoll",
       "hashtags": [
         "#gymtok",
@@ -4550,12 +4624,13 @@
         }
       ],
       "status": "verified_pass",
-      "views": 2100000
+      "views": 2100000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-youneszarou.jpg",
       "bio": "Spreading good vibes, love and happiness since 1998 ✨💝 Snapchat👻: youneszarou",
-      "followers": 58019460,
+      "followers": 57970460,
       "handle": "@youneszarou",
       "hashtags": [
         "#yzfamily",
@@ -4595,13 +4670,14 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1491910
+      "views": 1491910,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7319866735920676906~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aa2183ea&x-expires=1794322800&x-signature=JYnM8H1XSLz3nID%2FTlscSM8urzk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "bio": "Restaurant @eatgoldenboys \nRecipes: Thegoldenbalance.com \nTheGoldenBalance@gmail.com\n29\n@Ahmad Alzahabi",
       "email": "TheGoldenBalance@gmail.com",
-      "followers": 8600000,
+      "followers": 8631993,
       "handle": "@thegoldenbalance",
       "likes": 133225,
       "link": "https://www.tiktok.com/@thegoldenbalance",
@@ -4632,12 +4708,13 @@
         }
       ],
       "status": "verified_pass",
-      "views": 1569075
+      "views": 1569075,
+      "updated": "2026-12-16"
     },
     {
       "bio": "i do artsy stuff\nabby@standbytalent.agency",
       "email": "abby@standbytalent.agency",
-      "followers": 15500000,
+      "followers": 15437058,
       "handle": "@abbyroberts",
       "hashtags": [
         "#harrystyles",
@@ -4651,7 +4728,9 @@
       "niche": "beauty",
       "platform": "TikTok",
       "sponsored": false,
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/tiktok-abbyroberts.jpg",
+      "updated": "2026-12-16"
     },
     {
       "bio": "I'm Ali - doctor turned entrepreneur, YouTuber, and author of the New York Times bestseller Feel-Good Productivity.",
@@ -4664,7 +4743,8 @@
       "niche": "business",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 73500
+      "views": 73500,
+      "avatar": "assets/avatars/youtube-aliabdaal.jpg"
     },
     {
       "avatar": "assets/avatars/youtube-alexhormozi.jpg",
@@ -4736,7 +4816,7 @@
     },
     {
       "avatar": "assets/avatars/x-sama.jpg",
-      "followers": 6390000,
+      "followers": 6535994,
       "handle": "@sama",
       "link": "https://x.com/sama",
       "location": "San Francisco, California, United States",
@@ -4744,11 +4824,11 @@
       "niche": "tech",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-11-26"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-paulg.jpg",
-      "followers": 5400000,
+      "followers": 5398748,
       "handle": "@paulg",
       "link": "https://x.com/paulg",
       "location": "United Kingdom",
@@ -4756,17 +4836,19 @@
       "niche": "tech",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-11-26"
+      "updated": "2026-12-16"
     },
     {
-      "followers": 4140000,
+      "followers": 4230339,
       "handle": "@naval",
       "link": "https://x.com/naval",
       "location": "United States",
       "name": "Naval Ravikant",
       "niche": "business",
       "platform": "X",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/x-naval.jpg",
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -4794,7 +4876,7 @@
         }
       ],
       "avatar": "assets/avatars/x-lexfridman.jpg",
-      "followers": 4600000,
+      "followers": 5613451,
       "handle": "@lexfridman",
       "link": "https://x.com/lexfridman",
       "location": "United States",
@@ -4802,13 +4884,13 @@
       "niche": "tech",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-11-30"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-fabrizioromano.jpg",
       "bio": "Here we go! fabrizio.romano93@gmail.com 📩",
       "email": "fabrizio.romano93@gmail.com",
-      "followers": 23400000,
+      "followers": 29137777,
       "handle": "@FabrizioRomano",
       "link": "https://x.com/FabrizioRomano",
       "location": "Italy",
@@ -4817,7 +4899,8 @@
       "platform": "X",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 957767
+      "views": 957767,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -4834,21 +4917,24 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "avatar": "assets/avatars/twitch-timthetatman.jpg"
     },
     {
-      "followers": 6800000,
+      "followers": 6792137,
       "handle": "@nickmercs",
       "link": "https://www.twitch.tv/nickmercs",
       "location": "United States",
       "name": "NICKMERCS",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-nickmercs.jpg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-asmongold.jpg",
-      "followers": 3500000,
+      "followers": 3522376,
       "handle": "@asmongold",
       "link": "https://www.twitch.tv/asmongold",
       "location": "United States",
@@ -4856,11 +4942,11 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-27"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-hasanabi.jpg",
-      "followers": 3090000,
+      "followers": 3150852,
       "handle": "@hasanabi",
       "link": "https://www.twitch.tv/hasanabi",
       "location": "United States",
@@ -4868,7 +4954,7 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-27"
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -4901,7 +4987,8 @@
       "name": "Ray Dalio",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-raydalio.jpg"
     },
     {
       "followers": 3000000,
@@ -4911,7 +4998,8 @@
       "name": "Reid Hoffman",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-reidhoffman.jpg"
     },
     {
       "followers": 4700000,
@@ -4921,7 +5009,8 @@
       "name": "Brené Brown",
       "niche": "leadership",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-brenebrown.jpg"
     },
     {
       "followers": 4400000,
@@ -4931,7 +5020,8 @@
       "name": "Sundar Pichai",
       "niche": "tech",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-sundarpichai.jpg"
     },
     {
       "followers": 3000000,
@@ -4941,7 +5031,8 @@
       "name": "Andrew Ng",
       "niche": "tech",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-andrewng.jpg"
     },
     {
       "followers": 273206,
@@ -4951,7 +5042,8 @@
       "name": "Seth Godin",
       "niche": "marketing",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-sethgodin.jpg"
     },
     {
       "avatar": "assets/avatars/threads-zuck.jpg",
@@ -5230,7 +5322,8 @@
       "platform": "YouTube",
       "status": "verified_pass",
       "views": 292000,
-      "gender": "male"
+      "gender": "male",
+      "avatar": "assets/avatars/youtube-mrkate.jpg"
     },
     {
       "avatar": "assets/avatars/youtube-lonefox.jpg",
@@ -5359,7 +5452,8 @@
       "niche": "automotive",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 381250
+      "views": 381250,
+      "avatar": "assets/avatars/youtube-dougdemuro.jpg"
     },
     {
       "followers": 5300000,
@@ -5401,33 +5495,38 @@
     {
       "avatar": "assets/avatars/x-cz_binance.jpg",
       "bio": "Buy the book (proceeds go to charity): English: a.co/d/08NMxBOH Chinese: a.co/d/01f7iQTn @binance @BNBchain @YZiLabs @GiggleAcademy",
-      "followers": 13000000,
+      "followers": 12898591,
       "handle": "@cz_binance",
       "link": "https://x.com/cz_binance",
       "name": "Changpeng Zhao",
       "niche": "crypto",
       "platform": "X",
       "status": "verified_pass",
-      "views": 485036
+      "views": 485036,
+      "updated": "2026-12-16"
     },
     {
-      "followers": 5200000,
+      "followers": 5243588,
       "handle": "@saylor",
       "link": "https://x.com/saylor",
       "location": "United States",
       "name": "Michael Saylor",
       "niche": "crypto",
       "platform": "X",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/x-saylor.jpg",
+      "updated": "2026-12-16"
     },
     {
-      "followers": 8000000,
+      "followers": 7884023,
       "handle": "@VitalikButerin",
       "link": "https://x.com/VitalikButerin",
       "name": "Vitalik Buterin",
       "niche": "crypto",
       "platform": "X",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/x-vitalikbuterin.jpg",
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -5751,7 +5850,7 @@
     },
     {
       "avatar": "assets/avatars/x-karpathy.jpg",
-      "followers": 4380000,
+      "followers": 4533531,
       "handle": "@karpathy",
       "link": "https://x.com/karpathy",
       "location": "United States",
@@ -5759,7 +5858,7 @@
       "niche": "AI",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-11-26"
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -5776,7 +5875,8 @@
       "niche": "AI",
       "platform": "X",
       "status": "verified_pass",
-      "updated": "2026-12-06"
+      "updated": "2026-12-06",
+      "avatar": "assets/avatars/x-openai.jpg"
     },
     {
       "avatar": "https://pbs.twimg.com/profile_images/841385099799085056/R1iX4QGX_400x400.jpg",
@@ -5843,7 +5943,8 @@
       "niche": "ASMR",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 337250
+      "views": 337250,
+      "avatar": "assets/avatars/youtube-gibiasmr.jpg"
     },
     {
       "avatar": "assets/avatars/youtube-theasmrdarling.jpg",
@@ -5913,7 +6014,7 @@
     {
       "bio": "Here to make the world laugh IG/ Snap/ YT: @rosssmith 📧: rsmithteam@gmail.com",
       "email": "rsmithteam@gmail.com",
-      "followers": 25200000,
+      "followers": 25722562,
       "handle": "@rosssmith",
       "hashtags": [
         "#relationships",
@@ -5928,7 +6029,9 @@
       "platform": "TikTok",
       "sponsored": true,
       "status": "verified_pass",
-      "views": 3474490
+      "views": 3474490,
+      "avatar": "assets/avatars/tiktok-rosssmith.jpg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-casey.jpg",
@@ -6013,7 +6116,8 @@
         }
       ],
       "status": "verified_pass",
-      "views": 13825000
+      "views": 13825000,
+      "avatar": "assets/avatars/youtube-romanatwood.jpg"
     },
     {
       "avatar": "assets/avatars/instagram-jayshetty.jpg",
@@ -6540,34 +6644,40 @@
       "gender": "male"
     },
     {
-      "followers": 8999018,
+      "followers": 9019440,
       "handle": "@sodapoppin",
       "link": "https://www.twitch.tv/sodapoppin",
       "location": "United States",
       "name": "sodapoppin",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-sodapoppin.jpg",
+      "updated": "2026-12-16"
     },
     {
-      "followers": 8712756,
+      "followers": 8787315,
       "handle": "@clix",
       "link": "https://www.twitch.tv/clix",
       "location": "United States",
       "name": "Clix",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-clix.jpg",
+      "updated": "2026-12-16"
     },
     {
-      "followers": 8146003,
+      "followers": 8370173,
       "handle": "@alanzoka",
       "link": "https://www.twitch.tv/alanzoka",
       "location": "Brazil",
       "name": "Alanzoka",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-alanzoka.jpg",
+      "updated": "2026-12-16"
     },
     {
       "followers": 7420962,
@@ -6577,21 +6687,24 @@
       "name": "Heelmike",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-heelmike.jpg"
     },
     {
-      "followers": 6500000,
+      "followers": 7250827,
       "handle": "@myth",
       "link": "https://www.twitch.tv/myth",
       "location": "United States",
       "name": "Myth",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/twitch-myth.jpg",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-amouranth.jpg",
-      "followers": 6020000,
+      "followers": 6012659,
       "handle": "@amouranth",
       "link": "https://www.twitch.tv/amouranth",
       "location": "United States",
@@ -6599,7 +6712,7 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "gender": "female"
     },
     {
@@ -6617,7 +6730,8 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "avatar": "assets/avatars/twitch-tubbo.jpg"
     },
     {
       "avatar": "assets/avatars/twitch-drdisrespect.jpg",
@@ -6634,7 +6748,7 @@
     },
     {
       "avatar": "assets/avatars/twitch-philza.jpg",
-      "followers": 4280000,
+      "followers": 4281332,
       "handle": "@philza",
       "link": "https://www.twitch.tv/philza",
       "location": "United Kingdom",
@@ -6642,12 +6756,12 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-26"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-dakotaz.jpg",
       "bio": "just a dinosaur.",
-      "followers": 4200000,
+      "followers": 4623464,
       "handle": "@dakotaz",
       "link": "https://www.twitch.tv/dakotaz",
       "location": "United States",
@@ -6655,11 +6769,11 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-26"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-sypherpk.jpg",
-      "followers": 3200000,
+      "followers": 7278690,
       "handle": "@sypherpk",
       "link": "https://www.twitch.tv/sypherpk",
       "location": "United States",
@@ -6667,11 +6781,11 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-27"
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/twitch-loltyler1.jpg",
-      "followers": 3200000,
+      "followers": 5508495,
       "handle": "@loltyler1",
       "link": "https://www.twitch.tv/loltyler1",
       "location": "United States",
@@ -6679,7 +6793,7 @@
       "niche": "gaming",
       "platform": "Twitch",
       "status": "verified_pass",
-      "updated": "2026-11-27"
+      "updated": "2026-12-16"
     },
     {
       "followers": 3500000,
@@ -6689,7 +6803,8 @@
       "name": "Tim Cook",
       "niche": "tech",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-timcook.jpg"
     },
     {
       "followers": 3000000,
@@ -6719,7 +6834,8 @@
       "name": "Mike Bloomberg",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-mikebloomberg.jpg"
     },
     {
       "followers": 2500000,
@@ -6729,7 +6845,8 @@
       "name": "Gretchen Rubin",
       "niche": "books",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-gretchenrubin.jpg"
     },
     {
       "followers": 2300000,
@@ -6739,7 +6856,8 @@
       "name": "Sarah Blakely",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-sarahblakely.jpg"
     },
     {
       "followers": 2000000,
@@ -6759,7 +6877,8 @@
       "name": "Susan Cain",
       "niche": "books",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-susancain.jpg"
     },
     {
       "followers": 1900000,
@@ -6781,7 +6900,8 @@
       "name": "Justin Welsh",
       "niche": "business",
       "platform": "LinkedIn",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/linkedin-justinwelsh.jpg"
     },
     {
       "avatar": "assets/avatars/threads-nike.jpg",
@@ -6803,7 +6923,8 @@
       "name": "Netflix",
       "niche": "entertainment",
       "platform": "Threads",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "avatar": "assets/avatars/threads-netflix.jpg"
     },
     {
       "avatar": "assets/avatars/threads-disney.jpg",
@@ -6842,7 +6963,7 @@
     {
       "avatar": "assets/avatars/tiktok-williesalim.jpg",
       "bio": "SEPAKAT",
-      "followers": 87300000,
+      "followers": 86812782,
       "handle": "@williesalim",
       "hashtags": [
         "#EverythingIsFYNE",
@@ -6859,12 +6980,13 @@
       "platform": "TikTok",
       "sponsored": true,
       "status": "verified_pass",
-      "views": 3350000
+      "views": 3350000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-fifaworldcup.jpg",
       "bio": "🏆 The official #FIFAWorldCup account on TikTok",
-      "followers": 84700000,
+      "followers": 83200157,
       "handle": "@fifaworldcup",
       "hashtags": [
         "#FIFAWorldCup"
@@ -6876,7 +6998,8 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1322000
+      "views": 1322000,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -6982,7 +7105,7 @@
     {
       "avatar": "assets/avatars/tiktok-domelipa.jpg",
       "bio": "YA SALIÓ MI PRIMER ÁLBUM 🩷\"LA DEL ARROBA\"🩷",
-      "followers": 75300000,
+      "followers": 74935201,
       "handle": "@domelipa",
       "hashtags": [
         "#Publicidad",
@@ -7006,7 +7129,8 @@
       ],
       "sponsored": true,
       "status": "verified_pass",
-      "views": 610430
+      "views": 610430,
+      "updated": "2026-12-16"
     },
     {
       "also_on": [
@@ -7098,7 +7222,7 @@
     },
     {
       "avatar": "assets/avatars/tiktok-lamine.yamal.jpg",
-      "followers": 70500000,
+      "followers": 73605741,
       "handle": "@lamine.yamal",
       "link": "https://www.tiktok.com/@lamine.yamal",
       "location": "Spain",
@@ -7107,12 +7231,13 @@
       "platform": "TikTok",
       "sponsored": false,
       "status": "verified_pass",
-      "views": 110540000
+      "views": 110540000,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-jasonderulo.jpg",
       "bio": "Let Me Be Out Now!",
-      "followers": 66300000,
+      "followers": 66769604,
       "handle": "@jasonderulo",
       "hashtags": [
         "#DeleteMe"
@@ -7151,7 +7276,8 @@
       ],
       "sponsored": false,
       "status": "verified_pass",
-      "views": 1340880
+      "views": 1340880,
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-tseries.jpg",
@@ -7169,21 +7295,21 @@
       "platform": "YouTube",
       "reels": [
         {
-          "title": "KING: Tu Mil Jaaye (Arabic Version) | Shah Rukh Khan, Deepika | Sachin-Jigar,Abdelfattah G,Jamila B",
+          "title": "KING: Tu Mil Jaaye (Arabic Version) | Shah Rukh Khan, Deepika | Sachin-Jigar, Grini, Jamila B",
           "url": "https://www.youtube.com/watch?v=qdV_1phO8S4",
-          "views": 9600,
+          "views": 467000,
           "thumb": "https://i.ytimg.com/vi/qdV_1phO8S4/hq720.jpg"
         },
         {
           "title": "Nakhrewaalii: Ishq Ki Vibe (Full Video)| Divya Kumar,Swati |Jyoti Deshpande |Aanand L Rai,Himanshu S",
           "url": "https://www.youtube.com/watch?v=sf3r2Y_R-ow",
-          "views": 639,
+          "views": 9600,
           "thumb": "https://i.ytimg.com/vi/sf3r2Y_R-ow/hq720.jpg"
         },
         {
           "title": "Nakhrewaalii: Yeh Bawla Hai (Full Video) |Papon,Tanishk,Vayu|Jyoti Deshpande,Aanand L Rai,Himanshu S",
           "url": "https://www.youtube.com/watch?v=TXDcIH70204",
-          "views": 1600,
+          "views": 18000,
           "thumb": "https://i.ytimg.com/vi/TXDcIH70204/hq720.jpg"
         }
       ],
@@ -7212,19 +7338,19 @@
         {
           "title": "Baa Baa Black Sheep | Grandpa's Colorful Sheep Escape! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=aFWYqSKyiK8",
-          "views": 1100000,
+          "views": 1300000,
           "thumb": "https://i.ytimg.com/vi/aFWYqSKyiK8/hq720.jpg"
         },
         {
           "title": "Twinkle Twinkle Little Star | Nina & JJ’s Treehouse Playdate! | CoComelon Nursery Rhymes & Songs",
           "url": "https://www.youtube.com/watch?v=0kUNUHrecLc",
-          "views": 1600000,
+          "views": 1700000,
           "thumb": "https://i.ytimg.com/vi/0kUNUHrecLc/hq720.jpg"
         },
         {
           "title": "Baby Shark | JJ & Friends’ Baby Shark Dance Party! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=be8STh12__0",
-          "views": 2200000,
+          "views": 2300000,
           "thumb": "https://i.ytimg.com/vi/be8STh12__0/hq720.jpg"
         }
       ],
@@ -7245,22 +7371,22 @@
       "platform": "YouTube",
       "reels": [
         {
-          "title": "Daya ने भेजा Purvi के लिए कैसा Message? | CID | Most Viewed | New Year Countdown 2027",
-          "url": "https://www.youtube.com/watch?v=DBO_Q7m_usw",
-          "views": 2500,
-          "thumb": "https://i.ytimg.com/vi/DBO_Q7m_usw/hq720.jpg"
+          "title": "Shehnaaz के Request पर Krish ने गाया Jeene Laga Hoon |India’s Got Talent S11|New Year Countdown 2027",
+          "url": "https://www.youtube.com/watch?v=RfHMABmNwRQ",
+          "views": 762,
+          "thumb": "https://i.ytimg.com/vi/RfHMABmNwRQ/hq720.jpg"
         },
         {
-          "title": "The Blackmailing Mystery | Crime Patrol Satark S2 |Inspector Series| Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=YtV3vZP20J4",
-          "views": 4900,
-          "thumb": "https://i.ytimg.com/vi/YtV3vZP20J4/hq720.jpg"
+          "title": "ACP Pradyuman का सबसे बड़ा Mission | CID | Most Viewed | New Year Countdown 2027",
+          "url": "https://www.youtube.com/watch?v=6nYyUsY_040",
+          "views": 525,
+          "thumb": "https://i.ytimg.com/vi/6nYyUsY_040/hq720.jpg"
         },
         {
-          "title": "Who Is Deceiving Team CID? | CID | Full Episode | Sign up for Sony LIV on YouTube",
-          "url": "https://www.youtube.com/watch?v=uj9GgoQsXIY",
-          "views": 370,
-          "thumb": "https://i.ytimg.com/vi/uj9GgoQsXIY/hq720.jpg"
+          "title": "Car Crash या Planned Crime? CID कैसे सुलझाएगी यह Mystery? | CID | New Season | Full Episode",
+          "url": "https://www.youtube.com/watch?v=SgHh-FRn6zM",
+          "views": 7000,
+          "thumb": "https://i.ytimg.com/vi/SgHh-FRn6zM/hq720.jpg"
         }
       ],
       "status": "verified_pass",
@@ -7282,7 +7408,7 @@
         {
           "title": "Kids Escape Giant Vacuum & More Funny Adventures",
           "url": "https://www.youtube.com/watch?v=EM2SGQbBczY",
-          "views": 18000,
+          "views": 115000,
           "thumb": "https://i.ytimg.com/vi/EM2SGQbBczY/hq720.jpg"
         },
         {
@@ -7294,7 +7420,7 @@
         {
           "title": "A Volcano ERUPTS in the House! Fun Science Experiments for Kids",
           "url": "https://www.youtube.com/watch?v=10h8oDd-7pY",
-          "views": 5900000,
+          "views": 6000000,
           "thumb": "https://i.ytimg.com/vi/10h8oDd-7pY/hq720.jpg"
         }
       ],
@@ -7328,7 +7454,7 @@
         {
           "title": "Last To Leave Minecraft Bunker Wins $10,000!",
           "url": "https://www.youtube.com/watch?v=j_TZx1U0e2E",
-          "views": 9900000,
+          "views": 10000000,
           "thumb": "https://i.ytimg.com/vi/j_TZx1U0e2E/hq720.jpg"
         },
         {
@@ -7365,19 +7491,19 @@
         {
           "title": "Dinosaurs Escape the Park and Other Fun Stories for Kids",
           "url": "https://www.youtube.com/watch?v=Li4Q4Mb2tGg",
-          "views": 91000,
+          "views": 116000,
           "thumb": "https://i.ytimg.com/vi/Li4Q4Mb2tGg/hq720.jpg"
         },
         {
           "title": "The Grinch Steals Santa’s Christmas Train",
           "url": "https://www.youtube.com/watch?v=JJq1xevHszw",
-          "views": 221000,
+          "views": 225000,
           "thumb": "https://i.ytimg.com/vi/JJq1xevHszw/hq720.jpg"
         },
         {
           "title": "Family Prank Day and More Adventures for Kids",
           "url": "https://www.youtube.com/watch?v=YqAPdXNR1m0",
-          "views": 165000,
+          "views": 167000,
           "thumb": "https://i.ytimg.com/vi/YqAPdXNR1m0/hq720.jpg"
         }
       ],
