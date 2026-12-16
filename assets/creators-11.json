@@ -8236,7 +8236,14 @@
       "name": "M. Brandon Lee",
       "niche": "tech",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@ThisIsTechToday"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "email": "aral@undercurrent.net",
@@ -14127,7 +14134,35 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 161200
+      "views": 161200,
+      "reels": [
+        {
+          "title": "The $1,299 Business Laptop That Feels Like a Flagship | ASUS Expertbook A7",
+          "url": "https://www.youtube.com/watch?v=F2Cl_z88DxQ",
+          "views": 9500,
+          "thumb": "https://i.ytimg.com/vi/F2Cl_z88DxQ/hq720.jpg"
+        },
+        {
+          "title": "Sony Bravia 9 II Review: Why True RGB Beats OLED! - 4K TV",
+          "url": "https://www.youtube.com/watch?v=AL-ODM9xhc4",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/AL-ODM9xhc4/hq720.jpg"
+        },
+        {
+          "title": "Apple iPad Mini OLED vs Amazon Alexa Tablet 12 Pro — DON'T Make the Wrong Choice",
+          "url": "https://www.youtube.com/watch?v=f8B7j2Qta2Q",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/f8B7j2Qta2Q/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@thisistechtoday"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-ericagriffin.jpg",
@@ -20071,7 +20106,8 @@
       "name": "Saj Sadiq",
       "niche": "Cricket",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/x-writer_dg.jpg",
@@ -39326,7 +39362,14 @@
       "name": "Dr. Muneeb Shah",
       "niche": "Beauty",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Doctorly"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "bio": "Chartered Accountant and education creator sharing tips for students",
@@ -49574,7 +49617,14 @@
       "name": "Michelle Wong",
       "niche": "Skincare",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@LabMuffinBeautyScience"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "followers": 9724,
@@ -53144,7 +53194,13 @@
       "niche": "skincare",
       "platform": "TikTok",
       "status": "unverified",
-      "updated": "2026-12-13"
+      "updated": "2026-12-16",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@DrDrayzday"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/tiktok-katiejanehughes.jpg",
@@ -63676,25 +63732,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/0Nqqg3o8xWI/hqdefault.jpg",
           "title": "What to Pack When Traveling w/ Young Kids (0-5 yrs)",
           "url": "https://www.youtube.com/watch?v=0Nqqg3o8xWI",
-          "views": 5900
+          "views": 6000,
+          "thumb": "https://i.ytimg.com/vi/0Nqqg3o8xWI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/u8Hge932fXs/hqdefault.jpg",
           "title": "How I Lost the Baby Weight | -50lbs Honest Journey",
           "url": "https://www.youtube.com/watch?v=u8Hge932fXs",
-          "views": 11000
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/u8Hge932fXs/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/l7UmIrBhlP0/hqdefault.jpg",
           "title": "The Best Carry On Suitcase In 2025? Bellroy Transit",
           "url": "https://www.youtube.com/watch?v=l7UmIrBhlP0",
-          "views": 7800
+          "views": 7900,
+          "thumb": "https://i.ytimg.com/vi/l7UmIrBhlP0/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "nadinesykora@gmail.com",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/youtube-pocketnow.jpg",
@@ -71594,15 +71652,16 @@
       "avatar": "assets/avatars/tiktok-ethancgaskill.jpg",
       "bio": "Home, style, and beauty",
       "email": "hello@ethangaskill.com",
-      "followers": 511600,
+      "followers": 515348,
       "handle": "@ethancgaskill",
-      "likes": 18200000,
+      "likes": 18368048,
       "link": "https://www.tiktok.com/@ethancgaskill",
       "location": "New York City, United States",
       "name": "Ethan Gaskill",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-16"
     },
     {
       "avatar": "assets/avatars/tiktok-fly.raabia.jpg",

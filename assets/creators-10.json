@@ -2230,7 +2230,9 @@
       "status": "unverified",
       "niche": "Tech",
       "last_post": "2026-12-05",
-      "views": 115152
+      "views": 115152,
+      "avatar": "assets/avatars/youtube-crosstalksolutions.jpg",
+      "updated": "2026-12-16"
     },
     {
       "followers": 1410,
@@ -2476,7 +2478,9 @@
       "location": "Canada",
       "name": "MobileReviewsEh",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "avatar": "assets/avatars/youtube-mobilereviewseh.jpg",
+      "updated": "2026-12-16"
     },
     {
       "email": "stevesrealworld@gmail.com",

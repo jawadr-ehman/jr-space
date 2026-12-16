@@ -11376,7 +11376,8 @@
           "views": 1907,
           "thumb": "assets/reelthumbs/x-stanfordgsb-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Cambridge Judge",
@@ -29681,22 +29682,26 @@
       "handle": "@hisense",
       "link": "https://www.tiktok.com/@hisense",
       "platform": "TikTok",
-      "followers": 2100000,
+      "followers": 2149930,
       "niche": "Home",
       "status": "unverified",
-      "likes": 6900000,
-      "bio": "Hisense official TikTok page 👇"
+      "likes": 6932735,
+      "bio": "Hisense official TikTok page 👇",
+      "avatar": "assets/avatars/tiktok-hisense.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "TCL",
       "handle": "@tcl",
       "link": "https://www.tiktok.com/@tcl",
       "platform": "TikTok",
-      "followers": 934900,
+      "followers": 934936,
       "niche": "Home",
       "status": "unverified",
-      "likes": 7300000,
-      "bio": "INSPIRE GREATNESS with TCL!"
+      "likes": 7303753,
+      "bio": "INSPIRE GREATNESS with TCL!",
+      "avatar": "assets/avatars/tiktok-tcl.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Kleenex®️ Brand",
@@ -29715,12 +29720,13 @@
       "handle": "@charmin",
       "link": "https://www.tiktok.com/@charmin",
       "platform": "TikTok",
-      "followers": 824400,
+      "followers": 824190,
       "niche": "Home",
       "status": "unverified",
-      "likes": 1200000,
+      "likes": 1171487,
       "bio": "Enjoy the Go!",
-      "avatar": "assets/avatars/tiktok-charmin.jpg"
+      "avatar": "assets/avatars/tiktok-charmin.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Bounty Paper Towels",
@@ -29916,34 +29922,39 @@
       "handle": "@dwnews",
       "link": "https://www.tiktok.com/@dwnews",
       "platform": "TikTok",
-      "followers": 2000000,
+      "followers": 2049880,
       "niche": "Media",
       "status": "unverified",
-      "likes": 63600000,
+      "likes": 63550944,
       "bio": "We’ve got news #foryou\n\nWhen taking part in discussions under our content, please have a look at DW's netiquette policy: https://p.dw.com/p/MF1G",
-      "avatar": "assets/avatars/tiktok-dwnews.jpg"
+      "avatar": "assets/avatars/tiktok-dwnews.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "TRT World",
       "handle": "@trtworld",
       "link": "https://www.tiktok.com/@trtworld",
       "platform": "TikTok",
-      "followers": 2200000,
+      "followers": 2221586,
       "niche": "Media",
       "status": "unverified",
-      "likes": 111400000,
-      "bio": "Where news inspires change"
+      "likes": 111381620,
+      "bio": "Where news inspires change",
+      "avatar": "assets/avatars/tiktok-trtworld.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "classicfm",
       "handle": "@classicfm",
       "link": "https://www.tiktok.com/@classicfm",
       "platform": "TikTok",
-      "followers": 985800,
+      "followers": 985819,
       "niche": "Media",
       "status": "unverified",
-      "likes": 27200000,
-      "bio": "The UK's favourite classical music station 🎻\nListen now on Global Player 📱"
+      "likes": 27209741,
+      "bio": "The UK's favourite classical music station 🎻\nListen now on Global Player 📱",
+      "avatar": "assets/avatars/tiktok-classicfm.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Smooth Radio",
@@ -29972,24 +29983,25 @@
         {
           "title": "Ice Fishing on SKETCHY 3\" of Ice!",
           "url": "https://www.youtube.com/watch?v=8CVH42fuyII",
-          "views": 39000,
-          "thumb": "https://i.ytimg.com/vi/8CVH42fuyII/hqdefault.jpg"
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/8CVH42fuyII/hq720.jpg"
         },
         {
           "title": "How BIG Have My Backyard Pond Fish Gotten?! (Catch & Cook)",
           "url": "https://www.youtube.com/watch?v=g37D4Cn0X5s",
           "views": 31000,
-          "thumb": "https://i.ytimg.com/vi/g37D4Cn0X5s/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/g37D4Cn0X5s/hq720.jpg"
         },
         {
           "title": "Exposing EVERY Cheat Code I know about Livescope! (MASTERCLASS)",
           "url": "https://www.youtube.com/watch?v=1gcdIAo91R8",
-          "views": 55000,
-          "thumb": "https://i.ytimg.com/vi/1gcdIAo91R8/hqdefault.jpg"
+          "views": 56000,
+          "thumb": "https://i.ytimg.com/vi/1gcdIAo91R8/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-millikenfishing.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-millikenfishing.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Serious Eats",
@@ -30039,24 +30051,25 @@
         {
           "title": "Home Cured Honey Glazed Ham: Raw Pork to Ham at Home:",
           "url": "https://www.youtube.com/watch?v=Od9ZzdbXb8Q",
-          "views": 25000,
-          "thumb": "https://i.ytimg.com/vi/Od9ZzdbXb8Q/hqdefault.jpg"
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/Od9ZzdbXb8Q/hq720.jpg"
         },
         {
           "title": "Traditional Christmas Cake: A True British Classic",
           "url": "https://www.youtube.com/watch?v=2F3UipEkaco",
           "views": 43000,
-          "thumb": "https://i.ytimg.com/vi/2F3UipEkaco/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/2F3UipEkaco/hq720.jpg"
         },
         {
           "title": "Deep Steak Pies: A true British Classic",
           "url": "https://www.youtube.com/watch?v=BCcfi48Birk",
           "views": 43000,
-          "thumb": "https://i.ytimg.com/vi/BCcfi48Birk/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/BCcfi48Birk/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-johnkirkwoodprofoodhomemade.jpg"
+      "last_post": "2026-12-14",
+      "avatar": "assets/avatars/youtube-johnkirkwoodprofoodhomemade.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Saint Louis Chess Club",
@@ -30074,23 +30087,24 @@
           "title": "2026 Saint Louis Chess Club Championship: Register Today!",
           "url": "https://www.youtube.com/watch?v=1trCM47Mhq8",
           "views": 1300,
-          "thumb": "https://i.ytimg.com/vi/1trCM47Mhq8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/1trCM47Mhq8/hq720.jpg"
         },
         {
           "title": "2026 Saint Louis Chess Club Championship: December 18–20",
           "url": "https://www.youtube.com/watch?v=fL3EWiccRWE",
           "views": 1700,
-          "thumb": "https://i.ytimg.com/vi/fL3EWiccRWE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/fL3EWiccRWE/hq720.jpg"
         },
         {
-          "title": "\"His Position Was Completely Losing!\" 😤Sindarov CROWNED CHAMPION! 👑",
+          "title": "\"His Position Was Completely Losing!\" ð¤Sindarov CROWNED CHAMPION! ð",
           "url": "https://www.youtube.com/watch?v=lKNqqyNsGE4",
           "views": 70000,
-          "thumb": "https://i.ytimg.com/vi/lKNqqyNsGE4/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/lKNqqyNsGE4/hq720.jpg"
         }
       ],
-      "last_post": "13d ago",
-      "avatar": "assets/avatars/youtube-stlchessclub.jpg"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-stlchessclub.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Chess Vibes",
@@ -30107,24 +30121,25 @@
         {
           "title": "These Basic Principles Really Work | Ep. 7",
           "url": "https://www.youtube.com/watch?v=yVFd7k5sxlI",
-          "views": 29000,
-          "thumb": "https://i.ytimg.com/vi/yVFd7k5sxlI/hqdefault.jpg"
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/yVFd7k5sxlI/hq720_custom_3.jpg"
         },
         {
           "title": "How to Beat Queen Attacks at 550 Elo | Ep. 6",
           "url": "https://www.youtube.com/watch?v=8nSZbFDkcqw",
           "views": 39000,
-          "thumb": "https://i.ytimg.com/vi/8nSZbFDkcqw/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/8nSZbFDkcqw/hq720_custom_1.jpg"
         },
         {
           "title": "This Trap Is Basically Free Wins Below 1200 | Ep. 5",
           "url": "https://www.youtube.com/watch?v=v2r1a5KhxsE",
           "views": 70000,
-          "thumb": "https://i.ytimg.com/vi/v2r1a5KhxsE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/v2r1a5KhxsE/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-chessvibesofficial.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-chessvibesofficial.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "John Bartholomew",
@@ -30242,24 +30257,25 @@
         {
           "title": "Fischer's 3 Rules To Play Chess So Well It's Almost Unfair",
           "url": "https://www.youtube.com/watch?v=Rwulqf51Ttk",
-          "views": 186000,
-          "thumb": "https://i.ytimg.com/vi/Rwulqf51Ttk/hqdefault.jpg"
+          "views": 191000,
+          "thumb": "https://i.ytimg.com/vi/Rwulqf51Ttk/hq720.jpg"
         },
         {
           "title": "Tal Sacrificed, But There's No Obvious Mate?!",
           "url": "https://www.youtube.com/watch?v=GQ7Bu_pjuMc",
           "views": 34000,
-          "thumb": "https://i.ytimg.com/vi/GQ7Bu_pjuMc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/GQ7Bu_pjuMc/hq720.jpg"
         },
         {
           "title": "10 Scotch Gambit Traps Even Advanced Players FALL For!",
           "url": "https://www.youtube.com/watch?v=2DlW7zY9KH0",
           "views": 51000,
-          "thumb": "https://i.ytimg.com/vi/2DlW7zY9KH0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/2DlW7zY9KH0/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-gmigorsmirnov.jpg"
+      "last_post": "2026-12-12",
+      "avatar": "assets/avatars/youtube-gmigorsmirnov.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Learn German",
@@ -30276,22 +30292,23 @@
         {
           "title": "Members only Podcasts: Der „Gelbe Brief“ & Behördendeutsch – Warum Eile geboten ist",
           "url": "https://www.youtube.com/watch?v=2XIDRvvkamU",
-          "thumb": "https://i.ytimg.com/vi/2XIDRvvkamU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/2XIDRvvkamU/hq720.jpg"
         },
         {
           "title": "Members only Podcasts: Sprachliche Fettnäpfchen im Job – Das sanfte Feedback",
           "url": "https://www.youtube.com/watch?v=jRajtapuzLM",
-          "thumb": "https://i.ytimg.com/vi/jRajtapuzLM/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/jRajtapuzLM/hq720.jpg"
         },
         {
           "title": "Telefonieren und Videocalls im Beruf: sicher auftreten | (B2–C1) | Folge 12",
           "url": "https://www.youtube.com/watch?v=JJMfZWcJCNQ",
           "views": 6300,
-          "thumb": "https://i.ytimg.com/vi/JJMfZWcJCNQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/JJMfZWcJCNQ/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-learngermanoriginal.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-learngermanoriginal.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "SpanishDict",
@@ -30376,23 +30393,25 @@
           "title": "What Happens When You Learn Korean",
           "url": "https://www.youtube.com/watch?v=4liMNBJg0ZY",
           "views": 22000,
-          "thumb": "https://i.ytimg.com/vi/4liMNBJg0ZY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/4liMNBJg0ZY/hq720.jpg"
         },
         {
           "title": "This American Game Went Viral in Korea | Modern Warfare 4",
           "url": "https://www.youtube.com/watch?v=4v-m8citZaY",
           "views": 40000,
-          "thumb": "https://i.ytimg.com/vi/4v-m8citZaY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/4v-m8citZaY/hq720.jpg"
         },
         {
           "title": "10 Events That Shaped Korea | Korean History",
           "url": "https://www.youtube.com/watch?v=IjttZuT9swQ",
           "views": 24000,
-          "thumb": "https://i.ytimg.com/vi/IjttZuT9swQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/IjttZuT9swQ/hq720.jpg"
         }
       ],
-      "last_post": "4d ago",
-      "avatar": "assets/avatars/youtube-talktomeinkorean.jpg"
+      "last_post": "2026-12-12",
+      "avatar": "assets/avatars/youtube-talktomeinkorean.jpg",
+      "email": "content@talktomeinkorean.com",
+      "updated": "2026-12-16"
     },
     {
       "name": "Mandarin Corner",
@@ -30442,24 +30461,25 @@
         {
           "title": "Join a Real Chinese Class & Start Speaking Chinese",
           "url": "https://www.youtube.com/watch?v=UB32WXTMFg8",
-          "views": 202,
-          "thumb": "https://i.ytimg.com/vi/UB32WXTMFg8/hqdefault.jpg"
+          "views": 261,
+          "thumb": "https://i.ytimg.com/vi/UB32WXTMFg8/hq720.jpg"
         },
         {
           "title": "Ask Friends Out Like a Native: How to Make Natural Invitations in Chinese",
           "url": "https://www.youtube.com/watch?v=Sng_fJDQ9ls",
-          "views": 537,
-          "thumb": "https://i.ytimg.com/vi/Sng_fJDQ9ls/hqdefault.jpg"
+          "views": 550,
+          "thumb": "https://i.ytimg.com/vi/Sng_fJDQ9ls/hq720.jpg"
         },
         {
           "title": "Have we gone TOO FAR with the Chinese Holiday Countdown Sale?",
           "url": "https://www.youtube.com/watch?v=JTdmB5lsZUY",
-          "views": 433,
-          "thumb": "https://i.ytimg.com/vi/JTdmB5lsZUY/hqdefault.jpg"
+          "views": 436,
+          "thumb": "https://i.ytimg.com/vi/JTdmB5lsZUY/hq720.jpg"
         }
       ],
-      "last_post": "9h ago",
-      "avatar": "assets/avatars/youtube-chineseclass101.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-chineseclass101.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "mylarmelodies",
@@ -30510,24 +30530,25 @@
         {
           "title": "What If One Device Replaced EVERYTHING?! - Poly Effects Hugo",
           "url": "https://www.youtube.com/watch?v=Tx_NzL7cIfI",
-          "views": 7600,
-          "thumb": "https://i.ytimg.com/vi/Tx_NzL7cIfI/hqdefault.jpg"
+          "views": 46000,
+          "thumb": "https://i.ytimg.com/vi/Tx_NzL7cIfI/hq720.jpg"
         },
         {
           "title": "Gibson vs Martin vs Taylor - Who Makes The Best Slope Shoulder Acoustic?",
           "url": "https://www.youtube.com/watch?v=vS1ChWe_tKk",
-          "views": 33000,
-          "thumb": "https://i.ytimg.com/vi/vS1ChWe_tKk/hqdefault.jpg"
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/vS1ChWe_tKk/hq720.jpg"
         },
         {
           "title": "Two Pro Guitarists Chat Digital vs Analog Rigs - Pros & Cons",
           "url": "https://www.youtube.com/watch?v=jh3n5jDVJgA",
-          "views": 70000,
-          "thumb": "https://i.ytimg.com/vi/jh3n5jDVJgA/hqdefault.jpg"
+          "views": 71000,
+          "thumb": "https://i.ytimg.com/vi/jh3n5jDVJgA/hq720.jpg"
         }
       ],
-      "last_post": "2h ago",
-      "avatar": "assets/avatars/youtube-andertons.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-andertons.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Internet Money",
@@ -30545,23 +30566,24 @@
           "title": "Internet Money - HELLY feat. Babybartier, Unitus & Sir Untre (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=ZdCONQwqfiE",
           "views": 40000,
-          "thumb": "https://i.ytimg.com/vi/ZdCONQwqfiE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ZdCONQwqfiE/hq720.jpg"
         },
         {
           "title": "Internet Money - CEILING feat. Babybartier (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=jI4n8YECLD4",
           "views": 214000,
-          "thumb": "https://i.ytimg.com/vi/jI4n8YECLD4/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/jI4n8YECLD4/hq720.jpg"
         },
         {
           "title": "Internet Money - FLEXED UP feat. Babybartier, Unitus & Sir Untre (Official Music Video)",
           "url": "https://www.youtube.com/watch?v=HcdXnlYmmHI",
           "views": 28000,
-          "thumb": "https://i.ytimg.com/vi/HcdXnlYmmHI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/HcdXnlYmmHI/hq720.jpg"
         }
       ],
       "last_post": "3mo ago",
-      "avatar": "assets/avatars/youtube-internetmoneyrecords.jpg"
+      "avatar": "assets/avatars/youtube-internetmoneyrecords.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Smitha Deepak",
@@ -30580,23 +30602,24 @@
           "title": "The Most Elegant HOODED Eyeliner Trick for that Perfect Holiday Look!",
           "url": "https://www.youtube.com/watch?v=Ek36rD-HjFc",
           "views": 81000,
-          "thumb": "https://i.ytimg.com/vi/Ek36rD-HjFc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Ek36rD-HjFc/hq720.jpg"
         },
         {
           "title": "Why Your Concealer Creases (And How to Fix It!)",
           "url": "https://www.youtube.com/watch?v=qq7k26dZAKo",
           "views": 154000,
-          "thumb": "https://i.ytimg.com/vi/qq7k26dZAKo/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/qq7k26dZAKo/hq720.jpg"
         },
         {
           "title": "Of course You Can Achieve this look with This DRUGSTORE Foundation!",
           "url": "https://www.youtube.com/watch?v=mUQ9OVz1sro",
           "views": 131000,
-          "thumb": "https://i.ytimg.com/vi/mUQ9OVz1sro/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/mUQ9OVz1sro/hq720.jpg"
         }
       ],
-      "last_post": "8d ago",
-      "avatar": "assets/avatars/youtube-smithadepak.jpg"
+      "last_post": "2026-12-08",
+      "avatar": "assets/avatars/youtube-smithadepak.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Dr Dray",
@@ -30613,24 +30636,31 @@
         {
           "title": "Lindsey Vonn's Eyelid Cancer: What You Need to Know About Basal Cell Carcinoma",
           "url": "https://www.youtube.com/watch?v=TUupWQ2A-_o",
-          "views": 2900,
-          "thumb": "https://i.ytimg.com/vi/TUupWQ2A-_o/hqdefault.jpg"
+          "views": 9100,
+          "thumb": "https://i.ytimg.com/vi/TUupWQ2A-_o/hq720.jpg"
         },
         {
           "title": "Walmart Skincare & Beauty Haul! A Dermatologist Shops Drugstore Finds",
           "url": "https://www.youtube.com/watch?v=7V9mLzt1K0w",
-          "views": 19000,
-          "thumb": "https://i.ytimg.com/vi/7V9mLzt1K0w/hqdefault.jpg"
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/7V9mLzt1K0w/hq720.jpg"
         },
         {
           "title": "Skin Cycling: Does It Actually Work? A Dermatologist Explains",
           "url": "https://www.youtube.com/watch?v=KLnhZooWwao",
-          "views": 28000,
-          "thumb": "https://i.ytimg.com/vi/KLnhZooWwao/hqdefault.jpg"
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/KLnhZooWwao/hq720.jpg"
         }
       ],
-      "last_post": "2h ago",
-      "avatar": "assets/avatars/youtube-drdrayzday.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-drdrayzday.jpg",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@drdrayzday"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Lab Muffin Beauty Science",
@@ -30649,23 +30679,30 @@
           "title": "Why your hair is falling out (and how to reverse it)",
           "url": "https://www.youtube.com/watch?v=czg7y6hKcRQ",
           "views": 150000,
-          "thumb": "https://i.ytimg.com/vi/czg7y6hKcRQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/czg7y6hKcRQ/hq720.jpg"
         },
         {
           "title": "Is this \"scientific\" skincare brand a scam?",
           "url": "https://www.youtube.com/watch?v=sU-LcLySvPY",
           "views": 125000,
-          "thumb": "https://i.ytimg.com/vi/sU-LcLySvPY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/sU-LcLySvPY/hq720.jpg"
         },
         {
           "title": "Haircare myths I used to believe",
           "url": "https://www.youtube.com/watch?v=oBADC8iQgGg",
           "views": 231000,
-          "thumb": "https://i.ytimg.com/vi/oBADC8iQgGg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/oBADC8iQgGg/hq720.jpg"
         }
       ],
-      "last_post": "13d ago",
-      "avatar": "assets/avatars/youtube-labmuffinbeautyscience.jpg"
+      "last_post": "2026-12-02",
+      "avatar": "assets/avatars/youtube-labmuffinbeautyscience.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@labmuffinbeautyscience"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Doctorly",
@@ -30682,24 +30719,31 @@
         {
           "title": "The World’s BEST Hydrogel Mask: Biodance vs. medicube",
           "url": "https://www.youtube.com/watch?v=z6NFwuVMX_0",
-          "views": 51000,
-          "thumb": "https://i.ytimg.com/vi/z6NFwuVMX_0/hqdefault.jpg"
+          "views": 59000,
+          "thumb": "https://i.ytimg.com/vi/z6NFwuVMX_0/hq720.jpg"
         },
         {
           "title": "Scriptable Is LIVE! Prescription Skincare Built by Doctors, Designed for Results",
           "url": "https://www.youtube.com/watch?v=cJlDBObvpc8",
           "views": 32000,
-          "thumb": "https://i.ytimg.com/vi/cJlDBObvpc8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/cJlDBObvpc8/hq720.jpg"
         },
         {
           "title": "The TRUTH About Korean Skincare",
           "url": "https://www.youtube.com/watch?v=Ks9GREUfVcg",
-          "views": 189000,
-          "thumb": "https://i.ytimg.com/vi/Ks9GREUfVcg/hqdefault.jpg"
+          "views": 190000,
+          "thumb": "https://i.ytimg.com/vi/Ks9GREUfVcg/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-doctorly.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-doctorly.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@doctorly"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "The Budget Dermatologist",
@@ -30717,23 +30761,30 @@
           "title": "Are Target’s Skincare Gift Sets Worth It? | Advent Calendar + K-Beauty Gift Set Reviews",
           "url": "https://www.youtube.com/watch?v=ewSjo8RCGHQ",
           "views": 9000,
-          "thumb": "https://i.ytimg.com/vi/ewSjo8RCGHQ/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/ewSjo8RCGHQ/hq720.jpg"
         },
         {
           "title": "My Top 10 Skincare Products on Black Friday Sale!",
           "url": "https://www.youtube.com/watch?v=4EJLpSOgRsg",
           "views": 54000,
-          "thumb": "https://i.ytimg.com/vi/4EJLpSOgRsg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/4EJLpSOgRsg/hq720.jpg"
         },
         {
           "title": "There’s NO offseason for SPF! 🏈",
           "url": "https://www.youtube.com/watch?v=5ybsSrrA-yg",
           "views": 3100,
-          "thumb": "https://i.ytimg.com/vi/5ybsSrrA-yg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/5ybsSrrA-yg/hq720.jpg"
         }
       ],
-      "last_post": "2w ago",
-      "avatar": "assets/avatars/youtube-thebudgetdermatologist.jpg"
+      "last_post": "2026-12-02",
+      "avatar": "assets/avatars/youtube-thebudgetdermatologist.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@thebudgetdermatologist"
+        }
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Cassandra Bankson",
@@ -30752,23 +30803,24 @@
           "title": "The Truth About LED Face Masks (& How a Vacuum Company Worked w/ Dermatologists to Change The Convo)",
           "url": "https://www.youtube.com/watch?v=X4h364JPPVc",
           "views": 163000,
-          "thumb": "https://i.ytimg.com/vi/X4h364JPPVc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/X4h364JPPVc/hq720.jpg"
         },
         {
           "title": "The 3 Types Of Facial Puffiness & How To Treat It Like An Esthetician",
           "url": "https://www.youtube.com/watch?v=csCdlDhAgso",
           "views": 63000,
-          "thumb": "https://i.ytimg.com/vi/csCdlDhAgso/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/csCdlDhAgso/hq720.jpg"
         },
         {
           "title": "Esthetician Reacts: Do Full Body Red LED Panels Work? Get Nerdy With Me (LED Medical Studies)!!",
           "url": "https://www.youtube.com/watch?v=WVRBOxXT4cA",
           "views": 64000,
-          "thumb": "https://i.ytimg.com/vi/WVRBOxXT4cA/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/WVRBOxXT4cA/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-cassandrabankson.jpg"
+      "avatar": "assets/avatars/youtube-cassandrabankson.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Brad Mondo",
@@ -30786,24 +30838,25 @@
         {
           "title": "Before You Dye Your Hair Black… Watch This",
           "url": "https://www.youtube.com/watch?v=Y13R7xj2h18",
-          "views": 268000,
-          "thumb": "https://i.ytimg.com/vi/Y13R7xj2h18/hqdefault.jpg"
+          "views": 278000,
+          "thumb": "https://i.ytimg.com/vi/Y13R7xj2h18/hq720_custom_3.jpg"
         },
         {
           "title": "They Wanted Copper Hair… But Got This",
           "url": "https://www.youtube.com/watch?v=5fX_Wco5gaU",
           "views": 488000,
-          "thumb": "https://i.ytimg.com/vi/5fX_Wco5gaU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/5fX_Wco5gaU/hq720.jpg"
         },
         {
           "title": "Wait, let's think about this before we cut!",
           "url": "https://www.youtube.com/watch?v=bLaUoyETBsc",
-          "views": 548000,
-          "thumb": "https://i.ytimg.com/vi/bLaUoyETBsc/hqdefault.jpg"
+          "views": 550000,
+          "thumb": "https://i.ytimg.com/vi/bLaUoyETBsc/hq720.jpg"
         }
       ],
-      "last_post": "2d ago",
-      "avatar": "assets/avatars/youtube-bradmondo.jpg"
+      "last_post": "2026-12-14",
+      "avatar": "assets/avatars/youtube-bradmondo.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "TheSalonGuy",
@@ -30820,24 +30873,26 @@
         {
           "title": "5 Haircuts for Men Over 50",
           "url": "https://www.youtube.com/watch?v=MYJXRM8DDxE",
-          "views": 53,
-          "thumb": "https://i.ytimg.com/vi/MYJXRM8DDxE/hqdefault.jpg"
+          "views": 569,
+          "thumb": "https://i.ytimg.com/vi/MYJXRM8DDxE/hq720.jpg"
         },
         {
           "title": "The Truth Behind Brad Pitt's New Hair",
           "url": "https://www.youtube.com/watch?v=CGqZFXxN4bU",
-          "views": 2600,
-          "thumb": "https://i.ytimg.com/vi/CGqZFXxN4bU/hqdefault.jpg"
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/CGqZFXxN4bU/hq720.jpg"
         },
         {
           "title": "Can You Style Your Hair with NO Products?",
           "url": "https://www.youtube.com/watch?v=lKAHotF_flg",
-          "views": 2000,
-          "thumb": "https://i.ytimg.com/vi/lKAHotF_flg/hqdefault.jpg"
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/lKAHotF_flg/hq720.jpg"
         }
       ],
-      "last_post": "1h ago",
-      "avatar": "assets/avatars/youtube-thesalonguy.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-thesalonguy.jpg",
+      "email": "stephen@thesalonguy.com",
+      "updated": "2026-12-16"
     },
     {
       "name": "Manes by Mell",
@@ -30852,26 +30907,28 @@
       "views": 303364072,
       "reels": [
         {
+          "title": "all I want for christmas... IS TO BE ICONIC✨(vintage tree hair tutorial)",
+          "url": "https://www.youtube.com/watch?v=EHrvZM4rlgQ",
+          "views": 754,
+          "thumb": "https://i.ytimg.com/vi/EHrvZM4rlgQ/hq720.jpg"
+        },
+        {
           "title": "We Tested One Curl Routine on Opposite Curls",
           "url": "https://www.youtube.com/watch?v=3jwDRbr7_Uc",
           "views": 42000,
-          "thumb": "https://i.ytimg.com/vi/3jwDRbr7_Uc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/3jwDRbr7_Uc/hq720.jpg"
         },
         {
           "title": "HOW TO PROPERLY USE BOX DYE TO COLOR CURLY HAIR (tips & hard truths from a pro)",
           "url": "https://www.youtube.com/watch?v=oVo_C7kcL0U",
           "views": 64000,
-          "thumb": "https://i.ytimg.com/vi/oVo_C7kcL0U/hqdefault.jpg"
-        },
-        {
-          "title": "OLAPLEX Finally Made Curl Products… So I Tested Them Properly",
-          "url": "https://www.youtube.com/watch?v=zLqzbpAyTyU",
-          "views": 44000,
-          "thumb": "https://i.ytimg.com/vi/zLqzbpAyTyU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/oVo_C7kcL0U/hq720.jpg"
         }
       ],
-      "last_post": "2w ago",
-      "avatar": "assets/avatars/youtube-manesbymell.jpg"
+      "last_post": "2026-12-16",
+      "avatar": "assets/avatars/youtube-manesbymell.jpg",
+      "email": "info.manesbymell@gmail.com",
+      "updated": "2026-12-16"
     },
     {
       "name": "Blowout Professor",
@@ -30889,23 +30946,24 @@
           "title": "9 Products That INSTANTLY Fix Your Hair (In One Use)",
           "url": "https://www.youtube.com/watch?v=9wSLgYy80gU",
           "views": 227000,
-          "thumb": "https://i.ytimg.com/vi/9wSLgYy80gU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/9wSLgYy80gU/hq720.jpg"
         },
         {
           "title": "6 Hair Washing Mistakes DESTROYING Your Hair",
           "url": "https://www.youtube.com/watch?v=owG2MQ8h9zw",
-          "views": 878000,
-          "thumb": "https://i.ytimg.com/vi/owG2MQ8h9zw/hqdefault.jpg"
+          "views": 886000,
+          "thumb": "https://i.ytimg.com/vi/owG2MQ8h9zw/hq720.jpg"
         },
         {
           "title": "How To Properly Clean Your Brush (It's Destroying Your Hair)",
           "url": "https://www.youtube.com/watch?v=BWCC2Y8cvVg",
           "views": 981000,
-          "thumb": "https://i.ytimg.com/vi/BWCC2Y8cvVg/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/BWCC2Y8cvVg/hq720.jpg"
         }
       ],
       "last_post": "6mo ago",
-      "avatar": "assets/avatars/youtube-blowoutprofessor.jpg"
+      "avatar": "assets/avatars/youtube-blowoutprofessor.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Hair Buddha",
@@ -30922,24 +30980,25 @@
         {
           "title": "Try Not to Cringe: Extreme Hair Fails",
           "url": "https://www.youtube.com/watch?v=FogqMyblS4g",
-          "views": 19000,
-          "thumb": "https://i.ytimg.com/vi/FogqMyblS4g/hqdefault.jpg"
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/FogqMyblS4g/hq720.jpg"
         },
         {
           "title": "I Can't Believe This Happened! Reacting To Worst Hair Fails",
           "url": "https://www.youtube.com/watch?v=AoCJ009Ezjs",
-          "views": 60000,
-          "thumb": "https://i.ytimg.com/vi/AoCJ009Ezjs/hqdefault.jpg"
+          "views": 61000,
+          "thumb": "https://i.ytimg.com/vi/AoCJ009Ezjs/hq720.jpg"
         },
         {
           "title": "The Most Painful DIY Hair Fails I’ve Ever Seen",
           "url": "https://www.youtube.com/watch?v=hLC35WZOmR8",
           "views": 44000,
-          "thumb": "https://i.ytimg.com/vi/hLC35WZOmR8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/hLC35WZOmR8/hq720.jpg"
         }
       ],
-      "last_post": "1d ago",
-      "avatar": "assets/avatars/youtube-hair-buddha.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-hair-buddha.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Morgan Turner",
@@ -31006,7 +31065,8 @@
           "views": 42888,
           "thumb": "assets/reelthumbs/x-sixers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Milwaukee Bucks",
@@ -31039,7 +31099,8 @@
           "views": 32203,
           "thumb": "assets/reelthumbs/x-bucks-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Toronto Raptors",
@@ -31072,7 +31133,8 @@
           "views": 8854,
           "thumb": "assets/reelthumbs/x-raptors-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "San Antonio Spurs",
@@ -31105,7 +31167,8 @@
           "views": 22069,
           "thumb": "assets/reelthumbs/x-spurs-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Dallas Mavericks",
@@ -31137,7 +31200,8 @@
           "url": "https://x.com/dallasmavs/status/2132854098793800137",
           "thumb": "assets/reelthumbs/x-dallasmavs-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Houston Rockets",
@@ -31170,7 +31234,8 @@
           "views": 37146,
           "thumb": "assets/reelthumbs/x-houstonrockets-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "OKC THUNDER",
@@ -31202,7 +31267,8 @@
           "views": 8445,
           "thumb": "assets/reelthumbs/x-okcthunder-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Phoenix Suns",
@@ -31235,7 +31301,8 @@
           "views": 5651,
           "thumb": "assets/reelthumbs/x-suns-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "LA Clippers",
@@ -31267,7 +31334,8 @@
           "views": 38548,
           "thumb": "assets/reelthumbs/x-laclippers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Sacramento Kings",
@@ -31299,7 +31367,8 @@
           "views": 7589,
           "thumb": "assets/reelthumbs/x-sacramentokings-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Minnesota Timberwolves",
@@ -31331,7 +31400,8 @@
           "views": 20137,
           "thumb": "assets/reelthumbs/x-timberwolves-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Denver Nuggets",
@@ -31363,7 +31433,8 @@
           "views": 5199,
           "thumb": "assets/reelthumbs/x-nuggets-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Utah Jazz",
@@ -31396,7 +31467,8 @@
           "views": 4733,
           "thumb": "assets/reelthumbs/x-utahjazz-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Portland Trail Blazers",
@@ -31428,7 +31500,8 @@
           "views": 22386,
           "thumb": "assets/reelthumbs/x-trailblazers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Memphis Grizzlies",
@@ -31461,7 +31534,8 @@
           "views": 6800,
           "thumb": "assets/reelthumbs/x-memgrizz-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "New Orleans Pelicans",
@@ -31493,7 +31567,8 @@
           "views": 5850,
           "thumb": null
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Atlanta Hawks",
@@ -31525,7 +31600,8 @@
           "views": 4154,
           "thumb": "assets/reelthumbs/x-atlhawks-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Charlotte Hornets",
@@ -31557,7 +31633,8 @@
           "views": 18348,
           "thumb": "assets/reelthumbs/x-hornets-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Orlando Magic",
@@ -31590,7 +31667,8 @@
           "views": 8499,
           "thumb": "assets/reelthumbs/x-orlandomagic-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Washington Wizards",
@@ -31623,7 +31701,8 @@
           "views": 5435,
           "thumb": "assets/reelthumbs/x-washwizards-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Indiana Pacers",
@@ -31656,7 +31735,8 @@
           "views": 8079,
           "thumb": "assets/reelthumbs/x-pacers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Cleveland Cavaliers",
@@ -31689,7 +31769,8 @@
           "views": 8357,
           "thumb": "assets/reelthumbs/x-cavs-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Detroit Pistons",
@@ -31722,7 +31803,8 @@
           "views": 28184,
           "thumb": "assets/reelthumbs/x-detroitpistons-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "New York Rangers",
@@ -31755,7 +31837,8 @@
           "views": 25813,
           "thumb": "assets/reelthumbs/x-nyrangers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Boston Bruins",
@@ -31788,7 +31871,8 @@
           "views": 11460,
           "thumb": "assets/reelthumbs/x-nhlbruins-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Toronto Maple Leafs",
@@ -31820,7 +31904,8 @@
           "views": 16336,
           "thumb": "assets/reelthumbs/x-mapleleafs-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Canadiens Montréal",
@@ -31852,7 +31937,8 @@
           "views": 9099,
           "thumb": null
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Pittsburgh Penguins",
@@ -31885,7 +31971,8 @@
           "views": 43375,
           "thumb": "assets/reelthumbs/x-penguins-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Philadelphia Flyers",
@@ -31918,7 +32005,8 @@
           "views": 7720,
           "thumb": "assets/reelthumbs/x-nhlflyers-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "Washington Capitals",
@@ -31951,7 +32039,8 @@
           "views": 9009,
           "thumb": "assets/reelthumbs/x-capitals-3.jpg"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "name": "DANNEMAN1053",
@@ -32419,7 +32508,8 @@
       "followers": 591934,
       "status": "unverified",
       "niche": "Fashion",
-      "avatar": "assets/avatars/threads-toryburch.jpg"
+      "avatar": "assets/avatars/threads-toryburch.jpg",
+      "updated": "2026-12-16"
     },
     {
       "name": "Pier 1",
