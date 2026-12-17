@@ -192,7 +192,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 284300,
-      "avatar": "assets/avatars/youtube-machonachoproductions.jpg"
+      "avatar": "assets/avatars/youtube-machonachoproductions.jpg",
+      "reels": [
+        {
+          "title": "The MODERN GBA Motherboard Nintendo NEVER Made",
+          "url": "https://www.youtube.com/watch?v=lOf09nXkWew",
+          "views": 309000,
+          "thumb": "https://i.ytimg.com/vi/lOf09nXkWew/hq720.jpg"
+        },
+        {
+          "title": "Custom PS2 Motherboard, NO EMULATION | PS2 Portable Pro",
+          "url": "https://www.youtube.com/watch?v=jVVO2HKoL2g",
+          "views": 634000,
+          "thumb": "https://i.ytimg.com/vi/jVVO2HKoL2g/hq720.jpg"
+        },
+        {
+          "title": "GameCube HOMEBREW Just Got Really EASY",
+          "url": "https://www.youtube.com/watch?v=V_Ek9aKWTOI",
+          "views": 185000,
+          "thumb": "https://i.ytimg.com/vi/V_Ek9aKWTOI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-17"
     },
     {
       "email": "aiexplained@outlook.com",
@@ -385,7 +407,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 442300,
-      "avatar": "assets/avatars/youtube-andrewethanzeng.jpg"
+      "avatar": "assets/avatars/youtube-andrewethanzeng.jpg",
+      "reels": [
+        {
+          "title": "Life with an Audi RS3 – The Dream Daily Driver",
+          "url": "https://www.youtube.com/watch?v=B7liJyHwcp0",
+          "views": 135000,
+          "thumb": "https://i.ytimg.com/vi/B7liJyHwcp0/hq720.jpg"
+        },
+        {
+          "title": "12 Little Luxuries You Won’t Regret Buying",
+          "url": "https://www.youtube.com/watch?v=trVsWnhzH3s",
+          "views": 205000,
+          "thumb": "https://i.ytimg.com/vi/trVsWnhzH3s/hq720.jpg"
+        },
+        {
+          "title": "The Smart Glasses You'd ACTUALLY Wear – Even G2",
+          "url": "https://www.youtube.com/watch?v=waFDNJ-Ytmc",
+          "views": 274000,
+          "thumb": "https://i.ytimg.com/vi/waFDNJ-Ytmc/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-17"
     },
     {
       "email": "frank@wundertech.net",
@@ -6616,16 +6660,36 @@
       "er": "2.53%",
       "followers": 449000,
       "handle": "@dirtlifestyle",
-      "last_post": "2026-11-16",
+      "last_post": "2026-12-14",
       "link": "https://www.youtube.com/@DirtLifestyle",
       "location": "United States",
       "name": "Dirt Lifestyle",
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26",
+      "updated": "2026-12-17",
       "views": 198200,
-      "avatar": "assets/avatars/youtube-dirtlifestyle.jpg"
+      "avatar": "assets/avatars/youtube-dirtlifestyle.jpg",
+      "reels": [
+        {
+          "title": "My Compound Turbo 4BT Cummins Build Begins...",
+          "url": "https://www.youtube.com/watch?v=JkdjhcyaPBg",
+          "views": 73000,
+          "thumb": "https://i.ytimg.com/vi/JkdjhcyaPBg/hq720.jpg"
+        },
+        {
+          "title": "The 12 valve Cummins Performance Tuning guide. Injectors, delivery valves, gov springs, afc mods.",
+          "url": "https://www.youtube.com/watch?v=VNcUc5-VmyQ",
+          "views": 80000,
+          "thumb": "https://i.ytimg.com/vi/VNcUc5-VmyQ/hq720.jpg"
+        },
+        {
+          "title": "I REFUSE to GUT my Camper Van interior.",
+          "url": "https://www.youtube.com/watch?v=CkAbo9gz920",
+          "views": 98000,
+          "thumb": "https://i.ytimg.com/vi/CkAbo9gz920/hq720.jpg"
+        }
+      ]
     },
     {
       "email": "contact@ruthlesstalent.com",
@@ -7394,7 +7458,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 36100,
-      "avatar": "assets/avatars/youtube-joshuabardwell.jpg"
+      "avatar": "assets/avatars/youtube-joshuabardwell.jpg",
+      "reels": [
+        {
+          "title": "The perfect size surface radio for little hands: Radiomaster MT8",
+          "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/DrkCh1iGSXA/hq720.jpg"
+        },
+        {
+          "title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
+          "url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/9tVtD0fUGz8/hq720.jpg"
+        },
+        {
+          "title": "Visor G3 mod for $60 ... or Open Source for free? // DJI G3 NEW BEST ANALOG FPV GOGGLE",
+          "url": "https://www.youtube.com/watch?v=xHRo8m72x4k",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/xHRo8m72x4k/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-17"
     },
     {
       "email": "dangevirtz@gmail.com",
@@ -13990,7 +14076,8 @@
       "name": "Dickie Bush",
       "niche": "digital writing",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-sahilbloom.jpg",
@@ -21449,7 +21536,29 @@
       "name": "Approved AI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "I Made an AI Short Drama Series From One Script (Dreamina Drama Studio)",
+          "url": "https://www.youtube.com/watch?v=4UT4zl2EJBQ",
+          "views": 68000,
+          "thumb": "https://i.ytimg.com/vi/4UT4zl2EJBQ/hq720.jpg"
+        },
+        {
+          "title": "What's the Best AI 3D Model Texturing Tool? I Tested Meshy",
+          "url": "https://www.youtube.com/watch?v=g6UpJzP4k5s",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/g6UpJzP4k5s/hq720.jpg"
+        },
+        {
+          "title": "I Made a Mini-Drama Ad With AI (Nano Banana 3 + HappyWan on Dreamina)",
+          "url": "https://www.youtube.com/watch?v=81Jb8WUZu6g",
+          "views": 53000,
+          "thumb": "https://i.ytimg.com/vi/81Jb8WUZu6g/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-noisygroup.jpg",
@@ -21754,7 +21863,29 @@
       "name": "Eren AI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "I Turned One Song Into a Full AI Music Video",
+          "url": "https://www.youtube.com/watch?v=68_2NrOPH6Y",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/68_2NrOPH6Y/hq720.jpg"
+        },
+        {
+          "title": "What Is the Best AI Humanizer? Testing StealthGPT Super vs Pangram",
+          "url": "https://www.youtube.com/watch?v=q7szO_LbiXg",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/q7szO_LbiXg/hq720.jpg"
+        },
+        {
+          "title": "Spatius AI: Bringing Real-Time AI Avatars to Life",
+          "url": "https://www.youtube.com/watch?v=1aGM341Jql8",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/1aGM341Jql8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-26",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-jamesblueai.jpg",
@@ -25511,7 +25642,8 @@
       "name": "Nat Eliason",
       "niche": "Writing, crypto, online business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-chrisjbakke.jpg",
@@ -45372,7 +45504,8 @@
       "name": "Statman Dave",
       "niche": "Sports",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-whoscored.jpg",
@@ -47656,14 +47789,15 @@
     {
       "avatar": "assets/avatars/tiktok-foodwithfabio.jpg",
       "bio": "Let's reach 1 Mill All together",
-      "followers": 449000,
+      "followers": 448625,
       "handle": "@foodwithfabio",
-      "likes": 10600000,
+      "likes": 10574396,
       "link": "https://www.tiktok.com/@foodwithfabio",
       "name": "Chef Fabio Carratelli",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-chef__pier.jpg",
@@ -77435,15 +77569,16 @@
     {
       "avatar": "assets/avatars/tiktok-foodbyremi.jpg",
       "bio": "Author of Sugar & Spice creating dinner and desserts ❤️ www.foodbyremi.com",
-      "followers": 451500,
+      "followers": 451721,
       "handle": "@foodbyremi",
-      "likes": 10800000,
+      "likes": 10884031,
       "link": "https://www.tiktok.com/@foodbyremi",
       "location": "United Kingdom",
       "name": "Remi Idowu",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-androgenic_.jpg",
@@ -78711,7 +78846,8 @@
       "name": "Matthew Walker",
       "niche": "Health",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-daraobriain.jpg",
@@ -96610,7 +96746,8 @@
       "niche": "Beauty",
       "platform": "Threads",
       "status": "unverified",
-      "avatar": "assets/avatars/threads-theordinary.jpg"
+      "avatar": "assets/avatars/threads-theordinary.jpg",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-cerave.jpg",

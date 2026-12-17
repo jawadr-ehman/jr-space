@@ -50836,7 +50836,29 @@
       "name": "The Green Witch",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 1971318
+      "views": 1971318,
+      "reels": [
+        {
+          "title": "Winter Solstice Prosperity Ritual",
+          "url": "https://www.youtube.com/watch?v=w3GNQ63Vs9Y",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/w3GNQ63Vs9Y/hq720.jpg"
+        },
+        {
+          "title": "5 Green Witchcraft Hot Takes",
+          "url": "https://www.youtube.com/watch?v=D0BQmDCwQiI",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/D0BQmDCwQiI/hq720.jpg"
+        },
+        {
+          "title": "Crafting a Floral Wound Salve to Soothe Scrapes, Abrasions, and Scars",
+          "url": "https://www.youtube.com/watch?v=Ya8CVLt0DIg",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/Ya8CVLt0DIg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-17"
     },
     {
       "bio": "Video selections from HerbMentor.com and LearningHerbs.com. Herbs, home remedies, edible and medicinal plants, wild foods, natural health and more.",
