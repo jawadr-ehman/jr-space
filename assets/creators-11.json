@@ -63,7 +63,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 174000,
-      "avatar": "assets/avatars/youtube-oliur.jpg"
+      "avatar": "assets/avatars/youtube-oliur.jpg",
+      "updated": "2026-12-17"
     },
     {
       "email": "hello@stusreviews.co.uk",
@@ -3665,7 +3666,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-waypointsurvival.jpg"
+      "avatar": "assets/avatars/youtube-waypointsurvival.jpg",
+      "reels": [
+        {
+          "title": "Amazing DIY Tin Can Pocket Stove! (Inspired by a 1955 Design)",
+          "url": "https://www.youtube.com/watch?v=qEs_yeWCnng",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/qEs_yeWCnng/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Can You Really Build a Camping Kitchen at a Thrift Store for $25?",
+          "url": "https://www.youtube.com/watch?v=FrKJRjPPYwo",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/FrKJRjPPYwo/hq720.jpg"
+        },
+        {
+          "title": "What I'd Carry in a Modern Hobo Cooking Kit (And Why!)",
+          "url": "https://www.youtube.com/watch?v=moEeDpFPTcA",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/moEeDpFPTcA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "email": "hello@barelycamping.com",
@@ -19384,8 +19407,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "last_post": "2026-12-03",
-      "views": 31300
+      "last_post": "2026-12-16",
+      "views": 31300,
+      "reels": [
+        {
+          "title": "Create a GTA-Style Game Trailer with AI | CapCut Plugin for ChatGPT & AI Video Editor",
+          "url": "https://www.youtube.com/watch?v=hJ_ZorwHMlk",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/hJ_ZorwHMlk/hq720.jpg"
+        },
+        {
+          "title": "Artlist AI: Kling 4.0 + MCP Complete Workflow (Image, Video & Voiceover)",
+          "url": "https://www.youtube.com/watch?v=AWmgqLqKKdU",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/AWmgqLqKKdU/hq720.jpg"
+        },
+        {
+          "title": "How to Create a GTA-Style Black Friday Marketing Ad with AI | CapCut Tutorial",
+          "url": "https://www.youtube.com/watch?v=5bfZxkFxvYs",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/5bfZxkFxvYs/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-conorcreates123.jpg",
@@ -52249,7 +52293,8 @@
       "name": "Ripster",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-convertbond.jpg",
@@ -59331,7 +59376,8 @@
       "name": "Alf",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-compound248.jpg",
@@ -63537,7 +63583,10 @@
       "name": "Curry",
       "niche": "VALORANT",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "BUSINESS : curry@proxy.gg",
+      "email": "curry@proxy.gg",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-trent.jpg",
@@ -63964,7 +64013,8 @@
       "name": "Casey Neistat",
       "niche": "Lifestyle",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-chrissyteigen.jpg",
@@ -71494,7 +71544,28 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-familyandplushies.jpg"
+      "avatar": "assets/avatars/youtube-familyandplushies.jpg",
+      "reels": [
+        {
+          "title": "EXTREMELY Dirty Plushies Cleaning ASMR | No Talking Deep Clean",
+          "url": "https://www.youtube.com/watch?v=nU1h8ibB1uA",
+          "views": 526,
+          "thumb": "https://i.ytimg.com/vi/nU1h8ibB1uA/hq720.jpg"
+        },
+        {
+          "title": "Can We Clean Every Plushie in 1 Hour?",
+          "url": "https://www.youtube.com/watch?v=ezEOBrhATLI",
+          "views": 166,
+          "thumb": "https://i.ytimg.com/vi/ezEOBrhATLI/hq720.jpg"
+        },
+        {
+          "title": "We Cleaned Dirty Plushies for 1 Hour!",
+          "url": "https://www.youtube.com/watch?v=YyNdfaulSGo",
+          "views": 221,
+          "thumb": "https://i.ytimg.com/vi/YyNdfaulSGo/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "aidotha@hotmail.com",
@@ -78629,7 +78700,8 @@
       "name": "Kurzgesagt",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-dailystoic.jpg",
@@ -82820,7 +82892,8 @@
       "name": "Green Bay Packers",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-steelers.jpg",
@@ -96503,7 +96576,8 @@
       "name": "Canva",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "followers": 24483,
@@ -104577,7 +104651,8 @@
       "name": "FC Porto",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-slbenfica.jpg",
@@ -113274,7 +113349,8 @@
       "name": "Toronto Blue Jays",
       "niche": "Baseball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "followers": 1185712,
@@ -117444,7 +117520,8 @@
       "name": "Seattle Seahawks",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-buccaneers.jpg",

@@ -8186,7 +8186,29 @@
       "name": "Mike the Credit Guy",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-mikethecreditguy.jpg"
+      "avatar": "assets/avatars/youtube-mikethecreditguy.jpg",
+      "reels": [
+        {
+          "title": "Trump & Warren Push Credit Card 10% Interest Rate Caps",
+          "url": "https://www.youtube.com/watch?v=gI_rjVGocy0",
+          "views": 1700,
+          "thumb": "https://i.ytimg.com/vi/gI_rjVGocy0/hq720.jpg"
+        },
+        {
+          "title": "Stop Doing These 5 Things Before Banks Close Your Cards",
+          "url": "https://www.youtube.com/watch?v=wb02IJ6KvtQ",
+          "views": 3800,
+          "thumb": "https://i.ytimg.com/vi/wb02IJ6KvtQ/hq720.jpg"
+        },
+        {
+          "title": "19 Arrested Over Viral Navy Federal Loan Play",
+          "url": "https://www.youtube.com/watch?v=ka_YqTxniXo",
+          "views": 8900,
+          "thumb": "https://i.ytimg.com/vi/ka_YqTxniXo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "followers": 386000,
