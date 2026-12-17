@@ -3039,7 +3039,29 @@
       "name": "Steve",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-calltoleap.jpg"
+      "avatar": "assets/avatars/youtube-calltoleap.jpg",
+      "reels": [
+        {
+          "title": "How 40 Year Olds Can Retire 10 Years EARLIER",
+          "url": "https://www.youtube.com/watch?v=RjsrpqN2m7M",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/RjsrpqN2m7M/hq720.jpg"
+        },
+        {
+          "title": "The Only Investing Video You Need for 2027",
+          "url": "https://www.youtube.com/watch?v=e8Fdm8azbwg",
+          "views": 43000,
+          "thumb": "https://i.ytimg.com/vi/e8Fdm8azbwg/hq720.jpg"
+        },
+        {
+          "title": "Do This Every Time You Get Paid in 2027",
+          "url": "https://www.youtube.com/watch?v=Pfx7z2Ny7FE",
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/Pfx7z2Ny7FE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "email": "professorg.invest@gmail.com",
@@ -9964,9 +9986,30 @@
       "niche": "B2B Marketing",
       "platform": "YouTube",
       "status": "unverified",
-      "last_post": "2026-12-09",
+      "last_post": "2026-12-17",
       "views": 101922,
-      "avatar": "assets/avatars/youtube-gregisenberg.jpg"
+      "avatar": "assets/avatars/youtube-gregisenberg.jpg",
+      "reels": [
+        {
+          "title": "Self-Running AI Businesses Are Here with Grok Bot",
+          "url": "https://www.youtube.com/watch?v=14dHmsTnBpk",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/14dHmsTnBpk/hq720.jpg"
+        },
+        {
+          "title": "14 Days of Skydive in 18 Minutes (VERDICT)",
+          "url": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/7H-_TUMqiQA/hq720.jpg"
+        },
+        {
+          "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+          "url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+          "views": 90000,
+          "thumb": "https://i.ytimg.com/vi/-TKvXpmISKE/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "travis@passionproduct.com",
@@ -25519,7 +25562,8 @@
       "name": "Daniel",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-daniellacalleofficial.jpg"
+      "avatar": "assets/avatars/youtube-daniellacalleofficial.jpg",
+      "updated": "2026-12-17"
     },
     {
       "email": "info@thebitcoinway.com",
@@ -32173,7 +32217,8 @@
       "niche": "Online Marketing",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-philtownrule1investing.jpg"
+      "avatar": "assets/avatars/youtube-philtownrule1investing.jpg",
+      "updated": "2026-12-17"
     },
     {
       "email": "dividendology@gmail.com",
@@ -41088,7 +41133,29 @@
       "name": "Adam",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-inthemoneyadam.jpg"
+      "avatar": "assets/avatars/youtube-inthemoneyadam.jpg",
+      "reels": [
+        {
+          "title": "The Stock Market Will Cause Ego Death",
+          "url": "https://www.youtube.com/watch?v=tkwItdWTprI",
+          "views": 6900,
+          "thumb": "https://i.ytimg.com/vi/tkwItdWTprI/hq720.jpg"
+        },
+        {
+          "title": "Your Portfolio is Destroyed and Your Life is Over",
+          "url": "https://www.youtube.com/watch?v=SyLToFJZdE4",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/SyLToFJZdE4/hq720.jpg"
+        },
+        {
+          "title": "hi",
+          "url": "https://www.youtube.com/watch?v=iGPsppH04n8",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/iGPsppH04n8/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-17"
     },
     {
       "email": "info@tailscale.com",
@@ -53322,7 +53389,29 @@
       "name": "Jerry",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-jerrykatzceo.jpg"
+      "avatar": "assets/avatars/youtube-jerrykatzceo.jpg",
+      "reels": [
+        {
+          "title": "Jerry Katz: This Is Your Life | A Place at the Table",
+          "url": "https://www.youtube.com/watch?v=pWXXrpwYY4A",
+          "views": 2900,
+          "thumb": "https://i.ytimg.com/vi/pWXXrpwYY4A/hq720.jpg"
+        },
+        {
+          "title": "He Built a Business With the Man Who Fired Him | ⁨@JoeKillinger⁩",
+          "url": "https://www.youtube.com/watch?v=c6UPa1U_1gE",
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/c6UPa1U_1gE/hq720.jpg"
+        },
+        {
+          "title": "He Tried to Open a Bank During the 2008 Crash | Keith Costello",
+          "url": "https://www.youtube.com/watch?v=XTU9wuItwVk",
+          "views": 2000,
+          "thumb": "https://i.ytimg.com/vi/XTU9wuItwVk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-17"
     },
     {
       "email": "aaron@autocleandetailers.com",
@@ -57304,7 +57393,29 @@
       "name": "Bedros",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-bedroskeuilian.jpg"
+      "avatar": "assets/avatars/youtube-bedroskeuilian.jpg",
+      "reels": [
+        {
+          "title": "How To Set Goals | EP. 220",
+          "url": "https://www.youtube.com/watch?v=J_1D6VewLmk",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/J_1D6VewLmk/hq720.jpg"
+        },
+        {
+          "title": "If You Want Success in 2027.. This Must Stop TODAY",
+          "url": "https://www.youtube.com/watch?v=Msn_CtMHw14",
+          "views": 9200,
+          "thumb": "https://i.ytimg.com/vi/Msn_CtMHw14/hq720.jpg"
+        },
+        {
+          "title": "How To Crush 2027 | EP. 219",
+          "url": "https://www.youtube.com/watch?v=9aGsz-7nMgU",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/9aGsz-7nMgU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "email": "uptin@uptin.co",
@@ -94451,7 +94562,30 @@
       "niche": "Transport",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-intergta.jpg"
+      "avatar": "assets/avatars/youtube-intergta.jpg",
+      "email": "mail.intergta@gmail.com",
+      "reels": [
+        {
+          "title": "GTA 6's Attention To Detail Is Unreal",
+          "url": "https://www.youtube.com/watch?v=qQFvl-ipjzo",
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/qQFvl-ipjzo/hq720.jpg"
+        },
+        {
+          "title": "Why GTA 6 Looks So Real (It’s Not Just Ray Tracing)",
+          "url": "https://www.youtube.com/watch?v=zn_teO5U-pI",
+          "views": 180000,
+          "thumb": "https://i.ytimg.com/vi/zn_teO5U-pI/hq720.jpg"
+        },
+        {
+          "title": "I Made GTA 5 Closest To GTA 6..",
+          "url": "https://www.youtube.com/watch?v=OIpIGtGsk3Q",
+          "views": 604000,
+          "thumb": "https://i.ytimg.com/vi/OIpIGtGsk3Q/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-17"
     },
     {
       "followers": 401000,

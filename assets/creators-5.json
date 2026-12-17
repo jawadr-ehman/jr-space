@@ -47063,7 +47063,14 @@
       "link": "https://www.instagram.com/alexleonidasofficial/",
       "name": "Alex Leonidas - AlphaDestiny",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@AlexLeonidas"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "followers": 0,

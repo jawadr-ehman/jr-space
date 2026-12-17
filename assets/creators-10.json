@@ -732,7 +732,29 @@
       "name": "Barber Maestros",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-shabireacts.jpg"
+      "avatar": "assets/avatars/youtube-shabireacts.jpg",
+      "reels": [
+        {
+          "title": "Why Were Women's Heads Shaved in France After WWII?",
+          "url": "https://www.youtube.com/watch?v=_3KgKI_8faU",
+          "views": 623,
+          "thumb": "https://i.ytimg.com/vi/_3KgKI_8faU/hq720.jpg"
+        },
+        {
+          "title": "The Untold History of the Afro Hairstyle",
+          "url": "https://www.youtube.com/watch?v=WvP6cl41gzA",
+          "views": 383,
+          "thumb": "https://i.ytimg.com/vi/WvP6cl41gzA/hq720.jpg"
+        },
+        {
+          "title": "The Secret History of the Flat Top Haircut✂️",
+          "url": "https://www.youtube.com/watch?v=PARtuarQ7zQ",
+          "views": 993,
+          "thumb": "https://i.ytimg.com/vi/PARtuarQ7zQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-17"
     },
     {
       "followers": 262000,

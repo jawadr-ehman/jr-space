@@ -183,7 +183,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 269700,
-      "avatar": "assets/avatars/youtube-aiexplained-official.jpg"
+      "avatar": "assets/avatars/youtube-aiexplained-official.jpg",
+      "reels": [
+        {
+          "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+          "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+          "views": 142000,
+          "thumb": "https://i.ytimg.com/vi/S402tNrNeg4/hq720.jpg"
+        },
+        {
+          "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
+          "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+          "views": 161000,
+          "thumb": "https://i.ytimg.com/vi/KGA7B_c_S4s/hq720.jpg"
+        },
+        {
+          "title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
+          "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
+          "views": 258000,
+          "thumb": "https://i.ytimg.com/vi/583ThJIqQ7k/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-08",
+      "updated": "2026-12-17"
     },
     {
       "email": "trygve@smallscreenmarketing.com",
@@ -9451,7 +9473,28 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 760000,
-      "avatar": "assets/avatars/youtube-watchweswork.jpg"
+      "avatar": "assets/avatars/youtube-watchweswork.jpg",
+      "reels": [
+        {
+          "title": "I'm Tired of Being “Different”, So I Made This...",
+          "url": "https://www.youtube.com/watch?v=6c1jf3kRfS8",
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/6c1jf3kRfS8/hq720.jpg"
+        },
+        {
+          "title": "I Invented a New Tool - I Can't Explain Why",
+          "url": "https://www.youtube.com/watch?v=dq2IHcjF9r8",
+          "views": 414000,
+          "thumb": "https://i.ytimg.com/vi/dq2IHcjF9r8/hq720.jpg"
+        },
+        {
+          "title": "I Was Fixing a Fuel Tank - It Did Not Go Well",
+          "url": "https://www.youtube.com/watch?v=s4moCCh2zDE",
+          "views": 620000,
+          "thumb": "https://i.ytimg.com/vi/s4moCCh2zDE/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "pigmodegraingang@gmail.com",
@@ -18605,7 +18648,8 @@
       "name": "Steven Bartlett",
       "niche": "business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-founderspodcast.jpg",
@@ -18664,7 +18708,8 @@
       "name": "Lenny Rachitsky",
       "niche": "product",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-swyx.jpg",
@@ -21969,8 +22014,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "last_post": "2026-12-08",
-      "views": 29677
+      "last_post": "2026-12-17",
+      "views": 29677,
+      "reels": [
+        {
+          "title": "How AI Influencers Make $279,331 in 90 Days (FULL Course 2.5-Hours)",
+          "url": "https://www.youtube.com/watch?v=62dmN0EOWwY",
+          "views": 5300,
+          "thumb": "https://i.ytimg.com/vi/62dmN0EOWwY/hq720.jpg"
+        },
+        {
+          "title": "This AI Influencer Made $213,000 in 90 Days",
+          "url": "https://www.youtube.com/watch?v=OBdj83WWOvM",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/OBdj83WWOvM/hq720.jpg"
+        },
+        {
+          "title": "I Built a FREE AI Video Editor with Claude Code",
+          "url": "https://www.youtube.com/watch?v=zRfuG9NG55Y",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/zRfuG9NG55Y/hq720_custom_2.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-claude.jpg",
@@ -26147,7 +26213,8 @@
       "name": "A24",
       "niche": "Film",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-letterboxd.jpg",
@@ -26157,7 +26224,8 @@
       "name": "Letterboxd",
       "niche": "Film",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-imdb.jpg",
@@ -30064,14 +30132,15 @@
     {
       "avatar": "assets/avatars/tiktok-daintydolldiary.jpg",
       "bio": "daintydolldiary.com for organic cotton dollwear. Just restocked.",
-      "followers": 459000,
+      "followers": 464757,
       "handle": "@daintydolldiary",
-      "likes": 51200000,
+      "likes": 52367735,
       "link": "https://www.tiktok.com/@daintydolldiary",
       "name": "daintydolldiary",
       "niche": "fashion",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-joyfilledjessica.jpg",
@@ -33273,7 +33342,27 @@
       "name": "Paul McWhorter",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "YOLO on Raspberry Pi LESSON 4: Master YOLO Object Detection Data Structure",
+          "url": "https://www.youtube.com/watch?v=BIf2s1HIvfI",
+          "views": 5200,
+          "thumb": "https://i.ytimg.com/vi/BIf2s1HIvfI/hq720.jpg"
+        },
+        {
+          "title": "YOLO on Raspberry Pi LESSON 7: Build a Voice-Controlled AI Object Tracker in OpenCV",
+          "url": "https://www.youtube.com/watch?v=g4stPg7NcJ0",
+          "thumb": "https://i.ytimg.com/vi/g4stPg7NcJ0/hq720.jpg"
+        },
+        {
+          "title": "YOLO on Raspberry Pi LESSON 6: Keep Labels Inside Frame & Color-Code Objects in OpenCV",
+          "url": "https://www.youtube.com/watch?v=zVsrRyt2AcM",
+          "thumb": "https://i.ytimg.com/vi/zVsrRyt2AcM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-kouroshvoicy.jpg",
@@ -40829,14 +40918,15 @@
     {
       "avatar": "assets/avatars/tiktok-ufdtech.jpg",
       "bio": "Tech news and gadget videos. More details below.",
-      "followers": 458700,
+      "followers": 459833,
       "handle": "@ufdtech",
-      "likes": 39100000,
+      "likes": 39434655,
       "link": "https://www.tiktok.com/@ufdtech",
       "name": "UFD Tech",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-betimtech.jpg",
@@ -42451,7 +42541,8 @@
       "name": "ilikehaskell",
       "niche": "Tech",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-demon1.jpg",
@@ -67694,7 +67785,8 @@
       "name": "Pinterest",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-duolingo.jpg",
@@ -73699,14 +73791,15 @@
       "avatar": "assets/avatars/tiktok-hungrypursuit.jpg",
       "bio": "HUNGRY to travel?",
       "email": "marketing@hungrypursuit.com",
-      "followers": 462200,
+      "followers": 461827,
       "handle": "@hungrypursuit",
-      "likes": 16500000,
+      "likes": 16536100,
       "link": "https://www.tiktok.com/@hungrypursuit",
       "name": "HungryPursuit",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-karla.bustillos160.jpg",
@@ -73740,15 +73833,16 @@
       "avatar": "assets/avatars/tiktok-sistersnacking.jpg",
       "bio": "4 sisters 4 snacking - NYC/CT/BOS/NH based & love to cook",
       "email": "Sistersnacking@gmail.com",
-      "followers": 457800,
+      "followers": 458879,
       "handle": "@sistersnacking",
-      "likes": 19200000,
+      "likes": 19221481,
       "link": "https://www.tiktok.com/@sistersnacking",
       "location": "United States",
       "name": "Sistersnacking",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-jeremyjacobowitz.jpg",
@@ -78670,7 +78764,8 @@
       "name": "Grant Sanderson",
       "niche": "Education",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-margaretatwood.jpg",
@@ -96625,7 +96720,8 @@
       "name": "Perplexity",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-midjourney.jpg",
