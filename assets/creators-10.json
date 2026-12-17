@@ -3279,10 +3279,30 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "AI",
-      "updated": "2026-12-03",
-      "last_post": "2026-12-08",
+      "updated": "2026-12-17",
+      "last_post": "2026-12-16",
       "views": 44700,
-      "avatar": "assets/avatars/youtube-mehulmpt.jpg"
+      "avatar": "assets/avatars/youtube-mehulmpt.jpg",
+      "reels": [
+        {
+          "title": "OpenAI Is REALLY BACK",
+          "url": "https://www.youtube.com/watch?v=Y10mAkZTy8c",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/Y10mAkZTy8c/hq720.jpg"
+        },
+        {
+          "title": "NEW DeepSeek is (FINALLY) Opus 5.5 Killer",
+          "url": "https://www.youtube.com/watch?v=BCqgl9oyMKE",
+          "views": 34000,
+          "thumb": "https://i.ytimg.com/vi/BCqgl9oyMKE/hq720.jpg"
+        },
+        {
+          "title": "Astra 6.3 hype is RIDICULOUS",
+          "url": "https://www.youtube.com/watch?v=9888hIXUjTs",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/9888hIXUjTs/hq720.jpg"
+        }
+      ]
     },
     {
       "email": "kevin@zerotoux.com",
@@ -23619,22 +23639,36 @@
       "updated": "2026-12-16"
     },
     {
-      "followers": 453700,
+      "followers": 516179,
       "handle": "@pineapplebrat",
       "link": "https://tiktok.com/@pineapplebrat",
       "name": "Pineapplebrat",
       "platform": "TikTok",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-pineapplebrat.jpg"
+      "avatar": "assets/avatars/tiktok-pineapplebrat.jpg",
+      "bio": "tbh idek anymore i just have fun miami ✈️ detroit ↓ links n shit alice@pineapplebrat.com",
+      "email": "alice@pineapplebrat.com",
+      "likes": 6517032,
+      "updated": "2026-12-17"
     },
     {
-      "followers": 453400,
+      "followers": 444351,
       "handle": "@emmabesing",
       "link": "https://tiktok.com/@emmabesing",
       "name": "Emma Kate",
       "platform": "TikTok",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-emmabesing.jpg"
+      "avatar": "assets/avatars/tiktok-emmabesing.jpg",
+      "bio": "Jesus is King. CPT & Online Fitness Coach 💌 emmakbesing@gmail.com",
+      "email": "emmakbesing@gmail.com",
+      "likes": 1411465,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@emmabesing"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "followers": 415200,

@@ -11,7 +11,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 174000,
-      "avatar": "assets/avatars/youtube-techflow.jpg"
+      "avatar": "assets/avatars/youtube-techflow.jpg",
+      "reels": [
+        {
+          "title": "Upgrading to the Worlds First WiFi 8 System - Insane...",
+          "url": "https://www.youtube.com/watch?v=9IwmLL2AuTg",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/9IwmLL2AuTg/hq720.jpg"
+        },
+        {
+          "title": "Watch This Before You Buy a New TV!!",
+          "url": "https://www.youtube.com/watch?v=nUwSQHv8qqw",
+          "views": 837000,
+          "thumb": "https://i.ytimg.com/vi/nUwSQHv8qqw/hq720.jpg"
+        },
+        {
+          "title": "The USB-C Dock Problem Is Out of Control",
+          "url": "https://www.youtube.com/watch?v=JmOribNFTVU",
+          "views": 688000,
+          "thumb": "https://i.ytimg.com/vi/JmOribNFTVU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-04",
+      "updated": "2026-12-17"
     },
     {
       "email": "cooperate@paulhibbert.co.uk",
@@ -17579,7 +17601,8 @@
       "name": "Fanfan",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "bio": "Doctor-turned-entrepreneur, productivity expert and YouTuber; author of Feel-Good Productivity",
@@ -28448,7 +28471,8 @@
       "name": "Joe Weisenthal",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-awealthofcs.jpg",
@@ -35126,7 +35150,8 @@
       "niche": "AI",
       "platform": "X",
       "status": "unverified",
-      "location": "United States"
+      "location": "United States",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-heykahn.jpg",
@@ -39059,7 +39084,13 @@
       "niche": "Minecraft",
       "platform": "Twitch",
       "status": "unverified",
-      "updated": "2026-12-01"
+      "updated": "2026-12-17",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@Karl"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/twitch-duke.jpg",
@@ -57119,7 +57150,8 @@
       "name": "Barrett Pall",
       "niche": "Media Literacy",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-mrwilliamsprek.jpg",
@@ -63134,7 +63166,8 @@
       "name": "Lawrence M. Krauss",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-jimalkhalili.jpg",
@@ -116849,7 +116882,8 @@
       "name": "sasatikk",
       "niche": "ROB RUN",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-mokrivskyi.jpg",
@@ -116987,7 +117021,8 @@
       "name": "Vader",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-sofiannp.jpg",

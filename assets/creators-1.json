@@ -7022,7 +7022,7 @@
         {
           "title": "I Recreated Video Games in Real Life",
           "url": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
-          "views": 18000000,
+          "views": 22000000,
           "thumb": "https://i.ytimg.com/vi/hUYP14z7zOQ/hq720.jpg"
         },
         {
@@ -24739,7 +24739,14 @@
       "link": "https://www.instagram.com/chasesdayinthelife",
       "name": "Chase Ridgeway",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@chaseridgewayy"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "followers": 236600,

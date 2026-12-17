@@ -17761,24 +17761,25 @@
         {
           "title": "The Falklands War",
           "url": "https://www.youtube.com/watch?v=mdJqzvqgJos",
-          "views": 17000,
-          "thumb": "https://i.ytimg.com/vi/mdJqzvqgJos/hqdefault.jpg"
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/mdJqzvqgJos/hq720.jpg"
         },
         {
           "title": "How did the US and the UK Deal with Labour Shortages?",
           "url": "https://www.youtube.com/watch?v=8_dIs739HSc",
           "views": 21000,
-          "thumb": "https://i.ytimg.com/vi/8_dIs739HSc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/8_dIs739HSc/hq720.jpg"
         },
         {
           "title": "Ceausescu and Romanian Communism",
           "url": "https://www.youtube.com/watch?v=rHFiWybgg5E",
-          "views": 135000,
-          "thumb": "https://i.ytimg.com/vi/rHFiWybgg5E/hqdefault.jpg"
+          "views": 138000,
+          "thumb": "https://i.ytimg.com/vi/rHFiWybgg5E/hq720.jpg"
         }
       ],
-      "last_post": "11h ago",
-      "avatar": "assets/avatars/youtube-thecoldwartv.jpg"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-thecoldwartv.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Dan Davis History",
@@ -26460,12 +26461,13 @@
       "handle": "@urbanoutfitters",
       "link": "https://www.tiktok.com/@urbanoutfitters",
       "platform": "TikTok",
-      "followers": 456100,
+      "followers": 456396,
       "niche": "Home",
       "status": "unverified",
-      "likes": 9400000,
+      "likes": 9412464,
       "bio": "Shop it all:",
-      "avatar": "assets/avatars/tiktok-urbanoutfitters.jpg"
+      "avatar": "assets/avatars/tiktok-urbanoutfitters.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "World Market",
@@ -38972,12 +38974,13 @@
       "handle": "@carters",
       "link": "https://www.tiktok.com/@carters",
       "platform": "TikTok",
-      "followers": 453200,
+      "followers": 453283,
       "niche": "Toys & Kids",
       "status": "unverified",
-      "likes": 4300000,
+      "likes": 4321377,
       "bio": "Here since day one. Raising kids who shine bright💫 #watchthemglow",
-      "avatar": "assets/avatars/tiktok-carters.jpg"
+      "avatar": "assets/avatars/tiktok-carters.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "The Children’s Place",
@@ -65219,7 +65222,29 @@
       "location": "USA",
       "status": "unverified",
       "email": "trplmm3@gmail.com",
-      "avatar": "assets/avatars/youtube-triple_m.jpg"
+      "avatar": "assets/avatars/youtube-triple_m.jpg",
+      "reels": [
+        {
+          "title": "New NVIDIA Shield TV 2 Just Leaked… This Is What We've Been Waiting For!",
+          "url": "https://www.youtube.com/watch?v=lk1nx7XGIxY",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/lk1nx7XGIxY/hq720.jpg"
+        },
+        {
+          "title": "Android TV Box Manufacturer FINALLY Responds… But There's a Catch!",
+          "url": "https://www.youtube.com/watch?v=_K3R7yHNeBk",
+          "views": 4700,
+          "thumb": "https://i.ytimg.com/vi/_K3R7yHNeBk/hq720.jpg"
+        },
+        {
+          "title": "Transform Your NVIDIA Shield TV: 3 Completely Different Home Screens",
+          "url": "https://www.youtube.com/watch?v=xIEaZLhTd64",
+          "views": 7700,
+          "thumb": "https://i.ytimg.com/vi/xIEaZLhTd64/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "name": "Stacked Show",
@@ -65241,7 +65266,29 @@
       "location": "UK",
       "status": "unverified",
       "email": "mark@marktilbury.com",
-      "avatar": "assets/avatars/youtube-markseconomics.jpg"
+      "avatar": "assets/avatars/youtube-markseconomics.jpg",
+      "reels": [
+        {
+          "title": "Nvidia has a $1 Trillion Problem",
+          "url": "https://www.youtube.com/watch?v=xmdrEmMPLVg",
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/xmdrEmMPLVg/hq720_custom_1.jpg"
+        },
+        {
+          "title": "In 1929, “Buying the Dip” Lost You 80%",
+          "url": "https://www.youtube.com/watch?v=J4QYEsaJ3bo",
+          "views": 218000,
+          "thumb": "https://i.ytimg.com/vi/J4QYEsaJ3bo/hq720_custom_2.jpg"
+        },
+        {
+          "title": "10 Things To Know About ETFs Before Investing",
+          "url": "https://www.youtube.com/watch?v=CxB0KQuOzIU",
+          "views": 109000,
+          "thumb": "https://i.ytimg.com/vi/CxB0KQuOzIU/hq720_custom_1.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-17"
     },
     {
       "name": "Birdman",
@@ -65252,7 +65299,29 @@
       "location": "USA",
       "status": "unverified",
       "email": "BirdmanYTB@gmail.com",
-      "avatar": "assets/avatars/youtube-omgitsbirdman.jpg"
+      "avatar": "assets/avatars/youtube-omgitsbirdman.jpg",
+      "reels": [
+        {
+          "title": "Call of Duty Says Its “Unfair” to Be Better than Other Players in MW4",
+          "url": "https://www.youtube.com/watch?v=-I-nU-lxaF4",
+          "views": 50000,
+          "thumb": "https://i.ytimg.com/vi/-I-nU-lxaF4/hqdefault.jpg"
+        },
+        {
+          "title": "Call of Duty Just Proved How Out of Touch They Are Again",
+          "url": "https://www.youtube.com/watch?v=a4-IZtCdZ8Y",
+          "views": 275000,
+          "thumb": "https://i.ytimg.com/vi/a4-IZtCdZ8Y/hqdefault.jpg"
+        },
+        {
+          "title": "I Played Modern Warfare 4 for 100 Hours... Here Is My Review",
+          "url": "https://www.youtube.com/watch?v=pUPNSgPhL58",
+          "views": 193000,
+          "thumb": "https://i.ytimg.com/vi/pUPNSgPhL58/hqdefault.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "name": "The Simple Dad",
@@ -65411,7 +65480,29 @@
       "location": "USA",
       "status": "unverified",
       "email": "pezle@protonmail.com",
-      "avatar": "assets/avatars/youtube-pezle.jpg"
+      "avatar": "assets/avatars/youtube-pezle.jpg",
+      "reels": [
+        {
+          "title": "The Time 4Chan Infiltrated a Cult",
+          "url": "https://www.youtube.com/watch?v=WOA7cNfxBmA",
+          "views": 272000,
+          "thumb": "https://i.ytimg.com/vi/WOA7cNfxBmA/hq720.jpg"
+        },
+        {
+          "title": "The Hacker Who Saved The Internet",
+          "url": "https://www.youtube.com/watch?v=ace7W5VX688",
+          "views": 684000,
+          "thumb": "https://i.ytimg.com/vi/ace7W5VX688/hq720.jpg"
+        },
+        {
+          "title": "4Chan Troll vs The Taliban",
+          "url": "https://www.youtube.com/watch?v=rmu0Ns8KGdw",
+          "views": 8300000,
+          "thumb": "https://i.ytimg.com/vi/rmu0Ns8KGdw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-03",
+      "updated": "2026-12-17"
     },
     {
       "name": "ByteWithoutBite",
@@ -65463,7 +65554,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "Andrew.Bustamante@championsukplc.com",
-      "avatar": "assets/avatars/youtube-andrew-bustamante.jpg"
+      "avatar": "assets/avatars/youtube-andrew-bustamante.jpg",
+      "reels": [
+        {
+          "title": "How to Read Anyone in 60 Seconds Using These 3 CIA Techniques",
+          "url": "https://www.youtube.com/watch?v=fBYeUBooPHE",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/fBYeUBooPHE/hq720.jpg"
+        },
+        {
+          "title": "How to Shut Down Disrespect Using This CIA Hack",
+          "url": "https://www.youtube.com/watch?v=upOZrS2M31M",
+          "views": 188000,
+          "thumb": "https://i.ytimg.com/vi/upOZrS2M31M/hq720.jpg"
+        },
+        {
+          "title": "The CIA Method to Getting Women to Want to Sleep With You",
+          "url": "https://www.youtube.com/watch?v=Aqc468e8u6k",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/Aqc468e8u6k/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "name": "BranchLink",
@@ -65484,7 +65597,28 @@
       "location": "United States",
       "status": "unverified",
       "email": "nick@zbtsol.com",
-      "avatar": "assets/avatars/youtube-basicallyhomeless.jpg"
+      "avatar": "assets/avatars/youtube-basicallyhomeless.jpg",
+      "reels": [
+        {
+          "title": "I Built the Ultimate Invisible Keyboard",
+          "url": "https://www.youtube.com/watch?v=XKGi62o1mQE",
+          "views": 501000,
+          "thumb": "https://i.ytimg.com/vi/XKGi62o1mQE/hq720.jpg"
+        },
+        {
+          "title": "I Built the Ultimate Invisible Gaming PC",
+          "url": "https://www.youtube.com/watch?v=bjx5xYYziqE",
+          "views": 469000,
+          "thumb": "https://i.ytimg.com/vi/bjx5xYYziqE/hq720.jpg"
+        },
+        {
+          "title": "I Tried Downloading GTA 6 Early",
+          "url": "https://www.youtube.com/watch?v=7LW3SqXLYzc",
+          "views": 402000,
+          "thumb": "https://i.ytimg.com/vi/7LW3SqXLYzc/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "name": "Burke Holland",
@@ -65528,7 +65662,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "buckyroberts@gmail.com",
-      "avatar": "assets/avatars/youtube-thenewboston.jpg"
+      "avatar": "assets/avatars/youtube-thenewboston.jpg",
+      "reels": [
+        {
+          "title": "thenewboston - 2 - My Life",
+          "url": "https://www.youtube.com/watch?v=1Oui0UKSOL4",
+          "views": 9300,
+          "thumb": "https://i.ytimg.com/vi/1Oui0UKSOL4/hq720.jpg"
+        },
+        {
+          "title": "The Perfect Bonsai",
+          "url": "https://www.youtube.com/watch?v=Kc5MzefakxM",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/Kc5MzefakxM/hq720.jpg"
+        },
+        {
+          "title": "thenewboston - 1 - Architecture",
+          "url": "https://www.youtube.com/watch?v=eOXY4ztJp9Y",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/eOXY4ztJp9Y/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "name": "8-Bit Show And Tell",
@@ -65583,7 +65739,28 @@
       "location": "United States",
       "status": "unverified",
       "email": "sales@covertinstruments.com",
-      "avatar": "assets/avatars/youtube-covertinstrumentsofficial.jpg"
+      "avatar": "assets/avatars/youtube-covertinstrumentsofficial.jpg",
+      "reels": [
+        {
+          "title": "Reaper '26 Lock Pick Set by McNally from Covert Instruments",
+          "url": "https://www.youtube.com/watch?v=heo7fmdB93Q",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/heo7fmdB93Q/hq720.jpg"
+        },
+        {
+          "title": "Art",
+          "url": "https://www.youtube.com/watch?v=z5veBA97wg8",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/z5veBA97wg8/hqdefault.jpg"
+        },
+        {
+          "title": "You can do it Roc!",
+          "url": "https://www.youtube.com/watch?v=pvQ5bQavGTc",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/pvQ5bQavGTc/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "name": "Cybersecurity Girl",
@@ -65605,7 +65782,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "tommygmcgee123@gmail.com",
-      "avatar": "assets/avatars/youtube-tommygmcgee.jpg"
+      "avatar": "assets/avatars/youtube-tommygmcgee.jpg",
+      "reels": [
+        {
+          "title": "Inside a Mail & Identity Theft Ring",
+          "url": "https://www.youtube.com/watch?v=5ibXpx2Cm1Q",
+          "views": 2000000,
+          "thumb": "https://i.ytimg.com/vi/5ibXpx2Cm1Q/hq720.jpg"
+        },
+        {
+          "title": "Hunting Atlanta’s Most Wanted with US Marshals",
+          "url": "https://www.youtube.com/watch?v=q7y28siXjfw",
+          "views": 6400000,
+          "thumb": "https://i.ytimg.com/vi/q7y28siXjfw/hq720.jpg"
+        },
+        {
+          "title": "Inside a Mississippi Jail",
+          "url": "https://www.youtube.com/watch?v=OBZCf0V7l0c",
+          "views": 3500000,
+          "thumb": "https://i.ytimg.com/vi/OBZCf0V7l0c/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-17"
     },
     {
       "name": "Parts-People Dell Laptop Experts",
@@ -65627,7 +65826,29 @@
       "location": "United States",
       "status": "unverified",
       "email": "Dan@combatvetnews.com",
-      "avatar": "assets/avatars/youtube-combatveterannews.jpg"
+      "avatar": "assets/avatars/youtube-combatveterannews.jpg",
+      "reels": [
+        {
+          "title": "Nowhere Is Safe Anymore...(For Russia)",
+          "url": "https://www.youtube.com/watch?v=_F5KqosIPoI",
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/_F5KqosIPoI/hq720.jpg"
+        },
+        {
+          "title": "Russia Is Just Mocking Us Now...",
+          "url": "https://www.youtube.com/watch?v=0lwxAOLCL6U",
+          "views": 93000,
+          "thumb": "https://i.ytimg.com/vi/0lwxAOLCL6U/hq720.jpg"
+        },
+        {
+          "title": "It's Hunting Season for Drone Pilots...",
+          "url": "https://www.youtube.com/watch?v=DDmiblRlEG8",
+          "views": 79000,
+          "thumb": "https://i.ytimg.com/vi/DDmiblRlEG8/hqdefault.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "name": "Alpha Brains Courses",
@@ -65648,7 +65869,29 @@
       "followers": 546000,
       "location": "USA",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-valorantcurios.jpg"
+      "avatar": "assets/avatars/youtube-valorantcurios.jpg",
+      "reels": [
+        {
+          "title": "Radiant Hush VS 3 of Every Rank, until they lose!",
+          "url": "https://www.youtube.com/watch?v=KFVvvKaYMzo",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/KFVvvKaYMzo/hq720_custom_2.jpg"
+        },
+        {
+          "title": "I Put a RADIANT SMURF in BRONZE to Prove it's Cheating...",
+          "url": "https://www.youtube.com/watch?v=Ary7QBqjbgU",
+          "views": 207000,
+          "thumb": "https://i.ytimg.com/vi/Ary7QBqjbgU/hq720.jpg"
+        },
+        {
+          "title": "World's Best Aimer VS 9 Radiants with PERMADEATH!",
+          "url": "https://www.youtube.com/watch?v=VivzRlF7DFU",
+          "views": 381000,
+          "thumb": "https://i.ytimg.com/vi/VivzRlF7DFU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-17"
     },
     {
       "name": "snyder",
@@ -65711,7 +65954,29 @@
       "location": "USA",
       "status": "unverified",
       "email": "sponsorthebeards@gmail.com",
-      "avatar": "assets/avatars/youtube-bikesandbeards.jpg"
+      "avatar": "assets/avatars/youtube-bikesandbeards.jpg",
+      "reels": [
+        {
+          "title": "They Said you Can't Fix it, Now I Know why. $100m Harley Motorcycle",
+          "url": "https://www.youtube.com/watch?v=9quQG5sX0h0",
+          "views": 619000,
+          "thumb": "https://i.ytimg.com/vi/9quQG5sX0h0/hq720.jpg"
+        },
+        {
+          "title": "Using AI to Jail Break the $100m Harley Motorcycle, it got Strange(#14)",
+          "url": "https://www.youtube.com/watch?v=6tpK1xpp8OE",
+          "views": 746000,
+          "thumb": "https://i.ytimg.com/vi/6tpK1xpp8OE/hq720.jpg"
+        },
+        {
+          "title": "Can I Get This Abandoned Honda Motorcycle running in 48 hours? Will it run",
+          "url": "https://www.youtube.com/watch?v=jSS-tz7QPi0",
+          "views": 404000,
+          "thumb": "https://i.ytimg.com/vi/jSS-tz7QPi0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-17"
     },
     {
       "name": "Darkside Developments",
@@ -65754,7 +66019,29 @@
       "location": "USA",
       "status": "unverified",
       "email": "bringusstudios@gmail.com",
-      "avatar": "assets/avatars/youtube-bringusstudios.jpg"
+      "avatar": "assets/avatars/youtube-bringusstudios.jpg",
+      "reels": [
+        {
+          "title": "Over 3+ MORE Hours of Gaming On Cursed Devices to Conk Out To",
+          "url": "https://www.youtube.com/watch?v=gaVuF7HyzXE",
+          "views": 459000,
+          "thumb": "https://i.ytimg.com/vi/gaVuF7HyzXE/hq720.jpg"
+        },
+        {
+          "title": "Gaming on a Steam Frame as a Desktop PC",
+          "url": "https://www.youtube.com/watch?v=49ASgO3SKsY",
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/49ASgO3SKsY/hq720.jpg"
+        },
+        {
+          "title": "Gaming on a Police Bodycam",
+          "url": "https://www.youtube.com/watch?v=U5HYAFA3XVI",
+          "views": 1600000,
+          "thumb": "https://i.ytimg.com/vi/U5HYAFA3XVI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-26",
+      "updated": "2026-12-17"
     },
     {
       "name": "Bytes N Bits",
@@ -65785,7 +66072,29 @@
       "location": "USA",
       "status": "unverified",
       "email": "jepexoffical@gmail.com",
-      "avatar": "assets/avatars/youtube-jepexofficial.jpg"
+      "avatar": "assets/avatars/youtube-jepexofficial.jpg",
+      "reels": [
+        {
+          "title": "They Said These Traps Were TOO Unfair",
+          "url": "https://www.youtube.com/watch?v=ndlIk99u41I",
+          "views": 508000,
+          "thumb": "https://i.ytimg.com/vi/ndlIk99u41I/hq720.jpg"
+        },
+        {
+          "title": "They said these traps were TOO Genius",
+          "url": "https://www.youtube.com/watch?v=QLpmyLsFpu8",
+          "views": 857000,
+          "thumb": "https://i.ytimg.com/vi/QLpmyLsFpu8/hq720.jpg"
+        },
+        {
+          "title": "My First 24 hours on the Lifesteal smp (as a Noob)",
+          "url": "https://www.youtube.com/watch?v=62078LPDQKo",
+          "views": 197000,
+          "thumb": "https://i.ytimg.com/vi/62078LPDQKo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-11-26",
+      "updated": "2026-12-17"
     },
     {
       "name": "Karl",
@@ -65796,7 +66105,35 @@
       "location": "USA",
       "status": "unverified",
       "email": "Business@karlgaming.com",
-      "avatar": "assets/avatars/youtube-karl.jpg"
+      "avatar": "assets/avatars/youtube-karl.jpg",
+      "reels": [
+        {
+          "title": "Minecraft YouTubers RUIN Among Us",
+          "url": "https://www.youtube.com/watch?v=RIGc830xE7c",
+          "views": 832000,
+          "thumb": "https://i.ytimg.com/vi/RIGc830xE7c/hq720.jpg"
+        },
+        {
+          "title": "Defeat This Player, Win $1,000",
+          "url": "https://www.youtube.com/watch?v=eHxPlNIYigA",
+          "views": 2200000,
+          "thumb": "https://i.ytimg.com/vi/eHxPlNIYigA/hq720.jpg"
+        },
+        {
+          "title": "Every Day I Survive, Minecraft Gets Scarier",
+          "url": "https://www.youtube.com/watch?v=EhMs1B085YQ",
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/EhMs1B085YQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@karljacobs"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "name": "KaiAim",
@@ -65837,7 +66174,29 @@
       "followers": 544000,
       "location": "USA",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-morehalobt.jpg"
+      "avatar": "assets/avatars/youtube-morehalobt.jpg",
+      "reels": [
+        {
+          "title": "I Exposed PRO Earnings In Trio Cash Cup!",
+          "url": "https://www.youtube.com/watch?v=PtHkoFLFnyk",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/PtHkoFLFnyk/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Send Me Your BEST Fortnite Infinite Clip!",
+          "url": "https://www.youtube.com/watch?v=IOoTmMBQ8k8",
+          "views": 55000,
+          "thumb": "https://i.ytimg.com/vi/IOoTmMBQ8k8/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I Tested YOUR Favorite Loadouts in Fortnite!",
+          "url": "https://www.youtube.com/watch?v=om61yde4Y-k",
+          "views": 86000,
+          "thumb": "https://i.ytimg.com/vi/om61yde4Y-k/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "name": "Major Meowzer",
@@ -65847,7 +66206,29 @@
       "followers": 1400000,
       "location": "USA",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-majormeowzer.jpg"
+      "avatar": "assets/avatars/youtube-majormeowzer.jpg",
+      "reels": [
+        {
+          "title": "Winning With Fortnites RAREST Guns [FULL MOVIE]",
+          "url": "https://www.youtube.com/watch?v=TZaqWIVf9A8",
+          "views": 1500,
+          "thumb": "https://i.ytimg.com/vi/TZaqWIVf9A8/hq720.jpg"
+        },
+        {
+          "title": "Stream Sniping a Hacker Until He Rage Quits...",
+          "url": "https://www.youtube.com/watch?v=gYM25lj5zJ8",
+          "views": 316000,
+          "thumb": "https://i.ytimg.com/vi/gYM25lj5zJ8/hq720.jpg"
+        },
+        {
+          "title": "4 build pros vs 4 zero build pros for $10,000",
+          "url": "https://www.youtube.com/watch?v=6hC-9RRsGIk",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/6hC-9RRsGIk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-11",
+      "updated": "2026-12-17"
     },
     {
       "name": "2 Wheel DynoWorks",
@@ -66320,24 +66701,26 @@
       "handle": "@cupshe",
       "link": "https://www.tiktok.com/@cupshe",
       "platform": "TikTok",
-      "followers": 573700,
+      "followers": 573744,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 2600000,
+      "likes": 2561873,
       "bio": "Turn everyday into a gateway \nShop via bio🔗👇",
-      "avatar": "assets/avatars/tiktok-cupshe.jpg"
+      "avatar": "assets/avatars/tiktok-cupshe.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Princess Polly",
       "handle": "@princesspolly",
       "link": "https://www.tiktok.com/@princesspolly",
       "platform": "TikTok",
-      "followers": 1100000,
+      "followers": 1117962,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 5700000,
+      "likes": 5702372,
       "bio": "📍Shop IRL: NY, CA, FL, AZ, PA, MA, OH, SYD, GC, TX, BNE\n🤳Tag us in your posts for a chance to win a gift card",
-      "avatar": "assets/avatars/tiktok-princesspolly.jpg"
+      "avatar": "assets/avatars/tiktok-princesspolly.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "reformation",
@@ -66366,34 +66749,40 @@
       "handle": "@lulus",
       "link": "https://www.tiktok.com/@lulus",
       "platform": "TikTok",
-      "followers": 737500,
+      "followers": 737545,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 3800000,
-      "bio": "🪩 life's a party, dress like it\n💌 tag #lovelulus to be featured\n⤵️ shop our feed"
+      "likes": 3811877,
+      "bio": "🪩 life's a party, dress like it\n💌 tag #lovelulus to be featured\n⤵️ shop our feed",
+      "avatar": "assets/avatars/tiktok-lulus.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "windsorstore",
       "handle": "@windsorstore",
       "link": "https://www.tiktok.com/@windsorstore",
       "platform": "TikTok",
-      "followers": 674400,
+      "followers": 673648,
       "niche": "Fashion",
       "status": "unverified",
       "email": "ambassador@windsorstore.com",
-      "likes": 4700000,
-      "bio": "Collab: ambassador@windsorstore.com"
+      "likes": 4697598,
+      "bio": "Collab: ambassador@windsorstore.com",
+      "avatar": "assets/avatars/tiktok-windsorstore.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "pacsun",
       "handle": "@pacsun",
       "link": "https://www.tiktok.com/@pacsun",
       "platform": "TikTok",
-      "followers": 2400000,
+      "followers": 2393050,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 38800000,
-      "bio": "curated in los angeles 🌴\n#pacsun"
+      "likes": 38755809,
+      "bio": "curated in los angeles 🌴\n#pacsun",
+      "avatar": "assets/avatars/tiktok-pacsun.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "ZUMIEZ",
@@ -66412,24 +66801,26 @@
       "handle": "@freepeople",
       "link": "https://www.tiktok.com/@freepeople",
       "platform": "TikTok",
-      "followers": 508400,
+      "followers": 506654,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 5300000,
+      "likes": 5297883,
       "bio": "Your closet was talking about us.",
-      "avatar": "assets/avatars/tiktok-freepeople.jpg"
+      "avatar": "assets/avatars/tiktok-freepeople.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "ChanelOfficial",
       "handle": "@chanelofficial",
       "link": "https://www.tiktok.com/@chanelofficial",
       "platform": "TikTok",
-      "followers": 1300000,
+      "followers": 1301438,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 17200000,
+      "likes": 17251250,
       "bio": "PATH 19 by Lucinda Childs \nSee more at chanel.com",
-      "avatar": "assets/avatars/tiktok-chanelofficial.jpg"
+      "avatar": "assets/avatars/tiktok-chanelofficial.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "off____white",
@@ -66518,11 +66909,13 @@
       "handle": "@stevemadden",
       "link": "https://www.tiktok.com/@stevemadden",
       "platform": "TikTok",
-      "followers": 701800,
+      "followers": 701789,
       "niche": "Fashion",
       "status": "unverified",
-      "likes": 3600000,
-      "bio": "Your favorite shoe since 1990."
+      "likes": 3647060,
+      "bio": "Your favorite shoe since 1990.",
+      "avatar": "assets/avatars/tiktok-stevemadden.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "callitspring",
@@ -66628,11 +67021,13 @@
       "handle": "@chickfila",
       "link": "https://www.tiktok.com/@chickfila",
       "platform": "TikTok",
-      "followers": 1100000,
+      "followers": 1128510,
       "niche": "Food",
       "status": "unverified",
-      "likes": 1200000,
-      "bio": "Chicken and smiles."
+      "likes": 1164050,
+      "bio": "Chicken and smiles.",
+      "avatar": "assets/avatars/tiktok-chickfila.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Norbauer & Co. / Taeha Types",
@@ -66650,22 +67045,24 @@
           "title": "Beyond Blade Runner: the Optimistic Futurism of Syd Mead",
           "url": "https://www.youtube.com/watch?v=138w6qOucI8",
           "views": 11000,
-          "thumb": "https://i.ytimg.com/vi/138w6qOucI8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/138w6qOucI8/hq720.jpg"
         },
         {
           "title": "Behind the Curtain of The World's First Keyboard Luxury Brand",
           "url": "https://www.youtube.com/watch?v=gM_Ck6-SN5o",
           "views": 12000,
-          "thumb": "https://i.ytimg.com/vi/gM_Ck6-SN5o/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/gM_Ck6-SN5o/hq720.jpg"
         },
         {
           "title": "\"Commerce Always Kills Art:\" Reminiscing about the History of the Keyboard Community",
           "url": "https://www.youtube.com/watch?v=m_XPWUvmwf8",
           "views": 17000,
-          "thumb": "https://i.ytimg.com/vi/m_XPWUvmwf8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/m_XPWUvmwf8/hq720.jpg"
         }
       ],
-      "last_post": "10d ago"
+      "last_post": "2026-12-07",
+      "avatar": "assets/avatars/youtube-taehatypes.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Keybored",
@@ -66885,7 +67282,7 @@
           "title": "Hole To Hell Found In The Woods",
           "url": "https://www.youtube.com/watch?v=x3zKywrBp1s",
           "views": 135000,
-          "thumb": "https://i.ytimg.com/vi/x3zKywrBp1s/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/x3zKywrBp1s/hq720.jpg"
         },
         {
           "title": "GOLD MINE Found In Shipping Container Buried Into Hillside",
@@ -66897,11 +67294,12 @@
           "title": "Secret Tunnel Full Of Crystals And Gold Found Up On A Mountain",
           "url": "https://www.youtube.com/watch?v=67VjklS-0aU",
           "views": 192000,
-          "thumb": "https://i.ytimg.com/vi/67VjklS-0aU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/67VjklS-0aU/hq720.jpg"
         }
       ],
-      "last_post": "7d ago",
-      "avatar": "assets/avatars/youtube-actionadventuretwins.jpg"
+      "last_post": "2026-12-10",
+      "avatar": "assets/avatars/youtube-actionadventuretwins.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Beekeeping Made Simple",
@@ -66987,23 +67385,24 @@
           "title": "How Reishi Supports Relaxation and Balance | Explained by a Dietitian",
           "url": "https://www.youtube.com/watch?v=sYpZg-prBvU",
           "views": 2600,
-          "thumb": "https://i.ytimg.com/vi/sYpZg-prBvU/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/sYpZg-prBvU/hq720.jpg"
         },
         {
           "title": "Turkey Tail Benefits Explained by a Registered Dietitian | FreshCap",
           "url": "https://www.youtube.com/watch?v=pFuz7vEpb0k",
           "views": 1900,
-          "thumb": "https://i.ytimg.com/vi/pFuz7vEpb0k/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/pFuz7vEpb0k/hq720.jpg"
         },
         {
           "title": "The Best Mushroom for Brain Health and Focus: Lion’s Mane Explained by a Dietitian | #freshcap",
           "url": "https://www.youtube.com/watch?v=Dkr2-ZzNjik",
           "views": 2200,
-          "thumb": "https://i.ytimg.com/vi/Dkr2-ZzNjik/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/Dkr2-ZzNjik/hq720.jpg"
         }
       ],
       "last_post": "1y ago",
-      "avatar": "assets/avatars/youtube-freshcapmushrooms.jpg"
+      "avatar": "assets/avatars/youtube-freshcapmushrooms.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "aquadesignamano",
@@ -67054,21 +67453,23 @@
         {
           "title": "From the Amazon to the Aquarium | A Conversation with Chris Lukhaup",
           "url": "https://www.youtube.com/watch?v=UixJvJuSpUE",
-          "thumb": "https://i.ytimg.com/vi/UixJvJuSpUE/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/UixJvJuSpUE/hq720.jpg"
         },
         {
           "title": "We Built a GIANT Aquarium Inside a Shopping Mall",
           "url": "https://www.youtube.com/watch?v=SOElswYinis",
           "views": 43000,
-          "thumb": "https://i.ytimg.com/vi/SOElswYinis/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/SOElswYinis/hq720.jpg"
         },
         {
           "title": "Green Aqua BLOOPERS - 2026 November",
           "url": "https://www.youtube.com/watch?v=WQTjRNFiOD0",
-          "thumb": "https://i.ytimg.com/vi/WQTjRNFiOD0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/WQTjRNFiOD0/hq720.jpg"
         }
       ],
-      "last_post": "1d ago"
+      "last_post": "2026-12-15",
+      "avatar": "assets/avatars/youtube-greenaquashop.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Bonsai Iligan",
@@ -67318,22 +67719,24 @@
         {
           "title": "Should 40K Drop to 1,500 Points? | Tyranids vs Word Bearers Post-Game",
           "url": "https://www.youtube.com/watch?v=6aE_f254qgc",
-          "thumb": "https://i.ytimg.com/vi/6aE_f254qgc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/6aE_f254qgc/hq720.jpg"
         },
         {
-          "title": "Tyranids vs Word Bearers | Warhammer 40K 11th Edition Battle Report",
+          "title": "I Needed One Save to Keep My Hive Tyrant Alive | Beat Matt Batrep",
           "url": "https://www.youtube.com/watch?v=7BnhkKpaOCc",
           "views": 10000,
-          "thumb": "https://i.ytimg.com/vi/7BnhkKpaOCc/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/7BnhkKpaOCc/hq720_custom_3.jpg"
         },
         {
-          "title": "I Finally ‘BREAK the SILENCE’ on Games Workshop ",
+          "title": "I Finally ‘BREAK the SILENCE’ on Games Workshop",
           "url": "https://www.youtube.com/watch?v=XrYIMYF7ke0",
           "views": 63000,
-          "thumb": "https://i.ytimg.com/vi/XrYIMYF7ke0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/XrYIMYF7ke0/hq720.jpg"
         }
       ],
-      "last_post": "1d ago"
+      "last_post": "2026-12-16",
+      "avatar": "assets/avatars/youtube-miniwargaming.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "winters SEO",
@@ -67415,22 +67818,24 @@
           "title": "Incredible 4.36 Rubik's Cube WORLD RECORD Average by YiHeng Wang",
           "url": "https://www.youtube.com/watch?v=d6m1qvShZ-8",
           "views": 1400000,
-          "thumb": "https://i.ytimg.com/vi/d6m1qvShZ-8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/d6m1qvShZ-8/hq720.jpg"
         },
         {
           "title": "We are OFFICIALLY Peeling Stickers now... Rubik's Coach Cube",
           "url": "https://www.youtube.com/watch?v=nM0U4z10sb8",
           "views": 2600000,
-          "thumb": "https://i.ytimg.com/vi/nM0U4z10sb8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/nM0U4z10sb8/hq720.jpg"
         },
         {
           "title": "Legendary 4.48 Rubik's Cube WORLD RECORD Average by YiHeng Wang",
           "url": "https://www.youtube.com/watch?v=RWK5gcnk7U0",
           "views": 816000,
-          "thumb": "https://i.ytimg.com/vi/RWK5gcnk7U0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/RWK5gcnk7U0/hq720.jpg"
         }
       ],
-      "last_post": "2y ago"
+      "last_post": "2y ago",
+      "avatar": "assets/avatars/youtube-jperm.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "CubeHead",
@@ -67448,22 +67853,24 @@
           "title": "Can I solve these weird Rubik's cubes?",
           "url": "https://www.youtube.com/watch?v=cw_nmM6BB3U",
           "views": 177000,
-          "thumb": "https://i.ytimg.com/vi/cw_nmM6BB3U/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/cw_nmM6BB3U/hq720.jpg"
         },
         {
           "title": "Let's talk about 2026 speedcubes....",
           "url": "https://www.youtube.com/watch?v=f9VemyLCDD4",
-          "views": 855000,
-          "thumb": "https://i.ytimg.com/vi/f9VemyLCDD4/hqdefault.jpg"
+          "views": 856000,
+          "thumb": "https://i.ytimg.com/vi/f9VemyLCDD4/hq720.jpg"
         },
         {
-          "title": "We Accidentally Made the Best 3x3 Cube Yet  [FerroCore v2]",
+          "title": "We Accidentally Made the Best 3x3 Cube Yet [FerroCore v2]",
           "url": "https://www.youtube.com/watch?v=q5xmtRDSTLA",
-          "views": 482000,
-          "thumb": "https://i.ytimg.com/vi/q5xmtRDSTLA/hqdefault.jpg"
+          "views": 483000,
+          "thumb": "https://i.ytimg.com/vi/q5xmtRDSTLA/hq720.jpg"
         }
       ],
-      "last_post": "1mo ago"
+      "last_post": "1mo ago",
+      "avatar": "assets/avatars/youtube-cubehead.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "YoYoExpert",
@@ -67574,25 +67981,27 @@
       "views": 269312410,
       "reels": [
         {
-          "title": "Make This Adorable Pocket Tree Ornament! 🎄✨ Perfect Last-Minute Christmas Crochet",
+          "title": "You NEED to Make This Pocket Christmas Tree Ornament! 🎄✨ | Beginner Crochet Tutorial",
           "url": "https://www.youtube.com/watch?v=TQkYrmU7vmA",
-          "views": 5000,
-          "thumb": "https://i.ytimg.com/vi/TQkYrmU7vmA/hqdefault.jpg"
+          "views": 5100,
+          "thumb": "https://i.ytimg.com/vi/TQkYrmU7vmA/hq720_custom_3.jpg"
         },
         {
           "title": "LEFT HANDED CROCHET: Easy Crochet Christmas Tree Ornament: Add a Secret Pocket! 🎄🎁",
           "url": "https://www.youtube.com/watch?v=48mKYJ_DQS8",
           "views": 2200,
-          "thumb": "https://i.ytimg.com/vi/48mKYJ_DQS8/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/48mKYJ_DQS8/hq720_custom_2.jpg"
         },
         {
-          "title": "Christmas Treasures: How to Crochet a Mini Stocking Ornament 🎄",
+          "title": "Too Cute! Crochet This Mini Christmas Stocking in Minutes 🎄✨",
           "url": "https://www.youtube.com/watch?v=nFF1iDagOaY",
           "views": 8000,
-          "thumb": "https://i.ytimg.com/vi/nFF1iDagOaY/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/nFF1iDagOaY/hq720_custom_2.jpg"
         }
       ],
-      "last_post": "1d ago"
+      "last_post": "2026-12-16",
+      "avatar": "assets/avatars/youtube-bellacococrochet.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Jayda InStitches",
@@ -67610,22 +68019,24 @@
           "title": "ETSY is Giving You $10 for FREE!? December 01, 2026",
           "url": "https://www.youtube.com/watch?v=F6rlLfpBziI",
           "views": 2400,
-          "thumb": "https://i.ytimg.com/vi/F6rlLfpBziI/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/F6rlLfpBziI/hq720.jpg"
         },
         {
           "title": "Scallop Stitch Christmas Stocking 🎄 using Heartland by Lion Brand",
           "url": "https://www.youtube.com/watch?v=HE0xBcPDs3o",
           "views": 6500,
-          "thumb": "https://i.ytimg.com/vi/HE0xBcPDs3o/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/HE0xBcPDs3o/hq720.jpg"
         },
         {
           "title": "Once Upon A Time Border - Chapter 12, December - Calendar Blanket 2026",
           "url": "https://www.youtube.com/watch?v=bdSMKQYAjn0",
           "views": 5000,
-          "thumb": "https://i.ytimg.com/vi/bdSMKQYAjn0/hqdefault.jpg"
+          "thumb": "https://i.ytimg.com/vi/bdSMKQYAjn0/hq720.jpg"
         }
       ],
-      "last_post": "2w ago"
+      "last_post": "2026-12-03",
+      "avatar": "assets/avatars/youtube-jaydainstitches.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Portland Timbers",
@@ -69212,7 +69623,8 @@
       "followers": 716324,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-fettywap1738.jpg"
+      "avatar": "assets/avatars/threads-fettywap1738.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "DILLAN",
@@ -69232,7 +69644,8 @@
       "followers": 534689,
       "status": "unverified",
       "niche": "Music",
-      "avatar": "assets/avatars/threads-sheenamelwani.jpg"
+      "avatar": "assets/avatars/threads-sheenamelwani.jpg",
+      "updated": "2026-12-17"
     },
     {
       "name": "Lianne La Havas",

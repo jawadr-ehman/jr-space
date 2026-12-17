@@ -6589,7 +6589,14 @@
       "location": "United States",
       "name": "Emma Kate",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@emmabesing"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "contact@chloeanderson-poleartist.com",
@@ -42434,14 +42441,16 @@
       "likes": 19079710
     },
     {
-      "followers": 453350,
+      "followers": 453287,
       "handle": "@xkyeii",
       "link": "https://www.tiktok.com/@xkyeii",
-      "name": "",
+      "name": "michelle",
       "platform": "TikTok",
       "status": "unverified",
       "avatar": "assets/avatars/tiktok-xkyeii.jpg",
-      "updated": "2026-12-16"
+      "updated": "2026-12-17",
+      "bio": "🇨🇦 IPF Team Canada i like to lift heavy circles CODE MI RathCrew | Notorious Lift | BobaTeaProtein",
+      "likes": 16377074
     },
     {
       "followers": 0,

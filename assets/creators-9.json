@@ -1785,7 +1785,28 @@
       "name": "Investor Center",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-investorcenter.jpg"
+      "avatar": "assets/avatars/youtube-investorcenter.jpg",
+      "reels": [
+        {
+          "title": "Warren Buffett: The $40 Trillion Storm Brewing in the US Economy",
+          "url": "https://www.youtube.com/watch?v=IEfLeazsc3k",
+          "views": 342000,
+          "thumb": "https://i.ytimg.com/vi/IEfLeazsc3k/hq720.jpg"
+        },
+        {
+          "title": "Ray Dalio: This is the Biggest Bubble in American History",
+          "url": "https://www.youtube.com/watch?v=rabbIiQBl8A",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/rabbIiQBl8A/hq720.jpg"
+        },
+        {
+          "title": "Warren Buffett Just Broke His Silence (New Interview, 2026)",
+          "url": "https://www.youtube.com/watch?v=T9bKr2mIXvc",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/T9bKr2mIXvc/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "kevinthehomeworkguy@gmail.com",
@@ -3434,7 +3455,29 @@
       "name": "Wayne Turner",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-therealwayneturner.jpg"
+      "avatar": "assets/avatars/youtube-therealwayneturner.jpg",
+      "reels": [
+        {
+          "title": "The New Scam...Stealing Homes - What You Must Do Now!",
+          "url": "https://www.youtube.com/watch?v=ULTiSRWMjvU",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/ULTiSRWMjvU/hq720.jpg"
+        },
+        {
+          "title": "BREAKING: Feds Raised Rates Again - Are You Ready For What's Next?",
+          "url": "https://www.youtube.com/watch?v=jb8yLEhidAE",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/jb8yLEhidAE/hq720.jpg"
+        },
+        {
+          "title": "He Knows What You're Going Through...(My Story)",
+          "url": "https://www.youtube.com/watch?v=faXni6nSPiU",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/faXni6nSPiU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "email": "info@jasonmatouk.com",
@@ -6921,7 +6964,29 @@
       "name": "Curiosity Cafe",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-curiositycafe.jpg"
+      "avatar": "assets/avatars/youtube-curiositycafe.jpg",
+      "reels": [
+        {
+          "title": "Is Your TV Hiding Free Channels? Turn This On Right Now! Hidden Firestick Secret",
+          "url": "https://www.youtube.com/watch?v=tE9KczUD7lE",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/tE9KczUD7lE/hq720.jpg"
+        },
+        {
+          "title": "5 Must-Know Firestick Hacks & Hidden Features",
+          "url": "https://www.youtube.com/watch?v=K4dDGZD_a3g",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/K4dDGZD_a3g/hq720.jpg"
+        },
+        {
+          "title": "The Secret Reset for a Broken Firestick Remote!",
+          "url": "https://www.youtube.com/watch?v=f9r46Po6E7M",
+          "views": 9200,
+          "thumb": "https://i.ytimg.com/vi/f9r46Po6E7M/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-07",
+      "updated": "2026-12-17"
     },
     {
       "email": "contact@sccastaneda.com",
@@ -16672,7 +16737,8 @@
       "status": "unverified",
       "last_post": "2026-12-09",
       "views": 28400,
-      "avatar": "assets/avatars/youtube-meticsmedia.jpg"
+      "avatar": "assets/avatars/youtube-meticsmedia.jpg",
+      "updated": "2026-12-17"
     },
     {
       "email": "support@royaltyhero.com",
@@ -21355,7 +21421,28 @@
       "niche": "Cloth Hual",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-jairwoo.jpg"
+      "avatar": "assets/avatars/youtube-jairwoo.jpg",
+      "reels": [
+        {
+          "title": "Why I haven't been posting...",
+          "url": "https://www.youtube.com/watch?v=sfGpOI-ZLdk",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/sfGpOI-ZLdk/hq720.jpg"
+        },
+        {
+          "title": "Men's Spring 2026 Fashion Trends You Can Actually Wear",
+          "url": "https://www.youtube.com/watch?v=P7JIQ5rNIh0",
+          "views": 34000,
+          "thumb": "https://i.ytimg.com/vi/P7JIQ5rNIh0/hq720.jpg"
+        },
+        {
+          "title": "How to Dress Better in 2026 (Without Buying More Clothes)",
+          "url": "https://www.youtube.com/watch?v=365SdVm34rk",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/365SdVm34rk/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "jack@smallscreenmarketing.com",
@@ -25806,7 +25893,29 @@
       "name": "Kettner",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-kettneredelmetalle.jpg"
+      "avatar": "assets/avatars/youtube-kettneredelmetalle.jpg",
+      "reels": [
+        {
+          "title": "The Real Reason Behind Cyberattacks: Ernst Wolff & Prof. Richard Werner Reveal All LIVE Today!",
+          "url": "https://www.youtube.com/watch?v=FCk0qmo6qFo",
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/FCk0qmo6qFo/hq720.jpg"
+        },
+        {
+          "title": "“They’re going to fillet Germany” – Hermann the banker spills the beans",
+          "url": "https://www.youtube.com/watch?v=ZLS3vDAmSzk",
+          "views": 127000,
+          "thumb": "https://i.ytimg.com/vi/ZLS3vDAmSzk/hq720.jpg"
+        },
+        {
+          "title": "The script is unfolding: Hackers paralyze banks, and the digital euro is already standing by",
+          "url": "https://www.youtube.com/watch?v=fuEYfhKNtj0",
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/fuEYfhKNtj0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "email": "silverheist1964@gmail.com",
@@ -51221,7 +51330,29 @@
       "name": "Taylor",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-commonthreadco.jpg"
+      "avatar": "assets/avatars/youtube-commonthreadco.jpg",
+      "reels": [
+        {
+          "title": "Your Most Profitable Ecommerce Channel May Not Need More Ad Spend",
+          "url": "https://www.youtube.com/watch?v=BDgEYOK_Jx8",
+          "views": 188,
+          "thumb": "https://i.ytimg.com/vi/BDgEYOK_Jx8/hq720.jpg"
+        },
+        {
+          "title": "The Contribution Margin Behind 25% Ecommerce Revenue Growth",
+          "url": "https://www.youtube.com/watch?v=0fCbkMiKUUU",
+          "views": 447,
+          "thumb": "https://i.ytimg.com/vi/0fCbkMiKUUU/hq720.jpg"
+        },
+        {
+          "title": "TikTok Shop ROI Can Be Higher Than Its Own P&L Suggests",
+          "url": "https://www.youtube.com/watch?v=QbLvbrf6caE",
+          "views": 2600,
+          "thumb": "https://i.ytimg.com/vi/QbLvbrf6caE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-justinhanecom.jpg",
@@ -63920,7 +64051,28 @@
       "name": "Dan",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-danvas.jpg"
+      "avatar": "assets/avatars/youtube-danvas.jpg",
+      "reels": [
+        {
+          "title": "How To Actually Make Money Online In 2026 (without the BS)",
+          "url": "https://www.youtube.com/watch?v=fj7YJh6LA8g",
+          "views": 3500,
+          "thumb": "https://i.ytimg.com/vi/fj7YJh6LA8g/hq720.jpg"
+        },
+        {
+          "title": "Would I Start Amazon FBA or Shopify Now? The Truth About Ecom In 2026",
+          "url": "https://www.youtube.com/watch?v=jTEu9lAeLj0",
+          "views": 3100,
+          "thumb": "https://i.ytimg.com/vi/jTEu9lAeLj0/hq720.jpg"
+        },
+        {
+          "title": "How To Stop Wasting Your Life",
+          "url": "https://www.youtube.com/watch?v=M8l1FMi-jpg",
+          "views": 1000,
+          "thumb": "https://i.ytimg.com/vi/M8l1FMi-jpg/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "socialmedia@wsj.com",

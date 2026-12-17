@@ -51846,7 +51846,29 @@
       "link": "https://youtube.com/channel/UCDnuLOIBgx8vAiNNK8PWrZw/videos",
       "name": "AOK - Der Gesundheitskanal",
       "platform": "YouTube",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "reels": [
+        {
+          "title": "Cannabis for sleep: What it does to your brain",
+          "url": "https://www.youtube.com/watch?v=vX_-36XK0LM",
+          "views": 5600,
+          "thumb": "https://i.ytimg.com/vi/vX_-36XK0LM/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Reflux & Silent Reflux: Symptoms, Causes & When to See a Doctor",
+          "url": "https://www.youtube.com/watch?v=H_N4JM9fdU8",
+          "views": 7600,
+          "thumb": "https://i.ytimg.com/vi/H_N4JM9fdU8/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Testicular Cancer Screening: Self-Examination, Symptoms & Diagnosis",
+          "url": "https://www.youtube.com/watch?v=UG_EXsYv6LY",
+          "views": 6700,
+          "thumb": "https://i.ytimg.com/vi/UG_EXsYv6LY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-12",
+      "updated": "2026-12-17"
     },
     {
       "bio": "Jeden Tag wird in Deutschland unwissenschaftlicher Unfug erzählt. Es ist Aufgabe der Quarks Science Cops, Jonathan Focke und Maximilian Doeckel, diesen Unfug...",
@@ -66448,29 +66470,37 @@
       "updated": "2026-12-17"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/4bd8ee75f6e0b8ea3e13be652ad78b27~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=369584ea&x-expires=1794348000&x-signature=ZzJ%2FNHYa4vz2vulBhKl%2BeiEDXEM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-chaseridgewayy.jpg",
       "bio": "Austin, TX | 25\nI just wanna make people smile \n📧: chase@friendsinreality.com",
       "email": "chase@friendsinreality.com",
-      "followers": 453900,
+      "followers": 503532,
       "handle": "@chaseridgewayy",
-      "likes": 21200000,
+      "likes": 22397959,
       "link": "https://www.tiktok.com/@chaseridgewayy",
       "name": "chase ridgeway",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@chasesdayinthelife"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/9ad61a52d1a26cb29e48e7bb5990471e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4a58471a&x-expires=1794348000&x-signature=rlHoW6hRVWX%2BMX%2FAFlFORkfm670%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-xiothedreamer.jpg",
       "bio": "HI MY LITTLE DREAMERS! 🥹🌟 ILYSM💓\nALL GLORY TO GOD!🙏🏽 @xiostreams \n31, 🇲🇽🇸🇻, 🏡CA✈️WA📍AZ🌵(in a snf)♿️\n📧 zeelife101@gmail \n✨ALL MY LINKS HERE👇🏼",
-      "followers": 453400,
+      "followers": 485492,
       "handle": "@xiothedreamer",
-      "likes": 22900000,
+      "likes": 23724622,
       "link": "https://www.tiktok.com/@xiothedreamer",
       "name": "xiomara 🔥🧈🫰🏼🕊️",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/cc74d1cbed9b980dad14058678c835dd~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=22bedca4&x-expires=1794348000&x-signature=iE%2F36NDXuTkIncYx9jq9jt%2FrZf0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
