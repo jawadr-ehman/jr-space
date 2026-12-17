@@ -8243,7 +8243,12 @@
       "link": "https://www.youtube.com/@sleepycathey",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-sleepycathey.jpg"
+      "avatar": "assets/avatars/youtube-sleepycathey.jpg",
+      "name": "SleepyCatHey",
+      "email": "sleepycathey@gmail.com",
+      "location": "United States",
+      "followers": 57900,
+      "updated": "2026-12-17"
     },
     {
       "handle": "@theproductreviewer",
@@ -9431,7 +9436,9 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 55100,
-      "avatar": "assets/avatars/youtube-pinehollowautodiagnostics.jpg"
+      "avatar": "assets/avatars/youtube-pinehollowautodiagnostics.jpg",
+      "location": "USA",
+      "updated": "2026-12-17"
     },
     {
       "email": "mail@watchweswork.com",
@@ -38312,8 +38319,9 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-15",
-      "location": "United States"
+      "updated": "2026-12-17",
+      "location": "United States",
+      "email": "tiktok@darkmatterdesign.com"
     },
     {
       "avatar": "assets/avatars/youtube-realengineering.jpg",

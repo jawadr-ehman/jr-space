@@ -86964,7 +86964,11 @@
       "link": "https://youtube.com/@tomgregorytech",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-tomgregorytech.jpg"
+      "avatar": "assets/avatars/youtube-tomgregorytech.jpg",
+      "name": "Tom Gregory",
+      "email": "tom@tomgregory.com",
+      "location": "United Kingdom",
+      "updated": "2026-12-17"
     },
     {
       "followers": 62300,
