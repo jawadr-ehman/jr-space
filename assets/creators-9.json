@@ -29200,7 +29200,8 @@
       "niche": "Online Marketing",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-altcoinbuzz.jpg"
+      "avatar": "assets/avatars/youtube-altcoinbuzz.jpg",
+      "updated": "2026-12-17"
     },
     {
       "email": "hmesponsorships@protonmail.com",
@@ -34212,7 +34213,7 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-06",
+      "updated": "2026-12-17",
       "avatar": "assets/avatars/youtube-seytonic.jpg"
     },
     {
@@ -53847,7 +53848,29 @@
       "name": "Jimmy",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-jimmysjobs.jpg"
+      "avatar": "assets/avatars/youtube-jimmysjobs.jpg",
+      "reels": [
+        {
+          "title": "Inside the UK's £2.5Bn Bet on the Future of Jet Engines",
+          "url": "https://www.youtube.com/watch?v=zDF11otBuq8",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/zDF11otBuq8/hq720_custom_3.jpg"
+        },
+        {
+          "title": "Are We Raising the Least Capable Generation in History? | Daniel Susskind",
+          "url": "https://www.youtube.com/watch?v=FwIPil4ioaQ",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/FwIPil4ioaQ/hq720.jpg"
+        },
+        {
+          "title": "Could GTA 6 Be the Biggest Entertainment Launch Ever?",
+          "url": "https://www.youtube.com/watch?v=B5-f8knGBmM",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/B5-f8knGBmM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "email": "team@lumenproject.com",
@@ -88869,7 +88892,29 @@
       "name": "AI Picks",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-aipicks1.jpg"
+      "avatar": "assets/avatars/youtube-aipicks1.jpg",
+      "reels": [
+        {
+          "title": "Create AI UGC Ads in Minutes with Migoo AI (No Filming Required!)",
+          "url": "https://www.youtube.com/watch?v=LNBE4eOhSe0",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/LNBE4eOhSe0/hq720.jpg"
+        },
+        {
+          "title": "I Created a Complete Black Friday Ad Campaign Using Dreamina",
+          "url": "https://www.youtube.com/watch?v=FeNvyDrEVuc",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/FeNvyDrEVuc/hq720.jpg"
+        },
+        {
+          "title": "Black Friday Marketing: Turn 1 Product Photo Into an AI Ad | CapCut AI Video Editor",
+          "url": "https://www.youtube.com/watch?v=1EKnbg4Ex-E",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/1EKnbg4Ex-E/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "updated": "2026-12-17"
     },
     {
       "email": "nursidik230299@gmail.com",
@@ -90287,7 +90332,28 @@
       "name": "Tyler Moore",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-tylermoore.jpg"
+      "avatar": "assets/avatars/youtube-tylermoore.jpg",
+      "reels": [
+        {
+          "title": "Is WordPress Holding Your Business Back?",
+          "url": "https://www.youtube.com/watch?v=4P3GbnvZTR4",
+          "views": 3000,
+          "thumb": "https://i.ytimg.com/vi/4P3GbnvZTR4/hq720.jpg"
+        },
+        {
+          "title": "Goodbye WordPress.",
+          "url": "https://www.youtube.com/watch?v=3Om0WX4167I",
+          "views": 49000,
+          "thumb": "https://i.ytimg.com/vi/3Om0WX4167I/hq720.jpg"
+        },
+        {
+          "title": "Build $10,000 Websites using Claude Code (Step by Step)",
+          "url": "https://www.youtube.com/watch?v=0nsO7S23SPM",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/0nsO7S23SPM/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "rassir@redpoint.com",

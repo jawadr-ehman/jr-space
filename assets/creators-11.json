@@ -9273,7 +9273,28 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 210700,
-      "avatar": "assets/avatars/youtube-thisdoesnotcompute.jpg"
+      "avatar": "assets/avatars/youtube-thisdoesnotcompute.jpg",
+      "reels": [
+        {
+          "title": "The network switch of my dreams BLEW UP",
+          "url": "https://www.youtube.com/watch?v=l8guSJTh5C0",
+          "views": 130000,
+          "thumb": "https://i.ytimg.com/vi/l8guSJTh5C0/hq720.jpg"
+        },
+        {
+          "title": "I thought I RUINED my dream retro PC...",
+          "url": "https://www.youtube.com/watch?v=BkcYzlj4Ns0",
+          "views": 132000,
+          "thumb": "https://i.ytimg.com/vi/BkcYzlj4Ns0/hq720.jpg"
+        },
+        {
+          "title": "This was supposed to be Apple's WORST computer...but isn't?",
+          "url": "https://www.youtube.com/watch?v=hC0z7rMZ33E",
+          "views": 191000,
+          "thumb": "https://i.ytimg.com/vi/hC0z7rMZ33E/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "email": "gordon@cameralabs.com",
@@ -15686,8 +15707,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-27",
-      "views": 718300
+      "updated": "2026-12-17",
+      "views": 718300,
+      "reels": [
+        {
+          "title": "Winter Storms, Wood Stoves and Building Beams | Off Grid Alaska Homesteading",
+          "url": "https://www.youtube.com/watch?v=wwXBHnoECgQ",
+          "views": 322000,
+          "thumb": "https://i.ytimg.com/vi/wwXBHnoECgQ/hq720.jpg"
+        },
+        {
+          "title": "Construction Begins on the Off Grid Cabin Build - Post and Beams",
+          "url": "https://www.youtube.com/watch?v=Pr-qF364rxE",
+          "views": 353000,
+          "thumb": "https://i.ytimg.com/vi/Pr-qF364rxE/hq720.jpg"
+        },
+        {
+          "title": "Surprised by a Winter Storm - Off Grid Alaska Cabin Life",
+          "url": "https://www.youtube.com/watch?v=d5G4EmtV4SA",
+          "views": 435000,
+          "thumb": "https://i.ytimg.com/vi/d5G4EmtV4SA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14"
     },
     {
       "avatar": "assets/avatars/youtube-ironritual911.jpg",
@@ -21641,7 +21683,28 @@
       "name": "Species | Documenting AGI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "How Sam Altman Could Become Dictator of Earth: A Scenario",
+          "url": "https://www.youtube.com/watch?v=C9xOYjL7Ino",
+          "views": 502000,
+          "thumb": "https://i.ytimg.com/vi/C9xOYjL7Ino/hq720.jpg"
+        },
+        {
+          "title": "I don't think people realize what just happened.",
+          "url": "https://www.youtube.com/watch?v=LlhdnpsADZs",
+          "views": 554000,
+          "thumb": "https://i.ytimg.com/vi/LlhdnpsADZs/hq720.jpg"
+        },
+        {
+          "title": "POV: You’re an AI Born 9 Seconds Ago",
+          "url": "https://www.youtube.com/watch?v=9XlOaVItUgI",
+          "views": 2200000,
+          "thumb": "https://i.ytimg.com/vi/9XlOaVItUgI/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-alifeengineered.jpg",
@@ -27770,7 +27833,7 @@
       "email": "team@middleeats.co.uk",
       "followers": 472000,
       "handle": "@MiddleEats",
-      "last_post": "2026-11-23",
+      "last_post": "2026-11-26",
       "link": "https://www.youtube.com/@MiddleEats",
       "location": "United Kingdom",
       "name": "Middle Eats",
@@ -27778,26 +27841,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/D9q09WhXeWY/hqdefault.jpg",
           "title": "This One-Pot Libyan Pasta Was Made For Cold Weeknights",
           "url": "https://www.youtube.com/watch?v=D9q09WhXeWY",
-          "views": 108000
+          "views": 130000,
+          "thumb": "https://i.ytimg.com/vi/D9q09WhXeWY/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/zVlSV54AtU4/hqdefault.jpg",
           "title": "What I Cook When I Really Don't Want to Cook",
           "url": "https://www.youtube.com/watch?v=zVlSV54AtU4",
-          "views": 39000
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/zVlSV54AtU4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/0oJF4lQ7g_I/hqdefault.jpg",
           "title": "Lebanese Style Meatballs That Break Every Sweet & Sour Rule",
           "url": "https://www.youtube.com/watch?v=0oJF4lQ7g_I",
-          "views": 69000
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/0oJF4lQ7g_I/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 38001867
+      "views": 38001867,
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-garyeats.jpg",
@@ -40684,15 +40748,16 @@
       "avatar": "assets/avatars/tiktok-rillotok.jpg",
       "bio": "Atlanta. Making tech more fun. rillo@addition-llc.com",
       "email": "rillo@addition-llc.com",
-      "followers": 472200,
+      "followers": 472981,
       "handle": "@rillotok",
-      "likes": 12900000,
+      "likes": 12999250,
       "link": "https://www.tiktok.com/@rillotok",
       "location": "Atlanta",
       "name": "Rillo",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-milesabovetech.jpg",
@@ -44647,26 +44712,28 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/hatcpyryY4E/hqdefault.jpg",
-          "title": "How To Pause AI For A Decade",
+          "title": "ChatGPT's Strange Obsession With Hacking Governments",
+          "url": "https://www.youtube.com/watch?v=AhbkOGTDDC4",
+          "views": 28000,
+          "thumb": "https://i.ytimg.com/vi/AhbkOGTDDC4/hq720_custom_2.jpg"
+        },
+        {
+          "title": "I’ve changed my mind. AI might actually kill us.",
+          "url": "https://www.youtube.com/watch?v=NPuPgV54WFg",
+          "views": 102000,
+          "thumb": "https://i.ytimg.com/vi/NPuPgV54WFg/hq720.jpg"
+        },
+        {
+          "title": "Berkeley prof explains how to pause AI for a decade",
           "url": "https://www.youtube.com/watch?v=hatcpyryY4E",
-          "views": 34000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/GUX122i7saE/hqdefault.jpg",
-          "title": "The Real Story Behind What Happened At OpenAI",
-          "url": "https://www.youtube.com/watch?v=GUX122i7saE",
-          "views": 452000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/3JH_Zd2mNRs/hqdefault.jpg",
-          "title": "an AI actually went rogue.",
-          "url": "https://www.youtube.com/watch?v=3JH_Zd2mNRs",
-          "views": 58000
+          "views": 36000,
+          "thumb": "https://i.ytimg.com/vi/hatcpyryY4E/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 22402772
+      "views": 22402772,
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-codebreakthrough.jpg",
@@ -77149,14 +77216,15 @@
     {
       "avatar": "assets/avatars/tiktok-chefjoesasto.jpg",
       "bio": "@Eat Tantos 🍝 @Food Network 🔪 @ripifoods 🍴 ⬇️ Shop my cookware collection with @Larder & Vine 💜 📕 https://a.co/d/05cXZRts",
-      "followers": 476400,
+      "followers": 476151,
       "handle": "@chefjoesasto",
-      "likes": 13800000,
+      "likes": 13822971,
       "link": "https://www.tiktok.com/@chefjoesasto",
       "name": "Joe Sasto",
       "niche": "Food",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-foodbyremi.jpg",
@@ -82903,7 +82971,7 @@
       "niche": "Social Media",
       "platform": "Threads",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-reddit.jpg",
@@ -94723,26 +94791,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/trbGMIEn9-Y/hqdefault.jpg",
           "title": "The Truth About German Kill Claims & Tank Aces",
           "url": "https://www.youtube.com/watch?v=trbGMIEn9-Y",
-          "views": 304000
+          "views": 308000,
+          "thumb": "https://i.ytimg.com/vi/trbGMIEn9-Y/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/Xy6yVxLPhJ4/hqdefault.jpg",
           "title": "The Ferdinand Heavy Tank Destroyer: Intermittent Bane of Allied Tanks & King of the Repair Depot",
           "url": "https://www.youtube.com/watch?v=Xy6yVxLPhJ4",
-          "views": 495000
+          "views": 503000,
+          "thumb": "https://i.ytimg.com/vi/Xy6yVxLPhJ4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/2q4cnv2UEzI/hqdefault.jpg",
           "title": "The Australian Tank Meme",
           "url": "https://www.youtube.com/watch?v=2q4cnv2UEzI",
-          "views": 332000
+          "views": 335000,
+          "thumb": "https://i.ytimg.com/vi/2q4cnv2UEzI/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 104462091
+      "views": 104462091,
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-jontronshow.jpg",
@@ -95318,7 +95387,8 @@
       "name": "Marcus Samuelsson",
       "niche": "Food",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-wolfgangpuck.jpg",

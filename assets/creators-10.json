@@ -4571,7 +4571,29 @@
       "name": "Imran | The Finance Engineer",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-thefinanceengineer.jpg"
+      "avatar": "assets/avatars/youtube-thefinanceengineer.jpg",
+      "email": "imran@FinFluential.io",
+      "reels": [
+        {
+          "title": "21 Things Broke People Waste Money on",
+          "url": "https://www.youtube.com/watch?v=A8WkVQCuK_g",
+          "views": 7000,
+          "thumb": "https://i.ytimg.com/vi/A8WkVQCuK_g/hq720.jpg"
+        },
+        {
+          "title": "How Much You Should Have In Your 401K By Age (2025)",
+          "url": "https://www.youtube.com/watch?v=miwtxBurf0s",
+          "views": 7100,
+          "thumb": "https://i.ytimg.com/vi/miwtxBurf0s/hq720.jpg"
+        },
+        {
+          "title": "How to Buy Crypto SAFELY as a BEGINNER",
+          "url": "https://www.youtube.com/watch?v=tXMtUT5MNQw",
+          "views": 3500,
+          "thumb": "https://i.ytimg.com/vi/tXMtUT5MNQw/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "followers": 413000,
@@ -22846,13 +22868,16 @@
       "bio": "Spend most of my time dancing Email: dylanledance@gmail.com"
     },
     {
-      "followers": 473200,
+      "followers": 455145,
       "handle": "@treee2566",
       "link": "https://tiktok.com/@treee2566",
       "name": "TR333",
       "platform": "TikTok",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-treee2566.jpg"
+      "avatar": "assets/avatars/tiktok-treee2566.jpg",
+      "bio": "CHOREOGRAPHER Afro dance teacher",
+      "likes": 3163133,
+      "updated": "2026-12-17"
     },
     {
       "followers": 434700,
