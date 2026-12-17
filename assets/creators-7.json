@@ -43962,7 +43962,18 @@
       "location": "United States",
       "name": "Mountain Rose Herbs",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@mountainroseherbs"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@mountainroseherbs"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "https://scontent-sea5-2.cdninstagram.com/v/t51.2885-19/391510359_339198325283181_1300025935381990041_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&ig_cache_key=GFf5VRdt2a-DfzQBAJkKPU2zngoSbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=IiES7jIt7-8Q7kNvwEVN21C&_nc_oc=AdqBEi1ryFaoOX_FSvvpXGhPQiNeAAWOYCZksa-mN6GyFpJ8muFkUyr8Lrj6f03zwCdT-AFJZA9ZFSHfq2bv-p9b&_nc_zt=24&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ss=7260f&oh=00_AQQCgxbQBlOv0DkmHyrFSD4Dk20SDE3DqELhyORfSSEvXg&oe=6AF6BD71",
@@ -49576,7 +49587,29 @@
       "name": "Horizons Health",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 5230
+      "views": 5230,
+      "reels": [
+        {
+          "title": "Before You Eat Another Persimmon, Know These 5 Rules",
+          "url": "https://www.youtube.com/watch?v=d5Toy7b7zwo",
+          "views": 695,
+          "thumb": "https://i.ytimg.com/vi/d5Toy7b7zwo/hq720.jpg"
+        },
+        {
+          "title": "Chew 1 Clove With Raw Ginger Before Bed What It REALLY Does to Your Pancreas by Morning",
+          "url": "https://www.youtube.com/watch?v=-0-1RTDPmJQ",
+          "views": 949,
+          "thumb": "https://i.ytimg.com/vi/-0-1RTDPmJQ/hq720.jpg"
+        },
+        {
+          "title": "Shilajit and Black Seed Oil The Cellular Repair Protocol (3 Drops, Then STOP)",
+          "url": "https://www.youtube.com/watch?v=NDRSDI7TVEE",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/NDRSDI7TVEE/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/XExfVFf_hmEN9hX1VcRwMCEcOz1RurRwFz9oT9vhr6feuXAW5Yt8s6lLEzEh2UTskZX3DQLMkQ=s900-c-k-c0x00ffffff-no-rj",
@@ -50961,7 +50994,14 @@
       "name": "Mountain Rose Herbs",
       "platform": "YouTube",
       "status": "verified_pass",
-      "views": 1561
+      "views": 1561,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@mountainroseherbs"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "https://yt3.googleusercontent.com/kL-Grg1IhFzJWL6e8-kloDZuauqL54_D2ImdD2k2yx8xWctFUf43fCMSW3DUt_2smzN9cOO-=s900-c-k-c0x00ffffff-no-rj",
@@ -53651,7 +53691,14 @@
       "name": "Mountain Rose Herbs",
       "platform": "TikTok",
       "status": "verified_pass",
-      "avatar": "assets/avatars/tiktok-mountainroseherbs.jpg"
+      "avatar": "assets/avatars/tiktok-mountainroseherbs.jpg",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@mountainroseherbs"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "bio": "🩺 D.C. + 1st US Ph.D. in Homeopathy\n🌿 3 homeopathic medicines. 1 bioformula.\n💜 Helping you + your animals thrive naturally  ↓ Find the right bioformula 4 you",

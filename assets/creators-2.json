@@ -33646,7 +33646,14 @@
       "link": "https://www.instagram.com/aniakubow",
       "name": "",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@aniakubow"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "followers": 0,

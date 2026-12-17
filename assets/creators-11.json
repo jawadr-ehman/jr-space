@@ -72,7 +72,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 104700,
-      "avatar": "assets/avatars/youtube-techisodetv.jpg"
+      "avatar": "assets/avatars/youtube-techisodetv.jpg",
+      "reels": [
+        {
+          "title": "I Used ONLY Apple for 1 Month After 15 Years on Samsung",
+          "url": "https://www.youtube.com/watch?v=bUeX4ma4Eqg",
+          "views": 168000,
+          "thumb": "https://i.ytimg.com/vi/bUeX4ma4Eqg/hq720.jpg"
+        },
+        {
+          "title": "Galaxy Tab S12 Ultra vs S11 and S10 Ultra (I tested EVERYTHING)",
+          "url": "https://www.youtube.com/watch?v=C-j6wCEf6Kg",
+          "views": 96000,
+          "thumb": "https://i.ytimg.com/vi/C-j6wCEf6Kg/hq720.jpg"
+        },
+        {
+          "title": "15 Year Samsung User Tries iPhone 18 Pro Max for 1 Week (I Was Surprised)",
+          "url": "https://www.youtube.com/watch?v=-V7dsiWQ9V0",
+          "views": 95000,
+          "thumb": "https://i.ytimg.com/vi/-V7dsiWQ9V0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-06",
+      "updated": "2026-12-17"
     },
     {
       "email": "youtube@oliur.com",
@@ -288,7 +310,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 116900,
-      "avatar": "assets/avatars/youtube-andrewrobinsonreviews.jpg"
+      "avatar": "assets/avatars/youtube-andrewrobinsonreviews.jpg",
+      "reels": [
+        {
+          "title": "Best Amplifier of 2026 | Rotel Michi X430 Review",
+          "url": "https://www.youtube.com/watch?v=6MdYFZtUJY8",
+          "views": 113000,
+          "thumb": "https://i.ytimg.com/vi/6MdYFZtUJY8/hq720.jpg"
+        },
+        {
+          "title": "Is Emotiva the New McIntosh? | LXR-11 Review",
+          "url": "https://www.youtube.com/watch?v=dK9lnndi2G4",
+          "views": 112000,
+          "thumb": "https://i.ytimg.com/vi/dK9lnndi2G4/hq720.jpg"
+        },
+        {
+          "title": "Do You NEED a Home Theater? | Samsung QS90H Review",
+          "url": "https://www.youtube.com/watch?v=xoLG-8MWdZg",
+          "views": 93000,
+          "thumb": "https://i.ytimg.com/vi/xoLG-8MWdZg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-17"
     },
     {
       "email": "stevesullyphoto1@gmail.com",
@@ -7432,7 +7476,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 32800,
-      "avatar": "assets/avatars/youtube-hotshottek.jpg"
+      "avatar": "assets/avatars/youtube-hotshottek.jpg",
+      "reels": [
+        {
+          "title": "watchOS 27.4 Is Here — Apple Watch Just Got Smarter Watch Face (beta 1)",
+          "url": "https://www.youtube.com/watch?v=Pb0R2ufSdDQ",
+          "views": 62,
+          "thumb": "https://i.ytimg.com/vi/Pb0R2ufSdDQ/hq720.jpg"
+        },
+        {
+          "title": "20 iPhone Settings Apple Doesn't Want You to Know About!",
+          "url": "https://www.youtube.com/watch?v=U4D-FcSdBwo",
+          "views": 4800,
+          "thumb": "https://i.ytimg.com/vi/U4D-FcSdBwo/hq720_custom_1.jpg"
+        },
+        {
+          "title": "iOS 27.4 Beta 1 Finally Added What Safari Was Missing!",
+          "url": "https://www.youtube.com/watch?v=xZDv3Zs3sAY",
+          "views": 4600,
+          "thumb": "https://i.ytimg.com/vi/xZDv3Zs3sAY/hq720_custom_2.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-17"
     },
     {
       "email": "the51drones@gmail.com",
@@ -12050,7 +12116,18 @@
       "name": "Wes Bos",
       "niche": "teacher",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@WesBos"
+        },
+        {
+          "platform": "LinkedIn",
+          "handle": "@wesbos"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-rick_stein.jpg",
@@ -18446,7 +18523,7 @@
       "bio": "Worked with Google, Amazon, Microsoft and many more. Want to learn how to code from nothing? I will show you how!",
       "followers": 442000,
       "handle": "@aniakubow",
-      "last_post": "2026-11-26",
+      "last_post": "2026-12-15",
       "link": "https://www.youtube.com/@aniakubow",
       "location": "United Kingdom",
       "name": "Ania Kubow",
@@ -18454,27 +18531,34 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/xeKggwcFFQQ/hqdefault.jpg",
-          "title": "No one can find your website! (SEO Helper Tutorial)",
-          "url": "https://www.youtube.com/watch?v=xeKggwcFFQQ",
-          "views": 1183
+          "title": "How to Connect your Email to AI and Automate It (Full Tutorial)",
+          "url": "https://www.youtube.com/watch?v=i58BqIUkBJs",
+          "views": 7700,
+          "thumb": "https://i.ytimg.com/vi/i58BqIUkBJs/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/f9dwY5G9a6g/hqdefault.jpg",
-          "title": "Self-ticking Checkboxes CSS Tutorial",
-          "url": "https://www.youtube.com/watch?v=f9dwY5G9a6g",
-          "views": 1508
+          "title": "Learn IBM Bob with Free IBM Courses (Full Course)",
+          "url": "https://www.youtube.com/watch?v=1XxnbsA4UpU",
+          "views": 21000,
+          "thumb": "https://i.ytimg.com/vi/1XxnbsA4UpU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/o4h4wHfMri8/hqdefault.jpg",
           "title": "How to Turn Plain English Into a GitHub Pull Request (Base Code by Base44 Tutorial)",
           "url": "https://www.youtube.com/watch?v=o4h4wHfMri8",
-          "views": 2895
+          "views": 6400,
+          "thumb": "https://i.ytimg.com/vi/o4h4wHfMri8/hq720.jpg"
         }
       ],
       "status": "unverified",
       "views": 22400316,
-      "email": "team@codewithania.com"
+      "email": "team@codewithania.com",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@aniakubow"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-kevinpowell.jpg",
@@ -22143,7 +22227,29 @@
       "name": "𝘉𝘭𝘰𝘤𝘬𝘝𝘦𝘳𝘴𝘦 𝘈𝘐",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "🔥 I Built a FULLY Voice-Acted AI Game From Scratch Using Dreamina MCP & Claude!",
+          "url": "https://www.youtube.com/watch?v=OfZUcqRi-IM",
+          "views": 4700,
+          "thumb": "https://i.ytimg.com/vi/OfZUcqRi-IM/hq720.jpg"
+        },
+        {
+          "title": "🔥 I Built a FULLY Voice-Acted AI Game Using Claude/Codex + Dreamina MCP & CLI! (SeedAudio 1.5)",
+          "url": "https://www.youtube.com/watch?v=2IbwZL8HQIY",
+          "views": 45000,
+          "thumb": "https://i.ytimg.com/vi/2IbwZL8HQIY/hq720.jpg"
+        },
+        {
+          "title": "🔥 Dreamina’s NEW MCP & CLI Changes AI Video Creation FOREVER! (Seedance, HappyWan & PixVerse)",
+          "url": "https://www.youtube.com/watch?v=Do_l7J4eH3U",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/Do_l7J4eH3U/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-aishwaryasrinivasan.jpg",
@@ -27719,7 +27825,7 @@
       "email": "Kristyn@greenlightgroup.co",
       "followers": 444000,
       "handle": "@KPassionate",
-      "last_post": "2026-11-22",
+      "last_post": "2026-12-06",
       "link": "https://www.youtube.com/@KPassionate",
       "location": "United States",
       "name": "KPassionate",
@@ -27727,26 +27833,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/WkchI_1d968/hqdefault.jpg",
+          "title": "The Ultimate ORCA Documentary! A Marine Biologist's Complete Supercut",
+          "url": "https://www.youtube.com/watch?v=xh4husoR95Q",
+          "views": 207000,
+          "thumb": "https://i.ytimg.com/vi/xh4husoR95Q/hq720.jpg"
+        },
+        {
           "title": "The 5 Million-Year-Old Whale Graveyard Discovered on the Ocean Floor",
           "url": "https://www.youtube.com/watch?v=WkchI_1d968",
-          "views": 106000
+          "views": 136000,
+          "thumb": "https://i.ytimg.com/vi/WkchI_1d968/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/KRiszHuQgCg/hqdefault.jpg",
           "title": "How Did Marine Biologists Catch the Corkscrew Killer?",
           "url": "https://www.youtube.com/watch?v=KRiszHuQgCg",
-          "views": 526000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/SJStoGtSfJE/hqdefault.jpg",
-          "title": "These Whales Exist... They've Never Been Seen Alive",
-          "url": "https://www.youtube.com/watch?v=SJStoGtSfJE",
-          "views": 833000
+          "views": 691000,
+          "thumb": "https://i.ytimg.com/vi/KRiszHuQgCg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 31662490
+      "views": 31662490,
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-scottmanley.jpg",
@@ -32191,7 +32298,15 @@
       "name": "Squeex",
       "niche": "Variety gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "live sometimes at 4PM EST",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@squeex"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/twitch-dougdoug.jpg",
@@ -43190,7 +43305,8 @@
       "name": "Mark Rober",
       "niche": "science",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-hankgreen.jpg",
@@ -48163,14 +48279,15 @@
       "avatar": "assets/avatars/tiktok-sina.makeup.jpg",
       "bio": "Creadora de contenido de belleza",
       "email": "Sinaiimedina210@gmail.com",
-      "followers": 444400,
+      "followers": 443371,
       "handle": "@sina.makeup",
-      "likes": 11000000,
+      "likes": 11017061,
       "link": "https://www.tiktok.com/@sina.makeup",
       "name": "SINA",
       "niche": "Beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/tiktok-divedivelive.jpg",
@@ -63332,7 +63449,8 @@
       "name": "Eric Berger",
       "niche": "Science",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/x-erdayastronaut.jpg",
@@ -64322,7 +64440,8 @@
       "name": "Alex Guarnaschelli",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-inagarten.jpg",
@@ -78059,7 +78178,7 @@
       "email": "shubhanglifts@gmail.com",
       "followers": 446000,
       "handle": "@Shubhang_Lifts",
-      "last_post": "1mo ago",
+      "last_post": "2026-12-17",
       "link": "https://www.youtube.com/@Shubhang_Lifts",
       "location": "India",
       "name": "Shubhang_Lifts",
@@ -78067,26 +78186,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/8H0chjYu4n4/hqdefault.jpg",
+          "title": "Amazon Sent Me FAKE Ray-Ban Meta Glasses 😳 (₹35,000 Scam)",
+          "url": "https://www.youtube.com/watch?v=1WBOT_hhq-0",
+          "views": 5100,
+          "thumb": "https://i.ytimg.com/vi/1WBOT_hhq-0/hq720.jpg"
+        },
+        {
           "title": "FINALLY REVEALING MY NEW CAR! 😭🔥 | Shubhang Lifts",
           "url": "https://www.youtube.com/watch?v=8H0chjYu4n4",
-          "views": 23000
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/8H0chjYu4n4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/7ZAhL3L2O0M/hqdefault.jpg",
           "title": "Train Hard but Forget Your Liver? | Fatty Liver, Liver Detox and What Actually Works",
           "url": "https://www.youtube.com/watch?v=7ZAhL3L2O0M",
-          "views": 214000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/Hsy_E15xmCQ/hqdefault.jpg",
-          "title": "NEW BMW M1000RR?! 😱🔥 | Gym, Life & Superbike Vlog | ShubhangLifts",
-          "url": "https://www.youtube.com/watch?v=Hsy_E15xmCQ",
-          "views": 22000
+          "views": 215000,
+          "thumb": "https://i.ytimg.com/vi/7ZAhL3L2O0M/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 474556962
+      "views": 474556962,
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/youtube-smallbrainedamerican.jpg",
@@ -83219,7 +83339,8 @@
       "name": "Boston Red Sox",
       "niche": "Baseball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-cubs.jpg",
@@ -84777,8 +84898,14 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-07",
-      "views": 263509408
+      "updated": "2026-12-17",
+      "views": 263509408,
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@impulsesv"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-pearlescentmoon.jpg",
@@ -85171,7 +85298,14 @@
         }
       ],
       "status": "unverified",
-      "views": 102639024
+      "views": 102639024,
+      "also_on": [
+        {
+          "platform": "Twitch",
+          "handle": "@squeex"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "also_on": [
@@ -109271,7 +109405,8 @@
       "name": "Portland Trail Blazers",
       "niche": "Basketball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-17"
     },
     {
       "avatar": "assets/avatars/threads-hornets.jpg",
