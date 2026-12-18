@@ -66701,30 +66701,32 @@
       "updated": "2026-12-18"
     },
     {
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/0036dc25f2a3c5c61fcbcee1cdc5da71~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4e9c3381&x-expires=1794348000&x-signature=TTFT4G%2BPBFCi0knQp5M%2BKQJGilo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-_janielcaleb.jpg",
       "bio": "♡ Fitness • Lifestyle • Outfits ♡\nig: @_janielcaleb 🇵🇷\n\nMGMT: undergroundagency.pr@gmail.com 📩",
       "email": "undergroundagency.pr@gmail.com",
-      "followers": 418600,
+      "followers": 407536,
       "handle": "@_janielcaleb",
-      "likes": "19900000",
+      "likes": 20071393,
       "link": "https://www.tiktok.com/@_janielcaleb",
       "name": "𝕵𝖆𝖓𝖎𝖊𝖑𝖘𝖎𝖙𝖔𝖔 ♡",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-18"
     },
     {
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/5c062006ff8fb378a007e91bf1b98e45~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=57171106&x-expires=1794348000&x-signature=9mQfvcaHImb2Kft%2F8cIzf5GT6oA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "assets/avatars/tiktok-valerianatttt.jpg",
       "bio": "Lifestyle, beauty and fashion!\nUlta beauty collective 25' 🧡\nDallas, Tx\n 💌valeria@ellamgmt.com",
       "email": "valeria@ellamgmt.com",
-      "followers": 416700,
+      "followers": 430138,
       "handle": "@valerianatttt",
-      "likes": "19700000",
+      "likes": 19873117,
       "link": "https://www.tiktok.com/@valerianatttt",
       "name": "Val",
       "niche": "Lifestyle",
       "platform": "TikTok",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/58af5276c0708c962fe6718712323ed3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=90ac4bb2&x-expires=1794351600&x-signature=X9CuPIHPAGE0gx1bfq7PVCzd2VU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
@@ -99068,7 +99070,7 @@
       "hashtags": [
         "#pilates"
       ],
-      "last_post": "",
+      "last_post": "2026-12-14",
       "likes": "",
       "link": "https://www.youtube.com/@CallieGualy",
       "location": "",
@@ -99076,11 +99078,36 @@
       "name": "Callie Jardine Gualy",
       "niche": "pilates",
       "platform": "YouTube",
-      "reels": [],
+      "reels": [
+        {
+          "title": "45 MIN SWEATY SCULPT PILATES WORKOUT | Full Body At Home Workout",
+          "url": "https://www.youtube.com/watch?v=Pxqaq-SZqEE",
+          "views": 1900,
+          "thumb": "https://i.ytimg.com/vi/Pxqaq-SZqEE/hq720.jpg"
+        },
+        {
+          "title": "30 MIN STRENGTH PILATES WORKOUT | Full Body At Home Workout",
+          "url": "https://www.youtube.com/watch?v=mWW80li2xRg",
+          "views": 2500,
+          "thumb": "https://i.ytimg.com/vi/mWW80li2xRg/hq720.jpg"
+        },
+        {
+          "title": "30 MIN CHRISTMAS PILATES WORKOUT | Full Body At Home Workout",
+          "url": "https://www.youtube.com/watch?v=xBOp67IikrA",
+          "views": 4500,
+          "thumb": "https://i.ytimg.com/vi/xBOp67IikrA/hq720.jpg"
+        }
+      ],
       "sponsored": false,
       "status": "unverified",
-      "updated": "2026-11-21",
-      "views": 149429
+      "updated": "2026-12-18",
+      "views": 149429,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@calliegualy"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-caitlinkeliyoga.jpg",

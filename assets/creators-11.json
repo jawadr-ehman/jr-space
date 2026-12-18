@@ -2140,7 +2140,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 177800,
-      "avatar": "assets/avatars/youtube-citynerd.jpg"
+      "avatar": "assets/avatars/youtube-citynerd.jpg",
+      "reels": [
+        {
+          "title": "Yes, Only 12. Let's Argue About It.",
+          "url": "https://www.youtube.com/watch?v=yzod__N9Ay4",
+          "views": 372000,
+          "thumb": "https://i.ytimg.com/vi/yzod__N9Ay4/hq720.jpg"
+        },
+        {
+          "title": "Insidious Plot Against Cities? Probably",
+          "url": "https://www.youtube.com/watch?v=65qjMMx0V4s",
+          "views": 147000,
+          "thumb": "https://i.ytimg.com/vi/65qjMMx0V4s/hq720.jpg"
+        },
+        {
+          "title": "Is Raleigh NC the Capital of Easy Living?",
+          "url": "https://www.youtube.com/watch?v=6JjW1U7LtEY",
+          "views": 134000,
+          "thumb": "https://i.ytimg.com/vi/6JjW1U7LtEY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "email": "vancaskeys@gmail.com",
@@ -6147,14 +6169,34 @@
       "email": "explorewithrick@gmail.com",
       "followers": 418000,
       "handle": "@rangerricktv",
-      "last_post": "2026-11-14",
+      "last_post": "2026-12-17",
       "link": "https://www.youtube.com/@rangerricktv",
       "name": "Ranger Rick",
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
       "views": 116300,
-      "avatar": "assets/avatars/youtube-rangerricktv.jpg"
+      "avatar": "assets/avatars/youtube-rangerricktv.jpg",
+      "reels": [
+        {
+          "title": "My Lord, This Abandoned House Makes NO SENSE... 🤯",
+          "url": "https://www.youtube.com/watch?v=tH3mkbQwFno",
+          "thumb": "https://i.ytimg.com/vi/tH3mkbQwFno/hq720_custom_1.jpg"
+        },
+        {
+          "title": "How Is This Abandoned Mall Still Open? (SERIOUSLY)",
+          "url": "https://www.youtube.com/watch?v=kkoSoIIxlJI",
+          "views": 102000,
+          "thumb": "https://i.ytimg.com/vi/kkoSoIIxlJI/hq720.jpg"
+        },
+        {
+          "title": "Louisiana's Cajun Country Is Full of Abandoned Mansions and Houses",
+          "url": "https://www.youtube.com/watch?v=LAui-M98aZc",
+          "views": 47000,
+          "thumb": "https://i.ytimg.com/vi/LAui-M98aZc/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "email": "business@otwdtravel.com",
@@ -15497,7 +15539,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 185400
+      "views": 185400,
+      "reels": [
+        {
+          "title": "The side of Australia you NEVER see",
+          "url": "https://www.youtube.com/watch?v=JSnpqD1OrbE",
+          "views": 120000,
+          "thumb": "https://i.ytimg.com/vi/JSnpqD1OrbE/hq720.jpg"
+        },
+        {
+          "title": "Australia's Most Famous Beach Town Has a Problem…",
+          "url": "https://www.youtube.com/watch?v=JCoOS2hmzcU",
+          "views": 190000,
+          "thumb": "https://i.ytimg.com/vi/JCoOS2hmzcU/hq720.jpg"
+        },
+        {
+          "title": "I Fell in Love With a Girl. Then We Left Everything Behind...",
+          "url": "https://www.youtube.com/watch?v=REDillGGEIg",
+          "views": 396000,
+          "thumb": "https://i.ytimg.com/vi/REDillGGEIg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-north_star_fishing.jpg",
@@ -23155,7 +23219,29 @@
       "name": "photoshopCAFE",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Adobe Added an AI Kill Switch. I Took It Further",
+          "url": "https://www.youtube.com/watch?v=iRFRTohsoMY",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/iRFRTohsoMY/hq720.jpg"
+        },
+        {
+          "title": "Photoshop’s New Before and After Tool Has a Hidden Trick",
+          "url": "https://www.youtube.com/watch?v=ONfU9k2lDGA",
+          "views": 7600,
+          "thumb": "https://i.ytimg.com/vi/ONfU9k2lDGA/hq720.jpg"
+        },
+        {
+          "title": "A Whole New Way to Mask Photos in Photoshop",
+          "url": "https://www.youtube.com/watch?v=q4HL7mUX1xs",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/q4HL7mUX1xs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-caseyfaris.jpg",
@@ -28658,7 +28744,8 @@
       "name": "SwiftOnSecurity",
       "niche": "Cybersecurity",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-theprimeagen.jpg",
@@ -41637,32 +41724,34 @@
       "avatar": "assets/avatars/youtube-loungeguru.jpg",
       "followers": 415000,
       "handle": "@Loungeguru",
-      "last_post": "2026-11-21",
+      "last_post": "2026-11-20",
       "link": "https://www.youtube.com/@Loungeguru",
       "name": "Lounge Guru",
       "niche": "Travel",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/2D3zaad4Zaw/hqdefault.jpg",
           "title": "Air India (New) First Class Lounge vs (Old) 787 Business Class",
           "url": "https://www.youtube.com/watch?v=2D3zaad4Zaw",
-          "views": 376000
+          "views": 683000,
+          "thumb": "https://i.ytimg.com/vi/2D3zaad4Zaw/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/ClnJU_gnT1E/hqdefault.jpg",
           "title": "15 Hours on the World's Best First Class (Etihad A380 Apartment)",
           "url": "https://www.youtube.com/watch?v=ClnJU_gnT1E",
-          "views": 1600000
+          "views": 1900000,
+          "thumb": "https://i.ytimg.com/vi/ClnJU_gnT1E/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/RJzgdaNAytw/hqdefault.jpg",
           "title": "Is This The World's Best Value Business Class? (Vietnam Airlines A350)",
           "url": "https://www.youtube.com/watch?v=RJzgdaNAytw",
-          "views": 384000
+          "views": 416000,
+          "thumb": "https://i.ytimg.com/vi/RJzgdaNAytw/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "loungeguru@delkatalents.com",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-hughabroad.jpg",
@@ -41899,32 +41988,33 @@
       "avatar": "assets/avatars/youtube-somecallmejohnny.jpg",
       "followers": 417000,
       "handle": "@SomecallmeJohnny",
-      "last_post": "2026-11-26",
+      "last_post": "2026-11-27",
       "link": "https://www.youtube.com/@SomecallmeJohnny",
       "name": "SomecallmeJohnny",
       "niche": "Gaming",
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/LeFPryVXFwQ/hqdefault.jpg",
           "title": "Johnny vs. Castlevania: Belmont's Curse",
           "url": "https://www.youtube.com/watch?v=LeFPryVXFwQ",
-          "views": 114000
+          "views": 132000,
+          "thumb": "https://i.ytimg.com/vi/LeFPryVXFwQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/qRSlTs4GVvg/hqdefault.jpg",
           "title": "Johnny vs. Metroid Prime",
           "url": "https://www.youtube.com/watch?v=qRSlTs4GVvg",
-          "views": 165000
+          "views": 169000,
+          "thumb": "https://i.ytimg.com/vi/qRSlTs4GVvg/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/XMoE8Jo5jKs/hqdefault.jpg",
           "title": "Johnny vs. Metroid Prime Origins",
           "url": "https://www.youtube.com/watch?v=XMoE8Jo5jKs",
-          "views": 147000
+          "views": 149000,
+          "thumb": "https://i.ytimg.com/vi/XMoE8Jo5jKs/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-joshscorcher.jpg",
@@ -45818,7 +45908,7 @@
       "niche": "Science",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-10"
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-drjoehanson.jpg",
@@ -64552,7 +64642,8 @@
       "name": "Bobby Flay",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/threads-buzzfeedtasty.jpg",
@@ -86258,7 +86349,9 @@
       "name": "Sequisha",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Survival | Shooters | RPGs | Music & Gamedev",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/twitch-mckytv.jpg",
@@ -90377,7 +90470,8 @@
       "name": "U.S. Soccer WNT",
       "niche": "Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/threads-ussoccer.jpg",
@@ -112400,6 +112494,10 @@
         {
           "handle": "@LaLiga",
           "platform": "YouTube"
+        },
+        {
+          "platform": "X",
+          "handle": "@LaLigaEN"
         }
       ],
       "avatar": "assets/avatars/x-laliga.jpg",
@@ -112433,7 +112531,7 @@
         }
       ],
       "status": "unverified",
-      "updated": "2026-12-05"
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-arsenal.jpg",
@@ -117156,7 +117254,14 @@
           "views": 974
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "X",
+          "handle": "@DAZNBoxing"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-linkinpark.jpg",
