@@ -2357,7 +2357,7 @@
     {
       "avatar": "assets/avatars/tiktok-khaby.lame.jpg",
       "bio": "Se vuoi ridere sei nel posto giusto😎 If u wanna laugh u r in the right place😎",
-      "followers": 162964930,
+      "followers": 162963741,
       "handle": "@khaby.lame",
       "hashtags": [
         "#learnfromkhaby",
@@ -2370,7 +2370,7 @@
         "#handsdown",
         "#doordashpartner"
       ],
-      "likes": 2706140243,
+      "likes": 2706151763,
       "link": "https://www.tiktok.com/@khaby.lame",
       "location": "Milan, Milan, Italy",
       "name": "Khabane Lame",
@@ -2384,12 +2384,12 @@
     {
       "avatar": "assets/avatars/tiktok-charlidamelio.jpg",
       "bio": "orca enthusiast / meg thee stallion fan / i post on youtube on saturdays (for the most part)",
-      "followers": 160822292,
+      "followers": 160824422,
       "handle": "@charlidamelio",
       "hashtags": [
         "#DWTS"
       ],
-      "likes": 12420393838,
+      "likes": 12420521011,
       "link": "https://www.tiktok.com/@charlidamelio",
       "location": "Los Angeles, California, United States",
       "name": "charli d'amelio",
@@ -2403,9 +2403,9 @@
     {
       "avatar": "assets/avatars/tiktok-mrbeast.jpg",
       "bio": "Checkout My New Book! 👇",
-      "followers": 150334390,
+      "followers": 150333583,
       "handle": "@mrbeast",
-      "likes": 1603640261,
+      "likes": 1603787984,
       "link": "https://www.tiktok.com/@mrbeast",
       "location": "Greenville, United States",
       "name": "MrBeast",
@@ -3115,7 +3115,13 @@
       ],
       "status": "verified_pass",
       "views": 2666667,
-      "updated": "2026-12-16"
+      "updated": "2026-12-18",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@you1stlondon"
+        }
+      ]
     },
     {
       "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7310146475541921835~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1690f5d7&x-expires=1794322800&x-signature=Tu65UGKbcvgvlkVddFFlOK11n9Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
@@ -7316,22 +7322,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "Maa Behen: Dhak Dhak Reloaded (Lyrical Video) | Madhuri Dixit | Anuradha,Nupoor,Akshay & IP",
+          "url": "https://www.youtube.com/watch?v=ufCUrdsqvN4",
+          "views": 834,
+          "thumb": "https://i.ytimg.com/vi/ufCUrdsqvN4/hq720.jpg"
+        },
+        {
+          "title": "Making of Yellamma First Single | Devi Sri Prasad | Venu Yeldandi | Raju - Shirish",
+          "url": "https://www.youtube.com/watch?v=VMAspWmatjE",
+          "views": 2100,
+          "thumb": "https://i.ytimg.com/vi/VMAspWmatjE/hq720.jpg"
+        },
+        {
           "title": "SAATH CHALE (Official Video): Aditya Rikhari | Bismil | Between Distances | Bhushan Kumar",
           "url": "https://www.youtube.com/watch?v=5rRiyYh3phk",
-          "views": 7400,
+          "views": 40000,
           "thumb": "https://i.ytimg.com/vi/5rRiyYh3phk/hq720.jpg"
-        },
-        {
-          "title": "Nakhrewaalii: Betuka (Full Video) | Jasleen R,Vayu,Sharan | Jyoti Deshpande,Aanand L Rai,Himanshu S",
-          "url": "https://www.youtube.com/watch?v=z5BcfdEWjPA",
-          "views": 36000,
-          "thumb": "https://i.ytimg.com/vi/z5BcfdEWjPA/hq720.jpg"
-        },
-        {
-          "title": "Nakhrewaalii: Kona (Full Video) | Tushar J,Vayu,Vaibhav P | Jyoti Deshpande,Aanand L Rai,Himanshu S",
-          "url": "https://www.youtube.com/watch?v=ZjjBDIysg7Q",
-          "views": 30000,
-          "thumb": "https://i.ytimg.com/vi/ZjjBDIysg7Q/hq720.jpg"
         }
       ],
       "sponsored": false,
@@ -7359,13 +7365,13 @@
         {
           "title": "Sneezing Song | Cover Your Mouth & More Healthy Habits | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=ImUinEHzrPc",
-          "views": 133000,
+          "views": 159000,
           "thumb": "https://i.ytimg.com/vi/ImUinEHzrPc/hq720.jpg"
         },
         {
           "title": "Baa Baa Black Sheep | Grandpa's Colorful Sheep Escape! | CoComelon Nursery Rhymes & Kids Songs",
           "url": "https://www.youtube.com/watch?v=aFWYqSKyiK8",
-          "views": 2500000,
+          "views": 2600000,
           "thumb": "https://i.ytimg.com/vi/aFWYqSKyiK8/hq720.jpg"
         },
         {
@@ -7392,22 +7398,22 @@
       "platform": "YouTube",
       "reels": [
         {
+          "title": "CID को Vacation पर मिला एक Bone Chilling Case | CID | Most Viewed | New Year Countdown 2027",
+          "url": "https://www.youtube.com/watch?v=Bj7YHC2Mmh0",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/Bj7YHC2Mmh0/hq720.jpg"
+        },
+        {
           "title": "Richa's Panga |The Kapil Sharma Show | Celebrity Birthday Special | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=6HmT5HCwlA8",
-          "views": 22,
+          "views": 132,
           "thumb": "https://i.ytimg.com/vi/6HmT5HCwlA8/hq720.jpg"
         },
         {
           "title": "The Culprit's Confession | CID | Full Episode | Sign up for Sony LIV on YouTube",
           "url": "https://www.youtube.com/watch?v=HKBJbU_FlY0",
-          "views": 331,
+          "views": 357,
           "thumb": "https://i.ytimg.com/vi/HKBJbU_FlY0/hq720.jpg"
-        },
-        {
-          "title": "Governor की सुरक्षा पर मंडराते खतरे को कैसे रोकेगी CID? | CID |Most Viewed | New Year Countdown 2027",
-          "url": "https://www.youtube.com/watch?v=trnO-Mf5qRA",
-          "views": 7900,
-          "thumb": "https://i.ytimg.com/vi/trnO-Mf5qRA/hq720.jpg"
         }
       ],
       "status": "verified_pass",
@@ -7419,7 +7425,7 @@
       "bio": "Welcome to the world of Vlad & Niki! Join brothers Vlad and Niki for imaginative play, funny stories and adventures filled with creativity and discovery. Created for preschool audiences, each episode combines live action, animation and music to bring their adventures to life. Since launching in 2018, Vlad & Niki has grown into a global network of 27 YouTube channels in 18 languages, with more than 539 million subscribers and 315 billion views across its channels. Vlad & Niki was created by Sergey and Victoria Vashketov, the parents of Vlad and Niki. © Content Media Group FZC LLC. All rights reserved.",
       "followers": 151000000,
       "handle": "@vladandniki",
-      "last_post": "2026-12-17",
+      "last_post": "2026-12-16",
       "link": "https://www.youtube.com/@vladandniki",
       "location": "United States",
       "name": "Vlad and Niki",
@@ -7429,7 +7435,7 @@
         {
           "title": "Kids Escape Giant Vacuum & More Funny Adventures",
           "url": "https://www.youtube.com/watch?v=EM2SGQbBczY",
-          "views": 966000,
+          "views": 1000000,
           "thumb": "https://i.ytimg.com/vi/EM2SGQbBczY/hq720.jpg"
         },
         {
@@ -7512,19 +7518,19 @@
         {
           "title": "Christmas Delivery Adventure & Other Stories for Kids",
           "url": "https://www.youtube.com/watch?v=02ltL9fornU",
-          "views": 56000,
+          "views": 66000,
           "thumb": "https://i.ytimg.com/vi/02ltL9fornU/hq720.jpg"
         },
         {
           "title": "Dinosaurs Escape the Park and Other Fun Stories for Kids",
           "url": "https://www.youtube.com/watch?v=Li4Q4Mb2tGg",
-          "views": 167000,
+          "views": 170000,
           "thumb": "https://i.ytimg.com/vi/Li4Q4Mb2tGg/hq720.jpg"
         },
         {
           "title": "The Grinch Steals Santa’s Christmas Train",
           "url": "https://www.youtube.com/watch?v=JJq1xevHszw",
-          "views": 257000,
+          "views": 260000,
           "thumb": "https://i.ytimg.com/vi/JJq1xevHszw/hq720.jpg"
         }
       ],
