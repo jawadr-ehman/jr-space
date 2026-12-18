@@ -9416,8 +9416,29 @@
       "status": "unverified",
       "views": 123100,
       "location": "United States",
-      "updated": "2026-12-13",
-      "avatar": "assets/avatars/youtube-codingwithjohn.jpg"
+      "updated": "2026-12-18",
+      "avatar": "assets/avatars/youtube-codingwithjohn.jpg",
+      "reels": [
+        {
+          "title": "Never Use Double for Money in Java",
+          "url": "https://www.youtube.com/watch?v=FpqIj7NUAEA",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/FpqIj7NUAEA/hq720.jpg"
+        },
+        {
+          "title": "Java Virtual Threads Explained in 9 Minutes",
+          "url": "https://www.youtube.com/watch?v=gqs6IjSqYVA",
+          "views": 33000,
+          "thumb": "https://i.ytimg.com/vi/gqs6IjSqYVA/hq720.jpg"
+        },
+        {
+          "title": "JetBrains just invaded VS Code",
+          "url": "https://www.youtube.com/watch?v=7h1xklPxfFw",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/7h1xklPxfFw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15"
     },
     {
       "email": "danny@programmergrind.com",
@@ -28773,7 +28794,8 @@
       "name": "Ben Carlson",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-saxena_puru.jpg",
@@ -41864,25 +41886,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/GLtiKWut2sQ/hqdefault.jpg",
           "title": "Swery65's Forgotten Metal Gear Ripoff Was Bad, But Not THAT Bad!",
           "url": "https://www.youtube.com/watch?v=GLtiKWut2sQ",
-          "views": 238000
+          "views": 240000,
+          "thumb": "https://i.ytimg.com/vi/GLtiKWut2sQ/hqdefault.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/fa0ambcAhD8/hqdefault.jpg",
           "title": "Gamer Homer Reviews Christopher Nolan's \"The Odyssey\" (2026) (Spoilers!)",
           "url": "https://www.youtube.com/watch?v=fa0ambcAhD8",
-          "views": 94000
+          "views": 94000,
+          "thumb": "https://i.ytimg.com/vi/fa0ambcAhD8/hqdefault.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/G8cY_ZpVlW4/hqdefault.jpg",
           "title": "Some Good Tami News!",
           "url": "https://www.youtube.com/watch?v=G8cY_ZpVlW4",
-          "views": 14000
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/G8cY_ZpVlW4/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "email": "bunnyhopshow@gmail.com",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-matthewmatosis.jpg",
@@ -45562,7 +45586,8 @@
       "name": "Litquidity",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-asmongold.jpg",
@@ -64009,7 +64034,9 @@
       "name": "dapr",
       "niche": "Deadlock",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "Professional Valorant player for N/A",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/twitch-shanks_ttv.jpg",
