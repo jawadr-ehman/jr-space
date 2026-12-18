@@ -797,7 +797,35 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 133900,
-      "avatar": "assets/avatars/youtube-nikiasmolina.jpg"
+      "avatar": "assets/avatars/youtube-nikiasmolina.jpg",
+      "reels": [
+        {
+          "title": "I Finally Tested Apple HomeView & It's Insane",
+          "url": "https://www.youtube.com/watch?v=FbEHy9L3s7k",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/FbEHy9L3s7k/hq720.jpg"
+        },
+        {
+          "title": "I Unboxed Every New Red Apple Product",
+          "url": "https://www.youtube.com/watch?v=82iS5F1teX8",
+          "views": 165000,
+          "thumb": "https://i.ytimg.com/vi/82iS5F1teX8/hq720.jpg"
+        },
+        {
+          "title": "Apple Music Recap 26 First Look",
+          "url": "https://www.youtube.com/watch?v=gxq9-eyrYWg",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/gxq9-eyrYWg/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@nikiasmolina"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "email": "everydaylegendswithsean@gmail.com",
@@ -12139,7 +12167,8 @@
       "name": "Rick Stein",
       "niche": "cook",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-theo.jpg",
@@ -19735,7 +19764,29 @@
       "name": "TryThisAI",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Artlist AI Agent: Create an Entire Marketing Campaign With One Prompt!",
+          "url": "https://www.youtube.com/watch?v=u4GF5x8JClA",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/u4GF5x8JClA/hq720.jpg"
+        },
+        {
+          "title": "HappyWan AI: I Tested Alibaba's New 45-Second AI Video Generator!",
+          "url": "https://www.youtube.com/watch?v=Xsc10n0-UnM",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/Xsc10n0-UnM/hq720.jpg"
+        },
+        {
+          "title": "Dreamina Drama Studio: Create Your Own AI Drama Series From Scratch!",
+          "url": "https://www.youtube.com/watch?v=zcxWts1wUbU",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/zcxWts1wUbU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-kaitoai1.jpg",
@@ -27283,15 +27334,16 @@
       "avatar": "assets/avatars/tiktok-kelseyinlondon.jpg",
       "bio": "London-based Travel Creator. Travel guides, luxury hotels, restaurants.",
       "email": "hi@kelseyinlondon.com",
-      "followers": 438000,
+      "followers": 438016,
       "handle": "@kelseyinlondon",
-      "likes": 25400000,
+      "likes": 25414980,
       "link": "https://www.tiktok.com/@kelseyinlondon",
       "location": "London, United Kingdom",
       "name": "Kelsey",
       "niche": "travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/tiktok-travelingterry.jpg",
@@ -29033,7 +29085,8 @@
       "link": "https://www.twitch.tv/carolinestormi",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/twitch-kosstochka.jpg",
@@ -30860,22 +30913,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/5SZdmAo9uPI/hqdefault.jpg",
-          "title": "I BOUGHT 10+ Car Gadgets From Amazon/Flipkart Under ₹1000 - Are They Really WORTH BUYING??",
-          "url": "https://www.youtube.com/watch?v=5SZdmAo9uPI"
+          "title": "Nokia 300 Charge Review 🔥 3700mAh Battery + Power Bank Mode! BEST Keypad Phone in 2027?",
+          "url": "https://www.youtube.com/watch?v=AFaRGWDikcU",
+          "views": 10000,
+          "thumb": "https://i.ytimg.com/vi/AFaRGWDikcU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/RE-r6MyOcZU/hqdefault.jpg",
-          "title": "Is This the BEST 5G ANDROID Keypad Phone?? 🔥 Unihertz Titan 2 Review!!",
-          "url": "https://www.youtube.com/watch?v=RE-r6MyOcZU"
+          "title": "5 BEST Apple Watch Straps & Bands! - 🔥 Which One Is Worth Buying?",
+          "url": "https://www.youtube.com/watch?v=M_yZUvZuGh4",
+          "views": 2000,
+          "thumb": "https://i.ytimg.com/vi/M_yZUvZuGh4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/A2bnYz2o53w/hqdefault.jpg",
-          "title": "5 BEST 20000 mAh Power Banks You Can BUY Right Now ⚡ Best Power Bank in 2026!!",
-          "url": "https://www.youtube.com/watch?v=A2bnYz2o53w"
+          "title": "The Sleep Company AeroSleek Desk + Stylux Chair Review – Worth Buying?",
+          "url": "https://www.youtube.com/watch?v=zx8pDs4rz7c",
+          "views": 8500,
+          "thumb": "https://i.ytimg.com/vi/zx8pDs4rz7c/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "also_on": [
@@ -38725,25 +38783,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/1pK6iLmX0Ps/hqdefault.jpg",
+          "title": "A Cozy Winter Getaway in Waterton Lakes National Park 🇨🇦",
+          "url": "https://www.youtube.com/watch?v=H_3Mx1cdp6E",
+          "views": 4100,
+          "thumb": "https://i.ytimg.com/vi/H_3Mx1cdp6E/hq720.jpg"
+        },
+        {
           "title": "What’s It Like to Stay at the Prince of Wales Hotel?",
           "url": "https://www.youtube.com/watch?v=1pK6iLmX0Ps",
-          "views": 4600
+          "views": 5300,
+          "thumb": "https://i.ytimg.com/vi/1pK6iLmX0Ps/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/2cKaTQWHlns/hqdefault.jpg",
           "title": "3 People, 2 Weeks, 1 Suitcase: Level8 Voyageur 28\" Luggage Review",
           "url": "https://www.youtube.com/watch?v=2cKaTQWHlns",
-          "views": 4400
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/eEdX4K3max0/hqdefault.jpg",
-          "title": "Things to do in FREDERICTON with Kids in Autumn 🍁",
-          "url": "https://www.youtube.com/watch?v=eEdX4K3max0",
-          "views": 4900
+          "views": 4600,
+          "thumb": "https://i.ytimg.com/vi/2cKaTQWHlns/hq720.jpg"
         }
       ],
-      "status": "unverified"
+      "status": "unverified",
+      "last_post": "2026-12-14",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-omarsar0.jpg",
@@ -41065,14 +41125,15 @@
     {
       "avatar": "assets/avatars/tiktok-synthet7.jpg",
       "bio": "Production tricks behind famous sounds. Full videos on synthet.studio.",
-      "followers": 439200,
+      "followers": 442568,
       "handle": "@synthet7",
-      "likes": 7100000,
+      "likes": 7236703,
       "link": "https://www.tiktok.com/@synthet7",
       "name": "Synthet",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/tiktok-river.novin.jpg",
@@ -41117,14 +41178,15 @@
       "avatar": "assets/avatars/tiktok-willtalksmusic.jpg",
       "bio": "Just my opinion. Album rankings and pop takes. willtalksmusic@solacetalent.com",
       "email": "willtalksmusic@solacetalent.com",
-      "followers": 436700,
+      "followers": 438584,
       "handle": "@willtalksmusic",
-      "likes": 35300000,
+      "likes": 35644351,
       "link": "https://www.tiktok.com/@willtalksmusic",
       "name": "WillTalksMusic",
       "niche": "Music",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/tiktok-aaelice.jpg",
@@ -44433,26 +44495,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/nuML9SmdbJ4/hqdefault.jpg",
           "title": "Dear Functional Bros",
           "url": "https://www.youtube.com/watch?v=nuML9SmdbJ4",
-          "views": 767000
+          "views": 770000,
+          "thumb": "https://i.ytimg.com/vi/nuML9SmdbJ4/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/J1f5b4vcxCQ/hqdefault.jpg",
           "title": "Dependency Injection, The Best Pattern",
           "url": "https://www.youtube.com/watch?v=J1f5b4vcxCQ",
-          "views": 1100000
+          "views": 1100000,
+          "thumb": "https://i.ytimg.com/vi/J1f5b4vcxCQ/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/tKbV6BpH-C8/hqdefault.jpg",
           "title": "Premature Optimization",
           "url": "https://www.youtube.com/watch?v=tKbV6BpH-C8",
-          "views": 1000000
+          "views": 1000000,
+          "thumb": "https://i.ytimg.com/vi/tKbV6BpH-C8/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 12630525
+      "views": 12630525,
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-javidx9.jpg",
@@ -48104,15 +48167,16 @@
     {
       "avatar": "assets/avatars/tiktok-roy.kanyi.jpg",
       "bio": "Tech Enthusiast - understanding the digital world & consumer tech",
-      "followers": 435700,
+      "followers": 435413,
       "handle": "@roy.kanyi",
-      "likes": 8600000,
+      "likes": 8596200,
       "link": "https://www.tiktok.com/@roy.kanyi",
       "location": "Nairobi, Kenya",
       "name": "Roy Kanyi",
       "niche": "Technology",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/tiktok-botagozomarova2.jpg",
@@ -51335,14 +51399,15 @@
     {
       "avatar": "assets/avatars/tiktok-cazzatime.jpg",
       "bio": "School didn't teach you about money. Here's what you should've been taught",
-      "followers": 435800,
+      "followers": 435338,
       "handle": "@cazzatime",
-      "likes": 9400000,
+      "likes": 9398257,
       "link": "https://www.tiktok.com/@cazzatime",
       "name": "Cameron 'Cazza' Smith",
       "niche": "Finance",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/tiktok-thequidsquid.jpg",
@@ -78746,26 +78811,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/C0-t8qNHsNI/hqdefault.jpg",
           "title": "How Jazz works – in 16 minutes",
           "url": "https://www.youtube.com/watch?v=C0-t8qNHsNI",
-          "views": 80000
+          "views": 99000,
+          "thumb": "https://i.ytimg.com/vi/C0-t8qNHsNI/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/YWmLetvOPo8/hqdefault.jpg",
           "title": "How Jazz Piano Improvisation Works (Beginner Techniques)",
           "url": "https://www.youtube.com/watch?v=YWmLetvOPo8",
-          "views": 31000
+          "views": 32000,
+          "thumb": "https://i.ytimg.com/vi/YWmLetvOPo8/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/jcDHtskxbbE/hqdefault.jpg",
           "title": "Chord Voicings for Jazz Piano (What They Are & How They Work)",
           "url": "https://www.youtube.com/watch?v=jcDHtskxbbE",
-          "views": 16000
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/jcDHtskxbbE/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 28433678
+      "views": 28433678,
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-drbecky_.jpg",
@@ -95842,7 +95908,8 @@
       "name": "Coco Gauff",
       "niche": "Sports",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-davidchang.jpg",
@@ -117226,7 +117293,8 @@
       "name": "Shlorox",
       "niche": "Just Chatting",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/twitch-maximum.jpg",

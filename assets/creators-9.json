@@ -84729,7 +84729,29 @@
       "name": "Khang",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-realkingkhang.jpg"
+      "avatar": "assets/avatars/youtube-realkingkhang.jpg",
+      "reels": [
+        {
+          "title": "Ai is replacing real estate wholesalers",
+          "url": "https://www.youtube.com/watch?v=ypfEWn5ENr4",
+          "views": 555,
+          "thumb": "https://i.ytimg.com/vi/ypfEWn5ENr4/hq720.jpg"
+        },
+        {
+          "title": "Using Ai to run and automated wholesaling real estate business",
+          "url": "https://www.youtube.com/watch?v=nwixeK0vhEE",
+          "views": 559,
+          "thumb": "https://i.ytimg.com/vi/nwixeK0vhEE/hq720.jpg"
+        },
+        {
+          "title": "How I Use AI To Wholesale Real Estate In 2027 (LIVE DEMO)",
+          "url": "https://www.youtube.com/watch?v=77xW0B550ls",
+          "views": 574,
+          "thumb": "https://i.ytimg.com/vi/77xW0B550ls/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-10",
+      "updated": "2026-12-18"
     },
     {
       "email": "vlad@dive.it",

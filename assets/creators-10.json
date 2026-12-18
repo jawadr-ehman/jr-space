@@ -12654,8 +12654,34 @@
       "email": "erin@erinondemand.com",
       "location": "United States",
       "niche": "AI",
-      "updated": "2026-12-05",
-      "avatar": "assets/avatars/youtube-erinondemand.jpg"
+      "updated": "2026-12-18",
+      "avatar": "assets/avatars/youtube-erinondemand.jpg",
+      "reels": [
+        {
+          "title": "this is how i determine if an idea is worth pursuing",
+          "url": "https://www.youtube.com/watch?v=hM5Pm18lO5I",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/hM5Pm18lO5I/hq720.jpg"
+        },
+        {
+          "title": "you're so cool but your content keeps falling flat.",
+          "url": "https://www.youtube.com/watch?v=m0wUgavbqxE",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/m0wUgavbqxE/hq720.jpg"
+        },
+        {
+          "title": "These 10+ updates are coming to YouTube in 2027.",
+          "url": "https://www.youtube.com/watch?v=G5D83wqjbHM",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/G5D83wqjbHM/hq720.jpg"
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@erinondemand"
+        }
+      ]
     },
     {
       "followers": 46400,
@@ -22952,13 +22978,17 @@
       "status": "unverified"
     },
     {
-      "followers": 434100,
+      "followers": 478433,
       "handle": "@drunkboba",
       "link": "https://tiktok.com/@drunkboba",
       "name": "drunkboba",
       "platform": "TikTok",
       "status": "unverified",
-      "avatar": "assets/avatars/tiktok-drunkboba.jpg"
+      "avatar": "assets/avatars/tiktok-drunkboba.jpg",
+      "bio": "📍LA 연세대 CHURRUS 6.5기 💌: phillip@theviralistgroup.com",
+      "email": "phillip@theviralistgroup.com",
+      "likes": 22205415,
+      "updated": "2026-12-18"
     },
     {
       "followers": 368100,
