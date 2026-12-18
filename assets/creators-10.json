@@ -1908,7 +1908,8 @@
       "platform": "YouTube",
       "status": "unverified",
       "avatar": "assets/avatars/youtube-gilesmcmullen.jpg",
-      "updated": "2026-12-12"
+      "updated": "2026-12-18",
+      "niche": "Coding"
     },
     {
       "email": "ytsacademic@gmail.com",
@@ -10992,7 +10993,9 @@
       "name": "The Review Radar",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-murtazatechnical791.jpg"
+      "avatar": "assets/avatars/youtube-murtazatechnical791.jpg",
+      "niche": "Tech",
+      "updated": "2026-12-18"
     },
     {
       "followers": 14200,
