@@ -2705,9 +2705,27 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 137600,
-      "updated": "2026-12-11",
+      "updated": "2026-12-18",
       "niche": "Tech",
-      "avatar": "assets/avatars/youtube-thelinuxexp.jpg"
+      "avatar": "assets/avatars/youtube-thelinuxexp.jpg",
+      "reels": [
+        {
+          "title": "Daily Linux News - S03245 - Google limits search to logged-in users, Verified AUR & Virtualbox fork",
+          "url": "https://www.youtube.com/watch?v=orgcNfxMdiw",
+          "thumb": "https://i.ytimg.com/vi/orgcNfxMdiw/hq720.jpg"
+        },
+        {
+          "title": "Daily Linux News - S03E244 - X.org updates, Mint 27 is here + MATE & XFCE Wayland transition",
+          "url": "https://www.youtube.com/watch?v=jQDmZvzjG-o",
+          "thumb": "https://i.ytimg.com/vi/jQDmZvzjG-o/hq720.jpg"
+        },
+        {
+          "title": "Daily Linux News - S03E243 - FreeBSD gets half a million USD, All software must be made open source",
+          "url": "https://www.youtube.com/watch?v=hsW1jdyZKTs",
+          "thumb": "https://i.ytimg.com/vi/hsW1jdyZKTs/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18"
     },
     {
       "email": "contact@techtablets.com",
@@ -3103,7 +3121,29 @@
       "name": "HarmNone",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-harmnone.jpg"
+      "avatar": "assets/avatars/youtube-harmnone.jpg",
+      "reels": [
+        {
+          "title": "GTA 6's ISLANDS Are Incredibly DISTURBING",
+          "url": "https://www.youtube.com/watch?v=jRW6qv61Xtc",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/jRW6qv61Xtc/hq720_custom_1.jpg"
+        },
+        {
+          "title": "What To BUY & What To AVOID This Week In GTA Online!",
+          "url": "https://www.youtube.com/watch?v=lFo7Wou3LDE",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/lFo7Wou3LDE/hq720.jpg"
+        },
+        {
+          "title": "RAZER Sent Me A Package..?",
+          "url": "https://www.youtube.com/watch?v=VSV6RDWFQ1s",
+          "views": 6400,
+          "thumb": "https://i.ytimg.com/vi/VSV6RDWFQ1s/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "email": "contactlorumerth@gmail.com",
@@ -3125,7 +3165,29 @@
       "name": "LankManDan",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-lankmandan.jpg"
+      "avatar": "assets/avatars/youtube-lankmandan.jpg",
+      "reels": [
+        {
+          "title": "Attempting To Break The GTA 6 Cross-Map World Record",
+          "url": "https://www.youtube.com/watch?v=sWbXgew9axY",
+          "views": 105000,
+          "thumb": "https://i.ytimg.com/vi/sWbXgew9axY/hq720_custom_1.jpg"
+        },
+        {
+          "title": "GTA 6 - Chapter 5 Full Playthrough",
+          "url": "https://www.youtube.com/watch?v=8mWlQPf_w0k",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/8mWlQPf_w0k/hq720.jpg"
+        },
+        {
+          "title": "The Biggest Problems With GTA 6...",
+          "url": "https://www.youtube.com/watch?v=PtH2v8LGZGA",
+          "views": 52000,
+          "thumb": "https://i.ytimg.com/vi/PtH2v8LGZGA/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "email": "support@hilltopads.com",
@@ -4645,7 +4707,29 @@
       "name": "The Session",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-thesessionca.jpg"
+      "avatar": "assets/avatars/youtube-thesessionca.jpg",
+      "reels": [
+        {
+          "title": "5 Habits That Changed Me From Broke To Confident, Disciplined Man",
+          "url": "https://www.youtube.com/watch?v=M3pl8gfpxkQ",
+          "views": 6000,
+          "thumb": "https://i.ytimg.com/vi/M3pl8gfpxkQ/hq720.jpg"
+        },
+        {
+          "title": "I Tried 10 Ways To Make Money With AI",
+          "url": "https://www.youtube.com/watch?v=-lD2SqPApk8",
+          "views": 12000,
+          "thumb": "https://i.ytimg.com/vi/-lD2SqPApk8/hq720.jpg"
+        },
+        {
+          "title": "How to Make Money Clipping GTA 6 Videos (Free AI Clipper)",
+          "url": "https://www.youtube.com/watch?v=jsOmC9yNp1o",
+          "views": 3300,
+          "thumb": "https://i.ytimg.com/vi/jsOmC9yNp1o/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "followers": 356000,
@@ -12187,8 +12271,29 @@
       "email": "hello@alexcattoni.com",
       "location": "Canada",
       "niche": "AI",
-      "updated": "2026-12-05",
-      "avatar": "assets/avatars/youtube-alexcattoni.jpg"
+      "updated": "2026-12-18",
+      "avatar": "assets/avatars/youtube-alexcattoni.jpg",
+      "reels": [
+        {
+          "title": "How to Get Clients on LinkedIn Without Cold DMs (2027 Strategy)",
+          "url": "https://www.youtube.com/watch?v=QqTxc-D3jpc",
+          "views": 4500,
+          "thumb": "https://i.ytimg.com/vi/QqTxc-D3jpc/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I analyzed 229 emails... here's what actually works",
+          "url": "https://www.youtube.com/watch?v=3fIuR-DLjG0",
+          "views": 2700,
+          "thumb": "https://i.ytimg.com/vi/3fIuR-DLjG0/hq720.jpg"
+        },
+        {
+          "title": "How To Start Copywriting FAST (as a beginner with NO portfolio)",
+          "url": "https://www.youtube.com/watch?v=JkPrFuKUt0s",
+          "views": 8700,
+          "thumb": "https://i.ytimg.com/vi/JkPrFuKUt0s/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17"
     },
     {
       "followers": 6700,

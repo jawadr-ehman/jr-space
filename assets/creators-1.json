@@ -7012,7 +7012,7 @@
       "email": "chucky@mrbeastbusiness.com",
       "followers": 525000000,
       "handle": "@mrbeast",
-      "last_post": "2026-12-17",
+      "last_post": "2026-12-16",
       "link": "https://www.youtube.com/@mrbeast",
       "location": "Greenville, North Carolina, United States",
       "name": "MrBeast",
@@ -7022,7 +7022,7 @@
         {
           "title": "I Recreated Video Games in Real Life",
           "url": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
-          "views": 41000000,
+          "views": 44000000,
           "thumb": "https://i.ytimg.com/vi/hUYP14z7zOQ/hq720.jpg"
         },
         {
@@ -7034,7 +7034,7 @@
         {
           "title": "Last Person Standing Wins $250,000",
           "url": "https://www.youtube.com/watch?v=q6fgVVmdpgY",
-          "views": 123000000,
+          "views": 124000000,
           "thumb": "https://i.ytimg.com/vi/q6fgVVmdpgY/hq720_custom_2.jpg"
         }
       ],
@@ -24548,7 +24548,14 @@
       "link": "https://www.instagram.com/jacksdayinthelife",
       "name": "Jack Nauseef",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@jacknaunau"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "bio": "Model & Golfer ⛳️\nClick this ⬇️",

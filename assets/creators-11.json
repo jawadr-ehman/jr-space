@@ -188,7 +188,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 91400,
-      "avatar": "assets/avatars/youtube-badseedtech.jpg"
+      "avatar": "assets/avatars/youtube-badseedtech.jpg",
+      "reels": [
+        {
+          "title": "The Best $50 Upgrade for Competitive Gamers",
+          "url": "https://www.youtube.com/watch?v=1IaO1DYuNi8",
+          "views": 117000,
+          "thumb": "https://i.ytimg.com/vi/1IaO1DYuNi8/hq720.jpg"
+        },
+        {
+          "title": "I've Used 3 Major Foldables. I Keep Going Back to This One.",
+          "url": "https://www.youtube.com/watch?v=xbY1FP1uaNM",
+          "views": 152000,
+          "thumb": "https://i.ytimg.com/vi/xbY1FP1uaNM/hq720.jpg"
+        },
+        {
+          "title": "I Tested the Top Gaming Mice: What's Marketing and What's Real",
+          "url": "https://www.youtube.com/watch?v=NXsKql4SirI",
+          "views": 208000,
+          "thumb": "https://i.ytimg.com/vi/NXsKql4SirI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-18"
     },
     {
       "email": "hey+yt@beardedteacher.com",
@@ -398,8 +420,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 97900,
-      "last_post": "2026-12-09",
-      "avatar": "assets/avatars/youtube-lawrencesystems.jpg"
+      "last_post": "2026-12-17",
+      "avatar": "assets/avatars/youtube-lawrencesystems.jpg",
+      "reels": [
+        {
+          "title": "Home Assistant Can Open My Garage Without the Cloud",
+          "url": "https://www.youtube.com/watch?v=jsO_e11mXGA",
+          "views": 51000,
+          "thumb": "https://i.ytimg.com/vi/jsO_e11mXGA/hq720.jpg"
+        },
+        {
+          "title": "TrueNAS 27 Now Has Built-in S3, WebShare File Manager, and Fusion Pools",
+          "url": "https://www.youtube.com/watch?v=4KiuwwDx0sQ",
+          "views": 75000,
+          "thumb": "https://i.ytimg.com/vi/4KiuwwDx0sQ/hq720.jpg"
+        },
+        {
+          "title": "AI Can See Everything on My TrueNAS and Change Nothing",
+          "url": "https://www.youtube.com/watch?v=ZW7JO6_P4aM",
+          "views": 30000,
+          "thumb": "https://i.ytimg.com/vi/ZW7JO6_P4aM/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "email": "business@craftcomputing.net",
@@ -2049,7 +2092,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 110700,
-      "avatar": "assets/avatars/youtube-exploringwithfighters.jpg"
+      "avatar": "assets/avatars/youtube-exploringwithfighters.jpg",
+      "reels": [
+        {
+          "title": "24 Hours Camping at Greater Manchester's Darkest Historical Site (Secret Camp)",
+          "url": "https://www.youtube.com/watch?v=5uVP2saffrc",
+          "views": 35000,
+          "thumb": "https://i.ytimg.com/vi/5uVP2saffrc/hq720.jpg"
+        },
+        {
+          "title": "24 HOURS Exploring Nottingham's UNDERGROUND… The Hidden City Beneath the Streets!",
+          "url": "https://www.youtube.com/watch?v=EUWme8SthY0",
+          "views": 240000,
+          "thumb": "https://i.ytimg.com/vi/EUWme8SthY0/hq720.jpg"
+        },
+        {
+          "title": "24 Hours CAMPING on Pendle Hill… The Pagan Stone That Unleashed a Vengeful Spirit",
+          "url": "https://www.youtube.com/watch?v=CzOqrp2C6oY",
+          "views": 38000,
+          "thumb": "https://i.ytimg.com/vi/CzOqrp2C6oY/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-09",
+      "updated": "2026-12-18"
     },
     {
       "email": "oldsouthernpine@gmail.com",
@@ -2236,7 +2301,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 308700,
-      "avatar": "assets/avatars/youtube-thetrekplanner.jpg"
+      "avatar": "assets/avatars/youtube-thetrekplanner.jpg",
+      "reels": [
+        {
+          "title": "I Spotted Ancient Ruins in an Unbelievable Place...and Had to Get Closer",
+          "url": "https://www.youtube.com/watch?v=LLRXuKQOUdM",
+          "views": 98000,
+          "thumb": "https://i.ytimg.com/vi/LLRXuKQOUdM/hq720.jpg"
+        },
+        {
+          "title": "I Thought I Knew What This Giant Circle Was…Until I Found a Map",
+          "url": "https://www.youtube.com/watch?v=7OXgsZtRUYE",
+          "views": 80000,
+          "thumb": "https://i.ytimg.com/vi/7OXgsZtRUYE/hq720.jpg"
+        },
+        {
+          "title": "I Found a Massive Buried Circle in the Middle of Nowhere",
+          "url": "https://www.youtube.com/watch?v=M9uFsqfK2C4",
+          "views": 212000,
+          "thumb": "https://i.ytimg.com/vi/M9uFsqfK2C4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-18"
     },
     {
       "email": "TopoTraveler@lighthouseagents.com",
@@ -9719,9 +9806,30 @@
       "niche": "Tech",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-26",
+      "updated": "2026-12-18",
       "views": 824600,
-      "avatar": "assets/avatars/youtube-programmersarealsohuman5909.jpg"
+      "avatar": "assets/avatars/youtube-programmersarealsohuman5909.jpg",
+      "reels": [
+        {
+          "title": "Imagine all the AI Models (2026)",
+          "url": "https://www.youtube.com/watch?v=HGqevSJV06Y",
+          "views": 240000,
+          "thumb": "https://i.ytimg.com/vi/HGqevSJV06Y/hq720_custom_1.jpg"
+        },
+        {
+          "title": "Interview with Depressed AI PM 2026.",
+          "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+          "views": 897000,
+          "thumb": "https://i.ytimg.com/vi/gSd9tSn4i3s/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Interview with a Spring Boot Architect in 2026.",
+          "url": "https://www.youtube.com/watch?v=QSPJ8wAypDo",
+          "views": 468000,
+          "thumb": "https://i.ytimg.com/vi/QSPJ8wAypDo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18"
     },
     {
       "email": "jonnykvids@gmail.com",
@@ -14339,7 +14447,9 @@
       "niche": "AI startups",
       "platform": "X",
       "status": "unverified",
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "email": "g@latecheckout.studio",
+      "location": "United States"
     },
     {
       "avatar": "assets/avatars/x-trungtphan.jpg",
@@ -16319,7 +16429,28 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 45600
+      "views": 45600,
+      "reels": [
+        {
+          "title": "10 Wild Cruise Ship Stories That Actually Happened in 2026",
+          "url": "https://www.youtube.com/watch?v=mWoqbycSSE4",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/mWoqbycSSE4/hq720_custom_2.jpg"
+        },
+        {
+          "title": "Where will Royal Caribbean put 9 Icon Class ships?",
+          "url": "https://www.youtube.com/watch?v=yoQtS4gcqu4",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/yoQtS4gcqu4/hqdefault.jpg"
+        },
+        {
+          "title": "Royal Caribbean Q&A Recap! December 14, 2026",
+          "url": "https://www.youtube.com/watch?v=PcMXRSTULgw",
+          "thumb": "https://i.ytimg.com/vi/PcMXRSTULgw/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-thenycwalkingshow.jpg",
@@ -16655,7 +16786,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 72300
+      "views": 72300,
+      "reels": [
+        {
+          "title": "Let Me Show You An Easy Way To Catch Crappie From The Bank!",
+          "url": "https://www.youtube.com/watch?v=ppZ1XPafiJk",
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/ppZ1XPafiJk/hq720.jpg"
+        },
+        {
+          "title": "I Dropped My Fishing Lure To The Bottom Of The Lake... NEVER EXPECTED THIS!",
+          "url": "https://www.youtube.com/watch?v=pKmceimUQrQ",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/pKmceimUQrQ/hq720.jpg"
+        },
+        {
+          "title": "Quick & Easy Way To Catch Crappie For Dinner!",
+          "url": "https://www.youtube.com/watch?v=kCyixn5a6-s",
+          "views": 91000,
+          "thumb": "https://i.ytimg.com/vi/kCyixn5a6-s/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-maxbushckraft24.jpg",
@@ -17755,7 +17908,8 @@
       "name": "kache",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/x-ggreenwald.jpg",
@@ -23207,7 +23361,28 @@
       "name": "Anthony Morganti",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "Masking is FINALLY Easy in ON1 Photo RAW 2027!",
+          "url": "https://www.youtube.com/watch?v=s68vaF9O8W8",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/s68vaF9O8W8/hq720.jpg"
+        },
+        {
+          "title": "What's NEW in Luminar? 7 Features You Need to See!",
+          "url": "https://www.youtube.com/watch?v=KIS0R3LNGdM",
+          "views": 19000,
+          "thumb": "https://i.ytimg.com/vi/KIS0R3LNGdM/hq720.jpg"
+        },
+        {
+          "title": "Lightroom Just Added Text Prompts. Is Photo Editing Over?",
+          "url": "https://www.youtube.com/watch?v=qf-LzLHz08M",
+          "views": 72000,
+          "thumb": "https://i.ytimg.com/vi/qf-LzLHz08M/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-photoshopcafe.jpg",
@@ -23393,7 +23568,29 @@
       "name": "Simpletivity",
       "niche": "AI",
       "platform": "YouTube",
-      "status": "unverified"
+      "status": "unverified",
+      "reels": [
+        {
+          "title": "How to use AI to Manage Your Email (Gmail, Outlook, Apple)",
+          "url": "https://www.youtube.com/watch?v=WY6oZBOjsg8",
+          "views": 3800,
+          "thumb": "https://i.ytimg.com/vi/WY6oZBOjsg8/hq720_custom_1.jpg"
+        },
+        {
+          "title": "I Let AI Plan My Week From My 400-Task Backlog",
+          "url": "https://www.youtube.com/watch?v=inS3Cp6jHQM",
+          "views": 3200,
+          "thumb": "https://i.ytimg.com/vi/inS3Cp6jHQM/hq720_custom_1.jpg"
+        },
+        {
+          "title": "How to use Gemini Tasks - Tutorial for Beginners",
+          "url": "https://www.youtube.com/watch?v=Q4jdvtrZzpI",
+          "views": 82000,
+          "thumb": "https://i.ytimg.com/vi/Q4jdvtrZzpI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-blogwithben.jpg",
@@ -29369,7 +29566,9 @@
       "niche": "Music",
       "platform": "Twitch",
       "status": "unverified",
-      "views": 7226622
+      "views": 7226622,
+      "bio": "Drumming, Laughs and A Fun Time All Around! :D",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/twitch-rudysayuki.jpg",
@@ -40176,7 +40375,8 @@
       "name": "Linus Tech Tips",
       "niche": "tech",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/threads-dailymail.jpg",
@@ -61034,7 +61234,8 @@
       "name": "Owen Han",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/threads-joshuaweissman.jpg",
@@ -64822,7 +65023,8 @@
       "name": "Adobe",
       "niche": "Technology",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/threads-afarmedia.jpg",
@@ -72232,7 +72434,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-aidotha115.jpg"
+      "avatar": "assets/avatars/youtube-aidotha115.jpg",
+      "reels": [
+        {
+          "title": "I Made a Sci-Fi Movie With CapCut AI Video Editor & Seed Audio 1.5",
+          "url": "https://www.youtube.com/watch?v=IXoullZbr1s",
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/IXoullZbr1s/hq720.jpg"
+        },
+        {
+          "title": "AI Ad Maker: Create Multilingual Product Ads With SeedAudio 1.5 in CapCut PC",
+          "url": "https://www.youtube.com/watch?v=pw_Wn2bnmQY",
+          "views": 23000,
+          "thumb": "https://i.ytimg.com/vi/pw_Wn2bnmQY/hq720.jpg"
+        },
+        {
+          "title": "Dreamina Motion Studio: Create AI Motion Graphics From Just One Link",
+          "url": "https://www.youtube.com/watch?v=8W-7aa18pY0",
+          "views": 44000,
+          "thumb": "https://i.ytimg.com/vi/8W-7aa18pY0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-16",
+      "updated": "2026-12-18"
     },
     {
       "followers": 362000,
@@ -87289,7 +87513,8 @@
       "name": "Revlon",
       "niche": "Beauty",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-18"
     },
     {
       "followers": 13799481,
@@ -97204,7 +97429,8 @@
       "niche": "Beauty",
       "platform": "Threads",
       "status": "unverified",
-      "avatar": "assets/avatars/threads-olaplex.jpg"
+      "avatar": "assets/avatars/threads-olaplex.jpg",
+      "updated": "2026-12-18"
     },
     {
       "followers": 184756,
