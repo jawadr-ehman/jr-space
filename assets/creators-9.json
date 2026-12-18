@@ -32059,7 +32059,8 @@
       "niche": "Online Marketing",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-joseluiscavatv.jpg"
+      "avatar": "assets/avatars/youtube-joseluiscavatv.jpg",
+      "updated": "2026-12-18"
     },
     {
       "email": "colaboracionesnacho@gmail.com",
@@ -37284,7 +37285,28 @@
       "name": "influintTeam",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-shopnation.jpg"
+      "avatar": "assets/avatars/youtube-shopnation.jpg",
+      "reels": [
+        {
+          "title": "What Most People Get Wrong with Hardware Organization",
+          "url": "https://www.youtube.com/watch?v=ipKxsQhgGdo",
+          "views": 399000,
+          "thumb": "https://i.ytimg.com/vi/ipKxsQhgGdo/hq720.jpg"
+        },
+        {
+          "title": "What Nobody Tells You About Dream Backyards",
+          "url": "https://www.youtube.com/watch?v=c1tFhy9k4rY",
+          "views": 274000,
+          "thumb": "https://i.ytimg.com/vi/c1tFhy9k4rY/hq720.jpg"
+        },
+        {
+          "title": "They Wanted $65k To Build This, So I Did It Myself",
+          "url": "https://www.youtube.com/watch?v=8VpXc_QK4xI",
+          "views": 677000,
+          "thumb": "https://i.ytimg.com/vi/8VpXc_QK4xI/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "email": "inquiries@theironsnail.us",
@@ -42339,8 +42361,34 @@
       "platform": "YouTube",
       "status": "unverified",
       "niche": "AI",
-      "updated": "2026-12-11",
-      "avatar": "assets/avatars/youtube-aaronjack.jpg"
+      "updated": "2026-12-18",
+      "avatar": "assets/avatars/youtube-aaronjack.jpg",
+      "reels": [
+        {
+          "title": "Learn AI Agents - How they Work & Build Your Own",
+          "url": "https://www.youtube.com/watch?v=Wgo_NVYSsJc",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/Wgo_NVYSsJc/hq720.jpg"
+        },
+        {
+          "title": "Why You Need an AI Laptop (as a developer)",
+          "url": "https://www.youtube.com/watch?v=5qxMeu3m-EQ",
+          "views": 9700,
+          "thumb": "https://i.ytimg.com/vi/5qxMeu3m-EQ/hq720.jpg"
+        },
+        {
+          "title": "How to Build Powerful Web Scrapers with AI - 3 Steps",
+          "url": "https://www.youtube.com/watch?v=JHIbucOTLEY",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/JHIbucOTLEY/hq720.jpg"
+        }
+      ],
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@aaronjack"
+        }
+      ]
     },
     {
       "email": "austinmarchese@smoothmedia.co",
@@ -48992,7 +49040,29 @@
       "name": "Geoff",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-sportscardinvestor.jpg"
+      "avatar": "assets/avatars/youtube-sportscardinvestor.jpg",
+      "reels": [
+        {
+          "title": "Topps Could CANCEL Some of Its Biggest Card Releases",
+          "url": "https://www.youtube.com/watch?v=vzZF9W1EMnM",
+          "views": 22000,
+          "thumb": "https://i.ytimg.com/vi/vzZF9W1EMnM/hq720.jpg"
+        },
+        {
+          "title": "Why I Walked Away From $20,000 in Sports Cards",
+          "url": "https://www.youtube.com/watch?v=0fYPfnDpU-k",
+          "views": 54000,
+          "thumb": "https://i.ytimg.com/vi/0fYPfnDpU-k/hq720.jpg"
+        },
+        {
+          "title": "Why I'm Investing BIG in Michael Jordan Magazines",
+          "url": "https://www.youtube.com/watch?v=kQBnoChMVmM",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/kQBnoChMVmM/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-18"
     },
     {
       "email": "chicoblanco3@yahoo.com",
@@ -51885,7 +51955,29 @@
       "name": "James",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-moneyofmine.jpg"
+      "avatar": "assets/avatars/youtube-moneyofmine.jpg",
+      "reels": [
+        {
+          "title": "34 Fundies Share Their Best Picks for 2027",
+          "url": "https://www.youtube.com/watch?v=8dfkT9TsCqw",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/8dfkT9TsCqw/hq720.jpg"
+        },
+        {
+          "title": "The Prisoner's Dilemma in the Taroom Trough",
+          "url": "https://www.youtube.com/watch?v=qelP12iBzuo",
+          "views": 6300,
+          "thumb": "https://i.ytimg.com/vi/qelP12iBzuo/hq720.jpg"
+        },
+        {
+          "title": "The 2026 Wrap: M&A, Wars and Changing of the Guard (Peter Ker)",
+          "url": "https://www.youtube.com/watch?v=AOugTNueZ9E",
+          "views": 5500,
+          "thumb": "https://i.ytimg.com/vi/AOugTNueZ9E/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-18"
     },
     {
       "email": "bos@20vc.com",
@@ -54279,7 +54371,28 @@
       "name": "Clark",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-theclarkgary.jpg"
+      "avatar": "assets/avatars/youtube-theclarkgary.jpg",
+      "reels": [
+        {
+          "title": "How To Make Sales With Manychat (On Autpolit)",
+          "url": "https://www.youtube.com/watch?v=nsiA6Fvj9m8",
+          "views": 827,
+          "thumb": "https://i.ytimg.com/vi/nsiA6Fvj9m8/hq720.jpg"
+        },
+        {
+          "title": "I FORCED OpenClaw (ClawdBot) To Write Viral Scripts | Full Tutorial",
+          "url": "https://www.youtube.com/watch?v=lKOsXB_IfS8",
+          "views": 747,
+          "thumb": "https://i.ytimg.com/vi/lKOsXB_IfS8/hq720.jpg"
+        },
+        {
+          "title": "The BEST Way To Use Manychat In 2026 | Full Walkthrough",
+          "url": "https://www.youtube.com/watch?v=69-H1JFh4vA",
+          "views": 25000,
+          "thumb": "https://i.ytimg.com/vi/69-H1JFh4vA/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "email": "info@alessandrodiruscio.com",
@@ -60772,10 +60885,30 @@
       "niche": "Cybersecurity",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-12-08",
-      "last_post": "2026-12-04",
+      "updated": "2026-12-18",
+      "last_post": "2026-12-12",
       "views": 54400,
-      "avatar": "assets/avatars/youtube-allthingssecured.jpg"
+      "avatar": "assets/avatars/youtube-allthingssecured.jpg",
+      "reels": [
+        {
+          "title": "How Authenticator Apps ACTUALLY work (it's crazy)",
+          "url": "https://www.youtube.com/watch?v=ncS1H4SbaAw",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/ncS1H4SbaAw/hq720.jpg"
+        },
+        {
+          "title": "NEW Report says AI has BROKEN Encryption",
+          "url": "https://www.youtube.com/watch?v=6LlVrp5xq-4",
+          "views": 40000,
+          "thumb": "https://i.ytimg.com/vi/6LlVrp5xq-4/hq720.jpg"
+        },
+        {
+          "title": "If Ad Blockers work, HOW are they still tracking us?",
+          "url": "https://www.youtube.com/watch?v=NvJdrlaKnso",
+          "views": 100000,
+          "thumb": "https://i.ytimg.com/vi/NvJdrlaKnso/hq720.jpg"
+        }
+      ]
     },
     {
       "avatar": "assets/avatars/youtube-zwebackhd.jpg",
@@ -88626,7 +88759,28 @@
       "name": "Bailey",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-baileycanning.jpg"
+      "avatar": "assets/avatars/youtube-baileycanning.jpg",
+      "reels": [
+        {
+          "title": "the truth about running my own marketing agency",
+          "url": "https://www.youtube.com/watch?v=Md7c9wdw6lI",
+          "views": 171,
+          "thumb": "https://i.ytimg.com/vi/Md7c9wdw6lI/hq720.jpg"
+        },
+        {
+          "title": "experimenting with a new way to pitch clients",
+          "url": "https://www.youtube.com/watch?v=KIextj3Zmmg",
+          "views": 187,
+          "thumb": "https://i.ytimg.com/vi/KIextj3Zmmg/hq720.jpg"
+        },
+        {
+          "title": "accidentally starting a new business + LA trip with friends!",
+          "url": "https://www.youtube.com/watch?v=UUBkZvc7740",
+          "views": 143,
+          "thumb": "https://i.ytimg.com/vi/UUBkZvc7740/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-18"
     },
     {
       "avatar": "assets/avatars/youtube-rossenreports.jpg",
@@ -90248,8 +90402,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "updated": "2026-11-28",
-      "avatar": "assets/avatars/youtube-liquiai.jpg"
+      "updated": "2026-12-18",
+      "avatar": "assets/avatars/youtube-liquiai.jpg",
+      "reels": [
+        {
+          "title": "Can AI Run Your Whole Marketing? I Tested Holo",
+          "url": "https://www.youtube.com/watch?v=bd1FX4ZoMvU",
+          "views": 520,
+          "thumb": "https://i.ytimg.com/vi/bd1FX4ZoMvU/hq720.jpg"
+        },
+        {
+          "title": "CapCut AI Video Editor: Turn Raw Footage Into a Client-Ready Promo Video!",
+          "url": "https://www.youtube.com/watch?v=GN8y-uHKe9Q",
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/GN8y-uHKe9Q/hq720.jpg"
+        },
+        {
+          "title": "Tested the CapCut Plugin for ChatGPT: Can AI Really Edit an Entire Video for You?",
+          "url": "https://www.youtube.com/watch?v=hv9AVime-8I",
+          "views": 17000,
+          "thumb": "https://i.ytimg.com/vi/hv9AVime-8I/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18"
     },
     {
       "email": "partnership@daniel-dan.biz",
