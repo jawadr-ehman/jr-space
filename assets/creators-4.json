@@ -19351,7 +19351,14 @@
       "link": "https://www.instagram.com/appledsign/",
       "name": "Niels | Apple & iPhone Expert",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@appledsign"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "followers": 0,

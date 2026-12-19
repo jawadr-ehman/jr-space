@@ -750,7 +750,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 106300,
-      "avatar": "assets/avatars/youtube-techmeout.jpg"
+      "avatar": "assets/avatars/youtube-techmeout.jpg",
+      "reels": [
+        {
+          "title": "Grand Theft Auto 6 on iPhone Duo",
+          "url": "https://www.youtube.com/watch?v=gmZhDMJ_ePI",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/gmZhDMJ_ePI/hq720.jpg"
+        },
+        {
+          "title": "Inside My Everyday Workspace | Tech, Decor & More",
+          "url": "https://www.youtube.com/watch?v=1TfYoBoa6Y8",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/1TfYoBoa6Y8/hq720.jpg"
+        },
+        {
+          "title": "I Turned My iPhone Duo Into a Composition Notebook",
+          "url": "https://www.youtube.com/watch?v=F2R7119d-r0",
+          "views": 145000,
+          "thumb": "https://i.ytimg.com/vi/F2R7119d-r0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-14",
+      "updated": "2026-12-19"
     },
     {
       "email": "becca-vff-shop@support.fourthwall.com",
@@ -16463,7 +16485,29 @@
       "niche": "Traveling",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 58400
+      "views": 58400,
+      "reels": [
+        {
+          "title": "New York City Is Getting Ready for 2027 New Year's Eve ✨ Times Square 2027 Numerals",
+          "url": "https://www.youtube.com/watch?v=v_JV9ODPNL0",
+          "views": 5500,
+          "thumb": "https://i.ytimg.com/vi/v_JV9ODPNL0/hq720_custom_1.jpg"
+        },
+        {
+          "title": "How NYC Billionaires Do Christmas ✨ NYC's Most Exclusive Christmas Decor 2026 Billionaires' Row 4K",
+          "url": "https://www.youtube.com/watch?v=8kIATCL5tok",
+          "views": 18000,
+          "thumb": "https://i.ytimg.com/vi/8kIATCL5tok/hq720.jpg"
+        },
+        {
+          "title": "No Cars on Fifth Avenue?! 🎄 NYC Christmas Walk 2026 [4K]",
+          "url": "https://www.youtube.com/watch?v=bpb4oaSTZ9E",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/bpb4oaSTZ9E/hq720_custom_3.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/youtube-baumoutdoors.jpg",
@@ -29153,7 +29197,8 @@
       "name": "Puru Saxena",
       "niche": "finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-10kdiver.jpg",
@@ -52342,7 +52387,7 @@
       "bio": "Do you have decades of textbook French but freeze when natives speak? You're not alone.\n\nHi, I'm Géraldine!\n\nFor over 13 years, I've helped thousands of students and lifelong francophiles finally understand real spoken French — the kind you hear in cafés, films, and conversations.\n\nHere's the truth: Spoken French is NOT written French read aloud.\n\nIt's almost a completely different language from what you learned in school.\n\nThat's why you can read Le Petit Prince but can't understand your waiter in Paris.\n\nAt Comme une Française, we focus on ONE thing: everyday spoken French.\n- No subjunctive.\n- No grammar drills.\n- Just the real French people actually use.\n\nJoin 340K+ students in 56 countries who've discovered they're not \"too old\" to learn real spoken French with me, every Saturday.\n\nGet instant access to your personalised weekly practice plan for FREE in the link below.\n\nRavie de te rencontrer (= Delighted to meet you)\n\nBisous from Grenoble, France,\n\nGéraldine",
       "followers": 406000,
       "handle": "@CommeUneFrancaise",
-      "last_post": "2026-11-29",
+      "last_post": "2026-12-13",
       "link": "https://www.youtube.com/@CommeUneFrancaise",
       "location": "France",
       "name": "Comme une Française",
@@ -52350,26 +52395,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Unm_RRZqk00/hqdefault.jpg",
+          "title": "How to say Moët better than half of France",
+          "url": "https://www.youtube.com/watch?v=L6Wiy7CiXbo",
+          "views": 225000,
+          "thumb": "https://i.ytimg.com/vi/L6Wiy7CiXbo/hq720.jpg"
+        },
+        {
           "title": "If You Learned French in School, Please Watch This",
           "url": "https://www.youtube.com/watch?v=Unm_RRZqk00",
-          "views": 16000
+          "views": 24000,
+          "thumb": "https://i.ytimg.com/vi/Unm_RRZqk00/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/-g0-Kv1bWTg/hqdefault.jpg",
           "title": "How to Do Small Talk in French (like a normal human being)",
           "url": "https://www.youtube.com/watch?v=-g0-Kv1bWTg",
-          "views": 10000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/JUNkmp1mLVo/hqdefault.jpg",
-          "title": "Never Say This in France on Halloween",
-          "url": "https://www.youtube.com/watch?v=JUNkmp1mLVo",
-          "views": 8200
+          "views": 11000,
+          "thumb": "https://i.ytimg.com/vi/-g0-Kv1bWTg/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 21574208
+      "views": 21574208,
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/youtube-easyfrench.jpg",
@@ -61245,7 +61291,8 @@
       "name": "Joshua Weissman",
       "niche": "Food",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/threads-davidchang.jpg",
@@ -70821,7 +70868,8 @@
       "name": "Shreyas Doshi",
       "niche": "Tech",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-techgirl1908.jpg",
@@ -80491,7 +80539,8 @@
       "name": "Hyundai Worldwide",
       "niche": "Automotive",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/threads-volkswagen.jpg",
@@ -86621,7 +86670,8 @@
       "name": "GingiTV",
       "niche": "World of Warcraft",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/twitch-ziqoftw.jpg",

@@ -37082,7 +37082,8 @@
       "name": "Igor",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-aiadvantage.jpg"
+      "avatar": "assets/avatars/youtube-aiadvantage.jpg",
+      "updated": "2026-12-19"
     },
     {
       "email": "david@watermanbank.com",
@@ -43882,7 +43883,28 @@
       "name": "Onde",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-ondeeuclico.jpg"
+      "avatar": "assets/avatars/youtube-ondeeuclico.jpg",
+      "reels": [
+        {
+          "title": "💪 GOOGLE STRIKES AGAIN! Gemini Helium challenges the most powerful AIs",
+          "url": "https://www.youtube.com/watch?v=RvFr8wxHYWU",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/RvFr8wxHYWU/hq720.jpg"
+        },
+        {
+          "title": "🔥 GOOGLE HAS LOST IT! NotebookLM now creates entire shows?",
+          "url": "https://www.youtube.com/watch?v=UfcsCc9B08M",
+          "views": 14000,
+          "thumb": "https://i.ytimg.com/vi/UfcsCc9B08M/hq720_custom_2.jpg"
+        },
+        {
+          "title": "(NO ADS) 🔥 What can Google's Lyria 4 actually do? I tested EVERYTHING!",
+          "url": "https://www.youtube.com/watch?v=TdR_Zo3TjVI",
+          "thumb": "https://i.ytimg.com/vi/TdR_Zo3TjVI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-19",
+      "updated": "2026-12-19"
     },
     {
       "email": "contact@autometa.dev",
@@ -84358,7 +84380,35 @@
       "name": "AppleDsign",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-appledsign.jpg"
+      "avatar": "assets/avatars/youtube-appledsign.jpg",
+      "reels": [
+        {
+          "title": "I Unboxed Every HomePod Mini 2 Color So You Don't Have To",
+          "url": "https://www.youtube.com/watch?v=26MTC51zVWY",
+          "views": 1500,
+          "thumb": "https://i.ytimg.com/vi/26MTC51zVWY/hq720.jpg"
+        },
+        {
+          "title": "$799 vs $3,000: Apple vs Meirro 5K & 6K Displays",
+          "url": "https://www.youtube.com/watch?v=EeYLXwIOvcc",
+          "views": 6300,
+          "thumb": "https://i.ytimg.com/vi/EeYLXwIOvcc/hq720.jpg"
+        },
+        {
+          "title": "How to Set ANY Sound for Apple Pay!",
+          "url": "https://www.youtube.com/watch?v=FlJUYZrT0Z4",
+          "views": 29000,
+          "thumb": "https://i.ytimg.com/vi/FlJUYZrT0Z4/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-05",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@appledsign"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "galactix.marketing@gmail.com",
