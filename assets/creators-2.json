@@ -23669,7 +23669,14 @@
       "link": "https://instagram.com/wordsofrizdom",
       "name": "Riz Iqbal",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@wordsofrizdom"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "followers": 32600,

@@ -3488,7 +3488,28 @@
       "name": "SnewJ Knows",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-snewjknows.jpg"
+      "avatar": "assets/avatars/youtube-snewjknows.jpg",
+      "reels": [
+        {
+          "title": "5 Easy Jobs That'll Make you a Millionaire! (No Degree needed)",
+          "url": "https://www.youtube.com/watch?v=u6Z-TnUkkZI",
+          "views": 15000,
+          "thumb": "https://i.ytimg.com/vi/u6Z-TnUkkZI/hq720.jpg"
+        },
+        {
+          "title": "Day In My Life as an Actual Millionaire in Newport Beach",
+          "url": "https://www.youtube.com/watch?v=PXbDN9xTjGI",
+          "views": 37000,
+          "thumb": "https://i.ytimg.com/vi/PXbDN9xTjGI/hq720.jpg"
+        },
+        {
+          "title": "Guessing Newport Beach Millionaires INCOME!",
+          "url": "https://www.youtube.com/watch?v=gXLpXtkOBWM",
+          "views": 54000,
+          "thumb": "https://i.ytimg.com/vi/gXLpXtkOBWM/hq720.jpg"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "help@everythingmoney.com",
@@ -3949,7 +3970,35 @@
       "name": "Words of Rizdom",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-wordsofrizdom.jpg"
+      "avatar": "assets/avatars/youtube-wordsofrizdom.jpg",
+      "reels": [
+        {
+          "title": "ELITE Trader vs 10 Unprofitable Traders (BRUTAL Lessons)",
+          "url": "https://www.youtube.com/watch?v=ieXKEPw7Jug",
+          "views": 42000,
+          "thumb": "https://i.ytimg.com/vi/ieXKEPw7Jug/hq720.jpg"
+        },
+        {
+          "title": "$100 Million Investor vs 15 ANTI-Investors (FT Chris Camillo)",
+          "url": "https://www.youtube.com/watch?v=IbM1SKPyP1U",
+          "views": 733000,
+          "thumb": "https://i.ytimg.com/vi/IbM1SKPyP1U/hq720.jpg"
+        },
+        {
+          "title": "Trading $12,000 to OVER $3+ Million in ONLY 2 Years!",
+          "url": "https://www.youtube.com/watch?v=U8lOMvxnGyI",
+          "views": 123000,
+          "thumb": "https://i.ytimg.com/vi/U8lOMvxnGyI/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@wordsofrizdom"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "a.sultanbusiness@gmail.com",
@@ -28205,7 +28254,8 @@
       "niche": "Online Marketing",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-parkevtatevosiancfa9544.jpg"
+      "avatar": "assets/avatars/youtube-parkevtatevosiancfa9544.jpg",
+      "updated": "2026-12-19"
     },
     {
       "email": "pomp.podcast@gmail.com",
@@ -55215,7 +55265,29 @@
       "name": "Dan",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-agencygiants.jpg"
+      "avatar": "assets/avatars/youtube-agencygiants.jpg",
+      "reels": [
+        {
+          "title": "The Agency Model That Survives AI (Now PE-Backed) | Jason Horsman | #46",
+          "url": "https://www.youtube.com/watch?v=ZoMrNbjU5dY",
+          "views": 1800,
+          "thumb": "https://i.ytimg.com/vi/ZoMrNbjU5dY/hq720.jpg"
+        },
+        {
+          "title": "How ChatGPT Became Our #1 Client Acquisition Channel (AI Search) | Charlie Harris | #45",
+          "url": "https://www.youtube.com/watch?v=HZtTmk-nNN8",
+          "views": 1300,
+          "thumb": "https://i.ytimg.com/vi/HZtTmk-nNN8/hq720.jpg"
+        },
+        {
+          "title": "30 Years of Agency Lessons (Agency of the Year Winner) | Mark \"Strings\" Stringer | #44",
+          "url": "https://www.youtube.com/watch?v=gDkYU_35UYo",
+          "views": 1200,
+          "thumb": "https://i.ytimg.com/vi/gDkYU_35UYo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-19"
     },
     {
       "email": "christian@cbwritescopy.com",
@@ -63892,7 +63964,35 @@
       "name": "Ralph",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-ralphtyndall.jpg"
+      "avatar": "assets/avatars/youtube-ralphtyndall.jpg",
+      "reels": [
+        {
+          "title": "You Only Need Circles to Make This Christmas Card!",
+          "url": "https://www.youtube.com/watch?v=3etXiOVyA9U",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/3etXiOVyA9U/hq720.jpg"
+        },
+        {
+          "title": "You're Not Using Your Stamps to Their Full Potential!",
+          "url": "https://www.youtube.com/watch?v=85VKDzb8aI8",
+          "views": 50000,
+          "thumb": "https://i.ytimg.com/vi/85VKDzb8aI8/hq720.jpg"
+        },
+        {
+          "title": "The Crafting Community has an AI Problem...",
+          "url": "https://www.youtube.com/watch?v=FB9hBZD0wfU",
+          "views": 54000,
+          "thumb": "https://i.ytimg.com/vi/FB9hBZD0wfU/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-13",
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@ralphtyndalldesigns"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "desiree@wearenoire.com",

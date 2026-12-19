@@ -2805,7 +2805,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 267900,
-      "avatar": "assets/avatars/youtube-thetimtraveller.jpg"
+      "avatar": "assets/avatars/youtube-thetimtraveller.jpg",
+      "reels": [
+        {
+          "title": "Are International Borders ALWAYS Vertical?",
+          "url": "https://www.youtube.com/watch?v=xRnn7m7c8O8",
+          "views": 370000,
+          "thumb": "https://i.ytimg.com/vi/xRnn7m7c8O8/hq720.jpg"
+        },
+        {
+          "title": "The Lovely French Château With 95 Fighter Jets In Its Back Garden",
+          "url": "https://www.youtube.com/watch?v=wAMK53GV42M",
+          "views": 671000,
+          "thumb": "https://i.ytimg.com/vi/wAMK53GV42M/hq720.jpg"
+        },
+        {
+          "title": "I Tried The Netherlands' Entertainingly Experimental 1980s Cube Houses",
+          "url": "https://www.youtube.com/watch?v=6FsBvTHvxkQ",
+          "views": 529000,
+          "thumb": "https://i.ytimg.com/vi/6FsBvTHvxkQ/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-18",
+      "updated": "2026-12-19"
     },
     {
       "email": "info@joolz.com",
@@ -6822,7 +6844,14 @@
       "niche": "Tech",
       "platform": "Instagram",
       "status": "unverified",
-      "views": 262000
+      "views": 262000,
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@https://www.youtube.com/ToolsElectroDIY"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "johnnyy.techh@swipemgmt.com",
@@ -7757,7 +7786,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 37400,
-      "avatar": "assets/avatars/youtube-51drones.jpg"
+      "avatar": "assets/avatars/youtube-51drones.jpg",
+      "reels": [
+        {
+          "title": "Before You Shoot Down a Drone, Watch This!",
+          "url": "https://www.youtube.com/watch?v=QniK4TMezBo",
+          "views": 13000,
+          "thumb": "https://i.ytimg.com/vi/QniK4TMezBo/hq720.jpg"
+        },
+        {
+          "title": "I Need to Say Something. . . .",
+          "url": "https://www.youtube.com/watch?v=9IjbmyTTGj4",
+          "views": 16000,
+          "thumb": "https://i.ytimg.com/vi/9IjbmyTTGj4/hq720.jpg"
+        },
+        {
+          "title": "The 3D Printer I Wish I Started With!",
+          "url": "https://www.youtube.com/watch?v=ogC7F_HDDVo",
+          "views": 58000,
+          "thumb": "https://i.ytimg.com/vi/ogC7F_HDDVo/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-17",
+      "updated": "2026-12-19"
     },
     {
       "email": "joshuabardwell@fpvknowitall.com",
@@ -7883,7 +7934,29 @@
       "platform": "YouTube",
       "status": "unverified",
       "views": 54300,
-      "avatar": "assets/avatars/youtube-saveitforparts.jpg"
+      "avatar": "assets/avatars/youtube-saveitforparts.jpg",
+      "reels": [
+        {
+          "title": "Searching For Midwest Sandstone Caves",
+          "url": "https://www.youtube.com/watch?v=meBaY8Dx2Lw",
+          "views": 7400,
+          "thumb": "https://i.ytimg.com/vi/meBaY8Dx2Lw/hq720.jpg"
+        },
+        {
+          "title": "Mapping DIY Tunnel System With LIDAR Scanner",
+          "url": "https://www.youtube.com/watch?v=9gMZ-DJFMBU",
+          "views": 93000,
+          "thumb": "https://i.ytimg.com/vi/9gMZ-DJFMBU/hq720.jpg"
+        },
+        {
+          "title": "Checking My House For Heat Loss With Thermal Master Thor 4 Handheld Thermal Camera",
+          "url": "https://www.youtube.com/watch?v=IIkqjM7ToNk",
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/IIkqjM7ToNk/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-19",
+      "updated": "2026-12-19"
     },
     {
       "email": "hello@dion-media.com",
@@ -8156,7 +8229,14 @@
       "niche": "TECH",
       "platform": "YouTube",
       "status": "unverified",
-      "views": 16700
+      "views": 16700,
+      "also_on": [
+        {
+          "platform": "Instagram",
+          "handle": "@toolselectrodiy"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "management@cjunplugged.com",
@@ -19399,7 +19479,10 @@
       "name": "Wirtual",
       "niche": "Trackmania",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "If I had one dollar for every time I choked a run, I'd have enough money to sub with twitch prime. | Business: wirtual@clovertalent.gg",
+      "email": "wirtual@clovertalent.gg",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/twitch-distortion2.jpg",
@@ -26346,7 +26429,8 @@
       "name": "Chase Jarvis",
       "niche": "Photography, creativity, writing",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-tylercowen.jpg",
@@ -26860,7 +26944,8 @@
       "name": "Tolkin",
       "niche": "esports",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/twitch-macaw45.jpg",
@@ -29051,7 +29136,7 @@
           "handle": "@ThePrimeagen"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-gergelyorosz.jpg",
@@ -31173,14 +31258,15 @@
       "avatar": "assets/avatars/tiktok-zitacherrry.jpg",
       "bio": "My name is Aurora.",
       "email": "contact.zitacherry@gmail.com",
-      "followers": 393100,
+      "followers": 397645,
       "handle": "@zitacherrry",
-      "likes": 11600000,
+      "likes": 11738913,
       "link": "https://www.tiktok.com/@zitacherrry",
       "name": "Aurora De Godzinsky",
       "niche": "beauty",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/tiktok-paigecolemakeup.jpg",
@@ -36965,7 +37051,8 @@
       "name": "New Scientist",
       "niche": "Science",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/threads-nature.jpg",
@@ -39364,7 +39451,7 @@
       "status": "unverified",
       "email": "sponsor@somethingbig.ai",
       "location": "United States",
-      "updated": "2026-12-12"
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-minchoi.jpg",
@@ -41690,14 +41777,15 @@
       "avatar": "assets/avatars/tiktok-agenomicsphd.jpg",
       "bio": "Your go-to girly for tech. agenomicsphdd@gmail.com",
       "email": "agenomicsphdd@gmail.com",
-      "followers": 398000,
+      "followers": 404742,
       "handle": "@agenomicsphd",
-      "likes": 18700000,
+      "likes": 18961029,
       "link": "https://www.tiktok.com/@agenomicsphd",
       "name": "Liv",
       "niche": "Tech",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/tiktok-rillotok.jpg",
@@ -49923,7 +50011,8 @@
       "name": "Robin Brooks",
       "niche": "Finance",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-nicktimiraos.jpg",
@@ -53775,7 +53864,8 @@
       "name": "Savix",
       "niche": "gaming",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/twitch-payo.jpg",
@@ -67942,7 +68032,10 @@
       "name": "itachi",
       "niche": "Grand Theft Auto VI",
       "platform": "Twitch",
-      "status": "unverified"
+      "status": "unverified",
+      "bio": "on est juste la pour dehek... Contact: itachi03tv@gmail.com",
+      "email": "itachi03tv@gmail.com",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/twitch-deepins02.jpg",
@@ -82241,26 +82334,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/jjcATRC8V_o/hqdefault.jpg",
-          "title": "39 | \"CLEARING THE CAMP\" *NEW* Pokémon SNAP Let's Play w/ Nappy",
+          "title": "39 | \"CLEARING THE CAMP\" *NEW* PokÃ©mon SNAP Let's Play w/ Nappy",
           "url": "https://www.youtube.com/watch?v=jjcATRC8V_o",
-          "views": 60000
+          "views": 60000,
+          "thumb": "https://i.ytimg.com/vi/jjcATRC8V_o/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/OySUHYX-P48/hqdefault.jpg",
-          "title": "69 | \"TRUST THE CHAMPION\" Pokémon Radical Red Hardcore Randomized Nuzlocke w/ Nappy!",
+          "title": "69 | \"TRUST THE CHAMPION\" PokÃ©mon Radical Red Hardcore Randomized Nuzlocke w/ Nappy!",
           "url": "https://www.youtube.com/watch?v=OySUHYX-P48",
-          "views": 20000
+          "views": 20000,
+          "thumb": "https://i.ytimg.com/vi/OySUHYX-P48/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/7Rxt-CHUlH4/hqdefault.jpg",
-          "title": "68 | \"PROUD PIXELS\" Pokémon Radical Red Hardcore Randomized Nuzlocke w/ Nappy!",
+          "title": "68 | \"PROUD PIXELS\" PokÃ©mon Radical Red Hardcore Randomized Nuzlocke w/ Nappy!",
           "url": "https://www.youtube.com/watch?v=7Rxt-CHUlH4",
-          "views": 5000
+          "views": 5000,
+          "thumb": "https://i.ytimg.com/vi/7Rxt-CHUlH4/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 300711662
+      "views": 300711662,
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/youtube-kpopp.jpg",
@@ -86103,7 +86197,7 @@
       "bio": "I play Minecraft on the Hermitcraft server and other games.  Mostly I just play whatever takes my fancy at the time.  I prefer the hard truths of Zombies to the easy lies of Elves.\n\nBlueSky: https://bsky.app/profile/zombiecleo.bsky.social\n\nChannel art by kishdoodles and brynnticus - https://linktr.ee/hexblaststudios\n\nLogo by @SloyXP",
       "followers": 397000,
       "handle": "@zombiecleo",
-      "last_post": "6d ago",
+      "last_post": "2026-12-18",
       "link": "https://www.youtube.com/@zombiecleo",
       "location": "United Kingdom",
       "name": "ZombieCleo",
@@ -86111,26 +86205,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/W1Gou9PR8UE/hqdefault.jpg",
-          "title": "WHAT IS THAT? - 05 - FINAL LIFE",
-          "url": "https://www.youtube.com/watch?v=W1Gou9PR8UE",
-          "views": 62000
+          "title": "FINAL LIFE FINALE - 08 - I'M SPIDERMAN",
+          "url": "https://www.youtube.com/watch?v=39sQb-msh3g",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/39sQb-msh3g/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/H6A0ggJ0SBE/hqdefault.jpg",
-          "title": "I AM IMMORTAL - 04 - FINAL LIFE",
-          "url": "https://www.youtube.com/watch?v=H6A0ggJ0SBE",
-          "views": 120000
+          "title": "HORSEGIRLS OF THE SKY! - 07 - FINAL LIFE",
+          "url": "https://www.youtube.com/watch?v=EP9qzuR2CyU",
+          "views": 57000,
+          "thumb": "https://i.ytimg.com/vi/EP9qzuR2CyU/hq720.jpg"
         },
         {
-          "thumb": "https://i.ytimg.com/vi/pCeI5I_oZ7s/hqdefault.jpg",
-          "title": "SILLY LITTLE GUYS - 03 - FINAL LIFE",
-          "url": "https://www.youtube.com/watch?v=pCeI5I_oZ7s",
-          "views": 63000
+          "title": "SUFFER - 06 - FINAL LIFE",
+          "url": "https://www.youtube.com/watch?v=_T37DL0-iCM",
+          "views": 70000,
+          "thumb": "https://i.ytimg.com/vi/_T37DL0-iCM/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 43521483
+      "views": 43521483,
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/youtube-charlesberthoud.jpg",
@@ -118474,7 +118569,8 @@
       "name": "Cincinnati Bengals",
       "niche": "American Football",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/threads-colts.jpg",

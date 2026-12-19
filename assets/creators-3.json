@@ -61354,7 +61354,14 @@
       "link": "https://www.instagram.com/skinnytaste/",
       "name": "Gina",
       "platform": "Instagram",
-      "status": "verified_pass"
+      "status": "verified_pass",
+      "also_on": [
+        {
+          "platform": "TikTok",
+          "handle": "@skinnytaste"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "email": "mollie@huume.com.au",
