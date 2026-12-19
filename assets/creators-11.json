@@ -18805,7 +18805,14 @@
       "name": "Regan",
       "niche": "Books",
       "platform": "Instagram",
-      "status": "unverified"
+      "status": "unverified",
+      "also_on": [
+        {
+          "platform": "YouTube",
+          "handle": "@PeruseProject"
+        }
+      ],
+      "updated": "2026-12-19"
     },
     {
       "followers": 141753,
@@ -19419,7 +19426,8 @@
       "name": "Sam Parr",
       "niche": "business",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/twitch-maskenissen.jpg",
@@ -39462,7 +39470,8 @@
       "name": "Min Choi",
       "niche": "AI",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-heybarsee.jpg",
@@ -65156,7 +65165,8 @@
       "name": "REI",
       "niche": "Outdoors",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/threads-selfmagazine.jpg",
@@ -73693,7 +73703,29 @@
       "niche": "AI",
       "platform": "YouTube",
       "status": "unverified",
-      "avatar": "assets/avatars/youtube-cryptonfttigers_spoton.jpg"
+      "avatar": "assets/avatars/youtube-cryptonfttigers_spoton.jpg",
+      "reels": [
+        {
+          "title": "Aikonic AI Note – Smart Voice Recording & AI Transcription",
+          "url": "https://www.youtube.com/watch?v=CrQ4dAWEZPs",
+          "views": 26000,
+          "thumb": "https://i.ytimg.com/vi/CrQ4dAWEZPs/hq720.jpg"
+        },
+        {
+          "title": "CapCut AI Video Tutorial: Create Product Commercials with Seedance 2.5 Flash?",
+          "url": "https://www.youtube.com/watch?v=vlqMOaORAtQ",
+          "views": 41000,
+          "thumb": "https://i.ytimg.com/vi/vlqMOaORAtQ/hq720.jpg"
+        },
+        {
+          "title": "Create Your Own Cinematic AI Drama Series with Dreamina Drama Studio?",
+          "url": "https://www.youtube.com/watch?v=VUYrhHNOsd0",
+          "views": 31000,
+          "thumb": "https://i.ytimg.com/vi/VUYrhHNOsd0/hq720.jpg"
+        }
+      ],
+      "last_post": "2026-12-15",
+      "updated": "2026-12-19"
     },
     {
       "email": "Jordan@TaylorCutFilms.com",
@@ -74530,14 +74562,15 @@
       "avatar": "assets/avatars/tiktok-fly.raabia.jpg",
       "bio": "Solo International Travel Vlogger",
       "email": "flyraabia@gmail.com",
-      "followers": 391400,
+      "followers": 404897,
       "handle": "@fly.raabia",
-      "likes": 4500000,
+      "likes": 4731992,
       "link": "https://www.tiktok.com/@fly.raabia",
       "name": "Fly Raabia",
       "niche": "Travel",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/tiktok-locavore.eats.jpg",
@@ -81605,14 +81638,15 @@
     {
       "avatar": "assets/avatars/tiktok-sassbodyfit.jpg",
       "bio": "📍Roodeport Westrand",
-      "followers": 390400,
+      "followers": 391419,
       "handle": "@sassbodyfit",
-      "likes": 3200000,
+      "likes": 3203681,
       "link": "https://www.tiktok.com/@sassbodyfit",
       "name": "Cyril sass E",
       "niche": "Fitness",
       "platform": "TikTok",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/tiktok-coachjeffalfa.jpg",
@@ -92427,7 +92461,7 @@
       "bio": "Music history, analysis and commentary. Bing bing and such.",
       "followers": 390000,
       "handle": "@MicTheSnare",
-      "last_post": "13d ago",
+      "last_post": "2026-12-12",
       "link": "https://www.youtube.com/@MicTheSnare",
       "location": "United States",
       "name": "Mic The Snare",
@@ -92435,26 +92469,27 @@
       "platform": "YouTube",
       "reels": [
         {
-          "thumb": "https://i.ytimg.com/vi/Zcyj3MREQxA/hqdefault.jpg",
+          "title": "I Ranked 100 Albums From 2026. Only a Few Matter.",
+          "url": "https://www.youtube.com/watch?v=hC95JQkOjcU",
+          "views": 254000,
+          "thumb": "https://i.ytimg.com/vi/hC95JQkOjcU/hq720.jpg"
+        },
+        {
+          "title": "The Only 2026 Music Awards That Matter",
+          "url": "https://www.youtube.com/watch?v=j6qXcD4hsMI",
+          "views": 174000,
+          "thumb": "https://i.ytimg.com/vi/j6qXcD4hsMI/hq720.jpg"
+        },
+        {
           "title": "The Most Expensive Songwriting Mistakes Ever Made",
           "url": "https://www.youtube.com/watch?v=Zcyj3MREQxA",
-          "views": 503000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/iUtp_Y0Sb2I/hqdefault.jpg",
-          "title": "DEEP DISCOG DIVE: Joy Division + New Order",
-          "url": "https://www.youtube.com/watch?v=iUtp_Y0Sb2I",
-          "views": 250000
-        },
-        {
-          "thumb": "https://i.ytimg.com/vi/yW5iR-M7fMo/hqdefault.jpg",
-          "title": "I love the iPod. It ruined everything.",
-          "url": "https://www.youtube.com/watch?v=yW5iR-M7fMo",
-          "views": 311000
+          "views": 578000,
+          "thumb": "https://i.ytimg.com/vi/Zcyj3MREQxA/hq720.jpg"
         }
       ],
       "status": "unverified",
-      "views": 59477998
+      "views": 59477998,
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/youtube-bigjoel.jpg",
@@ -96556,7 +96591,8 @@
       "name": "David Chang",
       "niche": "Food",
       "platform": "X",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/x-marcuscooks.jpg",
@@ -114308,7 +114344,8 @@
       "name": "San Diego Padres",
       "niche": "Baseball",
       "platform": "Threads",
-      "status": "unverified"
+      "status": "unverified",
+      "updated": "2026-12-19"
     },
     {
       "avatar": "assets/avatars/threads-mariners.jpg",
