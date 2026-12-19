@@ -2,8 +2,8 @@
   "chunks": 14,
   "name": "Jarvis Data Finder",
   "note": "Own database built from public profiles + live checks. No copied data from EasyKOL/Modash. Status: verified_pass, verified_fail, pending (UK Muslim brief), unverified (global creators, real profiles not brief-checked).",
-  "total": 97000,
+  "total": 97240,
   "updated": "2026-12-19",
   "version": 1,
-  "emails": 24821
+  "emails": 24833
 }
